@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>研究所考古題練習平台 | 台大・政大・成大・清大・中正・中山</title>
+  <meta name="description" content="研究所考古題線上練習平台，涵蓋台大商研所、政大企管所、成大企管所、清大科管所、中正企研所、中山企管所，提供經濟學、英文、微積分題庫練習及模擬考試。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══════════════════ NAVBAR ══════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-icon">📚</span>
+      <span class="logo-text">研所考古題</span>
+    </a>
+    <div class="nav-links">
+      <a href="#stats" class="nav-link">統計</a>
+      <a href="#practice" class="nav-link">練習題庫</a>
+      <a href="#mock" class="nav-link">模擬考試</a>
+      <a href="#bookmarks" class="nav-link">收藏</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════ HERO ══════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <div class="hero-badge">互動式考古題練習平台</div>
+    <h1 class="hero-title">研究所<br /><span class="hero-accent">考古題練習</span></h1>
+    <p class="hero-subtitle">涵蓋六所頂尖研究所 · 經濟學 · 英文 · 微積分<br />逐題練習、即時對答、詳解分析</p>
+    <div class="hero-schools">
+      <span class="school-badge ntu">台大商研所</span>
+      <span class="school-badge nccu">政大企管所</span>
+      <span class="school-badge ncku">成大企管所</span>
+      <span class="school-badge nthu">清大科管所</span>
+      <span class="school-badge nchu">中正企研所</span>
+      <span class="school-badge nsysu">中山企管所</span>
+    </div>
+    <div class="hero-actions">
+      <a href="#practice" class="btn btn-primary">開始練習</a>
+      <a href="#mock" class="btn btn-outline">模擬考試</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card-stack">
+      <div class="hero-card card-1">
+        <div class="card-subject econ">經濟學</div>
+        <div class="card-text">賽局理論、供需均衡、效用最大化…</div>
+      </div>
+      <div class="hero-card card-2">
+        <div class="card-subject eng">英文</div>
+        <div class="card-text">閱讀理解、字彙、文法分析…</div>
+      </div>
+      <div class="hero-card card-3">
+        <div class="card-subject calc">微積分</div>
+        <div class="card-text">極限、微分、積分、偏微分…</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ STATS ══════════════════ -->
+<section class="stats-section" id="stats">
+  <div class="container">
+    <h2 class="section-title">題庫總覽</h2>
+    <p class="section-subtitle">完整收錄近十年考古題，逐題可互動作答</p>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number" id="total-questions">—</div>
+        <div class="stat-label">選擇題題數</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">6</div>
+        <div class="stat-label">所屬學校</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" id="total-years">—</div>
+        <div class="stat-label">年份跨度</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">3</div>
+        <div class="stat-label">考試科目</div>
+      </div>
+    </div>
+
+    <div class="school-breakdown">
+      <div class="breakdown-grid" id="school-breakdown-grid">
+        <!-- populated by JS -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ PRACTICE SECTION ══════════════════ -->
+<section class="practice-section" id="practice">
+  <div class="container">
+    <h2 class="section-title">一般練習題庫</h2>
+    <p class="section-subtitle">逐題作答，選擇選項後點擊「確認答案」立即查看詳解</p>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar" id="filter-bar">
+      <div class="filter-row">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="search-input" placeholder="搜尋題目關鍵字（跨校搜尋）…" autocomplete="off" />
+          <button class="search-clear" id="search-clear" onclick="clearSearch()">✕</button>
+        </div>
+      </div>
+      <div class="filter-row filter-chips">
+        <div class="filter-group">
+          <label class="filter-label">學校</label>
+          <div class="chips" id="filter-school">
+            <button class="chip active" data-value="all" onclick="setFilter('school','all',this)">全部</button>
+            <button class="chip ntu-chip" data-value="ntu" onclick="setFilter('school','ntu',this)">台大</button>
+            <button class="chip nccu-chip" data-value="nccu" onclick="setFilter('school','nccu',this)">政大</button>
+            <button class="chip ncku-chip" data-value="ncku" onclick="setFilter('school','ncku',this)">成大</button>
+            <button class="chip nthu-chip" data-value="nthu" onclick="setFilter('school','nthu',this)">清大</button>
+            <button class="chip nchu-chip" data-value="nchu" onclick="setFilter('school','nchu',this)">中正</button>
+            <button class="chip nsysu-chip" data-value="nsysu" onclick="setFilter('school','nsysu',this)">中山</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <label class="filter-label">科目</label>
+          <div class="chips" id="filter-subject">
+            <button class="chip active" data-value="all" onclick="setFilter('subject','all',this)">全部</button>
+            <button class="chip econ-chip" data-value="經濟學" onclick="setFilter('subject','經濟學',this)">經濟學</button>
+            <button class="chip eng-chip" data-value="英文" onclick="setFilter('subject','英文',this)">英文</button>
+            <button class="chip calc-chip" data-value="微積分" onclick="setFilter('subject','微積分',this)">微積分</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <label class="filter-label">年份</label>
+          <div class="chips" id="filter-year">
+            <button class="chip active" data-value="all" onclick="setFilter('year','all',this)">全部</button>
+            <!-- populated by JS -->
+          </div>
+        </div>
+      </div>
+      <div class="filter-row filter-meta">
+        <span class="result-count" id="result-count">載入中…</span>
+        <div class="sort-controls">
+          <select id="sort-select" onchange="sortQuestions(this.value)">
+            <option value="year-desc">年份（新→舊）</option>
+            <option value="year-asc">年份（舊→新）</option>
+            <option value="school">依學校</option>
+            <option value="subject">依科目</option>
+          </select>
+          <button class="btn btn-outline btn-sm" onclick="resetAllAnswers()" title="清除所有作答紀錄">🔄 重置紀錄</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Question List (interactive cards) -->
+    <div class="question-list" id="question-list">
+      <div class="loading-state">
+        <div class="spinner"></div>
+        <p>載入題庫中…</p>
+      </div>
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination" id="pagination"></div>
+  </div>
+</section>
+
+<!-- ══════════════════ MOCK EXAM SECTION ══════════════════ -->
+<section class="mock-section" id="mock">
+  <div class="container">
+    <h2 class="section-title">模擬考試</h2>
+    <p class="section-subtitle">計時作答，全部完成後才顯示分數與詳解</p>
+
+    <!-- Mock Setup -->
+    <div class="mock-setup" id="mock-setup">
+      <div class="mock-config-card">
+        <h3>設定模擬考試</h3>
+        <div class="config-grid">
+          <div class="config-group">
+            <label>選擇學校</label>
+            <select id="mock-school">
+              <option value="all">全部學校（隨機混合）</option>
+              <option value="ntu">台大商研所</option>
+              <option value="nccu">政大企管所乙組</option>
+              <option value="ncku">成大企管所</option>
+              <option value="nthu">清大科技管理所</option>
+              <option value="nchu">中正企研所</option>
+              <option value="nsysu">中山企管所</option>
+            </select>
+          </div>
+          <div class="config-group">
+            <label>選擇科目</label>
+            <select id="mock-subject">
+              <option value="all">全部科目</option>
+              <option value="經濟學">經濟學</option>
+              <option value="英文">英文</option>
+            </select>
+          </div>
+          <div class="config-group">
+            <label>選擇年份</label>
+            <select id="mock-year">
+              <option value="all">全部年份</option>
+            </select>
+          </div>
+          <div class="config-group">
+            <label>考試時間（分鐘）</label>
+            <input type="number" id="mock-duration" value="60" min="10" max="300" />
+          </div>
+        </div>
+        <button class="btn btn-primary btn-lg" id="start-mock-btn" onclick="startMockExam()">
+          開始模擬考試
+        </button>
+      </div>
+    </div>
+
+    <!-- Mock Exam (during exam) -->
+    <div class="mock-exam hidden" id="mock-exam">
+      <div class="exam-header">
+        <div class="exam-info">
+          <span id="exam-title">模擬考試</span>
+          <span class="exam-progress" id="exam-progress">1 / 10</span>
+        </div>
+        <div class="exam-timer" id="exam-timer">
+          <span class="timer-icon">⏱</span>
+          <span id="timer-display">60:00</span>
+        </div>
+        <button class="btn btn-outline btn-sm" onclick="submitMockExam()" id="submit-exam-btn">交卷</button>
+      </div>
+
+      <div class="exam-body">
+        <div class="question-nav" id="question-nav"></div>
+        <div class="exam-question-area" id="exam-question-area"></div>
+      </div>
+    </div>
+
+    <!-- Mock Results -->
+    <div class="mock-results hidden" id="mock-results">
+      <div class="results-header">
+        <div class="score-circle" id="score-circle">
+          <span class="score-number" id="score-number">—</span>
+          <span class="score-label">分</span>
+        </div>
+        <div class="results-meta">
+          <h3 id="results-title">考試結果</h3>
+          <p id="results-summary"></p>
+        </div>
+        <div class="results-actions">
+          <button class="btn btn-primary" onclick="resetMockExam()">重新考試</button>
+          <button class="btn btn-outline" onclick="reviewAnswers()">查看詳解</button>
+        </div>
+      </div>
+      <div class="results-body" id="results-body"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ BOOKMARKS ══════════════════ -->
+<section class="bookmarks-section" id="bookmarks">
+  <div class="container">
+    <h2 class="section-title">我的收藏</h2>
+    <p class="section-subtitle">標記的重要題目集中複習</p>
+    <div class="bookmarks-list" id="bookmarks-list">
+      <div class="empty-state">
+        <span class="empty-icon">🔖</span>
+        <p>還沒有收藏的題目</p>
+        <p class="empty-hint">在練習時點擊 ☆ 來收藏題目</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">📚</span>
+        <span>研所考古題練習平台</span>
+      </div>
+      <div class="footer-meta">
+        <p>題目資料來源：各校官方歷年考題</p>
+        <p>答案詳解僅供參考，請以指導教授說明為準</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- KaTeX Math Rendering -->
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+<!-- Scripts -->
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
