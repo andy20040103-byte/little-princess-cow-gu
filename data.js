@@ -18142,6 +18142,1490 @@ const EXAM_DATABASE = {
           ]
         },
         {
+          "year": 115,
+          "subject": "英文",
+          "filename": "政大115英文.pdf",
+          "pdfUrl": "../政大企管所乙組/政大115英文.pdf",
+          "text": "國 立 政 治 大 學\n考 試 科 目 英 文 A\n1 15\n學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 5 日 ( 四 ) 第 三 節\nVocabulary ( 30 % ) : Please choose the word that best completes each sentence below and write its\ncorresponding letter (), B, C, or D) on the answer card.\n選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分 。\nDespite repeated wamings, the company continued its\nuse Of personal data.\n(A) juåcious\n(B) meticulous\n2 ·\n3 ·\n4 ·\n5 ·\n6 ·\n7 ·\nThe professor s explanation was SO\n(A) obscure\n(B) lucid\n(C) reckless\n(D) prudent\nthat even first-year students could Ⅱ ow the argument easily.\n(C) prolix\n(D) equivocal\nHer research proposal was rejected because it lacked a clear\nand methodological justification.\n(A) premise\n(B) digression\nHis remarks were carefully worded t0\ncomplaint.\n(A) deflect\n(B) p\nrovoke\n(C) ventilation\n(D) apparel\ncrltlclsm wlthout engagmg with the substance Of the\n(C) operationalize D) fabricate\nAfter hours Of intense diSCl.lSS1011, the committee reached a decision hat was\n(A) impromptu\nu anll 0 S\n(C)immo erate\nexcesslve\nThroughout the cle , e author adopts a ton that is\n, carefull avoiding emotional language.\n(A) irrevocable\n( ) effusive\n(C) dispassionate\n(D incendiary\nWithout sufflcient evidence, the clalm remains largel\n(BJauthent1cated\n(A) corroborated\n(C) speculative (D) determinative\n8 · The private school mainly ser es\nextracurricular program\nS.\nfamilie wh0 can afford igh t\nuitlon and extensive\n(A) negligible (B) ubiqultous (C) unsightly (D) affluen\n9 · TO encourage honest feedback, the iversity guaranteed tha e evaluation forms would remam\n(A) deceptive (B) anonymous (C) alleged (D) duplicitous\n10. The committee rejected the proposal as\nbecause its clalms were internally contradictory: it\npromised \"zero cost ” and \"instant results ” at the same time.\n(A) deep-rooted (B) ingrained (C) preposterous (D) b 1 t\n1 1 · The govemment introduced new water-saving policies tO\nagriculture.\n(A) scorch (B) mtigate (C) induce (D) overestimate\nthe impact 0f the drought on\n12 · The budget meeting quickly turned tense when departments argued over the\nfunds.\n(A) allocation (B) coalition (C) enunciation (D) omamentation\nOf I imited re searc\n13 · After years of not speaking, the two colleagues finally\ncollaborate agam.\nduring a project that forced them t0\n\n國 立 政 治 大 學\n考 試 科 目 英 文 A\n1 1 5\n學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 5 日 ( 四 ) 第 三 節\n(A) evaporated (B) conceived (C) embarked (D) reconciled\n14 · AIthough the work was demanding, the contract proved\nlicensing rights.\n(A) lucrative (B) dappled (C) stagnant (D) adverse\ndue t0 high royalties and long-te\n15. When pressed for details about the data leak, the spokesperson tried to\ntO safer topics.\n(A) encompass (B) evade (C) laud (D) resign\nthe que stion by shiftin\nⅡ · Grammar ( 20 % ) : ln each of the following sentences, there is a blank where a word, phrase or clause is\nomitted. Choose for each blar the most appropriate answer, and mark its corresponding letter (), B, C, 0\nD) on the answer card.\n16 ·\n17 ·\n18 ·\n19 ·\n20 ·\n21.\n22 ·\n24 ·\n25 ·\nMany residents objected tO\na highway t ugh the protected wetlands.\n(A) build (B) building (C) to ild (D) built\nAII personal data must b -processed\n¯the umverslty ” nvacy policy.\n(A) in accordance wit .'(B) in contras t0 (C) b&.•rtue 0f (D) exchange for\nore careful before !sent that em il tO the e ire department.\nⅠ wish Ⅰ\n(A) would check (B ad checked ( 。 。 ㄖ chec ed (D 。 “ checked\nThe committee reques ed that eve applicant-\na writing sample with the application.\n( submit (D) h 。 … , 忒 。 d\n(A) submits (B) subrmtte\nBefore the final decision i made, th departmen chair nvited cu 「 members t0\nthe proposed curricul\num C anges.\n'eigh a (C) weigh out (D) weigh over\n(A) weigh in (B)\ning begu hen several-frarticipants aised objections.\nhad the meet\n(A) NO longer (B) NO iater (C) NO more (D) NO sooner\nHardly\nt0 explain the sudden change in policy.\n(A) has anything been offered (B) anything has offered (C) has been anything offered\n(D) anything was offered\nthe evidence been stronger, the conclusion would have been more convincmg.\n(A) Had (B) were (C) Should (D) If\nNO account was g1Ven as tO\nthe discrepancy had arisen.\n(A) what (B) how (C) which (D) that\nThe speaker paused repeatedly , lest the audience\nher relnarks.\n(A) misinterpret (B) misintetpreted (C) would misinterpret (D) had misinterpreted\n\n國 立 政 治 大 學\n考 試 科 目 英 文 A\n1 1 5\n學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別 共 同 科\n第 3 頁 , 共 6 頁\n考 試 時 間 2 月 5 日 ( 四 ) 第 三 節\nIII. Reading Comprehension ( 20 % ) : Choose the most appropriate answer and mark its corresponding letter (A\nB, C, or D) on the answer card.\nPassa e 1\nStingless bees 丘 om the Amazon have become the first insects t0 be granted legal rights anywhere in the world,\nin a breakthrough supporters hope will be a catalyst for similar moves t0 protect bees elsewhere. lt means that\nacross a broad swathe Ofthe Peruvian Amazon, the rainforest's long-overlooked native bees 一 which, unlike their\ncousins the European honeybees, have no sting 一 now have the right tO exist and tO flourish.\nCuItivated by lndigenous peoples since pre-C01umbian times, stingless bees are thought tO be key rainforest\nollinators, sustaming biodiverslty and ecosystem ealth they are faced with a deadly confluence Of climate\nd scientists and campalgners\nchange, deforestation and pesticides, as well competition fro European bees\nave been racing against time tO get stin le s bees on international conservation red lists.\nConstanza PrietO, Latin American director at the Earth Law ℃ ente , hO was part Of the campaign, said:\n\"This ordinance marks a turnin 01nt in 0 relafionshlp wit nature: it make stingless bees viSIble, recogmzes\nhem as rights-beanng subjects and afflflllS eir essential role in reserving e\nsystems.\nEspinoza, a chemical bi0 gist, firs tarted researching the ees in 202\nafter a colleague asked her t0\nconduct an analysis oftheir hon which as being used dunng the andemi n lndigenous communities where\neatments for Covid were in short upply. She was stunned by the mding ' Ⅰ was seeing hundreds 0f medicinal\nolecules, like molecules that are own to h e some so of 0 ogical edicinal property, ' Espinoza recalled.\ntO have anti-inflammatory effects or\n\"And the variety was also really\n一 these mo e les have been k 0\nantiviral, antibacterial, antioxidant, even anti-cancer.\nFrom th1S pomt, researchers have so highlighte the widef ological role of stingless bees. Dr César\nelgado described them as pnmary pollinators ln the Amazon, contrlbutmg not only t0 plant reproduction but\nalSO tO biodiversity, forest conservation, and glObal fOOd security. However, research has revealed an additional\nand serious threat to their survival.\nln the 1950S , a scientific experlment in BraziI aimed at producing a honeybee better suited t0 tropical\nconditions resulted in the Africanized honeybee, a more aggressive variety. These bees have smce spread widely\nand are now outcompeting stingless bees in their natural habitats. l)urmg fieldwork in southem Peru, researchers\ndocumented panicularly strong competition between the tWO species, based on accounts 丘 om lndigenous\nCOI 1 umty 「 members.\nOne such case was reported satipo, a municipality that later became the first t0 grant legal rights t0\nstingless bees. Under the new ordinance, the bees are granted the right t0 exist and thrive' t0 mamtain healthy\nopulations, to live in a clean and stable environment, and t0 be legally represented when they are threatened or\narmed. A second municipality, Nauta, soon passed a similar ordinance•\n\n學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n國 立 政 治 大 學\n1 1 5\n第 頁 , 共 6 頁\n考 試 時 間 2 月 5 日 ( 四 ) 第 三 節\n考 試 科 目 英 文 A\n系 所 別 共 同 科\n<Excerpt adapted from \"Stingless bees from the Amazon granted legal rights in world first ” by Damien Gayle' 丆 e\nGuardian, 29 December 2025 , >\n26.\nAccordmg t0 the passage, stingless bees are important tO the Amazon ecosystem pnmarily because they\nfunction as key pollinators, which means they:\n(A) generate biologically active compounds used in traditional medicine\n(B) regulate climatic conditions through forest conservation\n(C) facilitate plant reproduction and sustain biodiversity\n(D) limit the spread Of competing insect species\n27 ·\nWhich combination of threats tO stingless bees is mentioned in the passage?\n(A) Overharvesting, drought, and habitat fragmentation\n(B) Climate change, deforestation, pestiC1 es, an mpetition\n(C) Rapid urbanization, pollution, nd disease\n(D) FIourishing touri\nsm, f\nnd infrastructure deVélopment\nln the passage. the refere e t0 'hundreds fmedicinal molecules' pr•marily serves t0 highlight:\n28 ·\n(A) the increasing co\nercial valu 0f stingless bee hOney\n(B) the scientific com lexity ané edicinal povential of t boney\n(C) the difficulty of an lyzing na ral substances\n(D) the critical shortage f medic treatments dunng the andeml\n29 ·\nWhy are Africanized honeyb es men ioned in the passage\n(A) They were introduced • ( ) increase 0 ey productiön safely\nd un er the same ordmances and envlro\nntal rules\n(B) They are protecte\n(C) They have begun outco peting stingless bees in their habi ats\n(D) They are native tO the Peruv1anAmazon\n30 ·\nWhat rights were granted tO stingless bees under the new ordinances?\n(A) Ownership of forest land and agricultural resources\n(B) Protection only within designated reserves\n(C) The right to exist, thrive, and be legally represented\n(D) Exemption from environmental regulations\nPassa e 2\nFor several weeks, Geoff PerIman, a 61-year-old tech executive in Texas, has been testing a free trial of Tesla's\newest \"Full Self-Driving ” (FSD) software while driving around Austin. He says the system can manage tncky\nlane shifts and park in crowded lots more smoothly than many human drivers. Perlman 1S even considering payin\noughly $ 8 , 000 to add the feature permanently, partly because he thinks it could help his 89-year-old father-in-la\nontinue driving with less strain. Yet Perlman draws a rr line: he WIII not text while the software is active. ln\n\n國 立 政 治 大 學\n考 試 科 目 英 文 A\n1 1 5\n學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 5 日 ( 四 ) 第\niew, looking down at a phone while traveling at hlghway speed remains reckless, no matter how capable the c\nappears ·\nTesIa's chief executive and public face, EIon Musk, has signaled a looser position. Speaking to investors,\nMusk suggested Tesla would \"allow\" texting while drivmg, and later replied online that it could be acceptable\ndepending 0 surrounding traffic. Tesla did 0t clarify how such a policy would work in practice. Safety advocates\nargue that even implying phone use is permissible risks normalinng illegal behavior, especially because Tesla's\nsystems still require driver supervision. Tesla Offers \"Autopilot ” for lane centering and a more advanced FSD\nackage that can navigate, park, and even summon the vehicle, but bOth are marketed as supervised systems\nreating a tension with laws that prohibit texting behind the wheel.\nMusk counters that many drivers text anyway, and that using driver-assistance could reduce harm compared\nith texting without it. Tesla points tO internal tatisåcs suggesting fewer senous crashes when FSD features are\nengaged. Critics respond that such claims ar hard tO evaluate wlthout independent access tO the data and a clea\ncomparison baseline. Regulators, m anw lle, continue investigatlng repo s Of erratic behavior—such as sudde\nbraking or failures t0 follow ba 记 fraffic rules n av\nessured Tesl to adjust naming and monitoring,\neflecting concem that drivers ay overtrust e technology.\nThe debate unfolds as com etition intensiffes. Rival firms hav faced thei own safety scrutiny, yet waymo\noperates large fleets ofdriverless axis and i expanding. has be un runnin driverless robotaxi tests in Texas,\nboosting investor confidence, but some obse ers warn that pushin a ead t00 quickly is a high-stakes gamble : i\neal-world incidents accumulate, pu iC trust\nregulatory approva may vaporate.\n31.\n32.\n33.\nWhich statement best capture Perlman's attitüde toward FSD?\n(A) He rejects it as unreliable d refuses t0 se iw\n(B) He is impressed but still insists 0 åying ~ y a entive.\n(C) He is confident in it and texts freely while driving on highways.\n(D) He believes it eliminates the need for driver attention.\nWhich option best descrrbes EIon Musk's stance as presented in the passage?\n(A) Texting should remain banned until cars are fully autonomous under independent certification.\n(B) Tesla will prohibit phone use by disabling FSD whenever a phone is detected.\n(C) Texting may be acceptable in certain conditions while FSD is operating.\n(D) Texting is safe because FSD removes legal responsibility from the driver.\nSafety advocates are most concerned that Musk's remarks will :\n(A)\n(B )\n(D)\nencourage drivers tO ignore laws and overestimate the system's autonomy\ndiscourage public transit use normalize routine phone distractron\npressure regulators tO ease oversight and accelerate market approval\ndeflect corporate accountability and reassign blame tO software engineers\n\n國 立 政 治 大 學\n考 試 科 目 英 文 A\n1 15\n學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別 共 同 科\n第 C 頁 , 共 6 頁\n考 試 時 間 2 月 5 日 ( 四 ) 第 三 節\n34 ·\n35 ·\nWhy d0 critics question Tesla's safety claims?\n(A) TesIa's data show more crashes when FSD is used appropnately.\n(B) Regulators have banned Tesla from testing in the US.\n(C) The data are not independently verifiable and lack clear baselines.\n(D) RivaI s refuse to publish their safety statistics.\nThe phrase 'a high-stakes gamble' most nearly implies that Tesla's strategy:\n(A) could be expensive yet still deliver only limited practical benefits\n(B) could lose momentum yet still continue despite overseas competition\n(C) could cut prices yet still 1 t0 address core safety concerns\n(D) could bring big gains but also serious re ulatory and reputational risks\nIV. Essay ( 30 % ) :\nRead the following passage and ite an approximately 300- wor essay.\ninnovation.' The phrase sound\n\"Universities rush tO promlse 'AI literac\ne way C anies promrse\nut it 0ften means nothing beyon 'try a few t0 ls. ” ' Explain what you think \"AI\nmodem and responsib I e\niculum r university students.\nliteracy ” should include d whether t should be a required\n、 作 答 於 試 題 上 者 , 不 予 計 分 。\n註\n、 試 題 請 隨 卷 繳 交 。\n\n國 立 政 治 大 學\n學 年 度\n碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n115\n第 \\ 頁 , 共 8 頁\n系 所 別\n試 科 目 英 文 B\n考 試 時 間 2 月 6 日 ( 五 ) 第 3 節\n共 同 科\nVocabulary (30%): Please choose the word that best completes each sentence and write its corresponding\nletter(), B, c, orD) onthe answercard. 選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分 。\n1. The professor clarified that the theory was not meant to replace eyasting models but to\nthem by\naddressing overlooked variables.\n(A) simplify\n(B) dismiss\n(C) contradict\n(D) supplement\ncriticism 0f the prevailmg\n2 · AIthough the author' s tone appears neutral, a closer reading reveals a\nmethodology.\n(A) subtle\n(B) casual\n(C) random\n( Ⅰ ) ) excessive\n3 · Several assumptions underlying the stud\nraisin concerns bout the validity Of its\nremam\nconclusions.\n(A) implicit\n(B) obsolete\n(C) irrelevant\n(D) excessive\n4 · The committee rejected the proposal because lt lacked a\nframework for evaluating long-term\noutcomes.\n(A) optional\n(B) coherent\n(C) decorative\n(D) superficial\n5 .The researcher warned that drawing conclusions from such a limited sample would be\n(A) generous\n(B) inevitable\n(C) premature\n(D) redundant\n\n國 立 政 治 大 學\n考 試 科 目 英 文 B\n115\n學 年 度\n系 所 別\n碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n共 同 科\n第 頁 , 共 8 頁\n考 試 時 間 2 月 6 日 ( 五 ) 第 3 節\n6 · 1 e speaker's remarks were deliberately\nspecific stance.\n(A) candid\n(B) dogmatic\n(C) erroneous\n(D) ambiguous\nallowing multiple interpretations without committing t0 a\n7 · The theory attempts to account for anomalies that traditional frameworks have largely\n(A) resolved\n(B) ed\n(C) neglected\n(D) replicated\n8 · The philosopher criticized the\nkey distinctions.\n(A) literal\n(B) lmprecise\n(C) ornamental\n(D) economical\n9. The policy was initially praised,\n(A) trivial\n(B) complex\n(C) reversible\n(D) transparent\nument not for it\nut its long-te\nogic but for lts\nuse of language, which obscured\nequences prove far more\n10 · AIthough the experlment was carefully designed, its conclusions remaln\nthan anticipated.\ndue tO uncontrolled extemal\nvariables.\n(A) tentative\n(B) conclusive\n(C) telegraphlc\n) categori cal\n11. The items I need are\n(A) follows\n(B) on purpose\n· a pencil, a notebook, ld three erasers.\n\n國 立 政 治 大 學\n考 試 科 目 英 文 B\n(C) pros and cons\n(D) at odds\n1 1 5\n學 年 度\n系 所 別\n碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n共 同 科\n第 頁 , 共 8 頁\n考 試 時 間 2 月 6 日 ( 五 ) 第 3 節\n12 · The salesman tried his best to persuade a potenti41 customer to buy the product. (Please choose the synonym\nof the underlined word.)\n(A) major\n(B) personal\n(C) pro spective\n(D) confidential\n13 · OnIy the leaves of this plant are safe to eat. The\n(A) deliberate\n(B) ci\n(C) edible\n(D) productive\n14 · There is a growlng discus io about clrmate change and other\n( , ) environmental\n(B) ho zo 址\n(C) judgemental\n) digital\nfabric\n· Other parts are poisonous.\nlssues.\nat looks and feels like silk.\n15 · Thanks to technology, we\ncan make\n(A) inaccurate\n(B) ci\n(C) insurmountable\n(D) monotonous\nI. Grammar ( 20 % ) Please choose the most appropriate answer and write its corresponding letter ()' B' C' or\nD) on the answer card.\n16 · ( )lwishl\n(A) studied\n(B) had studied\n(C) have e studying\n(D) study\nharder on the final exams, because Ⅰ would have passed them•\n\n國 立 政 治 大 學\n考 試 科 目 英 文 A\n1 15\n學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 5 日 ( 四 ) 第 三 節\nVocabulary ( 30 % ) : Please choose the word that best completes each sentence below and write its\ncorresponding letter (), B, C, or D) on the answer card.\n選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分 。\nDespite repeated wamings, the company continued its\nuse Of personal data.\n(A) juåcious\n(B) meticulous\n2 ·\n3 ·\n4 ·\n5 ·\n6 ·\n7 ·\nThe professor s explanation was SO\n(A) obscure\n(B) lucid\n(C) reckless\n(D) prudent\nthat even first-year students could Ⅱ ow the argument easily.\n(C) prolix\n(D) equivocal\nHer research proposal was rejected because it lacked a clear\nand methodological justification.\n(A) premise\n(B) digression\nHis remarks were carefully worded t0\ncomplaint.\n(A) deflect\n(B) p\nrovoke\n(C) ventilation\n(D) apparel\ncrltlclsm wlthout engagmg with the substance Of the\n(C) operationalize D) fabricate\nAfter hours Of intense diSCl.lSS1011, the committee reached a decision hat was\n(A) impromptu\nu anll 0 S\n(C)immo erate\nexcesslve\nThroughout the cle , e author adopts a ton that is\n, carefull avoiding emotional language.\n(A) irrevocable\n( ) effusive\n(C) dispassionate\n(D incendiary\nWithout sufflcient evidence, the clalm remains largel\n(BJauthent1cated\n(A) corroborated\n(C) speculative (D) determinative\n8 · The private school mainly ser es\nextracurricular program\nS.\nfamilie wh0 can afford igh t\nuitlon and extensive\n(A) negligible (B) ubiqultous (C) unsightly (D) affluen\n9 · TO encourage honest feedback, the iversity guaranteed tha e evaluation forms would remam\n(A) deceptive (B) anonymous (C) alleged (D) duplicitous\n10. The committee rejected the proposal as\nbecause its clalms were internally contradictory: it\npromised \"zero cost ” and \"instant results ” at the same time.\n(A) deep-rooted (B) ingrained (C) preposterous (D) b 1 t\n1 1 · The govemment introduced new water-saving policies tO\nagriculture.\n(A) scorch (B) mtigate (C) induce (D) overestimate\nthe impact 0f the drought on\n12 · The budget meeting quickly turned tense when departments argued over the\nfunds.\n(A) allocation (B) coalition (C) enunciation (D) omamentation\nOf I imited re searc\n13 · After years of not speaking, the two colleagues finally\ncollaborate agam.\nduring a project that forced them t0\n\n國 立 政 治 大 學\n科 目 英 文 B\n1 15\n學 年 度\n系 所 別\n碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試\n17 · (\n18 · (\n19 · (\n20 · (\n21.(\n22 · (\n23 · (\n24 · (\n25 · (\n共 同 科\n) As a professional pilot, Tim says flying a plane\n第 屮 頁 , 共 8 頁\n考 試 時 間 2 月 6 日 ( 五 ) 第 3 節\nexciting.\n(D) are\n(A) be\n(A) At\n(B) is\n(C)\nh1S pocket Ⅱ 0f money, the man wants t0 buy some gifts for h1S family.\n(B) To\n(C) W1th\n) By\n) My mother was very proud\nme when Ⅰ n ly graduated from college.\n(A) of\n(B) to\n(C) at\nfun ofby the boys, the poor girl burst out crying.\n(B) Made\n(C) Be made\n(D) into\n(D) Make\n(A) Making\n) With the wind\n(A) blowing\n) The boy\n(A) to cry\nSO hard, the roof can be torn apart any time.\n(B) blow\n(C) blown\n(D) be b10\nIf in the story finalIy40Sfthetrust of other people.\n、 MO\nB) crying\n(C) cne\n) The creative teacher went int\ne C assroom with ajar\n(A)\n(B„) „llled\n) After several years workmg overseas; Ed ended up\n(D) cries\nwith rock and sand.\nfilling\nD)\nㄟ\nEnglis in Seoul.\n(A) t0 teach\n) Ryan has a dog,\n(A) who\n(D have been taught\n(C) t0 teachin\nB) teachin\n1\nwas adopted om animal she ter.\n(B which\n(C) that\nwhere\n\n國 立 政 治 大 學\n考 試 科 目 英 文 B\n115\n學 年 度\n系 所 別\n碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n共 同 科\n第 頁 , 共 8 頁\n考 試 時 間 月 L 日 ( ) 第 節\nⅠ · Reading Comprehension (20%) Please choose the most appropriate answer and wite its correspondmg\nletter (), B, C, or D) on the answer card.\nPassage 1\nFew faces or careers are as icon1C as that of HoIIywood star Christopher Reeve. Atfractive, masculine, an\nbrave, he came to embody the ong archetype of Superman. However, May 27 , 1995 was the day tha\neverything changed for Christopher Reeve. The actor, who played this universally recogmzed character in\nmovies, 11 offhis horse while riding. Reeve's spine was seriously injured, and the incident le his head and nec\ndisconnected. Reeve had to be a wheelchair for the rest ofhis 1 ·\nReeve's life became diffcult ever since. At first, a tube had to go down his oat and to his lungs to hel\nhim breathe, and he had to\nhave dangerous sur e\nonnect h1S head ld his neck. Despite being seriousl\ninjured, Reeve didn't let this challenge stan in his way.' He made every e 仠 0 to lead a norm li , He eve\nresumed acting and started directing. Hi , Dana, said that 一 filled him with energy and improve\nhis health. He created the Christopher Reeve Foundation, which iküedlcated to ra1Sing funds for research 0\nspinal injury, finding 廿 ea , and improving the quality 0 life for the isabled. His autobiography, Me\nwas on the New 7imes Best Seller lis or eleven weeks, e won a Grammy in 1999 for narratmg his 0\nbook.\nd, \"What is a hero? ” He would sa\nWhen the first Supenn\nan OVie ' released, Reeve 、 frequently as e\nthat a hero is someone who\nlittle the consequences 1 II.lShes 0 ac\nt courageously. After his acciden\ne h tO continue despite all th\nhis answer changed. He believe that a her is\nord\nthe s\nlna.ry erson\nobstacles. Christopher Reeve is tmly a hero— lrstas Superman in the ovies ld now as himself in real life.\nAdapted from People Magazine, Maddie arfinkle and NiC01e Pomarico, Oct0ber 10 , 2025\nSource: \"What Happened t0 Christopher eeve? Everythingto Know AboutHis Life-AItering Accident, 21 Years After His Death'\n26 · (\n27 · (\n28. (\nh s:// eo le.com/christo her-reeve-accident-death-11827196\n) According t0 the passage, the life 0f Christopher Reeve had become tough since\n(A) he started out as actor (B) he played a role as a superman\n(C) he missed a Grammy in 1999 (D) he got injured in a horse riding\n) According t0 Christopher's wife, work stands for\n(A) acting and directing\n(B ) horse-riding\n(C) pl g superman films (D) ra1Sing a foundation\n) According to the passage, the Christopher Reeve Foundation goals are follows EXCEPT\n(A) raising fund for spinal u\n) finding the treatment for spinal injury\n(C) improving the q 0f life for the disabled\n(D) promoting the safety 0f acting\n\n國 立 政 治 大 學\n考 試 科 目 英 文 B\n115\n學 年 度\n系 所 別\n碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n共 同 科\n第 頁 , 共 8 頁\n考 試 時 問 2 月 6 日 ( 五 ) 第 3 節\n29 · (\n30 · (\n) Accordmg to the passage, which ofthe following is NOT true about & Me?\n(A) lt is a book Christopher Reeve wrote about himself.\n(B) lt took Christopher eleven weeks to finish the autobiography.\n(C) lt had been on the New es Best Seller list.\n(D) Christopher won a Grammy by narrating it.\n) After the accident, Christopher Reeve considered a hero to be a person 、 0\n(A) acts like a superman as he did the movie\n(B) is determined to sacrifice himself for others\n(C) takes ordinary attitude toward whatever li challenge is\n(D) has a courageous act withoutthinking ofthe results\nPassage 2\nAS museums worldwide\nce lebrat\niS time tO reappraise hiS\n250th birthday ofJ.\nTurner, it\ncelebrated pmnting, The g g 一 e Turne ' painting, first unvelled in 1839 , became a national\nsensation, once voted Britain avorite paintmg and has now featured on £ 2 banknotes. However, the widely\naccepted interpretation Of its essage may ln fact, contradict Tumer's true in entions.\nThe title refers to 0 98- g British 丶 , sh , /IMS Temeraire,\nhich play d a heroic role during the\nNap01eonic Wars. ln 1838 , the ship was d' smantled;and Turner's ainting depicts her being towed d0 Ⅷ 1 the\nRiver Thames by a steam-powere tugboa Many observers 1nte1Tret the work nostalgically: the Temeraire as\nthe hero and the tugboat as the vil ain, insinuating aded national glory. Ⅰ a sense, 丆 g g e\nindeed achieves Tumer's ambition tO gain his unprece ented populari\nnessing people's sense Of\ny har\nnational pride ·\ned and well-known painting, the\nTurner however, was ln\nfact fascmateg,.hy..pgyv ㄖ p.!p 一 this belov\ntugboat represents the transformative power 0f industry and modemity. Unlike his rival J Constable, whose\nworks often romanticized rural England, Turner embraced the ireversible changes ofthe industrial age. He\nbelieved artists had a responsibility t0 dlscover beauty and sigmficance in newness, capturing ObJects ld\nexperiences previously absent from traditional art.\nThrough this approach, Tumer created a painting that celebrates bo national pride and modem progress,\nleaving legacy 0f insight int0 human experience and hlstorical change.\n31.(\n(Adapted om BBC, Matt Wilson, Apri117, 2025\nSource: “ 丆 e g e e : Why JMW Tumer's greatest pamting is so misunderstood'\nh s.//www.bbc.com/cuIture/articIe/20250415- mw-tumer-at-250-wh -his- eatest- aintin -the-fi tin -temeraire-is-so\nmisunderstood\n) What is the main idea ofthis article?\n(A) J.M.W. Tumer is the greatest painter in English art history.\n\n國 立 政 治 大 學\n試 科 目 英 文 B\n115\n學 年 度\n系 所 別\n碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n共 同 科\n第 頁 , 共 8 頁\n考 試 時 間 2 月 6 日 ( 五 ) 第 3 節\n(B) This icomc pamting's message mlght, fact, contradict Turner's true intentions•\n(C) The HMS Temeraire was the most imponant sh1P during the Napoleonic Wars.\n(D) Steam-powered technology was universally disliked by artists in Tumer's tlme.\n) the passage, the says Tumer's pamting achleves t0 \"hamess ” people's national pride• What\n32 · (\ndoes the 、 MOrd \"harness ” mean in this context?\n(A) to control ld use effectively\n(B) to burld a mechanical device\n(C) t0 ignore or reject\n(D) to decorate or embellish\n33. ( ) What makes Turner's The g g \" a different 丘 om his rival Jo ConstabIe and\ndemonstrates his masterstroke?\n(A) lts focus on a nostalgic, rural andscape\n(B) lts compelling metamorphoss that combines the ginning of a new and post-industrial lifecycle\nin human history\n(C) lts meticulous depiction Of classi architec r structures\n(D) lts use ofbrigh colors to ce ebrate the British monarchy\npaintings memorable?\n35 · (\n備\n(A) TO discover signi lcance in evmess that had not prevrously een depicted in art\n(B) TO emulate earlier masterpiec s as accurately as possible\n(C) TO emphasize national pride and rstorical victories\n(D) To focus on landscapes and natural beauties\n) Vvhich of the following descrl tions best de icts Turner' artistic style?\n(A) Being sensible to everyday li e 覀 capturmg memorable, subtle nuances\n(B) Creating abstract ideas with little connection to reality\n(C) Focusing on histoncal battles with artistic manipulation\n(D) Using bold, iridescent colors to impress vlewers\n、 作 答 於 試 題 上 者 , 不 予 計 分 。\n、 試 題 請 隨 卷 繳 交 。\n\n國 立 政 治 大 學\n考 試 科 目 英 文 B\n· Essay. ( 30 % )\n115\n學 年 度\n系 所 別\n碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n共 同 科\n第 頁 , 共 8 頁\n考 試 時 間 2 月 6 日 ( 五 ) 第 3 節\nile c sio is widely regarded a social good, some argue that unlimted inclusion may weaken shared\n01 , mstitutional coherence, or collective decision-making.\nW1ite at least 500- word essay divided t0 0 paragraphs.\nthe first paragraph, explain the key arguments for and against expansive inclusion•\nln the second paragraph, state your own stance, and justifr it by explaining why you disagree with the\nopposing position•\n註\n、 作 答 於 試 題 上 者 , 不 予 計 分\n、 試 題 請 隨 卷 交 。\n",
+          "questions": [
+            {
+              "number": 1,
+              "type": "choice",
+              "question": "(A) juåcious (B) meticulous 2 · 3 · 4 · 5 · 6 · 7 · The professor s explanation was so",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "obscure"
+                },
+                {
+                  "label": "B",
+                  "text": "lucid"
+                },
+                {
+                  "label": "C",
+                  "text": "reckless"
+                },
+                {
+                  "label": "D",
+                  "text": "prudent"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "type": "choice",
+              "question": "(A) premise (B) digression His remarks were carefully worded to complaint.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "deflect"
+                },
+                {
+                  "label": "B",
+                  "text": "p rovoke"
+                },
+                {
+                  "label": "C",
+                  "text": "ventilation"
+                },
+                {
+                  "label": "D",
+                  "text": "apparel"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "type": "choice",
+              "question": "8 · The private school mainly ser es extracurricular program S. familie wh0 can afford igh t uitlon and extensive",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "negligible"
+                },
+                {
+                  "label": "B",
+                  "text": "ubiqultous"
+                },
+                {
+                  "label": "C",
+                  "text": "unsightly"
+                },
+                {
+                  "label": "D",
+                  "text": "affluen"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "type": "choice",
+              "question": "9 · TO encourage honest feedback, the iversity guaranteed tha e evaluation forms would remam",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "deceptive"
+                },
+                {
+                  "label": "B",
+                  "text": "anonymous"
+                },
+                {
+                  "label": "C",
+                  "text": "alleged"
+                },
+                {
+                  "label": "D",
+                  "text": "duplicitous"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "type": "choice",
+              "question": "10. The committee rejected the proposal as because its clalms were internally contradictory: it promised \"zero cost ” and \"instant results ” at the same time.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "deep-rooted"
+                },
+                {
+                  "label": "B",
+                  "text": "ingrained"
+                },
+                {
+                  "label": "C",
+                  "text": "preposterous"
+                },
+                {
+                  "label": "D",
+                  "text": "b 1 t"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "type": "choice",
+              "question": "1 1 · The govemment introduced new water-saving policies to agriculture.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "scorch"
+                },
+                {
+                  "label": "B",
+                  "text": "mtigate"
+                },
+                {
+                  "label": "C",
+                  "text": "induce"
+                },
+                {
+                  "label": "D",
+                  "text": "overestimate"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "type": "choice",
+              "question": "the impact of the drought on 12 · The budget meeting quickly turned tense when departments argued over the funds.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "allocation"
+                },
+                {
+                  "label": "B",
+                  "text": "coalition"
+                },
+                {
+                  "label": "C",
+                  "text": "enunciation"
+                },
+                {
+                  "label": "D",
+                  "text": "omamentation"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "type": "choice",
+              "question": "of I imited re searc 13 · After years of not speaking, the two colleagues finally collaborate agam. during a project that forced them to 1 1 5 第 頁 , 共 6 頁",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "evaporated"
+                },
+                {
+                  "label": "B",
+                  "text": "conceived"
+                },
+                {
+                  "label": "C",
+                  "text": "embarked"
+                },
+                {
+                  "label": "D",
+                  "text": "reconciled"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "type": "choice",
+              "question": "14 · Although the work was demanding, the contract proved licensing rights.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "lucrative"
+                },
+                {
+                  "label": "B",
+                  "text": "dappled"
+                },
+                {
+                  "label": "C",
+                  "text": "stagnant"
+                },
+                {
+                  "label": "D",
+                  "text": "adverse"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "type": "choice",
+              "question": "due to high royalties and long-te 15. When pressed for details about the data leak, the spokesperson tried to to safer topics.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "encompass"
+                },
+                {
+                  "label": "B",
+                  "text": "evade"
+                },
+                {
+                  "label": "C",
+                  "text": "laud"
+                },
+                {
+                  "label": "D",
+                  "text": "resign"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "type": "choice",
+              "question": "the que stion by shiftin Ⅱ · Grammar ( 20 % ) : In each of the following sentences, there is a blank where a word, phrase or clause is omitted. Choose for each blar the most appropriate answer, and mark its corresponding letter (), B, C, 0 (D) on the answer card. 16 · 17 · 18 · 19 · 20 · 21. 22 · 24 · 25 · Many residents objected to a highway t ugh the protected wetlands.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "build"
+                },
+                {
+                  "label": "B",
+                  "text": "building"
+                },
+                {
+                  "label": "C",
+                  "text": "to ild"
+                },
+                {
+                  "label": "D",
+                  "text": "built"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "type": "choice",
+              "question": "All personal data must b -processed ¯the umverslty ” nvacy policy.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "in accordance wit .'"
+                },
+                {
+                  "label": "B",
+                  "text": "in contras to"
+                },
+                {
+                  "label": "C",
+                  "text": "b&.•rtue of"
+                },
+                {
+                  "label": "D",
+                  "text": "exchange for"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "type": "choice",
+              "question": "Question 13",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "submits"
+                },
+                {
+                  "label": "B",
+                  "text": "subrmtte Before the final decision i made, th departmen chair nvited cu 「 members to the proposed curricul um C anges. 'eigh a"
+                },
+                {
+                  "label": "C",
+                  "text": "weigh out"
+                },
+                {
+                  "label": "D",
+                  "text": "weigh over"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "type": "choice",
+              "question": "(A) weigh in (B) ing begu hen several-frarticipants aised objections. had the meet",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "NO longer"
+                },
+                {
+                  "label": "B",
+                  "text": "NO iater"
+                },
+                {
+                  "label": "C",
+                  "text": "NO more"
+                },
+                {
+                  "label": "D",
+                  "text": "NO sooner"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 15,
+              "type": "choice",
+              "question": "Hardly to explain the sudden change in policy.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "has anything been offered"
+                },
+                {
+                  "label": "B",
+                  "text": "anything has offered"
+                },
+                {
+                  "label": "C",
+                  "text": "has been anything offered"
+                },
+                {
+                  "label": "D",
+                  "text": "anything was offered"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "type": "choice",
+              "question": "the evidence been stronger, the conclusion would have been more convincmg.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Had"
+                },
+                {
+                  "label": "B",
+                  "text": "were"
+                },
+                {
+                  "label": "C",
+                  "text": "Should"
+                },
+                {
+                  "label": "D",
+                  "text": "If"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "type": "choice",
+              "question": "NO account was g1Ven as to the discrepancy had arisen.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "what"
+                },
+                {
+                  "label": "B",
+                  "text": "how"
+                },
+                {
+                  "label": "C",
+                  "text": "which"
+                },
+                {
+                  "label": "D",
+                  "text": "that"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "type": "choice",
+              "question": "The speaker paused repeatedly , lest the audience her relnarks.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "misinterpret"
+                },
+                {
+                  "label": "B",
+                  "text": "misintetpreted"
+                },
+                {
+                  "label": "C",
+                  "text": "would misinterpret"
+                },
+                {
+                  "label": "D",
+                  "text": "had misinterpreted"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "type": "choice",
+              "question": "1 1 5 III. Reading Comprehension ( 20 % ) : Choose the most appropriate answer and mark its corresponding letter (A B, C, or (D) on the answer card. Passa e 1 Stingless bees 丘 om the Amazon have become the first insects to be granted legal rights anywhere in the world, in a breakthrough supporters hope will be a catalyst for similar moves to protect bees elsewhere. It means that across a broad swathe Ofthe Peruvian Amazon, the rainforest's long-overlooked native bees 一 which, unlike their cousins the European honeybees, have no sting 一 now have the right to exist and to flourish. CuItivated by lndigenous peoples since pre-C01umbian times, stingless bees are thought to be key rainforest ollinators, sustaming biodiverslty and ecosystem ealth they are faced with a deadly confluence of climate d scientists and campalgners change, deforestation and pesticides, as well competition fro European bees ave been racing against time to get stin le s bees on international conservation red lists. Constanza PrietO, Latin American director at the Earth Law ℃ ente , hO was part of the campaign, said: \"This ordinance marks a turnin 01nt in 0 relafionshlp wit nature: it make stingless bees viSIble, recogmzes hem as rights-beanng subjects and afflflllS eir essential role in reserving e systems. Espinoza, a chemical bi0 gist, firs tarted researching the ees in 202 after a colleague asked her to conduct an analysis oftheir hon which as being used dunng the andemi n lndigenous communities where eatments for Covid were in short upply. She was stunned by the mding ' Ⅰ was seeing hundreds of medicinal olecules, like molecules that are own to h e some so of 0 ogical edicinal property, ' Espinoza recalled. to have anti-inflammatory effects or \"And the variety was also really 一 these mo e les have been k 0 antiviral, antibacterial, antioxidant, even anti-cancer. From th1S pomt, researchers have so highlighte the widef ological role of stingless bees. Dr César elgado described them as pnmary pollinators In the Amazon, contrlbutmg not only to plant reproduction but alSO to biodiversity, forest conservation, and glObal fOOd security. However, research has revealed an additional and serious threat to their survival. In the 1950S , a scientific experlment in BraziI aimed at producing a honeybee better suited to tropical conditions resulted in the Africanized honeybee, a more aggressive variety. These bees have smce spread widely and are now outcompeting stingless bees in their natural habitats. l)urmg fieldwork in southem Peru, researchers documented panicularly strong competition between the tWO species, based on accounts 丘 om lndigenous COI 1 umty 「 members. One such case was reported satipo, a municipality that later became the first to grant legal rights to stingless bees. Under the new ordinance, the bees are granted the right to exist and thrive' to mamtain healthy opulations, to live in a clean and stable environment, and to be legally represented when they are threatened or armed. A second municipality, Nauta, soon passed a similar ordinance• 1 1 5 第 頁 , 共 6 頁 <Excerpt adapted from \"Stingless bees from the Amazon granted legal rights in world first ” by Damien Gayle' 丆 e Guardian, 29 December 2025 , > 26. Accordmg to the passage, stingless bees are important to the Amazon ecosystem pnmarily because they function as key pollinators, which means they:",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "generate biologically active compounds used in traditional medicine"
+                },
+                {
+                  "label": "B",
+                  "text": "regulate climatic conditions through forest conservation"
+                },
+                {
+                  "label": "C",
+                  "text": "facilitate plant reproduction and sustain biodiversity"
+                },
+                {
+                  "label": "D",
+                  "text": "limit the spread of competing insect species"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "type": "choice",
+              "question": "27 · Which combination of threats to stingless bees is mentioned in the passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Overharvesting, drought, and habitat fragmentation"
+                },
+                {
+                  "label": "B",
+                  "text": "Climate change, deforestation, pestiC1 es, an mpetition"
+                },
+                {
+                  "label": "C",
+                  "text": "Rapid urbanization, pollution, nd disease"
+                },
+                {
+                  "label": "D",
+                  "text": "FIourishing touri"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "type": "choice",
+              "question": "sm, f nd infrastructure deVélopment In the passage. the refere e to 'hundreds fmedicinal molecules' pr•marily serves to highlight: 28 ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "the increasing co ercial valu of stingless bee hOney"
+                },
+                {
+                  "label": "B",
+                  "text": "the scientific com lexity ané edicinal povential of t boney"
+                },
+                {
+                  "label": "C",
+                  "text": "the difficulty of an lyzing na ral substances"
+                },
+                {
+                  "label": "D",
+                  "text": "the critical shortage f medic treatments dunng the andeml"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 22,
+              "type": "choice",
+              "question": "29 · Why are Africanized honeyb es men ioned in the passage",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "They were introduced • ( ) increase 0 ey productiön safely d un er the same ordmances and envlro ntal rules"
+                },
+                {
+                  "label": "B",
+                  "text": "They are protecte"
+                },
+                {
+                  "label": "C",
+                  "text": "They have begun outco peting stingless bees in their habi ats"
+                },
+                {
+                  "label": "D",
+                  "text": "They are native to the Peruv1anAmazon"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "type": "choice",
+              "question": "30 · What rights were granted to stingless bees under the new ordinances?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Ownership of forest land and agricultural resources"
+                },
+                {
+                  "label": "B",
+                  "text": "Protection only within designated reserves"
+                },
+                {
+                  "label": "C",
+                  "text": "The right to exist, thrive, and be legally represented"
+                },
+                {
+                  "label": "D",
+                  "text": "Exemption from environmental regulations"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "type": "choice",
+              "question": "Passa e 2 For several weeks, Geoff PerIman, a 61-year-old tech executive in Texas, has been testing a free trial of Tesla's ewest \"Full Self-Driving ” (FSD) software while driving around Austin. He says the system can manage tncky lane shifts and park in crowded lots more smoothly than many human drivers. Perlman 1S even considering payin oughly $ 8 , 000 to add the feature permanently, partly because he thinks it could help his 89-year-old father-in-la ontinue driving with less strain. Yet Perlman draws a rr line: he WIII not text while the software is active. In 1 1 5 第 頁 , 共 6 頁 iew, looking down at a phone while traveling at hlghway speed remains reckless, no matter how capable the c appears · TesIa's chief executive and public face, EIon Musk, has signaled a looser position. Speaking to investors, Musk suggested Tesla would \"allow\" texting while drivmg, and later replied online that it could be acceptable depending 0 surrounding traffic. Tesla did 0t clarify how such a policy would work in practice. Safety advocates argue that even implying phone use is permissible risks normalinng illegal behavior, especially because Tesla's systems still require driver supervision. Tesla Offers \"Autopilot ” for lane centering and a more advanced FSD ackage that can navigate, park, and even summon the vehicle, but bOth are marketed as supervised systems reating a tension with laws that prohibit texting behind the wheel. Musk counters that many drivers text anyway, and that using driver-assistance could reduce harm compared ith texting without it. Tesla points to internal tatisåcs suggesting fewer senous crashes when FSD features are engaged. Critics respond that such claims ar hard to evaluate wlthout independent access to the data and a clea comparison baseline. Regulators, m anw lle, continue investigatlng repo s of erratic behavior—such as sudde braking or failures to follow ba 记 fraffic rules n av essured Tesl to adjust naming and monitoring, eflecting concem that drivers ay overtrust e technology. The debate unfolds as com etition intensiffes. Rival firms hav faced thei own safety scrutiny, yet waymo operates large fleets ofdriverless axis and i expanding. has be un runnin driverless robotaxi tests in Texas, boosting investor confidence, but some obse ers warn that pushin a ead t00 quickly is a high-stakes gamble : i eal-world incidents accumulate, pu iC trust regulatory approva may vaporate. 31. 32. 33. Which statement best capture Perlman's attitüde toward FSD?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "He rejects it as unreliable d refuses to se iw"
+                },
+                {
+                  "label": "B",
+                  "text": "He is impressed but still insists 0 åying ~ y a entive."
+                },
+                {
+                  "label": "C",
+                  "text": "He is confident in it and texts freely while driving on highways."
+                },
+                {
+                  "label": "D",
+                  "text": "He believes it eliminates the need for driver attention."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "type": "choice",
+              "question": "Which option best descrrbes EIon Musk's stance as presented in the passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Texting should remain banned until cars are fully autonomous under independent certification."
+                },
+                {
+                  "label": "B",
+                  "text": "Tesla will prohibit phone use by disabling FSD whenever a phone is detected."
+                },
+                {
+                  "label": "C",
+                  "text": "Texting may be acceptable in certain conditions while FSD is operating."
+                },
+                {
+                  "label": "D",
+                  "text": "Texting is safe because FSD removes legal responsibility from the driver."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "type": "choice",
+              "question": "discourage public transit use normalize routine phone distractron pressure regulators to ease oversight and accelerate market approval deflect corporate accountability and reassign blame to software engineers 1 15 34 · 35 · Why d0 critics question Tesla's safety claims?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "TesIa's data show more crashes when FSD is used appropnately."
+                },
+                {
+                  "label": "B",
+                  "text": "Regulators have banned Tesla from testing in the US."
+                },
+                {
+                  "label": "C",
+                  "text": "The data are not independently verifiable and lack clear baselines."
+                },
+                {
+                  "label": "D",
+                  "text": "RivaI s refuse to publish their safety statistics."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "type": "choice",
+              "question": "The phrase 'a high-stakes gamble' most nearly implies that Tesla's strategy:",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "could be expensive yet still deliver only limited practical benefits"
+                },
+                {
+                  "label": "B",
+                  "text": "could lose momentum yet still continue despite overseas competition"
+                },
+                {
+                  "label": "C",
+                  "text": "could cut prices yet still 1 to address core safety concerns"
+                },
+                {
+                  "label": "D",
+                  "text": "could bring big gains but also serious re ulatory and reputational risks"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 28,
+              "type": "choice",
+              "question": "IV. Essay ( 30 % ) : Read the following passage and ite an approximately 300- wor essay. innovation.' The phrase sound \"Universities rush to promlse 'AI literac e way C anies promrse ut it 0ften means nothing beyon 'try a few to ls. ” ' Explain what you think \"AI modem and responsib I e iculum r university students. literacy ” should include d whether t should be a required 、 作 答 於 試 題 上 者 , 不 予 計 分 。 註 、 試 題 請 隨 卷 繳 交 。 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題 115 試 科 目 英 文 B Vocabulary (30%): Please choose the word that best completes each sentence and write its corresponding 1. The professor clarified that the theory was not meant to replace eyasting models but to them by addressing overlooked variables.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "simplify"
+                },
+                {
+                  "label": "B",
+                  "text": "dismiss"
+                },
+                {
+                  "label": "C",
+                  "text": "contradict"
+                },
+                {
+                  "label": "D",
+                  "text": "supplement"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "type": "choice",
+              "question": "(A) subtle (B) casual (C) random ( Ⅰ ) ) excessive 3 · Several assumptions underlying the stud raisin concerns bout the validity of its remam conclusions.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "implicit"
+                },
+                {
+                  "label": "B",
+                  "text": "obsolete"
+                },
+                {
+                  "label": "C",
+                  "text": "irrelevant"
+                },
+                {
+                  "label": "D",
+                  "text": "excessive"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "type": "choice",
+              "question": "4 · The committee rejected the proposal because It lacked a framework for evaluating long-term outcomes.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "optional"
+                },
+                {
+                  "label": "B",
+                  "text": "coherent"
+                },
+                {
+                  "label": "C",
+                  "text": "decorative"
+                },
+                {
+                  "label": "D",
+                  "text": "superficial"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "type": "choice",
+              "question": "5 .The researcher warned that drawing conclusions from such a limited sample would be",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "generous"
+                },
+                {
+                  "label": "B",
+                  "text": "inevitable"
+                },
+                {
+                  "label": "C",
+                  "text": "premature"
+                },
+                {
+                  "label": "D",
+                  "text": "redundant"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "type": "choice",
+              "question": "115 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題 第 頁 , 共 8 頁 6 · 1 e speaker's remarks were deliberately specific stance.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "candid"
+                },
+                {
+                  "label": "B",
+                  "text": "dogmatic"
+                },
+                {
+                  "label": "C",
+                  "text": "erroneous"
+                },
+                {
+                  "label": "D",
+                  "text": "ambiguous"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "type": "choice",
+              "question": "allowing multiple interpretations without committing to a 7 · The theory attempts to account for anomalies that traditional frameworks have largely",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "resolved"
+                },
+                {
+                  "label": "B",
+                  "text": "ed"
+                },
+                {
+                  "label": "C",
+                  "text": "neglected"
+                },
+                {
+                  "label": "D",
+                  "text": "replicated"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 34,
+              "type": "choice",
+              "question": "8 · The philosopher criticized the key distinctions.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "literal"
+                },
+                {
+                  "label": "B",
+                  "text": "lmprecise"
+                },
+                {
+                  "label": "C",
+                  "text": "ornamental"
+                },
+                {
+                  "label": "D",
+                  "text": "economical"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "type": "choice",
+              "question": "9. The policy was initially praised,",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "trivial"
+                },
+                {
+                  "label": "B",
+                  "text": "complex"
+                },
+                {
+                  "label": "C",
+                  "text": "reversible"
+                },
+                {
+                  "label": "D",
+                  "text": "transparent"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "type": "choice",
+              "question": "(A) tentative (B) conclusive (C) telegraphlc ) categori cal 11. The items I need are",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "follows"
+                },
+                {
+                  "label": "B",
+                  "text": "on purpose · a pencil, a notebook, ld three erasers."
+                },
+                {
+                  "label": "C",
+                  "text": "pros and cons"
+                },
+                {
+                  "label": "D",
+                  "text": "at odds"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 37,
+              "type": "choice",
+              "question": "1 1 5 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題 第 頁 , 共 8 頁 12 · The salesman tried his best to persuade a potenti41 customer to buy the product. (Please choose the synonym of the underlined word.)",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "major"
+                },
+                {
+                  "label": "B",
+                  "text": "personal"
+                },
+                {
+                  "label": "C",
+                  "text": "pro spective"
+                },
+                {
+                  "label": "D",
+                  "text": "confidential"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 38,
+              "type": "choice",
+              "question": "13 · OnIy the leaves of this plant are safe to eat. The",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "deliberate"
+                },
+                {
+                  "label": "B",
+                  "text": "ci"
+                },
+                {
+                  "label": "C",
+                  "text": "edible"
+                },
+                {
+                  "label": "D",
+                  "text": "productive"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "type": "choice",
+              "question": "14 · There is a growlng discus io about clrmate change and other ( , ) environmental (B) ho zo 址 (C) judgemental ) digital fabric · Other parts are poisonous. lssues. at looks and feels like silk. 15 · Thanks to technology, we can make",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "inaccurate"
+                },
+                {
+                  "label": "B",
+                  "text": "ci"
+                },
+                {
+                  "label": "C",
+                  "text": "insurmountable"
+                },
+                {
+                  "label": "D",
+                  "text": "monotonous"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 40,
+              "type": "choice",
+              "question": "I. Grammar ( 20 % ) Please choose the most appropriate answer and write its corresponding letter ()' B' C' or (D) on the answer card. 16 · ( )lwishl",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "studied"
+                },
+                {
+                  "label": "B",
+                  "text": "had studied"
+                },
+                {
+                  "label": "C",
+                  "text": "have e studying"
+                },
+                {
+                  "label": "D",
+                  "text": "study"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 41,
+              "type": "choice",
+              "question": "(A) juåcious (B) meticulous 2 · 3 · 4 · 5 · 6 · 7 · The professor s explanation was so",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "obscure"
+                },
+                {
+                  "label": "B",
+                  "text": "lucid"
+                },
+                {
+                  "label": "C",
+                  "text": "reckless"
+                },
+                {
+                  "label": "D",
+                  "text": "prudent"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 42,
+              "type": "choice",
+              "question": "(A) premise (B) digression His remarks were carefully worded to complaint.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "deflect"
+                },
+                {
+                  "label": "B",
+                  "text": "p rovoke"
+                },
+                {
+                  "label": "C",
+                  "text": "ventilation"
+                },
+                {
+                  "label": "D",
+                  "text": "apparel"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 43,
+              "type": "choice",
+              "question": "8 · The private school mainly ser es extracurricular program S. familie wh0 can afford igh t uitlon and extensive",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "negligible"
+                },
+                {
+                  "label": "B",
+                  "text": "ubiqultous"
+                },
+                {
+                  "label": "C",
+                  "text": "unsightly"
+                },
+                {
+                  "label": "D",
+                  "text": "affluen"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 44,
+              "type": "choice",
+              "question": "9 · TO encourage honest feedback, the iversity guaranteed tha e evaluation forms would remam",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "deceptive"
+                },
+                {
+                  "label": "B",
+                  "text": "anonymous"
+                },
+                {
+                  "label": "C",
+                  "text": "alleged"
+                },
+                {
+                  "label": "D",
+                  "text": "duplicitous"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 45,
+              "type": "choice",
+              "question": "10. The committee rejected the proposal as because its clalms were internally contradictory: it promised \"zero cost ” and \"instant results ” at the same time.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "deep-rooted"
+                },
+                {
+                  "label": "B",
+                  "text": "ingrained"
+                },
+                {
+                  "label": "C",
+                  "text": "preposterous"
+                },
+                {
+                  "label": "D",
+                  "text": "b 1 t"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 46,
+              "type": "choice",
+              "question": "1 1 · The govemment introduced new water-saving policies to agriculture.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "scorch"
+                },
+                {
+                  "label": "B",
+                  "text": "mtigate"
+                },
+                {
+                  "label": "C",
+                  "text": "induce"
+                },
+                {
+                  "label": "D",
+                  "text": "overestimate"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 47,
+              "type": "choice",
+              "question": "the impact of the drought on 12 · The budget meeting quickly turned tense when departments argued over the funds.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "allocation"
+                },
+                {
+                  "label": "B",
+                  "text": "coalition"
+                },
+                {
+                  "label": "C",
+                  "text": "enunciation"
+                },
+                {
+                  "label": "D",
+                  "text": "omamentation"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 48,
+              "type": "choice",
+              "question": "(A) At (B) is (C) h1S pocket Ⅱ of money, the man wants to buy some gifts for h1S family. (B) To (C) W1th ) By ) My mother was very proud me when Ⅰ n ly graduated from college.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "of"
+                },
+                {
+                  "label": "B",
+                  "text": "to"
+                },
+                {
+                  "label": "C",
+                  "text": "at fun ofby the boys, the poor girl burst out crying. (B) Made (C) Be made"
+                },
+                {
+                  "label": "D",
+                  "text": "into"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 49,
+              "type": "choice",
+              "question": "(A) blowing ) The boy",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "to cry so hard, the roof can be torn apart any time."
+                },
+                {
+                  "label": "B",
+                  "text": "blow"
+                },
+                {
+                  "label": "C",
+                  "text": "blown"
+                },
+                {
+                  "label": "D",
+                  "text": "be b10"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 50,
+              "type": "choice",
+              "question": "(A) to teach ) Ryan has a dog,",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "who (D have been taught (C) to teachin"
+                },
+                {
+                  "label": "B",
+                  "text": "teachin 1 was adopted om animal she ter. (B which"
+                },
+                {
+                  "label": "C",
+                  "text": "that where 115 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題 第 頁 , 共 8 頁 Ⅰ · Reading Comprehension (20%) Please choose the most appropriate answer"
+                },
+                {
+                  "label": "D",
+                  "text": "on the answer card."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 51,
+              "type": "choice",
+              "question": "Passage 1 Few faces or careers are as icon1C as that of HoIIywood star Christopher Reeve. Atfractive, masculine, an brave, he came to embody the ong archetype of Superman. However, May 27 , 1995 was the day tha everything changed for Christopher Reeve. The actor, who played this universally recogmzed character in movies, 11 offhis horse while riding. Reeve's spine was seriously injured, and the incident le his head and nec disconnected. Reeve had to be a wheelchair for the rest ofhis 1 · Reeve's life became diffcult ever since. At first, a tube had to go down his oat and to his lungs to hel him breathe, and he had to have dangerous sur e onnect h1S head ld his neck. Despite being seriousl injured, Reeve didn't let this challenge stan in his way.' He made every e 仠 0 to lead a norm li , He eve resumed acting and started directing. Hi , Dana, said that 一 filled him with energy and improve his health. He created the Christopher Reeve Foundation, which iküedlcated to ra1Sing funds for research 0 spinal injury, finding 廿 ea , and improving the quality 0 life for the isabled. His autobiography, Me was on the New 7imes Best Seller lis or eleven weeks, e won a Grammy in 1999 for narratmg his 0 book. d, \"What is a hero? ” He would sa When the first Supenn an OVie ' released, Reeve 、 frequently as e that a hero is someone who little the consequences 1 II.lShes 0 ac t courageously. After his acciden e h to continue despite all th his answer changed. He believe that a her is ord the s lna.ry erson obstacles. Christopher Reeve is tmly a hero— lrstas Superman in the ovies ld now as himself in real life. Adapted from People Magazine, Maddie arfinkle and NiC01e Pomarico, Oct0ber 10 , 2025 Source: \"What Happened to Christopher eeve? Everythingto Know AboutHis Life-AItering Accident, 21 Years After His Death' 26 · ( 27 · ( 28. ( h s:// eo le.com/christo her-reeve-accident-death-11827196 ) According to the passage, the life of Christopher Reeve had become tough since",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "he started out as actor"
+                },
+                {
+                  "label": "B",
+                  "text": "he played a role as a superman"
+                },
+                {
+                  "label": "C",
+                  "text": "he missed a Grammy in 1999"
+                },
+                {
+                  "label": "D",
+                  "text": "he got injured in a horse riding"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 52,
+              "type": "choice",
+              "question": ") According to Christopher's wife, work stands for",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "acting and directing"
+                },
+                {
+                  "label": "B",
+                  "text": "horse-riding"
+                },
+                {
+                  "label": "C",
+                  "text": "pl g superman films"
+                },
+                {
+                  "label": "D",
+                  "text": "ra1Sing a foundation"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 53,
+              "type": "choice",
+              "question": "115 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題 第 頁 , 共 8 頁 考 試 時 問 2 月 6 日 ( 五 ) 第 3 節 29 · ( 30 · ( ) Accordmg to the passage, which ofthe following is NOT true about & Me?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "It is a book Christopher Reeve wrote about himself."
+                },
+                {
+                  "label": "B",
+                  "text": "It took Christopher eleven weeks to finish the autobiography."
+                },
+                {
+                  "label": "C",
+                  "text": "It had been on the New es Best Seller list."
+                },
+                {
+                  "label": "D",
+                  "text": "Christopher won a Grammy by narrating it."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 54,
+              "type": "choice",
+              "question": ") After the accident, Christopher Reeve considered a hero to be a person 、 0",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "acts like a superman as he did the movie"
+                },
+                {
+                  "label": "B",
+                  "text": "is determined to sacrifice himself for others"
+                },
+                {
+                  "label": "C",
+                  "text": "takes ordinary attitude toward whatever li challenge is"
+                },
+                {
+                  "label": "D",
+                  "text": "has a courageous act withoutthinking ofthe results"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 55,
+              "type": "choice",
+              "question": "Passage 2 AS museums worldwide ce lebrat iS time to reappraise hiS 250th birthday ofJ. Turner, it celebrated pmnting, The g g 一 e Turne ' painting, first unvelled in 1839 , became a national sensation, once voted Britain avorite paintmg and has now featured on £ 2 banknotes. However, the widely accepted interpretation of its essage may In fact, contradict Tumer's true in entions. The title refers to 0 98- g British 丶 , sh , /IMS Temeraire, hich play d a heroic role during the Nap01eonic Wars. In 1838 , the ship was d' smantled;and Turner's ainting depicts her being towed d0 Ⅷ 1 the River Thames by a steam-powere tugboa Many observers 1nte1Tret the work nostalgically: the Temeraire as the hero and the tugboat as the vil ain, insinuating aded national glory. Ⅰ a sense, 丆 g g e indeed achieves Tumer's ambition to gain his unprece ented populari nessing people's sense of y har national pride · ed and well-known painting, the Turner however, was In fact fascmateg,.hy..pgyv ㄖ p.!p 一 this belov tugboat represents the transformative power of industry and modemity. Unlike his rival J Constable, whose works often romanticized rural England, Turner embraced the ireversible changes ofthe industrial age. He believed artists had a responsibility to dlscover beauty and sigmficance in newness, capturing ObJects ld experiences previously absent from traditional art. Through this approach, Tumer created a painting that celebrates bo national pride and modem progress, leaving legacy of insight int0 human experience and hlstorical change. 31.( (Adapted om BBC, Matt Wilson, Apri117, 2025 Source: “ 丆 e g e e : Why JMW Tumer's greatest pamting is so misunderstood' h s.//www.bbc.com/cuIture/articIe/20250415- mw-tumer-at-250-wh -his- eatest- aintin -the-fi tin -temeraire-is-so misunderstood ) What is the main idea ofthis article?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "J.M.W. Tumer is the greatest painter in English art history. 試 科 目 英 文 B 115 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題 第 頁 , 共 8 頁"
+                },
+                {
+                  "label": "B",
+                  "text": "This icomc pamting's message mlght, fact, contradict Turner's true intentions•"
+                },
+                {
+                  "label": "C",
+                  "text": "The HMS Temeraire was the most imponant sh1P during the Napoleonic Wars."
+                },
+                {
+                  "label": "D",
+                  "text": "Steam-powered technology was universally disliked by artists in Tumer's tlme."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 56,
+              "type": "choice",
+              "question": ") the passage, the says Tumer's pamting achleves to \"hamess ” people's national pride• What 32 · ( does the 、 MOrd \"harness ” mean in this context?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "to control ld use effectively"
+                },
+                {
+                  "label": "B",
+                  "text": "to burld a mechanical device"
+                },
+                {
+                  "label": "C",
+                  "text": "to ignore or reject"
+                },
+                {
+                  "label": "D",
+                  "text": "to decorate or embellish"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 57,
+              "type": "choice",
+              "question": "33. ( ) What makes Turner's The g g \" a different 丘 om his rival Jo ConstabIe and demonstrates his masterstroke?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "lts focus on a nostalgic, rural andscape"
+                },
+                {
+                  "label": "B",
+                  "text": "lts compelling metamorphoss that combines the ginning of a new and post-industrial lifecycle in human history"
+                },
+                {
+                  "label": "C",
+                  "text": "lts meticulous depiction of classi architec r structures"
+                },
+                {
+                  "label": "D",
+                  "text": "lts use ofbrigh colors to ce ebrate the British monarchy"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 58,
+              "type": "choice",
+              "question": "paintings memorable? 35 · ( 備",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "TO discover signi lcance in evmess that had not prevrously een depicted in art"
+                },
+                {
+                  "label": "B",
+                  "text": "TO emulate earlier masterpiec s as accurately as possible"
+                },
+                {
+                  "label": "C",
+                  "text": "TO emphasize national pride and rstorical victories"
+                },
+                {
+                  "label": "D",
+                  "text": "To focus on landscapes and natural beauties"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 59,
+              "type": "choice",
+              "question": ") Vvhich of the following descrl tions best de icts Turner' artistic style?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Being sensible to everyday li e 覀 capturmg memorable, subtle nuances"
+                },
+                {
+                  "label": "B",
+                  "text": "Creating abstract ideas with little connection to reality"
+                },
+                {
+                  "label": "C",
+                  "text": "Focusing on histoncal battles with artistic manipulation"
+                },
+                {
+                  "label": "D",
+                  "text": "Using bold, iridescent colors to impress vlewers"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            }
+          ]
+        },
+        {
           "year": 114,
           "subject": "微積分",
           "pdfUrl": "../政大企管所乙組/政大114.pdf",
@@ -18728,6 +20212,290 @@ const EXAM_DATABASE = {
           ]
         },
         {
+          "year": 114,
+          "subject": "英文",
+          "filename": "政大114英文.pdf",
+          "pdfUrl": "../政大企管所乙組/政大114英文.pdf",
+          "text": "國 立 政 治 大 學\n考 試 科 目 英 文 A\n114\n學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別 共 同 科\n第 | 頁 , 共 8 頁\n考 試 時 間 2 月 11 日 ( 二 ) 第 節\nⅠ · Vocabulary ( 30 % ) : Please 00s0 the word that best completes each sentence below and its\ncorresponding letter ()' 0 D) 0 the answer card•\n選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 子 計 分 。\n1 · Bicyc1es are\n( ubiqmtous\nthis tO · Wherever you go, you can see one nding a bicycle.\nanonymous\n(C) dangerous\n(D) preposterous\n2 · The website ofthis s 001 is under\nComputer engmeeqs are it.\n( desfrucfion\n3 · Samue1•is a\n(A) pitiable\n(B) CO s uc 0\n( ple on\n) sti\nin hiS store.\nsalesperson. He an easily persuade customers t0 buy clothes\n(C) Ⅱ\nandoned\nab\n4 · She has been wo 永\nexam M ·\nhaphazardly\n5 · The actortries tO\ndirectly.\n(A) promote\n) dishonest\nB) angrily\n(B) evade\nfor three m6fiffé5because she needs to take a potentially ng\n(C) carelessly\niligently\nt questions during a press conference. He does not answer the questions\n6 · This paragraph\npears\nte it.\nsuggest that you dele\nyour essay:lt IS unnecessary tO\n(C) redundant\nconSISt\nparagraph YO essay• Ⅰ\nut this\nwealthy\n(B) brilliant\n( sp e\n7 · this counfry, nursmg used t0 be a profession\nnow we ca.n see many\nby women. Almost 1 nurses were women• But\n(A) reused\nfransported\n(C) reduced\ndominated\n8 is high school is very\nconsiderit 伍 e top choice.\n· Be1ieving that they canbenefit a 10t om studying 伍 e , a students\n(C) 1 moral\n(A) disgaceful\n9 · Rubbish is\n( underdeveloped\n(B) pre 0\n· makes 0 e Ⅳ e beautifulplace lookveryugly.\n) unfair\n(C) unanimous\n(D)unsightlY\n\n學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n國 立 政 治 大 學\n114\n第 頁 , 共 8 頁\n2 月 11 日 ( 二 ) 第 三 節\n考 試 時 間\n考 試 科 目 英 文 A\n系 所 別 共 同 科\nand outperform\n10 · We have been lagglng behind 0 competltors. But ifwe work harder, we can\nthem in due course.\n(C) overdose\n(D) overdraw\n(B) overesåmate\n(A) overtake\n11 · Extreme weather has created a humanitarian\nthis region. Many people have no 0d t0 eat and\n0 clean water tO drink.\n) alliance\n(C) crisis\n(D) duration\n(A) coalition\n12 · She is always ready\nnew technologyöhe is never afraid 0f learning how t0 operate new\nmachines.\nB) despise\n(C) dlsplace\n(D) embrace\n(A) ridicule\n13 · Workers this factcry gg 0\ntO protest against unfair freatment\ndecide not to work until\ntheir complaint is properly addressed by e employers.\n(C) strik\n(A) stroke\n(B) stew\n(D) strict\n14 · These vo countries have signed\npeace treaty. They both agree tha they should put end t0\nthe devastatmg war.\n) bllateral\n(A) unilateral\nC) ctippling\n(D) irrelevant\n7\n15 · ChiIdren are especially\ntO th1S disease. Their i1111ru11e systems a.re not sfrong enough tO protect\nthem 丘 om this disease.\n(A) persistent\n) deploiable\n(C) edible\n(D) vulnerable\nⅡ · Grammar. For each of the fonovvmg quesåons, please select the most appropriate answer. ( 20 % )\n16 · ldentify the correct sentence:\n(A) The teacher suggested that the student would submit his assignment early.\n) Ⅰ wish Ⅰ know how to solve this equation.\n(C) Were she to accept the offer, it would change her li ·\n(D) lfhe will come tomo 玒 ow , we can discuss the project.\n17 · ldentify the correct sentence:\n(A) Having completed the proJect, the deadline was extended.\n(B) WhiIe wal 11g to school, a dog barked at me.\n\n國 立 政 治 大 學\n考 試 科 目 英 文 A\n114 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別 共 同 科\n考 試 時 間\n第 3 頁 , 共 8 頁\n2 月 11 日 ( 二 ) 第\n節\n(C) To win the competition, practice is essential.\n(D) Having been delayed by c , he arrived late.\n18 · ldentifr the C01Tect sentence:\n( By the time he arrived, the show already ended.\n) lfl knewthe answer, Ⅰ would have told yo\n(C) The team has been practicing for hours when it started raining.\n(D) By next year, she will have completed her degree.\n19 · ldentify the correct sentence:\n(A) He accused her for stealing his phone;\n) She insisted to jo the meetmg esplte her illness.\n(C) They succeeded in persua g the board to reconsid\n(D) He is addicted V1deo games.\n20 · ldentify the correct sentence:\n(A) She likes dancing, srngmg, and to paint.\n) He is not only talented also hardworking.\n(C) They are either going to the 0 es stay home.\n(D) The report is neither\naccurate or clarity\n21 · Choose the correct sentence.\n(A) Let's meet at six o'clock, shallwe?\n(B) Let's meet at six o'c\nlock, will we ·\n(C) Let's meet at six o'clock, canwe?\n(D) Let's meet at six o'clock, won't we?\n22 · Choose the correct sentence:\n(A) The teacher demanded that he submitted his assignment.\n) Jo , 0 g 伍 his friends, is coming.\n(C) Hadhe been there, he would know the frut.h.\n(D) He acted ifhe would be the winner.\n23 · ldentify the error:\n\n國 立 政 治 大 學\n考 試 科 目 英 文 A\n114 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別 共 同 科\n考 試 時 問\n第 頁 , 共 8 頁\n2 月 11 日 ( 二 ) 第\nNo sooner the bell rang 伍 the students ran out.\n) No\n) the bell rang\nran\n24 · ldenüfy the error:\nDespite the players complained about the rain and some fans le early, the match continued.\n(A) Despite\n(B) about\n(C) some\n1-\ncontinued\n25 · ldentify the error:\nThe more chances he has at dealing 仩 . lgnificant matters, the less\n(A) chances\n(B) dealing 伍\n(C) the less\natience he has for 廿 i issues.\nⅡ Ⅰ · Reading comprehension 20 % ) : PIease choose the most appropriate answer and mark the correspondin\nletter (), B, C, or D) on the answer card.\nPassage 1\nWhy does Ohtani Shohei, a Japanese baseball star picÄ< litter after games? Why d0 Japanese people queue so\npolitely, and wait for geen 11 ts before crossmg the road? Why, short, is J so orderly? Some say the answe\nlies its primary schools.\nAs the final bell rings, a of six- and seven-year-olds dash out ofclass at Minami eb 0 Primary Sch00\nTokyo: hats 0 water bottles flying. Four girls are 1 behind; it's their to clean · They p 1 child-size\nbrooms om a cupboard and get to wo · FO brushes knock together as they gather paper shreds and dirt. “ Ⅰ\nalways gets dusty here, ” says Mariya, pointing t0 grooves the floor. The others rush over t0 help. BY cleaning,\nchildren learn not t0 make a mess the first place, says Kohashiguchi Megumi, the teacher. They so learn t0 b\negalitarian: no, \"Oh the caretaker will clean it later.'\nJapan's educational method dates back to centuries. Durmg the feudal Edo period ( 1603-1868 ) , the s 1 class\n\n國 立 政 治 大 學\n考 試 科 目 英 文 A\n114 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別 共 同 科\n第 頁 , 共 • 8 頁\n考 試 時 間 2 月 11 日 ( 二 ) 第 三 節\nset schools t0 廿 a literate, ethical wan•iors. Sch001s temples trained the peasants; this be where 0\npractice 0f kids cleaning classrooms began. S 001s in Japan today still sfrive t0 build character. They stress\nsc 1 e and responsibility to others, says Nakano K0ichi, a political scientist. Group 五 0 trumps\nindividualism. Auth01ity is impoltant. Rules are internalised, so that scolding is unnecessary.\nThe social context which Japanese sch001s operate is many ways 1 e the West: J , t00, is a c liberal\ndemocracy. But some ways it is different. Whereas e c s want their children t0 be leaders and win\ncompetitions, Japanese parents place greater value on their offspring getting 0 g 伍 others, surveys find.\nRe1ationships 伍 mothers are especially close in J · Most kids share their mother's bed they are ten.\nResearch reveals Japanese mothers typically t1Cipate theif children's needs, whereas American mothers wait\nfor requests.\nthe 1970s and 80s scholars looked to Japan for ideas about how to lmprove kids test scores. Now, foreign\nted how Japanese ch001s promote character. Countnes om Mongolia t0 Malaysia\nvisitors are more interes\nhave to Japan's gcvernment about 廿 s , says former education 0 伍 ci now at K0kugakuin\nUniversity. Since 2014 Singapore has e students dlean their classrooms.\nexcerpted and modified om 0 t\n11t S : / / 、 · ec0n011 讠 St · CO\n26 · According to this aråcle, what d0 c 1 e le when they clean e classrooms ·\n(A) They le to help their classmates.\n) They le notto m\nake a mess.\n(C) They le to respect the caretaker and to think that cleaning the classrooms is the\nirduty.\n(D) AII ofthe above\n27 · According to this article, why is scolding onen unnecessary Japanese schools?\n(A) Because many Japanese students are afraid ofpunishment\n) Because many Japanese teachers are kind\n(C) Because many Japanese students have already considered Ⅱ ow g rules an essential part 0f e belief\nsystem\n(D) Because 1Y Japanese teachers consider scoldmg ineffective\n28 · According to this what is the possible reason why Singapore reqmres its students t0 clean 伍 e\nclassrooms?\n(A) Because Singapore wants t0 build the moral character ofits students\n\n國 立 政 治 大 學\n考 試 科 目 英 文 A\n114 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別 共 同 科\n第 頁 , 共 • 頁\n考 試 時 間 2 月 11 日 ( 二 ) 第 三 節\n) Because Singapore wants t0 improve the academic performance 0fits students\n(C) Because Singapore is interested international trade\n(D) Because Singapore wants t0 distance itself om Mongolia\n29 · According to this mticle, which ofthe Ⅱ ow g statement is frue?\n(A) parents Japan encourage 伍 e children t0 become leaders.\n(B) parents inAmerica emphasizes the ability 0f e childrento interact with others 11a1 0 ously ·\n(C) Japanese mothers what 由 e c 1 need before they express it•\n(D) ChiIdren inAmerica tend t0 have close rel 0 ps 伍 their 0 伍 s ·\n30 · What is the best e for s article?\n(A) Japanese Economic Prosperity\n) Japanese Democracy\n(C) The Japanese Art of C 1 -Rearing\n(D) A Famous Japanese Baseba11 P1ayer\nPassage 2\n1-\nⅠ research and write abou happiness, so every year before Jan. Ⅰ ask people, \"What resolutions 1 yo e\nthis year? ” With reliable frequency, peo le tell me, “ Ⅰ want t0 read more.\" Perhaps that's not surprisi-ng. Most 0f\nus have the sense that reading is good for us—like getting enough sleep or eating more vegetables• And it's\nh sho s that readmg benefits mental healtf, gives us more empathy for others, mitigates\nabsolutely tme. Researc\ns&ess, shmpens memory helps 10 \" and increases 0 tolerance for uncertainty\n(particularly se these\ndays). One study even showed that reading books helps us live longer.\nBut, to be honest, while Ⅰ ' 皿 gratifiedto knovthatmy favonte actiV1ty IS good for me, Ⅰ don't really care that it's\nhealthy. Ⅰ read because it's · TO me, reading is more fun than practically g else. lt's 1 e listening t0\nmusic orhiking—thebenefits are great' butthat's 0t whyl d0 it. l've played h00kY fromworkto finish anovel\n(Stephen King's The S · l've given 12 friends a copy ofthe same b00k (Ch1ist0PherAlexander's Pattern\na (e) · l've re-read the same novel 10 times' understanding it differently every e (Virginia W001fs\nD w ) · l've picked 0 e novel by author, then raced t0 read everything else that writer published\n(Octavia ButIer's S · My vo e thing t0 d0 on a Saturday or Sunday is t0 binge-read for hours. SO,\n0 a happiness-boosting perspective it's both hea 岨 〕 1 and enjoyable t0 resolve t0 ∕ t0 read more, but “ Ⅰ\nwant read more ” isn't an effective way tO frame 伍 resolu 0 Ⅰ love tO read, and even someone 1 e me\nbenefits o 皿 setting habits around reading. SO what's a better way t0 tackle that aim? Reading for at least 25\nminutes every day 2025 is the answer.\n\n國 立 政 治 大 學\n考 試 科 目 英 文 A\n114 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別 共 同 科\n第 頁 , 共 8 頁\n考 試 時 間 2 月 11 日 ( 二 ) 第 三 節\nWe're more 1 ely to keep our reso 0 when they're concrete and measurable. ' 0 screens 6 : 00-9 : 00 p · ”\nworks better 伍 \"reduce my screen time. ” AISO 一 一 this may seem counterintuitive—it's often easier to keep\na resolution when we d0 action every day than when we d0 it sometimes. Habits f0 ~ best when we do\nactivity 0ften and consistently, so by reading for 25 minutes each day, we're more likely t0 e it a habit.\nCommitting to doing somethmg every day so eliminates the decision fatigue of askmg ourselves, \"Today or\nto 皿 0 ow ? ” \"DO Ⅰ deserve a day 0 “ Ⅰ ' 皿 fraveling, d0 Ⅰ have t0 d0 it? ” Like bmshing 0 teeth, reading can\nbecome a daily activity that doesn't spark any internal debate or procrastination\nde over the years i'that something that can be done at any tim\ne is 0 e done at no time.\nAn observation l've ma\nBy committing t0 25 mmutes ofreadin every single day for the year of 2025 , we can make reading a regular\nhabit. HOW many other ways 0 we reap SO many exfraordinary benefits—while so indulging one oflife's\ngreatest pleasures?\nexcerpte Ånd modified 丘 0 e 一\n31 · What is the a idea ofthis le\n(A) How to use social me •a appropnately\n(B) How to write about happmess\n(C) How to develop a habit of eading regularly\n(D) How to purchase a good book\n32 · According to s article, what ways can we benefit 丘 o 皿 reading?\n(A) Reading isolates us om • 0 伍 er people\n) Reading gives us 0 bodies.\n(C) Reading gives us the ability to endure ce a\n(D) AII ofthe above\n33 · What does the underlined word \"spark ” mean 覀 s article?\n(A) t0 prevent somethmg om happen-ing\n(B) tO cause something tO start\n(C) deny somethmg\n(D) to investigate something\n34 · Which ofthe following statements about the author's reading experience is frue?\n(A) The author reads books because reading is ahealthy ac\n\n國 立 政 治 大 學\n考 試 科 目 英 文 A\n114 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別 共 同 科\n第 頁 , 共 · 8 頁\n考 試 時 間 2 月 11 日 ( 二 ) 第 三 節\n) The author never reads the same b00k again.\n(C) The a 伍 or does not read on a Saturday.\n(D) The author has read everything by Octavia But1er.\n35 · Which ofthe 110 ing statements about keeping resoluffons is e ?\n(A) Avague resolutionis better than a concrete one.\n(B) Repeating the same ac 0 everyday does not help us keep 0 resolution.\n(C) yo can do a 伍 g at any e , it is likelythat you 11 never do it.\n(D) None ofthe above\n· Essay. (30%)\nSome scientists have contended that we should 70T explore the possibility 0f contacting intelligent life forms\non other planets. Write an approxlmately 300- word essav divided t0 twoparagraphs. e frst paragraph,\ndiscuss the possible reasonS why they advocate forthis position• the second paragraph, state whether you\nagree with this position and provide YO asoning.\n、 作 答 於 試 題 上 者 , 不 予 計 分 。\n、 試 題 請 隨 卷 繳 交 。\n\n國 立 政 治 大 學 114 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文\n系 所 別\n共 同 科\n第 | 頁 , 共 6 頁\n考 試 時 2 月 12 日 ( 三 ) 第 3 節\n選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分 。\n· VocabuIary ( 30 。 ) : Choose the answer that best completes 伍 0 sentence and write its corresponding letter\n(), B, C, or D) 0 the answer card•\n1 ·\n3 ·\n5 ·\n6 ·\n7 ·\n8 ·\nⅠ can't believe you\n(A) smash\n1 yo free e playing video games.\n(C) squander efface\nThe go•vernment m ( 0 education\nfor eyery cbild 伍 co ·\n(A) commissary\nThe days became\n(A) r00i0\n) con 五 d (C) concealed (D) compulsory\n· there was absolutely no 仩 g do the village.\nmonotonous\n(C) disposable ephemeral\nThousands ofwell-wishers 0 0 d the world\nthe royal wedding.\n(A) deterred\nt0 London t0 witness the spectacle and pageant1Y 0f\nC) 00 önned (D) crashed\nthe whole building.\nA s e11 ofstale beer\n) discriminated\n(A) penneated\n(C) ratifiedh\n(D) designated\nMany ofthe remams e contaminated with 一 」 一 一 matenals such 〕 erc\nephemeral\n( deluded (D) hazardous\nofwoodland bemg cut do 、 , alot ofw dli is 10S g its a r\n· 丆 . SO many areas\n(A)habitat\nn.frasåucture\n(C) bliss\nWhat surprises a lot peopl is the\nofbat species around 0 world, 0 fruitbats inAusfraliat0 finy\npipisfrelles the I-JK.\n) moffgage\nThe re 0 is\naccomplices\n(C) diversity\nfor its outstanding 蝨 a r beauty.\n) decompose\n(D) haven\n) renowne\n10 · Joshua's allergyto peanuts is very severe, even getting close to peanutbutter can\nabadrea'cüonif\nhe's Ot careful.\n(A) frigger\n) empt\n(C) deploy\n11 · To achieve contmuous improvement, we focusedprimarily 0\nincenfives for quality, performance,\nand affordability.\n(A) nagging\n12 · HewlettPackard is a\n) proåuding\n(C) e t 五 g\nexample 0fSiliconVa11ey startnps: 0 guys revolutionizedthe printing\nbusiness 0 of 伍 e sma]-l garage P 0 t0 , California.\n(C) looming disclosed\n13 · 五 e Europeans are thereforefryingto •create economicmechanismthat can\nthe do Ⅱ ·\n) bypass\n(C) invade\n) obscure\n\n考 試 科 目\n英 文 B\n系 所 別 |\n共 同 科\n第 z 頁 , 共 6 頁\n考 試 時 問 2 月 12 日 ( 三 ) 第 3 節\n14 · The latestrelease of 0 C10ud has 0 面 ced a versiomng system 伍 allows you to recover 01d versions of\n國 立 政 治 大 學 114 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n19 · lfl\na file ifit gets\ndeleted.\n) publicly\n(C) allegedly accidentally\n15 · Some economists argue that when coun&ies develop, it is\n(A) inevitable\n) infectious\n(C) reckless\nthat they initially become more le 矼\n(D) escalating\n· Grammar (20%): Ⅰ each 0f the following sentences there is a blank where a word, phrase or clause\nomitted. Choose f0 each blank the most appropriate answer, and mark the corresponding letter (), B, C,\nor D) 0 the answer card\n16 ·\n17 ·\n18 ·\n0 ·\n1 ·\n2 ·\n3 ·\n4 ·\n5 ·\nHe accused\ninstigating protests over the results 0fRussia's December 2011 parliamentary elections\nby criticizing the vote as \"dishonest and unfair.'\n(A) her 0f\n冫 - her for—\n—(C)she is\npeople 「 0a4 一 § y - t0 h me.\nto be\nshe\nTMiiter is merely 0 e channel\n) which\n( throughthat\nThe researchers Freiburg have 伍 succeeded\nfor the first time.\n(C) throughwhich (D) that\nthe development ofimmune cells a venebrate\nfracking\nknew\n) fracking\n(C) to frack\nit'd to ahomicide, Ⅰ would have calledthe deteciives.\n(C) known\n(D by fracking\nhad 。 Ⅶ\nThe study indicates that 0 e\nod ·\n(A) by … consider\nWhatmakes you think\n(A) your this friend\n(C) this d ofyours\nthree college students\nthe internetto be as vital as air, water, and\n1 · · .considers\n(C) at.\n..consider\nwill be willing to help us?\n(D) this friend ofyou\nMark did on the test, but Nancy had the\n(A) well, best\n) good, b\nscore in the class.\n(C) well, better\n) … considers\n(D\n(D) good, best\nSeeing the kind ofbiases that\nt0 aneural network illuminates 0 0 problem thatwe're already\nhaving with artificial intelligence and machine le g ·\n(A) &ained\n) must 血\n(C) can get frained (D) can a\nScientists have observed that certain phenomena seem to occur before e q e\nwithin the plates intensifies.\n) as\nthe pressure\nMyriads oftiny cracks appear the rock,\n(A) caused\n) causing\nitt0 expand and upliftthe ou d above it.\n(C) having caused causes\n\n國 立 政 治 大 學 114 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n試 科 目\n英 文 B\n系 所 別\n共 同 科\n第 頁 , 共 6 頁\n考 試 時 問 2 月 12 日 ( 三 ) 第 3 節\nⅡ Ⅰ · Reading comprehension (20%): Please choose the most appropriate answer mark the\ncorresponding letter ()' or D) the answer card•\nHow to Know IfYou Are Dead: A Revised Version\n(Based 0 Mary Roach's Essay)\nA patient 0 the way t0 surgery at e the speed 0f a patient 0 the way t0 the morgue. Gumeys 伍\nferry the living through hospital 00 d0 ” move fonÄtard an 0f ose and push, flanked by caregvers\nwith long sfrides and set faces, steadying lVs, pumpmg ambu bags, barreling t0 double doors• A gurney a\ncadaver commands no urgency. is wheeled by a single person, 0 1 y and with little notice 1 e a shopping\ncart. For this reason, Ⅰ thought Ⅰ would be able t0 tell when the dead woman was wheeled past. Ⅰ have been\nstanding 01 d atthenurses' station 0 one 0fthe surgery floors 0ftheUmversity 0fCalifomiaat SanFrancisco\nMedicaI Center, watching gurneys go by and waiting for 丶 Peterson, public affairs manager ofthe Califomia\nrk, ld a cadaver Ⅰ will calÜI:'\"'There's your patlent/i says the c 五 ge nurse. A\nTransp1ant DO Netwo\nco 0ti0 ofturquoise legs passes 伍 unexpected forward-leaning urgency. H is umque that she is b0 a\ndeadperson and apatient 罒 e wayto surgery. She is what's known a \"beating-heart cadaver,$' alive andwell\neverywhere but her brain Up until arffficial respiration was developed, there was no such e ; out a\nftnctioningbrain, abody will not breathe onits 0 、 Ⅶ · B 0k itup t0 a espirator and its 五 e t Ⅱ beat, andthe\nrest ofits organs will, for a matter ofdays, continue t0 thrive.\nⅡ doesn't look or smell or fee dead. you leaned close over the gurney, you could see her pulse beating\nthe arteties 0f her neck. If you fouched he , you would find it and esilient 1 0 your 0 This is\nperhaps why the nurses and doctors refer t0 as a patient, and why she makes her enfrance t0 the OR at the\ncustomary presurgery clip. Since brain death is 伍 e g definition 0f death this country, H the person is\ncerüfiably dead. But H the organs andtissues is very much alive. These tWO seemmgly 00n a ctO facts afford\nher oppor 皿 0 corpses d0 nothave: that ofextendingthe lives 0f , 0 一 & three dying strangers. Overthe\nnext 五 0 s , H surrender her liver, kidneys, and heart. One at atimeæsurgeons\nwill come and go, taking\norgan andretuming inhaste tO 伍 e sfrickenpatients. Untilrecently,the process was known amongtransplant\nprofessionals \"orgm harvest, wh1Ch 五 ajoyous, celebratory rmg t0 lt, perhaps a little t00 joyous, as it\nhas been 0f late replaced by the more businesslike \"organ recovery.\nH's case, 0 e surgeon will be traveling 0 Utah to recover her heart, and 0 er , the one recovering both\nthe liver and the kidneys, will be taking 伍 e two floors d0 叿 UCSF is a major spl t center, and organs\nremoved here 0 e remain house. More typically, a transplant patient's surgeon will travel om UCSF t0 a\nsm 1t0 somewhere t0 retrievethe 0 accidentvictim, SO eo e youngwith sfrong, healthy\norgans, whose braintook anunexpectedhit. The doctor doesthisbecausetypicallythere is no doctorinthat small\nt0 伍 experience inorganrecovery. Confraryt0 rumors about s c ly trainedthugs cuttingpeople open\n五 ote 00 s and stealing 伍 e kidneys, organrecovery is c 「 0 · lfyou want t0 be sure it's done you\nget 0 aplane and go d0 it yourself• T0day's abdominalrecove1Y surgeon is namedAndY Posselt• He is holding\nelecfric cauterizing wand, which 100ks 1 e a cheap bankpen on a cord but ons 1 e a scalpel• e wand\nbo 伍 cuts and burns, so that the incision is made, any vessels that are severed are simultaneously melted shut•\nThe result is 伍 there is a good deal less bleeding and a good deal more smoke and smell• lt's not abad\nbut simply a seared-meat SO ofsmell•\n\n國 立 政 治 大 學 114 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文 B\n系 所 別 ,\n共 同 科\n第 頁 , 知 6 頁\n考 試 時 間 2 月 12 日 ( 三 ) 第 3 節\nⅠ want to ask Dr. Posse1t whether he likes it, but Ⅰ can't bring myselfto, so instead Ⅰ ask whether he thinks it's\nbadthat Ⅰ 1 e the smell, which Ⅰ don't really, or maybejust alittle. He replies that it is neither bad nor good,just\nmorbid. Ⅰ have never before see or surgery, 0 y its scars. Fromthe length ofthem, Ⅰ had imagined surgeons\ndoing their business, taking things out andputting them t 0ug11 an opening maybe eight or nine inches 10 g ,\n1 e a woman poking d for her glasses at the bo 0 ofher purse. Dr. Posse1t begins just above H's pubic\nhair and proceeds a good two feet 0 h , t0 the base ofherneck. He's unzipping her 1 e a parka. Her stemum is\nsawed lengthwise so that her rib cage can be pmted, and a large refractor is installed to pull the sides ofthe\nincision t SO that it is OW as wide as it is long. TO see her this way, held open 1 e a Gladstone bag, forces a\nview ofthe human torso for what it basically is: a large, sturdy container for guts. On the inside, H 100 very\nmuchalive ·\n26. What does the term \"beating-heart cadaver ” refer to ·\n(A) deceased person whose heart 0 longer eats\n) A person w 五 0 is brain-dead but whose eart continues to ctlon with assistance\n(C) Apatient undergoing heart surg\n(D) A cadaver used for educational purposes\n27 · What is the primary function of electric cauterizing wand in surgery?\n(A) To administer anesthésia\n) To sterilize surgical toois\n(C) To cut and simultaneously seal b100d vessels\n(D) monitorheart rate during op a 廿 0\n28 · Why might surgeons describe the smell during surgery.s %eared-meat ” ?\n(A) lt is caused by stelillzation chemicals\n) results o the cauterizing process that burns tissue\n(C) occurs due to organ decay\n(D) lt is a side effect ofdlsmfectants\n29 · Which ofthe Ⅱ ow g best describes a \"retractor ” the co 址 e of surgery?\n(A) Adevice used t0 hold open surgcal incisions\n) A t001 used to measure organ dimensions\n(C) An insfrument for removing tissues\n(D) A machine for assistmg respiration\n30 · What is the legal definition ofdeath the United States?\n(A) The cessation ofa heartbeat\n(B) Brain death\n(C) The inability to breathe unassisted\n\n國 立 政 治 大 學 114 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文 B\n系 所 別\n共 同 科\n第 頁 , 共 , , 6 頁\n考 試 時 間 2 月 12 日 ( 三 ) 第 3 節\n(D) Comp1ete organ failure\n31 · What is the primary purpose of \"organ recovery ” the context ofthe essay?\n(A) To save organs for fuiure medical reseatch\n) To spl f viable organs t0 other patients\n(C) To preserve organs for educational use\n(D) test new s c equipment\n32 · What key point does the essay make about the relationship between bi010 c a and personhood?\nen respiration ceases\n(A) Personhood ends wh\n) Bi010 c ac dir\nectly equates tO consclousness\n(C) Heart ctio is more important brain activity\n1-\n(D) A functioning brain defines personhood, regardless 0fbi010 c acüvlty\n33 · y do surgeons 0 0 travel to retrieve organs themselves?\n(A) ensure the organs 0 harvested ethlcally\n(B) To avoid complications om d staff\n(C) To teach 10c surgeo\n(D) To personally deliver the organs to recipients\n34 · What term replaced \"organ Ⅴ e ' t0 reflect a more professional tone?\n(A) Organ d0 a on\n) Organ collec o\n(C) Organ retrieval\n(D) Organrecovery\n35 · What is the essay's perspective on the visceral aspects oforgan recovery?\n(A) underscores the clinical and ethical complexities\n) c es the process to 皿 e it more acceptable\n(C) ctiticizes the lack ofrespect sho 、 to donors\n(D) downplays the importance ofs c precision\n7 · EngIish Essay Writing: 30 %\nEssay Topic:\nThe Rise of Corruption and Fraud Taiwan: A Reflection 0 Modern Socieiy\n\n國 立 政 治 大 學 114 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n第 C 頁 , 共 6 頁\n英 文 B\n共 同 科\n考 試 時 間 2 月 12 日 ( 三 ) 第 3 節\n系 所 別\n考 試 科 目\nⅠ s uc 0 :\nrecent years, there has been a marked increase news reports detailing the involvement oflegal professionals\nfraud rings ( 詐 騙 集 團 ) and prominent politicians embroiled corruption scandals• WhY have such cases\nbecome SO prevalentinTaiwant0day? lsthis surge aconsequence ofcontemporary capitalism' which exacerbates\neconomc anxieties and imposes an urgent sense 0f scarcity 0 those sfruggling t0 make ends meet? Or are we\nwitnessing a decline the influence 0f 廿 a on moral values on personal and professional conduct? If you\ne the leader 0f Taiwan, what measures would you implement t0 address and rectify this oubl g societal\ntrend?\nyo essay, critically examine the ct0 contributing t0 the pparent rise corruption and fraud Taiwan•\nExpIore the role 0f modern capitalism and consumer fostering these issues, as well the potential\nerosion of a 0 ethics and values. Reflect 0 whether these'incidents are genuinely increasing or\nheightened media coverage slmply made xnore awar ofthem• You are 0 agedtO draw on your own\nobservations and insights regarding recent ocietal shifts Taawan and t0 discuss the broader implications for\nTa1wan's e ·\n1\nGuidelines:\nYo essay should be approximately 400 · 600 words length. lt will be evaluated based on fluency,\nxa.m les and cri c i k\nor ani7.at10n relevant e\n、 作 答 於 試 題 上 者 , 不 予 計 分 。\n、 試 題 請 隨 卷 繳 交 。\n",
+          "questions": [
+            {
+              "number": 1,
+              "type": "choice",
+              "question": "(A) reused fransported (C) reduced dominated 8 is high school is very considerit 伍 e top choice. · Be1ieving that they canbenefit a 10t om studying 伍 e , a students (C) 1 moral",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "disgaceful 9 · Rubbish is ( underdeveloped"
+                },
+                {
+                  "label": "B",
+                  "text": "pre 0 · makes 0 e Ⅳ e beautifulplace lookveryugly. ) unfair"
+                },
+                {
+                  "label": "C",
+                  "text": "unanimous"
+                },
+                {
+                  "label": "D",
+                  "text": "unsightlY"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "type": "choice",
+              "question": "Question 2",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "coalition 12 · She is always ready new technologyöhe is never afraid of learning how to operate new machines."
+                },
+                {
+                  "label": "B",
+                  "text": "despise"
+                },
+                {
+                  "label": "C",
+                  "text": "dlsplace"
+                },
+                {
+                  "label": "D",
+                  "text": "embrace"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "type": "choice",
+              "question": "17 · ldentify the correct sentence:",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Having completed the proJect, the deadline was extended."
+                },
+                {
+                  "label": "B",
+                  "text": "WhiIe wal 11g to school, a dog barked at me. 2 月 11 日 ( 二 ) 第 節"
+                },
+                {
+                  "label": "C",
+                  "text": "To win the competition, practice is essential."
+                },
+                {
+                  "label": "D",
+                  "text": "Having been delayed by c , he arrived late."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "type": "choice",
+              "question": "accurate or clarity 21 · Choose the correct sentence.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Let's meet at six o'clock, shallwe?"
+                },
+                {
+                  "label": "B",
+                  "text": "Let's meet at six o'c lock, will we ·"
+                },
+                {
+                  "label": "C",
+                  "text": "Let's meet at six o'clock, canwe?"
+                },
+                {
+                  "label": "D",
+                  "text": "Let's meet at six o'clock, won't we?"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "type": "choice",
+              "question": "(A) Despite (B) about (C) some 1- continued 25 · ldentify the error: The more chances he has at dealing 仩 . lgnificant matters, the less",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "chances"
+                },
+                {
+                  "label": "B",
+                  "text": "dealing 伍"
+                },
+                {
+                  "label": "C",
+                  "text": "the less atience he has for 廿 i issues. Ⅱ Ⅰ · Reading comprehension 20 % ) : PIease choose the most appropriate answer and mark the"
+                },
+                {
+                  "label": "D",
+                  "text": "on the answer card."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "type": "choice",
+              "question": "29 · According to this mticle, which ofthe Ⅱ ow g statement is frue?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "parents Japan encourage 伍 e children to become leaders."
+                },
+                {
+                  "label": "B",
+                  "text": "parents inAmerica emphasizes the ability of e childrento interact with others 11a1 0 ously ·"
+                },
+                {
+                  "label": "C",
+                  "text": "Japanese mothers what 由 e c 1 need before they express it•"
+                },
+                {
+                  "label": "D",
+                  "text": "ChiIdren inAmerica tend to have close rel 0 ps 伍 their 0 伍 s ·"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "type": "choice",
+              "question": "Passage 2 1- Ⅰ research and write abou happiness, so every year before Jan. Ⅰ ask people, \"What resolutions 1 yo e this year? ” With reliable frequency, peo le tell me, “ Ⅰ want to read more.\" Perhaps that's not surprisi-ng. Most of us have the sense that reading is good for us—like getting enough sleep or eating more vegetables• And it's h sho s that readmg benefits mental healtf, gives us more empathy for others, mitigates absolutely tme. Researc s&ess, shmpens memory helps 10 \" and increases 0 tolerance for uncertainty (particularly se these days). One study even showed that reading books helps us live longer. But, to be honest, while Ⅰ ' 皿 gratifiedto knovthatmy favonte actiV1ty IS good for me, Ⅰ don't really care that it's healthy. Ⅰ read because it's · TO me, reading is more fun than practically g else. It's 1 e listening to music orhiking—thebenefits are great' butthat's 0t whyl d0 it. l've played h00kY fromworkto finish anovel (Stephen King's The S · l've given 12 friends a copy ofthe same b00k (Ch1ist0PherAlexander's Pattern a (e) · l've re-read the same novel 10 times' understanding it differently every e (Virginia W001fs D w ) · l've picked 0 e novel by author, then raced to read everything else that writer published (Octavia ButIer's S · My vo e thing to d0 on a Saturday or Sunday is to binge-read for hours. so, 0 a happiness-boosting perspective it's both hea 岨 〕 1 and enjoyable to resolve to ∕ to read more, but “ Ⅰ want read more ” isn't an effective way to frame 伍 resolu 0 Ⅰ love to read, and even someone 1 e me benefits o 皿 setting habits around reading. so what's a better way to tackle that aim? Reading for at least 25 minutes every day 2025 is the answer. 第 頁 , 共 8 頁 We're more 1 ely to keep our reso 0 when they're concrete and measurable. ' 0 screens 6 : 00-9 : 00 p · ” works better 伍 \"reduce my screen time. ” AISO 一 一 this may seem counterintuitive—it's often easier to keep a resolution when we d0 action every day than when we d0 it sometimes. Habits f0 ~ best when we do activity 0ften and consistently, so by reading for 25 minutes each day, we're more likely to e it a habit. Committing to doing somethmg every day so eliminates the decision fatigue of askmg ourselves, \"Today or to 皿 0 ow ? ” \"DO Ⅰ deserve a day 0 “ Ⅰ ' 皿 fraveling, d0 Ⅰ have to d0 it? ” Like bmshing 0 teeth, reading can become a daily activity that doesn't spark any internal debate or procrastination de over the years i'that something that can be done at any tim e is 0 e done at no time. An observation l've ma By committing to 25 mmutes ofreadin every single day for the year of 2025 , we can make reading a regular habit. HOW many other ways 0 we reap so many exfraordinary benefits—while so indulging one oflife's greatest pleasures? excerpte Ånd modified 丘 0 e 一 31 · What is the a idea ofthis le",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "How to use social me •a appropnately"
+                },
+                {
+                  "label": "B",
+                  "text": "How to write about happmess"
+                },
+                {
+                  "label": "C",
+                  "text": "How to develop a habit of eading regularly"
+                },
+                {
+                  "label": "D",
+                  "text": "How to purchase a good book"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "type": "choice",
+              "question": "33 · What does the underlined word \"spark ” mean 覀 s article?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "to prevent somethmg om happen-ing"
+                },
+                {
+                  "label": "B",
+                  "text": "to cause something to start"
+                },
+                {
+                  "label": "C",
+                  "text": "deny somethmg"
+                },
+                {
+                  "label": "D",
+                  "text": "to investigate something"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "type": "choice",
+              "question": "35 · Which ofthe 110 ing statements about keeping resoluffons is e ?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Avague resolutionis better than a concrete one."
+                },
+                {
+                  "label": "B",
+                  "text": "Repeating the same ac 0 everyday does not help us keep 0 resolution."
+                },
+                {
+                  "label": "C",
+                  "text": "yo can do a 伍 g at any e , it is likelythat you 11 never do it."
+                },
+                {
+                  "label": "D",
+                  "text": "None ofthe above"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "type": "choice",
+              "question": "30 · What is the legal definition ofdeath the United States?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "The cessation ofa heartbeat"
+                },
+                {
+                  "label": "B",
+                  "text": "Brain death"
+                },
+                {
+                  "label": "C",
+                  "text": "The inability to breathe unassisted 第 頁 , 共 , , 6 頁"
+                },
+                {
+                  "label": "D",
+                  "text": "Comp1ete organ failure"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "type": "choice",
+              "question": "33 · y do surgeons 0 0 travel to retrieve organs themselves?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "ensure the organs 0 harvested ethlcally"
+                },
+                {
+                  "label": "B",
+                  "text": "To avoid complications om d staff"
+                },
+                {
+                  "label": "C",
+                  "text": "To teach 10c surgeo"
+                },
+                {
+                  "label": "D",
+                  "text": "To personally deliver the organs to recipients"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            }
+          ]
+        },
+        {
           "year": 113,
           "subject": "微積分",
           "pdfUrl": "../政大企管所乙組/政大113.pdf",
@@ -19286,6 +21054,890 @@ const EXAM_DATABASE = {
               "options": [],
               "answer": "a. $\\$10$  b. Real exchange rate $= 1.6$ (Euro is overvalued by $60\\%$ relative to PPP; or Dollar is overvalued by $60\\%$ depending on definition)  c. U.S. NCO decreases (or remains unchanged in pure nominal shift; see explanation)",
               "explanation": "<strong>📖 詳細計算：</strong>\n<br>a. <strong>PPP 美國書價：</strong>$\\dfrac{20\\text{ euros}}{2\\text{ euros/dollar}} = \\$10$。\n<br>b. <strong>實質匯率：</strong>題目定義為「每單位美國商品可換得多少歐洲商品」：\n$$\\varepsilon = \\frac{e \\times P_{\\text{US}}}{P_{\\text{EU}}} = \\frac{2 \\times 120}{150} = 1.6 \\text{ (European goods per U.S. good)}$$\n因 $\\varepsilon = 1.6 > 1$（美國商品在歐洲相對較貴），代表<strong>美元相對於 PPP 被高估了 $60\\%$（即歐元相對於 PPP 被低估了 $37.5\\%$</strong>，計算：PPP 匯率應為 $\\displaystyle \\frac{150}{120} = 1.25$ 歐元/美元，實際卻需 $2$ 歐元換 $1$ 美元）。\n<br>c. <strong>匯率變動對美國 NCO 的影響：</strong>當匯率從 $2$ 歐元/美元跌至 $1.5$ 歐元/美元（美元貶值、歐元升值），美國商品變便宜使美國淨出口 $NX$ 上升；由開放經濟恆等式 $NCO = NX$，美國淨資本流出 (NCO) 將<strong>上升</strong>（若從資本帳驅動角度，則需視背後衝擊為利率下降還是貿易需求上升而定）。"
+            }
+          ]
+        },
+        {
+          "year": 113,
+          "subject": "英文",
+          "filename": "政大113英文.pdf",
+          "pdfUrl": "../政大企管所乙組/政大113英文.pdf",
+          "text": "國 立 政 治 大 學 113 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試\n系 所 組 別 :\n考 試 科 目 : 英 文 A\n考 試 時 間 : 02 月 05 日 ( 13 : 30 一 15 : 10 ) 第\n· 3 節\n※ 考 試 開 始 鈴 響 前 , 不 得 翻 閱 本 試 題\n主 意 事 項 :\n、 、 1 2 3\n證 之 — 定\n、 一 • 卷 試\n一 與 題\n查 查 必 計 要 題\n考 題 規\n准 試 , 目\n是 是 於\n檢 檢 務 予 得 試\n座 試 作 分 求\n號 科 /\n位 … - 一 卷 答\n正 一 正 案\n請 請 不 不 本\n科 或\n試 \\ 試\n4 5\n\n國 立 政 治 大 學 113 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n試 科 目 英 文 A\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 5 日 ( 一 ) 第 三 節\n( 選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分 。 )\nI.\n1.\n2 ·\n3 ·\n4 ·\n5 ·\n6 ·\n7 ·\n8 ·\n9 ·\nVocabulary (30%): Choose the answer that best completes the sentence and write its\ncorresponding letter (), B, C, or D) on the answer card.\nA recent\npoint is a featured article in the new issue 0f the magazine hghlighting\nthe extraordinary academic achlevement Ofthe low-income students in the country.\n(B)\n(C) win - ( D\n(A) case\nPO 、\nowmuch news we 0 1 take in as the 、 vreaks\nThere is a limit to h\non our health,\neconomy, and SOCia\nllives.\noutback\n(A) revenge (B)\n(C) scrimmage— (D) havoc\nWe also did twig hunting, rock hunting, 31d Ⅱ thebeautiful\n(D) flecks\n(A) beams (B) ebbles (C) snippets\nJ\n•th fresh or dried rosema for serving.\nFor an extra taste,\n(C) dnp ) s le\n(A) dapple\n(B) scorch\nand put them a jar.\nlining was in softly glowing evidence, but e could 0t ersuade himself that it\nwas for him.\n()j queerl\n(A) silver (B)\n(D) deep\nbright\nwater and ice are in\nat only one specific pr\nWater vapor, liqtud\nessure.\n(C) capacity-¯(D) p\nequili\n(A) equity (B)\nEffcient time\nis crucial project management tO meet deadlines and achieve\nsuccessåll outcome\nS.\n(A) enunciation ) allocation (C) ollecuon (D) reimbursemen\nWhen the teacher asked the students to\ndesks t0 collaborate on the project.\n(A) 伍 r (B) scatter (C) fabricate (D) resign\nThe robot was programmed to\nincredibly lifelike.\n(A) mimic ) squeeze (C) jiggle (D) concem\ninto groups, they quickly rearranged their\nhuman gestures expressions, making it seem\n10 · She spent entire year revising her research paper\nher advisor.\n(A) substantially (B) rm 0 ly (C) c 10 ly (D) immediately\n11. The scientist conducted extensive expenments for the\n(A) entertainment (B) validation (C) juggling (D) colonialism\nto address the feedback om\nOf the newly proposed theory.\n\n國 立 政 治 大 學 113 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n第 頁 , 共 6 頁\n考 試 時 問 2 月 5 日 ( 一 ) 第 三 節\n試 科 目 英 文 A\n系 所 別 共 同 科\n12 · The doctor prescribed medication to\nthe patient's pain and discomfort.\n(A) encompass (B) acquire (C) evaporate (D) mitigate\na brilliant painting that captured the essence Of the sunset.\n13 · The artist\n(A) consisted (B) reconciled (C) surrendered (D) conceived\non their college\n14 · Students often el a mix of excitement ld nervousness they\nJ ourney•\n(A) advocate (B) promote (C) embark (D) identify\n•rtlcle that addressed controversial issues prompted\n15 · The joumalist wro\nte a\npublic debate.\n(A) provocative (B) stagnant (C affluent (D) cumulative\nGrammar ( 20 。 : each 0fthe following sentences, there is a blank where word' phrase or\nⅡ ·\nclause is omitted. Choose for each blank- the\" most appropriate answer, and mark its\n, or D) on the answer card.\ncorresponding etter (), B,\nimplemented in our ever producing landfill society•\n16 · Ⅰ will be interested\nln seelng\n(C) how this is\n(A) how is this\n(B) this is how\n(D) is this how\nthe crime when they perceive a dlrect threat tO their safety.\n17 · PeopIe are more\n(A) report\nC ) reported\n(D) to repo\n(B) or report\nore likely t0 be victims 0f crime, particularly the\n18 · ChiIdren and young peop e are\nmost senous cnme\n(B) disproportionately-- (C) disproportion (D disproportionated\n(A) disprotionating\n19 · Despite\nnumerouschallenges, the team successfully complete\nd the task.\n(A) faces (B) facing (C) faced (D) has faced\nsales growth and consumer preferences.\n20 · The report analyzed the market trends\n(A) in terms of (B) in order to (C) touch with (D) in other words\n21. We visited the museum,\nhistorical artifacts were displayed, t0 learn about the\nregion's rich past.\n(A) to what (B) in what (C) which (D) what\n22 · The police\nthat the car had been stolen when they arrived at the scene.\n(A) has discovered (B) have discovered (C) discovers (D) discovered\n\n國 立 政 治 大 學 113 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 式 題\n第\n考 試 科 目 英 文 A\n考 試 時 間 2 月 5 日 ( 一 ) 第 三 節\n系 所 別 共 同 科\nThis is the time Of year when deer are\n( 23 ) the move, and that spells trouble for drivers. And\nyou think car-deer collisions happen only in rural areas, again. Last year there were 158\n( 24 )\ncrashes involving motor vehicles and deer Dak0ta Cou the most 0f anywhere the state. Other metro\ncounties were not far behind, with Hennepin County\n146 crashes, followed by 126 in Carver\n( 25 )\nCounty, 88 Anoka Co , 82 in Washington County, 63 in Scott County and 3 8 in Ramsey County,\naccording t0 numbers 丘 om the Mmnesota Department of Public Safety.\n23 · (A)\n(B) on\n(C) into\n(D) for\n24 · (A) last\nlest\n(C) least\n) leave\n(B)\n25 · (A) registering (B)\nregi ster\n(C) being registered 一 - (D registered\nⅡ Ⅰ ·\nwer, and mark itS\n<<Passage Ⅰ > >\nlt is common for people tO scoff at tears as a behavior a subjec Of investigation. Tears are, they say,\nfemimne, self-indulgent and elodramatic. lt is not hard to notlce, in those beliefs, the patriarchal\nassumptions about what should be value and what should b mocked. Writing teachers will mstruct\nstudents not t0 show their characters' sadness througWprymg, calling it cheap On the other hand, there are\nthose wh0 proclmm the necesslty 0f \"a good cry ” , whO indignantly defend weeping 0f a11 varieties and wh0\nsee tearfulness almost as an identity. \"l'm a crier, ” they declare, praising lts soul-cleansing effects. \"Get\ns instruct, demanding the shiKioward rogress and action th\nover it, ” their opponent\nat they believe crymg\nprevents.\nBut rather than 100 ng at tears with a predetermined belief in their value, or away 丘 om them\nembarrassment or disgust, it can be clarifying tO 100k through, intO or 0 nd tears, tO trace the small and\nlarge pattems that they create and reveal.\nNot all tears are alike. The human body produces three kinds: basal, which form oily layer over the\neyeball to keep it 丘 om drying out; reflex, which appear when eye is bothered by cutung omons or a\nspeck 0f dust and needs t0 flush the irritant away; and psychogenic, which are shed for emotional reasons.\nNotabIy, emotional tears have a higher protein level than basal and reflex tears, which makes them thicker\nand causes them t0 1 more slowly.\n\n國 立 政 治 大 學 113 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n共\n考 試 科 目 英 文 A\n考 試 時 間 2 月 5 日 ( 一 ) 第 三 節\n系 所 別 共 同 科\nThe longer it takes for these tears to travel down a cheek, the greater the chance that they Ⅱ be noticed by\nanother person and their message perceived. Tears are a SOCial signal.\nSome people disagree, arguing that humans also cry alone. But even without a witness, tears streak\noutwards, seeking care. That message can be socially directed toward the self; sometimes a solitary crier\nwill wrap their arms around themselves, creating their own soothing embrace. What the social signal Of\ntears makes happen varies from culture tO culture and depends on the identities, access tO power beliefs\nOf the crier and their witnesses,\nDoctors have their own precise 丘 es · which tO interpret people's tears. They c 1 hang little paper tabs\n丘 om a patient's eyes to measure tear roduction, the slim rectangles slowly changing color as the body does\nits work. When a psychiatrist IS working tO diagnose depression, she will ask a patient tO describe his or her\ncrying, offering a range Of possibilities fromsf - f ; • 訁 • & any more than 1 used t0 , ” to: ' ' Ⅰ cry over every\nlittle thing, ” before endmg in numb dryness: \"T like+Ying, ut Ⅰ can't. ”\nPerhaps you have noticed that it is almost mpossible to sing and c at the same lme. The throat muscles\ncannot simultaneously bey the command t0 shape notes and the ommand t h01d themselves open t0\ntake comman that crying provokes unconsciously - = Crying occurs when people\n1 aX11 肊 e oxygen ln\nhave reached the limit of what can be sald in words what they are ca able of\nmanaging on their own.\nThis does not mean that therr words up tO that moment are necessarily g00 or true or tO be trusted, but it\ndoes signify that a breaking Oint has been reac e\nt means that it is time O pay attentlon tO the systems\nthe tears point toward\nS.\n(modified 丘 om https://www.theguardian.com/\n26 · 'To scoff at tears' means\n(A) To honor tears\n(B) To surrender to tears\n(C) To make contempt of tears\n(D) To wipe away tears\n27 · Why is it almost impossible to sing and cry at the same time?\n(A) Breath1ng provokes maxtmum oxygen intake unconsciously for a norm person.\n) PeopIe are incapable of managing their tears and movements when crying out loud.\n(C) PeopIe who are crying out loud are usually incapable ofthinking clearly.\n(D)The throat muscles do ot simultaneously shape notes and hold open for crying.\n\n國 立 政 治 大 學 113 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文 A\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 5 日 ( 一 ) 第 三 節\n28 · Which of these is ot a social function oftears mentioned in the article?\n(A) Tears have a predetermined value, often seen as self-centered sometimes as opportunistic.\n(B) A psychiatrist may use tears to diagnose depression by askmg a patient to describe his or her crymg.\n(C) A solitary crier will wrap their arms 0 d themselves, creating their 0 soothing embrace.\n(D) Tears are said to have a soul-cleansing effects and are necessary for some people.\n29 · What cause s tears to take longer to travel down a cheek?\n(A) Thickness of te\nars\n(B) Thickness of ch\neekS\n(C) OiIy level of tears\n) lrritants in the tears\n30 · Which 0 e ofthese refers tO tears as a SOC1al signal?\n(A) EmotionaI tears all more slowly\n) The ingredients\nf tears are varied.\n(C) Crying has a me ssage to be perceived ·\n(D) AII kinds oftears different.\n<<Passage Ⅱ > >\n1\nln the 19 century, indentured aborers om ChinÄortugal, Japan, the Philippines, Korea, and many other\nnauons were brought\nto work On plantations alongside Hawaiians tha were ovmed and operated by\nCaucasian NO 1 Amencans. Pidgin Hawanan wa the first pidgin t0 develop on plantations in the 19\ncentury, for Hawaiian was the main language Of interethnic communication in schools and society until\n1875 , when the Reciprocity Treaty W1th the United States was signed. The resulting free trade conditions\nallowed for a great number ofAmericans to do business on the islands, and dunng this time, the number of\nHawaiians so declined to fewer 50 , 000 because of sicknesses and diseases contracted om the\nforeigners. From 1878-1888 , many English-medium sch001s were built, and as more laborers' children\nattended these schools year after year, the language 0f plantations more influenced by English, and the\npidgin shifted 丘 om Pidgin Hawaiian t0 Pidgin English. Durmg this time, the vast m on 0fthe population\nwas at least bilingual for they used Pidgin English 0 plantations and interethnic interactions, and they\nspoke ethnic languages such as Hawaiian, Cantonese, Japanese, Okinawan, Tagalog, llokano, and\nPortuguese e homes and ethnically-homogeneous communities.\n()n excerpt from the University 0fHawaii: http://sls.hawaii.edu/pidgWwhatIsPidgin.p.hp)\n\n國 立 政 治 大 學 113 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文 A\n系 所 別 共 同 科\n第 b 頁 , 共 6 頁\n考 試 時 間 2 月 5 日 ( 一 ) 第 三 節\n31. What was the initial business that caused the development of Pidgin Hawaiian?\n(A) plantation (B) fishing (C) hunting (D) weaving\n32. What was the main language used for interethnic interactions before the Reciprocity Treaty was\nsi gned?\n(A) Japanese (B) Hawaiian (C) TagaIog (D) Portuguese\n33 · What was the main reason that the population of Hawaiians declined after the sigmng of the\nReciprocity Treaty?\n(A) overworking\n(B) obesity\n(C) lack of money\n(D) illness\n34 · What was the re 0 that Pidgin Hawaiian shifted to Pidgin English?\n(A) lt was fancy to become bilingual.\n(B) There was a smaller population of Hawaiians.\n(C) lt was regulated the Reciprociynreaty.\n(D) ChiIdren attended EngIish-medium schools.\n35 · Which ofthe llo Ⅶ g is the best title for the passage?\n(A) lhe decline of Hawaii\n(B) The history ofplantation\n(C) 1 e evolution of P1dgin in Hawaii (D) The lifestyle of Hawaiian\nEssay (30%)\n\"Eye contact is a social srgnal ” DO you agree or disagree with this statement? Write essay 0f\ns tO explain your reason · rovide at least three examples tO support your claim.\nabout 300 word\n備\n註\n、 作 答 於 試 題 上 者 , 不 予 計 分 。\n、 試 題 請 隨 卷 繳 交 。\n\n國 立 政 治 大 學 113 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試\n系 所 組 別 :\n考 試 科 目 : 英 文 B\n考 試 時 間 : 02 月 06 日 ( 13 : 30 一 15 : 1 0 ) 第\n· 3 節\n※ 考 試 開 始 鈴 響 前 , 不 得 翻 閱 本 試 題\n1\n注 意 事 項 :\n2 · 請 檢 查 試 卷 卡 ) 之 考 試 科 目 與 試 題 之 科 目 是 否 正 確 。\n3 · 請 務 必 作 答 於 試 卷 上 ( 或 依 題 目 規 定 作 答 於 答 案 卡 上 ) , 否 則\n不 得 要 求 增 加 試 卷 用 紙 。\n4 ·\n5 · 本 試 題 隨 試 卷 ( 卡 ) 繳 交 。\n\n國 立 政 治 大 學 113 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文 B\n系 所 別\n共 同 科\n第 頁 , 共 5 頁\n考 試 時 間 2 月 6 日 ( 二 ) 第 3 節\n第 壹 部 分 : 單 選 題 ( 共 70 分 ) 選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分 。\n、 詞 彙 ( 占 30 分 )\n說 明 : 第 1 題 至 第 15 題 , 每 題 有 4 個 選 項 , 其 中 只 有 一 個 是 正 確 或 最 適 當 的 選 項 , 請 將 選 項 寫 於 答 案 卡 之 「 相\n應 題 號 」 。 該 大 題 共 計 15 題 , 每 題 2 分 , 共 計 30 分 。\nAround a year ago, the file was\n(A) archived\n(B) celebrated\nbecause a worker erroneously marked it as inactlve.\n(C) escorted\n(D) reconciled\nThe recently launched shampoo features a gentle\nextracts.\n(A) inhabitant (B\n) offspring\n(C) sparrow\nJ01 ascended quickly through the corporate\nof CEO.\n(A) intimacy\n(B hierarchy\n(C) monument\nderived from a blend of herb and plant\n(D) fragrance\nprogressing from a sales clerk t0 the position\n(D) diplomacy\n5 ·\n6 ·\n7 ·\n8 ·\n9 ·\n10 ·\n12 ·\nWe opted tO repair the existing computer system ratller than initiating a new system 丘 om\n) scratch 亠 = 冖 (D) auction\n(A) repetition\n(B vessel\nRecent research indica\ntes that eating a higher proportlon ofplant-based foods c help adults prevent\ndiseas\nes.\n(A) c 0 c\n(B) federal\n(C) bulky\n(D) ju icial\n「 00ti0 ; , 0 0 “ 0 ” ti 丶 0 “ \" ti \" g 0 \" I\nDiligent oral hygiene p\n(A) closure\nTO accurately\n(A) liberate\n(B) decay\n(C) fertility— 一 (D) relic\nhe temperature, it is advisable tO use a thermometer.\nB) preside\n(C) rei\n(D) gauge\nWe prepared and packed plates, cups, napkins, and eatmg\n(A) outskirts\nWhen\n(A) deprived\nWall Street.\n(A) gravity\n(A) Perceived\n(B) mementos\n(C) extracts\nforthe picmc.\n(D) utensils\nof sleep, the majority of individuals expenence impaired functiomng.\n(B) illuminated\n(C) mimicked (D) magnified\nYesterday, U.S. stock markets expenenced a sigmficant decline during a penod of growmg\n(B) pessimism\n(C) enthusiasm (D) innovation\nby a Umted Nations special representative, the peace talks finally occurred this week.\non\n(B) Recited\n(C) lnitiated\n(D) Exploited\nHousehold chores are made more manageable with the assistance ofmodern\nmachines and vacuum cleaners.\n(A) appliances (B) correspondents (C) faculties (D) mattresses\nlike washmg\n\n國 立 政 治 大 學 113 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n第 z 頁 , 共 5 頁\n考 試 時 間 2 月 6 日 ( 二 ) 第 3 節\n考\n英 文 B\n系 所 別\n共 同 科\n試 科 目\nand motonsts will face fines if they use it.\n13 ·\nThe pathway is designated for cyclists and\n(C) tenants (D) pedestrians\n(A) spectators\n(B) moderators\nthe earthquake, leaving only a h d 1 0f survivors.\n14 ,\nThree hundred people in the village\n(A) mingled\n(C) perished\n(D) catered\n(B) devoured\n15 ·\nThis business is highly\nenabling me tO earn a large amount Of income.\n(A) mi schievous\n(D) cynical\n(C) aesthetic\n(B) lucrative\n二 、 綜 合 測 驗 ( 占 30 分 )\n說 明 : 綜 合 測 驗 共 計 15 題 , 每 題 2 分 , 共 30 分 。 每 題 一 個 空 格 , 請 依 文 意 與 文 法 選 出 最 適 當 的 選 項 ,\n請 將 答 案 寫 於 答 案 卡 之 「 相 應 題 號 」 。\n16 至 20\n組\nScientists are puzzled y wild boars in German forests that stay radioactive, called the \"wild boar paradox•\"\nhey first thought it was om the 1986 ChernobyI nuclear disaster, but now they say t'\nS from nuclear weapons\nests in the 1950s. The radioactive contamination observeå in wild boar\n!rom their consumption Of\n16\nushroo S , 、 accumulate ra ioactive subQances.\n17\nelevated levels Of radioactlve caeslum in\npeople hunt them,\nhe boars, the consumption of these animals is prohibited by German law. This means\n18\nSO their numbers are going up. scientist named James Kaste says we aren't studying enough about hOW nuclear\nllution in the 19\neapons tests affect the environment. He thinks it's a big deal because lt shows OW po\nC 1\nhave lasting effects 0\nf animals. This situatlon teaches usft at what human\nect many generatlons O\nS O can\nproblems for animals and making it hard tO take care Of the environment.\n20\nature,\n16 ·\n(A) stemming\nC) wergstemmed Djtstem\n(B ) stem\n1 7 ·\n(A) ln spite of\n(B) lnstead of\n(D) Although\n(C) Due to\n(C) more (D) far less\n1 8 · (A) less\n(B) fewer\n19 ·\n(A) atmo sphere\n(B ) metal\n(C) (D) soil\n(A) causing\n(C) has caused (D) is causing\n0 ·\n(B) caused\n21 至 25\n組\nJapan's Koyoju Plywood Corporation, located on H0kkaid0, introduces the \"Giraffenap booth, a vertical\nsleeping cubicle\n2 1\ntO those wh0 wish t0 nap while standing. Designed t0 enhance mental performance\nd productivity by 22 fatigue, a 20-m1nute nap in these pods can boost concentration and aid memory\netention.\n23 in two designs, the 'Spacia' and 'Forest,' the Giraffenap is set to hit the market soon. The\n\n國 立 政 治 大 學 113 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文 B\n系 所 別\n共 同 科\n第 頁 , 共 5 頁\n考 試 時 間 2 月 6 日 ( 二 ) 第 3 節\nompany asserts that in today's continuous work culture there's a prevalent need for refreshing breaks t0\n24\nhysical fatigue and stress, challenging the 25 that on-the-job nappmg signifies boredom or laziness. The\niraffenap website emphasizes the effciency and fulfillment gained from naps, reducing drowsiness while\nnhancing creativity.\n2 ·\n3 ·\n(A) catering\n(A) highlighting\n(A) AvaiIabIe\n(C) erecting\n(B) packmg\n(D) initiating\n(B) generating\n(C) aggravating (D) alleviating\n4 • (A)justify\n5 · (A) asset\n26 至 30\n(B) Go\n(B) combat\n(B\n) satisfaction\n(C) SuitabIe\n(C) render\n(C) notion\n(D) sale\n) utilize\n(D) offering\n1\nResearchers have pinpolnted fructose,\n\"f it sugav, ' - as a sigmfic t driver of obesity. le\n26\naturally in fiuits and vege ables, fructos is also used in processed\nsuch as high fructose corn syrup found\nn many fOOds, further promoting 0besi\nAlthough not the primary so e of calorie fructose\n27 a desire\nor fattier foods, revealed in the study.\ne researchers propose a sh-ift in focus towards\nchoices,\n28\nmphasizing the need t0 reduce the intake of both \"junk' foods and fructose.\nThe study explored vanous actors contnbuting tO obesity and revealed that the conversion Of fructose int0\nnergy leads t0 a decrease in AT level s, prompüng mcreased e ating. This phenomenon,\n29 the fructose\nsurvival hypothesis, suggests that fructose tnggers a metabolic shift i 0 10w power mode, lmpairmg appetite\non 01 while promoting the consumption Of calorie-rich fatty_foods.\n30 fructose intake has been linked to\nealth issues, including 0\nn-alcoholic fatty liver disease. e study emp asizes the crucial role 0f addressmg\nctose intake t0 combat obesity ld its associated health risks.\n6 ·\n7 ·\n8 ·\n9 ·\n(B) integrated\n(C) removed\n(A) present\n(A) coordinates\n(A) medical\n(A) proposed\n(A) Excessive\n(B) stimulates (C) pursues\n(B) recreational\n(B) revealed\n(B) Moderate\n(C) physical\n(C) termed\n(C) Average\n(D) absent\n(D) manufactures\n(D) dietary\n(D) defined\n(D) Conventional\n\n國 立 政 治 大 學 113 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考\n試 科 目\n英 文 B\n系 所 別\n共 同 科\n第 屮 頁 , 共 5 頁\n考 試 時 間 2 月 6 日 ( 二 ) 第 3 節\n、 閱 讀 測 驗 ( 占 10 分 )\n說 明 : 閱 讀 測 驗 共 計 5 題 , 每 題 2 分 , 共 計 10 分 。 請 將 選 項 寫 於 答 案 卡 之 「 相 應 題 號 」\nPop Rocks, a renowned candy in the US, stands out for its umque and enjoyable eating expenence, making it\nmust-try snack. Despite misconceptions that consuming Pop ROCks with soda could lead tO stomach explosions,\nhese fears were unfounded and stemmed 丘 om a misgulded association WIth a science experiment involving\naking soda and vinegar. The false narrative even included rumors 0f a child actor, JO Gilchrist, allegedly dying\nrom combining pop Rocks and soda. Consequently, General F00ds wtthdrew the candy temporarily but later\neassured parents Of its safety through a public statement.\nDespite b myths and unfounded fears, Pop Rocks have inspired various recipes, including drinks (both\nlcoholic and non-alcoholic) and desserts, showcasing the candy's versatillty While these creations vary in quality,\ney offer enjoyable options for fhose who like experimentmg with bakingand dnnk crafting.\nNevertheIess, the true essence Of Pop Rocks ies in the simple oy 0f consuming them straight from the bag,\np ing sensation Ⅰ ou 1 · 0 elaborate recipes or concerns about urban legends are\nnJOYing the delightful po\needed t0 relish this treat lly.\n1. Accordmg t0 the passage, what makes op ROCks a notable candy ·\n(A) lts affordability and 10 g shelf life.\n(B) lts variations in r\neclpes\n(C) lts unique packaging ·\n(D) lts distinct eating\nexperlence ·\n32 · What misconception about Pop ROcks is mentioned in the article?\n(A) They are too sweet and often cause ooth decay.\n(B) Consummg them with soda leads to stomach explosions.\n(C) They contain harmful chemicals used in science experiment.\n(D) Bakmg soda and vinegar are two of their mam ingredients.\nthe US9\n33 · Why did GeneraI Foods temporanly withdraw Pop Rocks om shelves?\n(A) Because of the legendary death of a celebrity.\n(B) TO create a new improved version.\n(C) Due to declming sales compared to other drinks and desserts.\n(D) To replace it a healthier candy alternative.\n\n國 立 政 治 大 學 113 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文 B\n系 所 別\n共 同 科\n第 頁 , 共 5 頁\n考 試 時 間 2 月 6 日 ( 二 ) 第 3 節\n4 · What does the article say about the recipes inspired by Pop Rocks?\n(A) They are 1 of high quality.\n(B) They are only suitable for drinks.\n(C) They are used for different creations.\n(D) They are primarily used by experienced chefs.\n35 · Which ofthe following words is closest meaning to the word \"relish\" in the last paragraph?\n(A) convert\n(B) savor\n(C) enhance\n(D) conquer\n第 貳 部 分 : 英 文 作 文\n30 %\nEssay Topic:\nThe lmpact of Globalization on Local\nlnstruction:\nln increasingly interconnected worl , globalization has become dominant force shaping societies and\nwhil fostering g Obal exchange and cooperation, a SO raises concerns about the\neconomies. ThiS process,\npreservation ld influence\nof 10ca1 gultures. ln your essay, criftcally analyze the impact 0f globalization on local\ncus 0 aiwanese society. Discuss the challenges and pportunities that globalization\ncultures, with a specific\npresents for the preservation Of local cultures Taiwan. OW has Taiwan responded t0 these challenges? What\ndentity in the face 0f\nstrategies have been effective in celebrating cultural i\nglobalization? YO may reflect on your own expenences or observations regarding the influence ofglobalization\non local cultures in Taiwan. How do you perceive the balance between embracing global influences and\npreserving local heritage?\nGu idelin e :\nYour essay should be approximately 300-500 words in length. lt will be evaluated based 0 criteria such as\ngrammar, fluency, organization, pertinent use 0f examples. and criticalthinking•\n、 作 答 於 試 題 上 者 , 不 予 計 分 。\n備\n、 試 題 請 隨 卷 繳 交 。\n",
+          "questions": [
+            {
+              "number": 1,
+              "type": "choice",
+              "question": "(A) case PO 、 owmuch news we 0 1 take in as the 、 vreaks There is a limit to h on our health, economy, and SOCia llives. outback",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "revenge"
+                },
+                {
+                  "label": "B",
+                  "text": ""
+                },
+                {
+                  "label": "C",
+                  "text": "scrimmage—"
+                },
+                {
+                  "label": "D",
+                  "text": "havoc"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "type": "choice",
+              "question": "(A) dapple (B) scorch and put them a jar. lining was in softly glowing evidence, but e could 0t ersuade himself that it was for him. ()j queerl",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "silver"
+                },
+                {
+                  "label": "B",
+                  "text": "(D) deep bright water and ice are in at only one specific pr Water vapor, liqtud essure."
+                },
+                {
+                  "label": "C",
+                  "text": "capacity-¯"
+                },
+                {
+                  "label": "D",
+                  "text": "p"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "type": "choice",
+              "question": "When the teacher asked the students to desks to collaborate on the project.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "伍 r"
+                },
+                {
+                  "label": "B",
+                  "text": "scatter"
+                },
+                {
+                  "label": "C",
+                  "text": "fabricate"
+                },
+                {
+                  "label": "D",
+                  "text": "resign"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "type": "choice",
+              "question": "into groups, they quickly rearranged their human gestures expressions, making it seem 10 · She spent entire year revising her research paper her advisor.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "substantially"
+                },
+                {
+                  "label": "B",
+                  "text": "rm 0 ly"
+                },
+                {
+                  "label": "C",
+                  "text": "c 10 ly"
+                },
+                {
+                  "label": "D",
+                  "text": "immediately"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "type": "choice",
+              "question": "11. The scientist conducted extensive expenments for the",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "entertainment"
+                },
+                {
+                  "label": "B",
+                  "text": "validation"
+                },
+                {
+                  "label": "C",
+                  "text": "juggling"
+                },
+                {
+                  "label": "D",
+                  "text": "colonialism"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "type": "choice",
+              "question": "to address the feedback om of the newly proposed theory. 第 頁 , 共 6 頁 考 試 時 問 2 月 5 日 ( 一 ) 第 三 節 試 科 目 英 文 A 12 · The doctor prescribed medication to the patient's pain and discomfort.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "encompass"
+                },
+                {
+                  "label": "B",
+                  "text": "acquire"
+                },
+                {
+                  "label": "C",
+                  "text": "evaporate"
+                },
+                {
+                  "label": "D",
+                  "text": "mitigate"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "type": "choice",
+              "question": "a brilliant painting that captured the essence of the sunset. 13 · The artist",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "consisted"
+                },
+                {
+                  "label": "B",
+                  "text": "reconciled"
+                },
+                {
+                  "label": "C",
+                  "text": "surrendered"
+                },
+                {
+                  "label": "D",
+                  "text": "conceived"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "type": "choice",
+              "question": "on their college 14 · Students often el a mix of excitement ld nervousness they J ourney•",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "advocate"
+                },
+                {
+                  "label": "B",
+                  "text": "promote"
+                },
+                {
+                  "label": "C",
+                  "text": "embark"
+                },
+                {
+                  "label": "D",
+                  "text": "identify"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "type": "choice",
+              "question": "(A) disprotionating 19 · Despite numerouschallenges, the team successfully complete d the task.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "faces"
+                },
+                {
+                  "label": "B",
+                  "text": "facing"
+                },
+                {
+                  "label": "C",
+                  "text": "faced"
+                },
+                {
+                  "label": "D",
+                  "text": "has faced"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "type": "choice",
+              "question": "sales growth and consumer preferences. 20 · The report analyzed the market trends",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "in terms of"
+                },
+                {
+                  "label": "B",
+                  "text": "in order to"
+                },
+                {
+                  "label": "C",
+                  "text": "touch with"
+                },
+                {
+                  "label": "D",
+                  "text": "in other words"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "type": "choice",
+              "question": "21. We visited the museum, historical artifacts were displayed, to learn about the region's rich past.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "to what"
+                },
+                {
+                  "label": "B",
+                  "text": "in what"
+                },
+                {
+                  "label": "C",
+                  "text": "which"
+                },
+                {
+                  "label": "D",
+                  "text": "what"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "type": "choice",
+              "question": "22 · The police that the car had been stolen when they arrived at the scene.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "has discovered"
+                },
+                {
+                  "label": "B",
+                  "text": "have discovered"
+                },
+                {
+                  "label": "C",
+                  "text": "discovers"
+                },
+                {
+                  "label": "D",
+                  "text": "discovered"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "type": "choice",
+              "question": "第 This is the time of year when deer are ( 23 ) the move, and that spells trouble for drivers. And you think car-deer collisions happen only in rural areas, again. Last year there were 158 ( 24 ) crashes involving motor vehicles and deer Dak0ta Cou the most of anywhere the state. Other metro counties were not far behind, with Hennepin County 146 crashes, followed by 126 in Carver ( 25 ) County, 88 Anoka Co , 82 in Washington County, 63 in Scott County and 3 8 in Ramsey County, according to numbers 丘 om the Mmnesota Department of Public Safety. 23 ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": ""
+                },
+                {
+                  "label": "B",
+                  "text": "on"
+                },
+                {
+                  "label": "C",
+                  "text": "into"
+                },
+                {
+                  "label": "D",
+                  "text": "for"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "type": "choice",
+              "question": "(A) registering (B) regi ster (C) being registered 一 - (D registered Ⅱ Ⅰ · wer, and mark itS <<Passage Ⅰ > > It is common for people to scoff at tears as a behavior a subjec of investigation. Tears are, they say, femimne, self-indulgent and elodramatic. It is not hard to notlce, in those beliefs, the patriarchal assumptions about what should be value and what should b mocked. Writing teachers will mstruct students not to show their characters' sadness througWprymg, calling it cheap On the other hand, there are those wh0 proclmm the necesslty of \"a good cry ” , whO indignantly defend weeping of a11 varieties and wh0 see tearfulness almost as an identity. \"l'm a crier, ” they declare, praising lts soul-cleansing effects. \"Get s instruct, demanding the shiKioward rogress and action th over it, ” their opponent at they believe crymg prevents. But rather than 100 ng at tears with a predetermined belief in their value, or away 丘 om them embarrassment or disgust, it can be clarifying to 100k through, intO or 0 nd tears, to trace the small and large pattems that they create and reveal. Not all tears are alike. The human body produces three kinds: basal, which form oily layer over the eyeball to keep it 丘 om drying out; reflex, which appear when eye is bothered by cutung omons or a speck of dust and needs to flush the irritant away; and psychogenic, which are shed for emotional reasons. NotabIy, emotional tears have a higher protein level than basal and reflex tears, which makes them thicker and causes them to 1 more slowly. 共 The longer it takes for these tears to travel down a cheek, the greater the chance that they Ⅱ be noticed by another person and their message perceived. Tears are a SOCial signal. Some people disagree, arguing that humans also cry alone. But even without a witness, tears streak outwards, seeking care. That message can be socially directed toward the self; sometimes a solitary crier will wrap their arms around themselves, creating their own soothing embrace. What the social signal of tears makes happen varies from culture to culture and depends on the identities, access to power beliefs of the crier and their witnesses, Doctors have their own precise 丘 es · which to interpret people's tears. They c 1 hang little paper tabs 丘 om a patient's eyes to measure tear roduction, the slim rectangles slowly changing color as the body does its work. When a psychiatrist IS working to diagnose depression, she will ask a patient to describe his or her crying, offering a range of possibilities fromsf - f ; • 訁 • & any more than 1 used to , ” to: ' ' Ⅰ cry over every little thing, ” before endmg in numb dryness: \"T like+Ying, ut Ⅰ can't. ” Perhaps you have noticed that it is almost mpossible to sing and c at the same lme. The throat muscles cannot simultaneously bey the command to shape notes and the ommand t h01d themselves open to take comman that crying provokes unconsciously - = Crying occurs when people 1 aX11 肊 e oxygen In have reached the limit of what can be sald in words what they are ca able of managing on their own. This does not mean that therr words up to that moment are necessarily g00 or true or to be trusted, but it does signify that a breaking Oint has been reac e t means that it is time O pay attentlon to the systems the tears point toward S. (modified 丘 om https://www.theguardian.com/ 26 · 'To scoff at tears' means",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "To honor tears"
+                },
+                {
+                  "label": "B",
+                  "text": "To surrender to tears"
+                },
+                {
+                  "label": "C",
+                  "text": "To make contempt of tears"
+                },
+                {
+                  "label": "D",
+                  "text": "To wipe away tears"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 15,
+              "type": "choice",
+              "question": "第 頁 , 共 6 頁 28 · Which of these is ot a social function oftears mentioned in the article?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Tears have a predetermined value, often seen as self-centered sometimes as opportunistic."
+                },
+                {
+                  "label": "B",
+                  "text": "A psychiatrist may use tears to diagnose depression by askmg a patient to describe his or her crymg."
+                },
+                {
+                  "label": "C",
+                  "text": "A solitary crier will wrap their arms 0 d themselves, creating their 0 soothing embrace."
+                },
+                {
+                  "label": "D",
+                  "text": "Tears are said to have a soul-cleansing effects and are necessary for some people."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "type": "choice",
+              "question": "<<Passage Ⅱ > > 1 In the 19 century, indentured aborers om ChinÄortugal, Japan, the Philippines, Korea, and many other nauons were brought to work On plantations alongside Hawaiians tha were ovmed and operated by Caucasian NO 1 Amencans. Pidgin Hawanan wa the first pidgin to develop on plantations in the 19 century, for Hawaiian was the main language of interethnic communication in schools and society until 1875 , when the Reciprocity Treaty W1th the United States was signed. The resulting free trade conditions allowed for a great number ofAmericans to do business on the islands, and dunng this time, the number of Hawaiians so declined to fewer 50 , 000 because of sicknesses and diseases contracted om the foreigners. From 1878-1888 , many English-medium sch001s were built, and as more laborers' children attended these schools year after year, the language of plantations more influenced by English, and the pidgin shifted 丘 om Pidgin Hawaiian to Pidgin English. Durmg this time, the vast m on 0fthe population was at least bilingual for they used Pidgin English 0 plantations and interethnic interactions, and they spoke ethnic languages such as Hawaiian, Cantonese, Japanese, Okinawan, Tagalog, llokano, and Portuguese e homes and ethnically-homogeneous communities. ()n excerpt from the University 0fHawaii: http://sls.hawaii.edu/pidgWwhatIsPidgin.p.hp) 31. What was the initial business that caused the development of Pidgin Hawaiian?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "plantation"
+                },
+                {
+                  "label": "B",
+                  "text": "fishing"
+                },
+                {
+                  "label": "C",
+                  "text": "hunting"
+                },
+                {
+                  "label": "D",
+                  "text": "weaving"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "type": "choice",
+              "question": "32. What was the main language used for interethnic interactions before the Reciprocity Treaty was si gned?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Japanese"
+                },
+                {
+                  "label": "B",
+                  "text": "Hawaiian"
+                },
+                {
+                  "label": "C",
+                  "text": "TagaIog"
+                },
+                {
+                  "label": "D",
+                  "text": "Portuguese"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "type": "choice",
+              "question": "33 · What was the main reason that the population of Hawaiians declined after the sigmng of the Reciprocity Treaty?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "overworking"
+                },
+                {
+                  "label": "B",
+                  "text": "obesity"
+                },
+                {
+                  "label": "C",
+                  "text": "lack of money"
+                },
+                {
+                  "label": "D",
+                  "text": "illness"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "type": "choice",
+              "question": "34 · What was the re 0 that Pidgin Hawaiian shifted to Pidgin English?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "It was fancy to become bilingual."
+                },
+                {
+                  "label": "B",
+                  "text": "There was a smaller population of Hawaiians."
+                },
+                {
+                  "label": "C",
+                  "text": "It was regulated the Reciprociynreaty."
+                },
+                {
+                  "label": "D",
+                  "text": "ChiIdren attended EngIish-medium schools."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "type": "choice",
+              "question": "35 · Which ofthe llo Ⅶ g is the best title for the passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "lhe decline of Hawaii"
+                },
+                {
+                  "label": "B",
+                  "text": "The history ofplantation"
+                },
+                {
+                  "label": "C",
+                  "text": "1 e evolution of P1dgin in Hawaii"
+                },
+                {
+                  "label": "D",
+                  "text": "The lifestyle of Hawaiian"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "type": "choice",
+              "question": "Essay (30%) \"Eye contact is a social srgnal ” DO you agree or disagree with this statement? Write essay of s to explain your reason · rovide at least three examples to support your claim. about 300 word 備 註 、 作 答 於 試 題 上 者 , 不 予 計 分 。 、 試 題 請 隨 卷 繳 交 。 系 所 組 別 : · 3 節 ※ 考 試 開 始 鈴 響 前 , 不 得 翻 閱 本 試 題 1 注 意 事 項 : 3 · 請 務 必 作 答 於 試 卷 上 ( 或 依 題 目 規 定 作 答 於 答 案 卡 上 ) , 否 則 不 得 要 求 增 加 試 卷 用 紙 。 4 · 5 · 本 試 題 隨 試 卷 ( 卡 ) 繳 交 。 第 頁 , 共 5 頁 、 詞 彙 ( 占 30 分 ) 說 明 : 第 1 題 至 第 15 題 , 每 題 有 4 個 選 項 , 其 中 只 有 一 個 是 正 確 或 最 適 當 的 選 項 , 請 將 選 項 寫 於 答 案 卡 之 「 相 應 題 號 」 。 該 大 題 共 計 15 題 , 每 題 2 分 , 共 計 30 分 。 Around a year ago, the file was",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "archived"
+                },
+                {
+                  "label": "B",
+                  "text": "celebrated because a worker erroneously marked it as inactlve."
+                },
+                {
+                  "label": "C",
+                  "text": "escorted"
+                },
+                {
+                  "label": "D",
+                  "text": "reconciled"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 22,
+              "type": "choice",
+              "question": "(A) repetition (B vessel Recent research indica tes that eating a higher proportlon ofplant-based foods c help adults prevent diseas es.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "c 0 c"
+                },
+                {
+                  "label": "B",
+                  "text": "federal"
+                },
+                {
+                  "label": "C",
+                  "text": "bulky"
+                },
+                {
+                  "label": "D",
+                  "text": "ju icial"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "type": "choice",
+              "question": "(A) closure TO accurately",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "liberate"
+                },
+                {
+                  "label": "B",
+                  "text": "decay"
+                },
+                {
+                  "label": "C",
+                  "text": "fertility— 一"
+                },
+                {
+                  "label": "D",
+                  "text": "relic"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "type": "choice",
+              "question": "(A) gravity",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Perceived"
+                },
+                {
+                  "label": "B",
+                  "text": "mementos"
+                },
+                {
+                  "label": "C",
+                  "text": "extracts forthe picmc."
+                },
+                {
+                  "label": "D",
+                  "text": "utensils"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "type": "choice",
+              "question": "of sleep, the majority of individuals expenence impaired functiomng. (B) illuminated (C) mimicked (D) magnified Yesterday, U.S. stock markets expenenced a sigmficant decline during a penod of growmg (B) pessimism (C) enthusiasm (D) innovation by a Umted Nations special representative, the peace talks finally occurred this week. on (B) Recited (C) lnitiated (D) Exploited Household chores are made more manageable with the assistance ofmodern machines and vacuum cleaners.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "appliances"
+                },
+                {
+                  "label": "B",
+                  "text": "correspondents"
+                },
+                {
+                  "label": "C",
+                  "text": "faculties"
+                },
+                {
+                  "label": "D",
+                  "text": "mattresses"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "type": "choice",
+              "question": "(A) stemming (C) wergstemmed Djtstem (B) stem 1 7 ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "In spite of"
+                },
+                {
+                  "label": "B",
+                  "text": "lnstead of (D) Although"
+                },
+                {
+                  "label": "C",
+                  "text": "Due to (C) more"
+                },
+                {
+                  "label": "D",
+                  "text": "far less"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "type": "choice",
+              "question": "(A) less (B) fewer 19 ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "atmo sphere"
+                },
+                {
+                  "label": "B",
+                  "text": "metal"
+                },
+                {
+                  "label": "C",
+                  "text": ""
+                },
+                {
+                  "label": "D",
+                  "text": "soil"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 28,
+              "type": "choice",
+              "question": "(A) highlighting",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "AvaiIabIe (C) erecting"
+                },
+                {
+                  "label": "B",
+                  "text": "packmg (D) initiating (B) generating"
+                },
+                {
+                  "label": "C",
+                  "text": "aggravating"
+                },
+                {
+                  "label": "D",
+                  "text": "alleviating"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "type": "choice",
+              "question": "(A) justify 5 ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "asset 26 至 30"
+                },
+                {
+                  "label": "B",
+                  "text": "Go (B) combat (B ) satisfaction"
+                },
+                {
+                  "label": "C",
+                  "text": "SuitabIe (C) render (C) notion"
+                },
+                {
+                  "label": "D",
+                  "text": "sale"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "type": "choice",
+              "question": "(A) proposed",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Excessive"
+                },
+                {
+                  "label": "B",
+                  "text": "stimulates"
+                },
+                {
+                  "label": "C",
+                  "text": "pursues (B) recreational (B) revealed (B) Moderate (C) physical (C) termed (C) Average"
+                },
+                {
+                  "label": "D",
+                  "text": "absent"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "type": "choice",
+              "question": "(D) manufactures (D) dietary (D) defined (D) Conventional 考 試 科 目 、 閱 讀 測 驗 ( 占 10 分 ) 說 明 : 閱 讀 測 驗 共 計 5 題 , 每 題 2 分 , 共 計 10 分 。 請 將 選 項 寫 於 答 案 卡 之 「 相 應 題 號 」 Pop Rocks, a renowned candy in the US, stands out for its umque and enjoyable eating expenence, making it must-try snack. Despite misconceptions that consuming Pop ROCks with soda could lead to stomach explosions, hese fears were unfounded and stemmed 丘 om a misgulded association WIth a science experiment involving aking soda and vinegar. The false narrative even included rumors of a child actor, JO Gilchrist, allegedly dying rom combining pop Rocks and soda. Consequently, General F00ds wtthdrew the candy temporarily but later eassured parents of its safety through a public statement. Despite b myths and unfounded fears, Pop Rocks have inspired various recipes, including drinks (both lcoholic and non-alcoholic) and desserts, showcasing the candy's versatillty While these creations vary in quality, ey offer enjoyable options for fhose who like experimentmg with bakingand dnnk crafting. NevertheIess, the true essence of Pop Rocks ies in the simple oy of consuming them straight from the bag, p ing sensation Ⅰ ou 1 · 0 elaborate recipes or concerns about urban legends are nJOYing the delightful po eeded to relish this treat lly. 1. Accordmg to the passage, what makes op ROCks a notable candy ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "lts affordability and 10 g shelf life."
+                },
+                {
+                  "label": "B",
+                  "text": "lts variations in r eclpes"
+                },
+                {
+                  "label": "C",
+                  "text": "lts unique packaging ·"
+                },
+                {
+                  "label": "D",
+                  "text": "lts distinct eating"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "type": "choice",
+              "question": "experlence · 32 · What misconception about Pop ROcks is mentioned in the article?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "They are too sweet and often cause ooth decay."
+                },
+                {
+                  "label": "B",
+                  "text": "Consummg them with soda leads to stomach explosions."
+                },
+                {
+                  "label": "C",
+                  "text": "They contain harmful chemicals used in science experiment."
+                },
+                {
+                  "label": "D",
+                  "text": "Bakmg soda and vinegar are two of their mam ingredients."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "type": "choice",
+              "question": "the US9 33 · Why did GeneraI Foods temporanly withdraw Pop Rocks om shelves?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Because of the legendary death of a celebrity."
+                },
+                {
+                  "label": "B",
+                  "text": "TO create a new improved version."
+                },
+                {
+                  "label": "C",
+                  "text": "Due to declming sales compared to other drinks and desserts."
+                },
+                {
+                  "label": "D",
+                  "text": "To replace it a healthier candy alternative."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 34,
+              "type": "choice",
+              "question": "第 頁 , 共 5 頁 4 · What does the article say about the recipes inspired by Pop Rocks?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "They are 1 of high quality."
+                },
+                {
+                  "label": "B",
+                  "text": "They are only suitable for drinks."
+                },
+                {
+                  "label": "C",
+                  "text": "They are used for different creations."
+                },
+                {
+                  "label": "D",
+                  "text": "They are primarily used by experienced chefs."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "type": "choice",
+              "question": "35 · Which ofthe following words is closest meaning to the word \"relish\" in the last paragraph?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "convert"
+                },
+                {
+                  "label": "B",
+                  "text": "savor"
+                },
+                {
+                  "label": "C",
+                  "text": "enhance"
+                },
+                {
+                  "label": "D",
+                  "text": "conquer"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
             }
           ]
         },
@@ -19852,6 +22504,940 @@ const EXAM_DATABASE = {
           ]
         },
         {
+          "year": 112,
+          "subject": "英文",
+          "filename": "政大112英文.pdf",
+          "pdfUrl": "../政大企管所乙組/政大112英文.pdf",
+          "text": "國 立 政 治 大 學 112 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文 A\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 2 日 ( 四 ) 第 3 節\n( 選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分 )\nⅠ · VocabuIary ( 30 % ) : Choose the answer that best completes the sentence and write its\ncorresponding letter (), B, C, or D) 0 the answer card.\n1 · X-rays will a11 the way through the painting so you can see aspects of the whole thickness of a\npicture ·\n(A) sanguine\n(B) penetrate\n(C) conceal\n(D) p erceive\n2 · Being an unmarned mother no longer carrieSthe SOC1al that it used to.\nB) dexterity / ( 0\n(A) compliant (\n~ (Dhenzyme\n) stigma\n3 · Rice farmers the\nsoutheast lost their buyers when Bayer accldentally the entire crop.\n(A) deluded\n) require\n(C) endangered - (D) contammated\n4 · The company was involved in a blatant\nftrademark ghts that were recognized under federallaw.\n(A) infringement\n(B commissary ' C) incentive -- · (D) seclusion\n5 · Nonhern areas ofthe ot 廿 y were\nin a snowstorm last night.\n(A) plucked\n(B quarantined\n(C) repudiated 一 (D) en lfed\n6 · The pleasure of saf Africa is a huge\ntO many tourl sts.\n(A) 1 e\n(B) ustN\n(C) speculation ) proliferation\n7 · The U.S. Governm\n1\nent has e eased lts\nreP01t on cross-strai! lssues.\n(A) fraudulent . (B) a 皿\nnull\n8 · Birders all over the\ntO locations where they ℃ ould observe this unusual avian spectacle.\nregl O\n(A) profracted\n(B) ensured\n(C) flocked\n(D) crushed\n9 · William Christense\npraised Taiwan's\nrole the Indo-Pacific reglon.\n(A) inaugural (B) immaculate••..,.(P)p;otrude\nD proactive\n10 · The 0 le with 0 co now: it's so divided that the other party might feel it's a\nthe Cabinet.\n(A) simplistic (B) toro s\n(C) myriad\n(D) mimic\nact tO JO\n11. Foreign athletes 1 have to undergo the 一 一 14-day q ltme upon arrival in Taiwan.\n(A) manual\n(B) mandatory (C) obstructed (D) opposable\n12 · Mubarak, who until the end seemed unable to grasp the depth ofthe over three decades ofhis\n0 le , finally resigned last Friday.\n(A) resurgence (B) reconciliation (C) resultant (D) resentment\n13 · The police, prosecutors and the courts should consider this unfortunate matter\n(A) allegedly (B) dejectedly\n(C) impartially\n(D) substantially\nand independently.\n\n國 立 政 治 大 學 112 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n試 科 目 英 文 A\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 2 日 ( 四 ) 第 3 節\n1 生 1946 , Jan returned to Warsaw om the prisoner-of-war camp and began the process of\nrebuilding their z00 ·\n(A) painstaking (B) fraudulent\n(C) prohibited (D) relenting\n15 · Russia illegally 一 一 一 Crimea when President Obama was in offce.\n(A) annexed\n(B) recognized\n(C) forsook\n(D) patched\nⅡ . Grammar ( 20 % ) : Ⅰ each of the followmg sentences there is a blank where a word, phrase or\nclause is omitted. Choose for each blank the most appropriate answer, and mark the corresponding\nletter (), B, C, or D)\n0 the answer card.\n16 · The landscape ofTasmania 一 一 by thousands of years of aboriginal burning pra\nctlces.\n(A) has shaped (B) has been shaped\n(C) shap ed\nhad the telephone rung than the girl rushed to answer it.\n) have shaped\n(A) NO more\n(B) No ess\nhas ever come out that could be considerpg credible S1nce he stepped d0w11\n18.\n(A) She\n19 · NearIy everyone seems exhauste\n(C) lg\n) 0 e\npower crisis that leaves atmandu mostly dark at night.\n(A) for continued\n(C) continuing\n(B) by a continuing\n(D) ontinue\n20 · Many students are\ntffmusic 0 sophisticated stereo systemS, SO the are probably accustomed tO\nmuch better sound reproduc on than is available in many elementary musi classro\noms.\n(A) used listening\n(C) used to listen\n(B) used listen\nD) used to listenmg\n21. He examined the shackles ut had little means\ntheir strength.\n(A) by which be teste\nd\n(C) by which to test\n(B) which to tes\n(D) wh1Ch to test\n0 reservations, we should all have been killed in the crash.\n22 ·\n(A) Hadn't we changed (B) ShouId we not change\n(C) Had we not changed\n(D) Haven't we changed\n23 · Some parents choose the online schools because their children are struggling ordinary ones;\nfor\ntheir flexible schedules.\n(A) 0 伍 e d0 so\n(C) do so others\n(B) so are others\n(D) others so do\n24 · Ⅰ don't know\nso unhappy.\n(A) why is he always\n(C) whether is he always\n(B) why he is always\n(D) for why he is always\n\n國 立 政 治 大 學 112 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 問 2 月 2 日 ( 四 ) 第 3 節\n考 試 科 目 英 文 A\n25.Weneedto\n(A) show\n1 immediate practical solution before the problem gets worse.\n(B) work out\n(C) scale (D) 1 out\nⅡ Ⅰ · Reading Comprehension ( 20 % ) : Choose the most appropriate answer and mark the\ncorresponding letter (), B, C, or D) on the answer card.\nPassage Ⅰ\nUntil this month, the world seemed to have a reasonably clear understanding of what was happemng\nwith the virus in China. The ruling Communist Partyproudly published 10w daily case numbers ld\ndeaths as a testament to its stringent \"zerö Covid ” policy. A countrywide system of lockdowns,\nquarantines and mass\ntesting largely kept the virus at bay. But arly December, the government\nabruptly abandoned \"zero COVid, eavmg the scientific comr ty argely in the dark.\nSome models have ssumed that China an infection fatality ratio very S1milar to\nHong Kong's the early stages of its outbreak. Back e 蝨 , e 10 , 000 peopl a territory of 7 · 5\nmillion died within months of Omicro spreadmg.•x comparable oll in China, with its 1 · 4 billion people,\nwould be far higher.\nBut there are so mportant differences. China has stronger väccine coverage in its older population\nthan Hong Kong did at e :t of its surge. Based on the timing oftheir respective outbreaks, 0 gh ,\nChina's population-wl\n· de vaccination\nve was earlier 廿 la in H011g Kong,'meanin\ng the effects of\ninoculations had longer to wane. Hong Kong also provided the option of W stern v\naccmes With newer\nhile cßina , 01i0d 0 丶 0 , i \" 01y - o ” eg : 0 、 ” 0 “ 0 玒 écti “ 丶\nmRNA te 010gy , w\naccines. Hospitals may\nalso have a harder time h 1d1 g the surge in some parts of China.\nThe general lack of clarity has led to worries that the size ofthe outbreak could create more\nopportunities for the virus circulatm through China 1 orted verslons of Omicron—to mutate into a\nmore dangerous vanant.\n(excerpt om New Times\nhffps://www.nytimes.com/2022/12/29/hea1th/china-cov1d-outbreak-predictions.html)\n26 · What is the maln topic ofthe passage?\n(A) The impact ofthe Covid-19 vaccination policy China\n(B) The impact ofthe travel policy China during the pandemic\n(C) The lmpact of ending the zero-Covid policy in China\n(D) The problem with the policy to stop publicizing the Covid-19 data China\n\n國 立 政 治 大 學 112 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文 A\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 2 日 ( 四 ) 第 3 節\n27 · How do the scientists speculate about possible impacts?\n(A) By presenting eyewltness accounts\n(B) By cIassifY1ng relevant phenomenon\n(C) By showing the results of scientific experiments\n(D) By comparing the data of different regions\n28 · Which concern about the current Covid-19 policy in China is NOT mentioned the passage?\n(A) Chinese people's unwillingness to admit ,their 1nfeOtion\n(B) The death rate of Covid- 19 patients · Chma\n(C) The insufficient capacity of hospitals in China\n(D) The change of 0\nmcron mt more deadly virus\n29 · Which statement is OT implied\n(A) Scientists 0 d e world are w •ed ayout th\nf e current Covid-19 policy in China.\n(C) China should more openly publ ize tKeOvid- 1Ydata\n(D) More than 1 million people mi\nt die because Of the disease.\n30. What is the tone ofthe uthor?\n(A) c al\n(B) sad\n(C) neufral\n(D) ironic\nPassage Ⅱ\nFew recent cu 辽 works have shown the divide between critics and audiences quite 1 e this\nyear s awkwardly-titled Netflix series Dahmer—Monster: , Dahmer Story. e drama about\nnotorious US serial killer Jeffrey Dahmer, wh0 murdered 17 young men and boys between 1978 and\n1991 , was released mld-week in September on the streaming service, with little pre-publicity and 0\npreviews made available for press—a con 10 indication that the show or fllm in question isn't much\ngood. And duly, the media verdicts that did come in were mostly pretty harsh.\nBy co t , though, viewmg figures proved astronomical: according t0 Netflix's self-declared\nratings, it was watched for 196 · 2 million hours in its first week 0f release, at the time giving it the best\nopemng week for a new show on the streaming platform ever, while within 60 days it reached 1 billion\nhours viewed, placing it the rare echelons of other globe-conquering cultural phenomena 一\n\n國 立 政 治 大 學 112 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文 A\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 2 日 ( 四 ) 第 3 節\n\" and \" Game. Whether all those eyeballs on it were favourable—though a 83 % audience score\non R0tten Tomatoes would suggest most ofthem were—undeniably people could not stop watching its\nincredibly grim story play out. And matching the size 0f its cultural footprint has been the level 0f debate\nthat it has stirred.\nWithout doubt, the conversation ound it lends itself to a wider discussion about the whOle nature\n0f what we watch, or should watch, when it comes to true-crime drama and beyond, First 0f all, it ralses\nthe question 0f focus: is giung a serial killer a narrative pla 01 in itself act Of mythologising and\nglorification? That has been increasing feeling within the cultural ether, as a range ofworks, om\nbOOks tO documentary docudrama series and f11ms,A1ave made a concerted e 0 tO instead refocus\nna1Tatives away from\nnotorious murderers d ontO theif targets. By the same tOken, 111 citing evidence for\nthe cormptive conseq\nto the Dahmer-related\nuences Of serialhlller-cenfred na1Tatives, some have pointed\nTik T0ks that have sprung up the=show's wake, in which users have apparently expressed sorrow or\nsympathy for Dahmer or created \"romantic\" edit$0f scenes with him.\n(excapt 丘 om C,\nhttps://www.bbc.com/cuIture/arfic1e/20221213-monster-1effrey-dahmer-did-tv-go-too-far-in-2022)\n31 · What is the main t0PIC of the passage?\n(A) way to face human wickedness\n(B) The problems with usin Tik Tok\n(C) The problems wit\nh T 、 丆 eries base •on real crimes\n(D) The impact of crime stories on the younge4.generatio\n32 · Judging 丘 om these three penmg paragraphs, what do you t is möst UNLI\nKELY to be a focus of\nthe following discuss\n10n in the essa ?\n(A) How TV compames produce popular\nsenes\n(B) Whether the victims should be given an opportunity to express their 0p1 on about such TV series\n(C) Whether the TV series faithfully represents the fact\n(D) How we should deal with 0 morbid curiosity\n33 · What does the author use the TV series Stranger Things example of?\n(A) Gangster TV series\n(B) lntemationally popular TV series\n(C) TV series about victims ofrape\n(D) TV series with little cultural impact\n\n國 立 政 治 大 學 112 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n第 頁 , 共 6 頁\n考 試 科 目 英 文 A\n系 所 別 共 同 科\n考 試 時 間 2 月 2 日 ( 四 ) 第 3 節\n34 · Which statement is lmplied the passage?\n(A) The • Dahmer Story may lead to a rising crlme rate.\n(B) lt might be impossible to stop people from watching such controversial TV series.\n(C) The TV producer of the serles probably cares only about the profits.\n) Most people who watch the TV series actually do not like it.\n35. What does the word \"mythologizmg ” mean in the context?\n(A) to make a human being 100k llke a god\n(B) tO make a person's life story mysterious\n0 myth created by 氜 mass media\n(C) to see t 0\n(D) to make a villain look like a her\nⅠ Read the short passage and respond to the comment.« write an essay of about 300 words to\nexplain what you think \"liberal ” \"liberal arts ” means andwhy it is important OR not important\nt0 continue using thl term. ( 30\n\"The term 'liberal arts 0 longer works as an effective means of communicatin one of higher\neducation's most preciöüs assets. ' L1beral' is politlcally charged, and 'arts' ha a negative connotation\nregardmg improving graduates' j0b rospects. Putting the words / · r and together is a branding\ns may e to change what we call them.\ndisaster, and the most effec ve way lo save or defend the liberal\nN0te, the problem isn t wit the substance of a liberal arts education but •th the words we use t0\ndescribe it. ”\n(excerpt 丘 om G with minor revisions,\nhttps://wMrw.ga11up.com.edu/ation/231746 小 i her-education-dro -term-liberal-arts•as x)\n、 作 答 於 試 題 上 者 , 不 予 計 分 。\n、 試 題 請 隨 卷 繳 交 。\n\n國 立 政 治 大 學 112 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文 B\n系 所 別\n共 同 科\n第 | 頁 , 共 5 頁\n考 試 時 問 2 月 3 日 ( 五 ) 第 3 節\n壹 部 分 : 單 選 題 ( 共 7 0 分 ) 選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分 。\n、 詞 彙 ( 占 3 0 分 )\n說 明 : 第 1 題 至 第 15 題 , 每 題 有 4 個 選 項 , 其 中 只 有 一 個 是 正 確 或 最 適 當 的 選 項 , 請 將 選 項 寫 於 答 案\n卡 之 「 相 應 題 號 」 。 該 大 題 共 計 15 題 , 每 題 2 分 , 共 計 30 分 。\n1 · John Dryden, the king's poet laureate, jumped into the fray W1th bo feet,\n1 a successlon ofbrllliant verse satires.\n(A) cav01ting\n(B) delighting\n(C) lambasting\nthe party suppofters rocio 1\n(D) relishing\nWhen King James\nthree years later, Dryden's political credlbility was gone, and he lost the laureateshi\nt0 a poet he had savag\ned in verse several years before\n(A) abdicated\na andoned\n(D) a dicted\n3 · At ages 29 and 30 , he\n0te , 0 long poems celebratlng the restored monarch CharIes Ⅱ , was welcomed\ni 0 the king's\n(A) school\n0 public poets.\n) stable\n(C) study\n(D) stanc\n· Oscar WiIde made the most ofhis life\nwith relish to his longtime friend Robe\nPariS,\nW1th as many y ung men a e pleased, as he relayed\n(A) coveting\n) eaping\nROSS.\nC) galloping\n(D cavorång\n5 · Oscar WiIde returned to top form, delight.com/any with his W1t, which ha not b\neen\nby pnson.\n(A) blown\n(B) lunted\nC) retar e\n6 · Oscar Wi1de was a resilient man 'who throughout his 1\nthan him.\n(A) hesitated\n(B) shrugged\ns Owe\n(D lazed\nOffthe judgment Of men with smaller natures\nered\n(D) shoul d\n7 ·\n8 ·\nResearch suggests that people with outgoing personalities tend to be more\n0 e expecting that g00\nthings will happen.\n(A) efficient\n(B) practical\n(C) change able\n(D) optimistic\nNO one could beat Paul at running. He has won the running championship\nfor three years.\n(A) rapidly\n(B) urgently\n(C) continuously\n(D) temporarily\nIf you fly om Taipei to Tokyo, you'll be takmg an international, rather than a\nflight.\n(A) liberal\n(B) domestic\n(C) connected\n10 · Jack is very proud of his fancy new motorcycle. He has been\nand how fast it runs.\n(A) boasting\n(B) proposing\n(C) gossiping\n(D) universal\nto a11 his friends about how c001 it 100k\n(D) confessing\n\n112 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n國 立 政 治 大 學\n第 頁 , 共 5 頁\n英 文 B\n共 同 科\n考 試 科 目\n系 所 別\n考 試 時 問 2 月 3 日 ( 五 ) 第 3 節\n11. The ideas about family have changed\nthe past twenty years. For example, my d er was one 0\nten children in his f ly , but Ⅰ am the 0 y child.\n(A) mutually\n(B) narrowly\n(C) considerably (D) scarcely\n12 · The chairperson of the meeting asked everyone to speak up instead of\ntheir optmons 011g themselves.\n(A) reciting\n) gi ggling\n(C) munnuring\n(D) whistling\n13 · AIthough 狂 Chen is rich, he is a very\nperson and is never willing t0 spend any money t0 help those wh\nare ln need.\n(A) absolute\n(B) precise\n(C) economic\n(D) stingy\n14 · If you want to know what your dreams mean, now there are websites you can visit to help you\nthem.\n) overcome\n(C)transfe\n(B) intelpret\n(D) revi se\n15. The memory\nOf the new computer has been increased so that more information can be stored.\n(A) capacity\n(B) occupation\n(C) attachment\n(D) machi\nnery\n、 綜 合 測 驗 ( 占 30\n適 當 的 一 個 選 項 請 將 答 案 寫 於 答 案 卡 之 • 「 相 應 題 號 」 。\n16\n20\ntype of 0i0 ” t · \" 0 “ ” 、 ti P00p10\nTai Chi Chuan is a\n16 Tai Chi mainly for its health benefits.\nThis centuries-old Chines\ne min -b0dy exerclse is now gaming pop arity in the United States. The most famili\naspect 0f Tai Chi Chuan\niS the and form, a series f S ow-flowing 1 e\nnts with poetic names 17\n'dragons stirring up the wmd ” and t'wave hands like clouds. These movement , f01 g exercise system, 18\none to effortlessly experience the Nital life force, or the Qi energy, in one's body. Tai Chi Chuan is not 0 y\nhysical but also a\n19\nexercise. S chologicall exerclse ma .ncrease com.munication between the bOd\nd the mind and enable 0 e to deal With 0 er people more ef ecüvely. lt 20 stress and creates calmness and\nconfidence. Relaxation and a feeling ofjoy are among the first noticeable differences in a Tai Chi student.\n16 · (A) practice ) consult (C) display (D) manage\n17 · (A) 丘 om (B) like (C) between (D) regarding\n18 · (A) allow (B) allows (C) allowed (D) allowing\n19 · (A) al (B) mental (C) civic (D) global\n0 · (A) imposes (B) offends (C) reduces (D) disturbs\n21\n25\nMuch like the dove and robin, the bluebird is considered a very lucky sign in most cultures, p c y whe\n\n國 立 政 治 大 學 112 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文 B\n系 所 別\n共 同 科\n第 頁 , 共 5 頁\n考 試 時 間 2 月 3 日 ( 五 ) 第 3 節\n21 , a woodpecker, when seen near the home, is regarded as a good sign• contrast' th\neen in the spnng.\neacock is not 22 seen as lucky. places like a , the peacock is considered lucky because the great man\nevil. Peacocks are also highly valued China and where\n'eyes ” on its feathers are said tO e it t0 23\ney are kept symbols by the 21 g families t0 24 their status and wealth• However' the peacock used t0\neceive only—25—from the rest ofthe world. The feathers ofpeacocks are considered the most unlucky part 0fth\nird because the eye-shaped markings 0 them are associated with \"evil eyes•' TO bring the evil eye to the home\nis thus believed tO invite trouble and SO 玒 OW ,\nertheless (C) RoughIy (D SI 1\n1. (A) Therefore (B) Nev\n2 · (A) officially (B) m\nally (C) universally (D eventuaIIY\n3 · (A) approach (B) approaching (C) approached (D) be approachin\n4 · (A) replace (B) disguise (C) distinguls (D) represent\n5 · (A) scorn (B) laughter (C) study (D) criticism\n26\n30\nNufritional products at can be collected om trees #lclude fruit nuts, seeds, leaves, and bark• Tree products\nfruits ld s to the firs\nof diets for ousands of years, 丘 om early umans 2\nave been impoftant p\ncultivation 0f lmportant trees such as mango and apple.fthe apple is 0 Of the wor d's most cultivated fruit frees,\nost domesticated apples c\nhowever, 1\n27 over 7 , 000 different kin s in existence. Despite their great 28\non ancestor, the W11d apple 0f central Asi I eve Apples have been grown f0\ne traced back tO a comm\nolonists the 17th ce\nh00 , 、 d : of ye , Asia and 00p0 , and 。 、 9 to North Ame ” 00 by Euro 00 ” 0\neaten the world over and rr the basis for multi-million dollar industries. 2005 , a\n0d , apples are 30\nleast 55 million tons of apples were 0 worldwide, which generated a value of about $ 10 billion.\n6 , (A) t0 gather (B) gather (C) gathered )'gathering\n7 · ( ) (B) with (C) around (D) still\n28. (A) variety (B) harvest (C) condition (D) discovery\n9 · (A) bring ) have brought (C) were brought (D) have been brought\n30 · (A) regulafly ) particularly (C) permanently (D) barely\n、 閱 讀 測 驗 ( 占 1 0 分 )\n說 明 : 閱 讀 測 驗 共 計 5 題 , 每 題 2 分 , 共 計 10 分 。 請 將 選 項 寫 於 答 案 卡 之 「 相 應 題 號 」\nRedwood trees are the tallest plants on the earth reaching heights 0f t0 100 meters• Y are also 0\nfor e longevity, typically 500 t0 1000 years, but sometimes mo 2000 years• A hundred million years ago'\n\n國 立 政 治 大 學\n112 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文 B\n系 所 別\n共 同 科\n第 頁 , 共 5 頁\n考 試 時 間 2 月 3 日 ( 五 ) 第 3 節\nthe age Of dinosaurs, redwoods were con 10n in the forests Of a much more moist and tropical North America.\ns the climate became drier and colder, they retreated to a narrow sfrip along the Pacific coast of Northe\nC i 1 a ·\nThe tr II< 0f redwood trees is very stout and usually forms a single straight column. lt is covered with\neautiful so , spongy bark. This bark can be pretty thick, well over two feet in the more mature trees. lt gives the\nOlder frees a ceftain kind Of protection 丘 om insects, but the main benefit is that it keeps the center ofthe tree intac\nom moderate forest fires because of its thickness. This fire resistant q i explams why the giant redwood grows\n0 live that long. While most other types of trees are destroyed by forest fires, the giant redwood actually prospers\necause 0f them. M0derate fires will clear the ground of competing plant life and the rising heat dries ld opens\ne ripe cones Ofthe red\nwood, releasing m 1 ous s 0 seeds onto the ground below\ntrees are 0 e\nn produced 丘 om sprouts, li 廿 le baby trees, which fonn at the base 0fthe t 1 · These sprouts\nOW slowly, nourished by the root s stem Ofthe \"mother ” tree. When the main tree dies, the sprouts are then free\n0 OW as ll frees, forming a\"fan•y rmg ” 0f trees around the imtial tree. These trees, in tum, may give t0\nore sprouts, ld the cycle continues.\n1. Why were redwood trees more pronunent in the forests ofNorth America milllons ofyears ago?\n(A) The trees were taller d stronge\n(B) e soil was softer or seeds to sprout.\n(C) The climate was warmer and more humid.\n( 0 ) 、 0 、 0 、 0 : 0 、 「 0 ” 000 、 0 : 0 、 、 0 00 、 0 00 …\n32 · What does a \"fairy ring ” i the last paragraph refer to?\n(A) CircIed tree trunk\nS.\n(B) Connected root sy\nstems ·\n(C) lnsect holes 0 nd an 01d tree.\n(D) Y051g trees surrounding a mature tre\n3 · Which ofthe following is a function of the tree bark as mentioned in the passage?\n(A) lt lows redwood trees to bear seeds.\n(B) lt prevents redwood trees 丘 om attack by insects.\n(C) lt helps fedwood trees absorb moisture in the air.\n(D) lt makes redwood trees more beautiful and appealing.\n4 · Why do redwood trees ow to live that long according to the passage?\n(A) They have heavy and sfraight tree trunks.\n(B) They are properly watered and nourished.\n(C) They are more resistant to fire damage than other trees.\n(D) They produce many young trees to sustain their li cycle.\n\n國 立 政 治 大 學\n112 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文 B\n系 所 別\n共 同 科\n第 頁 , 共 5 頁\n考 試 時 間 2 月 3 日 ( 五 ) 第 3 節\n35 · What does the word \"stout\nin the second paragraph probably mean the context?\n(A) stubborn\n(B) staunch\n(C) compendious\n) voluminous\n貳 部 分 : 作 文 題 ( 共 3 0 分 )\n0 emotional, psychologcal, and soci ell-being is 1 part of 0 ental ealth. At every stage ofli , mental\nhealth is impoltant becau\nse it 4ffects how ” 0 th 卜 ; 0 “ act as we de \" 1 、 i iife. P100s0 00 、 po “ 0 300-word\nessay discussing effective approaches for li sity students to\n、 作 答 於 試 題 上 者 , 不 予 計 分 ·\n、 試 題 請 隨 卷 繳 交 。\ntain mental wellness.\n",
+          "questions": [
+            {
+              "number": 1,
+              "type": "choice",
+              "question": "第 頁 , 共 6 頁 Ⅰ · VocabuIary ( 30 % ) : Choose the answer that best completes the sentence and write its corresponding letter (), B, C, or (D) 0 the answer card. 1 · X-rays will a11 the way through the painting so you can see aspects of the whole thickness of a picture ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "sanguine"
+                },
+                {
+                  "label": "B",
+                  "text": "penetrate"
+                },
+                {
+                  "label": "C",
+                  "text": "conceal"
+                },
+                {
+                  "label": "D",
+                  "text": "p erceive"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "type": "choice",
+              "question": "(A) fraudulent . (B) a 皿 null 8 · Birders all over the to locations where they ℃ ould observe this unusual avian spectacle. regl O",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "profracted"
+                },
+                {
+                  "label": "B",
+                  "text": "ensured"
+                },
+                {
+                  "label": "C",
+                  "text": "flocked"
+                },
+                {
+                  "label": "D",
+                  "text": "crushed"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "type": "choice",
+              "question": "(A) inaugural (B) immaculate••..,.(P)p;otrude D proactive 10 · The 0 le with 0 co now: it's so divided that the other party might feel it's a the Cabinet.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "simplistic"
+                },
+                {
+                  "label": "B",
+                  "text": "toro s"
+                },
+                {
+                  "label": "C",
+                  "text": "myriad"
+                },
+                {
+                  "label": "D",
+                  "text": "mimic"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "type": "choice",
+              "question": "act to JO 11. Foreign athletes 1 have to undergo the 一 一 14-day q ltme upon arrival in Taiwan.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "manual"
+                },
+                {
+                  "label": "B",
+                  "text": "mandatory"
+                },
+                {
+                  "label": "C",
+                  "text": "obstructed"
+                },
+                {
+                  "label": "D",
+                  "text": "opposable"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "type": "choice",
+              "question": "12 · Mubarak, who until the end seemed unable to grasp the depth ofthe over three decades ofhis 0 le , finally resigned last Friday.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "resurgence"
+                },
+                {
+                  "label": "B",
+                  "text": "reconciliation"
+                },
+                {
+                  "label": "C",
+                  "text": "resultant"
+                },
+                {
+                  "label": "D",
+                  "text": "resentment"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "type": "choice",
+              "question": "13 · The police, prosecutors and the courts should consider this unfortunate matter",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "allegedly"
+                },
+                {
+                  "label": "B",
+                  "text": "dejectedly"
+                },
+                {
+                  "label": "C",
+                  "text": "impartially"
+                },
+                {
+                  "label": "D",
+                  "text": "substantially"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "type": "choice",
+              "question": "and independently. 試 科 目 英 文 A 第 頁 , 共 6 頁 1 生 1946 , Jan returned to Warsaw om the prisoner-of-war camp and began the process of rebuilding their z00 ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "painstaking"
+                },
+                {
+                  "label": "B",
+                  "text": "fraudulent"
+                },
+                {
+                  "label": "C",
+                  "text": "prohibited"
+                },
+                {
+                  "label": "D",
+                  "text": "relenting"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "type": "choice",
+              "question": "15 · Russia illegally 一 一 一 Crimea when President Obama was in offce.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "annexed"
+                },
+                {
+                  "label": "B",
+                  "text": "recognized"
+                },
+                {
+                  "label": "C",
+                  "text": "forsook"
+                },
+                {
+                  "label": "D",
+                  "text": "patched"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "type": "choice",
+              "question": "0 reservations, we should all have been killed in the crash. 22 ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Hadn't we changed"
+                },
+                {
+                  "label": "B",
+                  "text": "ShouId we not change"
+                },
+                {
+                  "label": "C",
+                  "text": "Had we not changed"
+                },
+                {
+                  "label": "D",
+                  "text": "Haven't we changed"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "type": "choice",
+              "question": "第 頁 , 共 6 頁 考 試 時 問 2 月 2 日 ( 四 ) 第 3 節 25.Weneedto",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "show 1 immediate practical solution before the problem gets worse."
+                },
+                {
+                  "label": "B",
+                  "text": "work out"
+                },
+                {
+                  "label": "C",
+                  "text": "scale"
+                },
+                {
+                  "label": "D",
+                  "text": "1 out"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "type": "choice",
+              "question": "Ⅱ Ⅰ · Reading Comprehension ( 20 % ) : Choose the most appropriate answer and mark the corresponding letter (), B, C, or (D) on the answer card. Passage Ⅰ Until this month, the world seemed to have a reasonably clear understanding of what was happemng with the virus in China. The ruling Communist Partyproudly published 10w daily case numbers ld deaths as a testament to its stringent \"zerö Covid ” policy. A countrywide system of lockdowns, quarantines and mass testing largely kept the virus at bay. But arly December, the government abruptly abandoned \"zero COVid, eavmg the scientific comr ty argely in the dark. Some models have ssumed that China an infection fatality ratio very S1milar to Hong Kong's the early stages of its outbreak. Back e 蝨 , e 10 , 000 peopl a territory of 7 · 5 million died within months of Omicro spreadmg.•x comparable oll in China, with its 1 · 4 billion people, would be far higher. But there are so mportant differences. China has stronger väccine coverage in its older population than Hong Kong did at e :t of its surge. Based on the timing oftheir respective outbreaks, 0 gh , China's population-wl · de vaccination ve was earlier 廿 la in H011g Kong,'meanin g the effects of inoculations had longer to wane. Hong Kong also provided the option of W stern v accmes With newer hile cßina , 01i0d 0 丶 0 , i \" 01y - o ” eg : 0 、 ” 0 “ 0 玒 écti “ 丶 mRNA te 010gy , w accines. Hospitals may also have a harder time h 1d1 g the surge in some parts of China. The general lack of clarity has led to worries that the size ofthe outbreak could create more opportunities for the virus circulatm through China 1 orted verslons of Omicron—to mutate into a more dangerous vanant. (excerpt om New Times hffps://www.nytimes.com/2022/12/29/hea1th/china-cov1d-outbreak-predictions.html) 26 · What is the maln topic ofthe passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "The impact ofthe Covid-19 vaccination policy China"
+                },
+                {
+                  "label": "B",
+                  "text": "The impact ofthe travel policy China during the pandemic"
+                },
+                {
+                  "label": "C",
+                  "text": "The lmpact of ending the zero-Covid policy in China"
+                },
+                {
+                  "label": "D",
+                  "text": "The problem with the policy to stop publicizing the Covid-19 data China"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "type": "choice",
+              "question": "第 頁 , 共 6 頁 27 · How do the scientists speculate about possible impacts?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "By presenting eyewltness accounts"
+                },
+                {
+                  "label": "B",
+                  "text": "By cIassifY1ng relevant phenomenon"
+                },
+                {
+                  "label": "C",
+                  "text": "By showing the results of scientific experiments"
+                },
+                {
+                  "label": "D",
+                  "text": "By comparing the data of different regions"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "type": "choice",
+              "question": "28 · Which concern about the current Covid-19 policy in China is NOT mentioned the passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Chinese people's unwillingness to admit ,their 1nfeOtion"
+                },
+                {
+                  "label": "B",
+                  "text": "The death rate of Covid- 19 patients · Chma"
+                },
+                {
+                  "label": "C",
+                  "text": "The insufficient capacity of hospitals in China"
+                },
+                {
+                  "label": "D",
+                  "text": "The change of 0"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "type": "choice",
+              "question": "t die because of the disease. 30. What is the tone ofthe uthor?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "c al"
+                },
+                {
+                  "label": "B",
+                  "text": "sad"
+                },
+                {
+                  "label": "C",
+                  "text": "neufral"
+                },
+                {
+                  "label": "D",
+                  "text": "ironic"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 15,
+              "type": "choice",
+              "question": "Passage Ⅱ Few recent cu 辽 works have shown the divide between critics and audiences quite 1 e this year s awkwardly-titled Netflix series Dahmer—Monster: , Dahmer Story. e drama about notorious US serial killer Jeffrey Dahmer, wh0 murdered 17 young men and boys between 1978 and 1991 , was released mld-week in September on the streaming service, with little pre-publicity and 0 previews made available for press—a con 10 indication that the show or fllm in question isn't much good. And duly, the media verdicts that did come in were mostly pretty harsh. By co t , though, viewmg figures proved astronomical: according to Netflix's self-declared ratings, it was watched for 196 · 2 million hours in its first week of release, at the time giving it the best opemng week for a new show on the streaming platform ever, while within 60 days it reached 1 billion hours viewed, placing it the rare echelons of other globe-conquering cultural phenomena 一 第 頁 , 共 6 頁 \" and \" Game. Whether all those eyeballs on it were favourable—though a 83 % audience score on R0tten Tomatoes would suggest most ofthem were—undeniably people could not stop watching its incredibly grim story play out. And matching the size of its cultural footprint has been the level of debate that it has stirred. Without doubt, the conversation ound it lends itself to a wider discussion about the whOle nature of what we watch, or should watch, when it comes to true-crime drama and beyond, First of all, it ralses the question of focus: is giung a serial killer a narrative pla 01 in itself act of mythologising and glorification? That has been increasing feeling within the cultural ether, as a range ofworks, om bOOks to documentary docudrama series and f11ms,A1ave made a concerted e 0 to instead refocus na1Tatives away from notorious murderers d ontO theif targets. By the same tOken, 111 citing evidence for the cormptive conseq to the Dahmer-related uences of serialhlller-cenfred na1Tatives, some have pointed Tik T0ks that have sprung up the=show's wake, in which users have apparently expressed sorrow or sympathy for Dahmer or created \"romantic\" edit$of scenes with him. (excapt 丘 om C, https://www.bbc.com/cuIture/arfic1e/20221213-monster-1effrey-dahmer-did-tv-go-too-far-in-2022) 31 · What is the main t0PIC of the passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "way to face human wickedness"
+                },
+                {
+                  "label": "B",
+                  "text": "The problems with usin Tik Tok"
+                },
+                {
+                  "label": "C",
+                  "text": "The problems wit h T 、 丆 eries base •on real crimes"
+                },
+                {
+                  "label": "D",
+                  "text": "The impact of crime stories on the younge4.generatio"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "type": "choice",
+              "question": "32 · Judging 丘 om these three penmg paragraphs, what do you t is möst UNLI KELY to be a focus of the following discuss 10n in the essa ?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "How TV compames produce popular senes"
+                },
+                {
+                  "label": "B",
+                  "text": "Whether the victims should be given an opportunity to express their 0p1 on about such TV series"
+                },
+                {
+                  "label": "C",
+                  "text": "Whether the TV series faithfully represents the fact"
+                },
+                {
+                  "label": "D",
+                  "text": "How we should deal with 0 morbid curiosity"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "type": "choice",
+              "question": "33 · What does the author use the TV series Stranger Things example of?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Gangster TV series"
+                },
+                {
+                  "label": "B",
+                  "text": "lntemationally popular TV series"
+                },
+                {
+                  "label": "C",
+                  "text": "TV series about victims ofrape"
+                },
+                {
+                  "label": "D",
+                  "text": "TV series with little cultural impact"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "type": "choice",
+              "question": "(A) The • Dahmer Story may lead to a rising crlme rate. (B) It might be impossible to stop people from watching such controversial TV series. (C) The TV producer of the serles probably cares only about the profits. ) Most people who watch the TV series actually do not like it. 35. What does the word \"mythologizmg ” mean in the context?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "to make a human being 100k llke a god"
+                },
+                {
+                  "label": "B",
+                  "text": "to make a person's life story mysterious 0 myth created by 氜 mass media"
+                },
+                {
+                  "label": "C",
+                  "text": "to see t 0"
+                },
+                {
+                  "label": "D",
+                  "text": "to make a villain look like a her"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "type": "choice",
+              "question": "Ⅰ Read the short passage and respond to the comment.« write an essay of about 300 words to explain what you think \"liberal ” \"liberal arts ” means andwhy it is important OR not important to continue using thl term. ( 30 \"The term 'liberal arts 0 longer works as an effective means of communicatin one of higher education's most preciöüs assets. ' L1beral' is politlcally charged, and 'arts' ha a negative connotation regardmg improving graduates' j0b rospects. Putting the words / · r and together is a branding s may e to change what we call them. disaster, and the most effec ve way lo save or defend the liberal N0te, the problem isn t wit the substance of a liberal arts education but •th the words we use to describe it. ” (excerpt 丘 om G with minor revisions, https://wMrw.ga11up.com.edu/ation/231746 小 i her-education-dro -term-liberal-arts•as x) 、 作 答 於 試 題 上 者 , 不 予 計 分 。 、 試 題 請 隨 卷 繳 交 。 考 試 時 問 2 月 3 日 ( 五 ) 第 3 節 、 詞 彙 ( 占 3 0 分 ) 說 明 : 第 1 題 至 第 15 題 , 每 題 有 4 個 選 項 , 其 中 只 有 一 個 是 正 確 或 最 適 當 的 選 項 , 請 將 選 項 寫 於 答 案 卡 之 「 相 應 題 號 」 。 該 大 題 共 計 15 題 , 每 題 2 分 , 共 計 30 分 。 1 · John Dryden, the king's poet laureate, jumped into the fray W1th bo feet, 1 a successlon ofbrllliant verse satires.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "cav01ting"
+                },
+                {
+                  "label": "B",
+                  "text": "delighting"
+                },
+                {
+                  "label": "C",
+                  "text": "lambasting the party suppofters rocio 1"
+                },
+                {
+                  "label": "D",
+                  "text": "relishing"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "type": "choice",
+              "question": "Research suggests that people with outgoing personalities tend to be more 0 e expecting that g00 things will happen.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "efficient"
+                },
+                {
+                  "label": "B",
+                  "text": "practical"
+                },
+                {
+                  "label": "C",
+                  "text": "change able"
+                },
+                {
+                  "label": "D",
+                  "text": "optimistic"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "type": "choice",
+              "question": "NO one could beat Paul at running. He has won the running championship for three years.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "rapidly"
+                },
+                {
+                  "label": "B",
+                  "text": "urgently"
+                },
+                {
+                  "label": "C",
+                  "text": "continuously"
+                },
+                {
+                  "label": "D",
+                  "text": "temporarily"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 22,
+              "type": "choice",
+              "question": "(A) liberal (B) domestic (C) connected 10 · Jack is very proud of his fancy new motorcycle. He has been and how fast it runs.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "boasting"
+                },
+                {
+                  "label": "B",
+                  "text": "proposing"
+                },
+                {
+                  "label": "C",
+                  "text": "gossiping"
+                },
+                {
+                  "label": "D",
+                  "text": "universal"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "type": "choice",
+              "question": "to a11 his friends about how c001 it 100k (D) confessing 第 頁 , 共 5 頁 考 試 時 問 2 月 3 日 ( 五 ) 第 3 節 11. The ideas about family have changed the past twenty years. For example, my d er was one 0 ten children in his f ly , but Ⅰ am the 0 y child.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "mutually"
+                },
+                {
+                  "label": "B",
+                  "text": "narrowly"
+                },
+                {
+                  "label": "C",
+                  "text": "considerably"
+                },
+                {
+                  "label": "D",
+                  "text": "scarcely"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "type": "choice",
+              "question": "13 · Although 狂 Chen is rich, he is a very person and is never willing to spend any money to help those wh are In need.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "absolute"
+                },
+                {
+                  "label": "B",
+                  "text": "precise"
+                },
+                {
+                  "label": "C",
+                  "text": "economic"
+                },
+                {
+                  "label": "D",
+                  "text": "stingy"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "type": "choice",
+              "question": "14 · If you want to know what your dreams mean, now there are websites you can visit to help you them. ) overcome (C) transfe (B) intelpret (D) revi se 15. The memory of the new computer has been increased so that more information can be stored.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "capacity"
+                },
+                {
+                  "label": "B",
+                  "text": "occupation"
+                },
+                {
+                  "label": "C",
+                  "text": "attachment"
+                },
+                {
+                  "label": "D",
+                  "text": "machi"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "type": "choice",
+              "question": "Question 26",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "丘 om"
+                },
+                {
+                  "label": "B",
+                  "text": "like"
+                },
+                {
+                  "label": "C",
+                  "text": "between"
+                },
+                {
+                  "label": "D",
+                  "text": "regarding"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "type": "choice",
+              "question": "Question 27",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "allow"
+                },
+                {
+                  "label": "B",
+                  "text": "allows"
+                },
+                {
+                  "label": "C",
+                  "text": "allowed"
+                },
+                {
+                  "label": "D",
+                  "text": "allowing"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 28,
+              "type": "choice",
+              "question": "Question 28",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "al"
+                },
+                {
+                  "label": "B",
+                  "text": "mental"
+                },
+                {
+                  "label": "C",
+                  "text": "civic"
+                },
+                {
+                  "label": "D",
+                  "text": "global"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "type": "choice",
+              "question": "Question 29",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "imposes"
+                },
+                {
+                  "label": "B",
+                  "text": "offends"
+                },
+                {
+                  "label": "C",
+                  "text": "reduces"
+                },
+                {
+                  "label": "D",
+                  "text": "disturbs"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "type": "choice",
+              "question": "(A) officially (B) m ally (C) universally (D eventuaIIY 3 ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "approach"
+                },
+                {
+                  "label": "B",
+                  "text": "approaching"
+                },
+                {
+                  "label": "C",
+                  "text": "approached"
+                },
+                {
+                  "label": "D",
+                  "text": "be approachin"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "type": "choice",
+              "question": "Question 31",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "replace"
+                },
+                {
+                  "label": "B",
+                  "text": "disguise"
+                },
+                {
+                  "label": "C",
+                  "text": "distinguls"
+                },
+                {
+                  "label": "D",
+                  "text": "represent"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "type": "choice",
+              "question": "Question 32",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "scorn"
+                },
+                {
+                  "label": "B",
+                  "text": "laughter"
+                },
+                {
+                  "label": "C",
+                  "text": "study"
+                },
+                {
+                  "label": "D",
+                  "text": "criticism"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "type": "choice",
+              "question": "26 30 Nufritional products at can be collected om trees #lclude fruit nuts, seeds, leaves, and bark• Tree products fruits ld s to the firs of diets for ousands of years, 丘 om early umans 2 ave been impoftant p cultivation of lmportant trees such as mango and apple.fthe apple is 0 of the wor d's most cultivated fruit frees, ost domesticated apples c however, 1 27 over 7 , 000 different kin s in existence. Despite their great 28 on ancestor, the W11d apple of central Asi I eve Apples have been grown f0 e traced back to a comm olonists the 17th ce h00 , 、 d : of ye , Asia and 00p0 , and 。 、 9 to North Ame ” 00 by Euro 00 ” 0 eaten the world over and rr the basis for multi-million dollar industries. 2005 , a 0d , apples are 30 least 55 million tons of apples were 0 worldwide, which generated a value of about $ 10 billion. 6 ,",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "to gather"
+                },
+                {
+                  "label": "B",
+                  "text": "gather"
+                },
+                {
+                  "label": "C",
+                  "text": "gathered )'gathering 7 · ( ) (B) with (C) around"
+                },
+                {
+                  "label": "D",
+                  "text": "still"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 34,
+              "type": "choice",
+              "question": "Question 34",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "variety"
+                },
+                {
+                  "label": "B",
+                  "text": "harvest"
+                },
+                {
+                  "label": "C",
+                  "text": "condition"
+                },
+                {
+                  "label": "D",
+                  "text": "discovery"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "type": "choice",
+              "question": "(A) The trees were taller d stronge (B) e soil was softer or seeds to sprout. (C) The climate was warmer and more humid. ( 0 ) 、 0 、 0 、 0 : 0 、 「 0 ” 000 、 0 : 0 、 、 0 00 、 0 00 … 32 · What does a \"fairy ring ” i the last paragraph refer to?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "CircIed tree trunk S."
+                },
+                {
+                  "label": "B",
+                  "text": "Connected root sy stems ·"
+                },
+                {
+                  "label": "C",
+                  "text": "lnsect holes 0 nd an 01d tree."
+                },
+                {
+                  "label": "D",
+                  "text": "Y051g trees surrounding a mature tre"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "type": "choice",
+              "question": "3 · Which ofthe following is a function of the tree bark as mentioned in the passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "It lows redwood trees to bear seeds."
+                },
+                {
+                  "label": "B",
+                  "text": "It prevents redwood trees 丘 om attack by insects."
+                },
+                {
+                  "label": "C",
+                  "text": "It helps fedwood trees absorb moisture in the air."
+                },
+                {
+                  "label": "D",
+                  "text": "It makes redwood trees more beautiful and appealing."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 37,
+              "type": "choice",
+              "question": "4 · Why do redwood trees ow to live that long according to the passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "They have heavy and sfraight tree trunks."
+                },
+                {
+                  "label": "B",
+                  "text": "They are properly watered and nourished."
+                },
+                {
+                  "label": "C",
+                  "text": "They are more resistant to fire damage than other trees."
+                },
+                {
+                  "label": "D",
+                  "text": "They produce many young trees to sustain their li cycle."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            }
+          ]
+        },
+        {
           "year": 111,
           "subject": "微積分",
           "pdfUrl": "../政大企管所乙組/政大111.pdf",
@@ -20398,6 +23984,2015 @@ const EXAM_DATABASE = {
           ]
         },
         {
+          "year": 111,
+          "subject": "英文",
+          "filename": "政大111英文.pdf",
+          "pdfUrl": "../政大企管所乙組/政大111英文.pdf",
+          "text": "國 立 政 治 大 學 111 學 年 處 kc 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n第 / 頁 , 共 6 頁\n考 試 科 目\n英 文 A\n考 試 時 間 2 月 9 日 ( 三 ) 第 3 節\n系 所 別\n共 同 科\n選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分 。\nFor ltems 35 , choose the best answer for each question and write the corresponding letter on the answer\ncard.\nI. Vocabulary ( 30 % ) : Choose the answer that best and most appropriately completes the sentence.\n1 ·\nWhereas there are recent reports of declines in movie violence and fewer portrayals ofviolence as\nmedia poltraits Of crime oreatly overemphasize individual acts Of violence.\n(A) graphic\n(B) annexed\n(C) negative (D) damaging\n2.\nShe writes across generationallines, and thus akes the ast so vivid that our belief that the present is the\ntrue 10c S Of experience iS\n(A) enhanced (B)\nstrengthened\n) ridiculed (D) undennined\n3 ·\nFunctioning as a filter in the;esfrat sphere, the ozone layer\nhe Ea1th's surface from much\nultraviolet radiation.\n(A) shields (B) da\nmages (C) condense (P) permeates\n4 ·\nUnfortunately, his d\naging attack$\nthe ramifications ofthe conomic policy ave been questioned by\nhis wholehearted\nofthat policy's underlying assumptions.\n(B) challenge (C) cceptance@) ehmination\n(A) refusal\n5 ·\nMy uncle has a big beautiful house hiclihas twenty 1 ℃ oms crow ed with dehcate\n(A) longitudes (B) ornaments\nboundaries (D) guideline\n6 ·\nThis topic appears hopeles because there are no\nways 0f compar ng the\nurban ec01101 y Of one\nregion with that 0f another.\n(A) feasible (B) 1\nucrativ\n(C) blemishe&\n(D) disruptive\n7.\nThis world-renowned restaurant one of the most luxurious in the city, harges\nprices 0 y the\nrich and famous can\nafford.\n(A) ingrained\n(B) redundant\n(C) consecutlve (D) exorbltant\n8.\nPsych010gists have always stressed that learning is best\nby capturing the learner's interest in the\nsubject matter.\n(A) frosted\n(B) fostered (C) sensitized\n(D) sensualized\n9 ·\nBacteria have\na variety ofsensory and motor adaptatlons called tactic responses, by means ofwhich\nthey int eract with their environment.\n(A) induced (B) evolved\n(C) deduced (D) revolved\n10. While some parents believe that their children, mostly in elite schools, are being pushed t00 hard in a\nhypercompetitive atmosphere, some complain of a\nin programs for gifted children.\n(A) decline\n(B) decree\n(C) disgulse (D) disclosure\n11. The result ofthe careless storage and disposal ofwastes is the\nOf vectors Of disease.\n(A) delaying\n(B) breeding\n(C) composing\n(D) polluting\n\n國 立 政 治 大 學 111 學 年 度 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文 A\n系 所 別\n共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 9 日 ( 三 ) 第 3 節\n12 · When made fast and unnaturally, raisins may not be so high in iron and some other\n(A) products (B) produces (C) minerals (D) minimums\n13.Her\nshould not be confused with miserliness; as long as I have known her, she has always been\nwilling tO assist those whO are in need.\n(D) prodigality\n(B) geniality (C) stinginess\n(A) frugality\n14 · Clothes oftentimes reflect society's values. For instance, in Victorian times, when women were expected\ntO be\nthey wore clothing that limited their movements.\n(A) prolific (B)\ninactive\n(C) energeti\n) suggestive\nSO much use Of\n15 · The speaker made\ninher speech a her lecture was difficult t0 follow.\n(A) disparity\n(B) allocation\n(C) consensus\nⅡ , Grammar ( 20 % )\n(D euphemism\n16. The central Epide 1C Command centef (CECC) made announcemenf t0 extend\nmeasures for the rise Of Omicron C es.\n) social distancing\n(A) , 00i01 distanc (B) , 00i distant ( C ) 一 § 00i01 d ta \" 00\n17 · Ⅰ didn't know I w\nbutwhen Ⅰ a1Tived, my co leagues had lready le without me.\n(A) latter than one hour (B) latte for one hour (C) late one hour D) one hour late\n1 8 · Our Digital COVID- 19 Certificat is recogmzed by the European Comrmssion\nversion that can prove W ether a person has been vaccinated,\nequal y (C) equiv e (D) equi lency\n(A) equally (B)\nto the EU's\ndone\n19 · The federal govemment qsked that vaccinating all students\nunvaccinated students as oftoday.\n(A) had been (B) be (C) hav been—(D) er\n20 · Although the world has had a lot of suffering, we shall no glve up\n(A) across (B) of (C) to (D) from\nwever, there are still many\non•, hO\nthe challenge.\n21. The president delivered her New Year's address and wished the pandemic\n(A) had come (B) could come (C) comes (D) were coming\ntO an end shortly.\ne King!\" is a traditional proclamation made following the accession Of a\n22 · \"The King long\nnew monarch in various countries, such as the U.K.\n(A) life (B) live (C) lives (D) living\n23 ·\nⅠ understood what the report was saying, Ⅰ found it hard t0 believe there were plenty ofpeople wh0\ngenuinely believed the Emh is flat.\n(A) Much as (B) More than (C) Much for (D) More t0\nthat people become aware Ofthe serious consequences that fake news could bring•\n24 · lt is highly\n(A) desirable (B) desiring (C) desire (D) tO desire\n\n國 立 玫 治 大 學 111 學 年 度 4 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文 A\n系 所 別\n共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 9 日 ( 三 ) 第 3 節\n25 · Even up to now, one year later,l still think we could have prevented such a tragedy from happening\n(A) in first place (B) at first place (C) i11 the first place (D) at the first place\nIII. Reading comprehension ( 20 % )\nPassage 1\nln 1981 , Richard Feynman, an American physicist, introduced the idea that, by harnessing quantum mechanics,\nit might be possible t0 build a new kind of computer, capable of tackling problems that would cause a run-of-the-\nm 1 machine tO choke. \"lf you want to make a simulation of nature you'd better make it quantum mechanical,\nand it's a wonderful problem beeause it doesn't loo 冖\nid Feynman.\nNOW one Of those machines, built by resea • ers at Google, has at •la shown what all the fuss is about. lt\nappears t0 have performed, in just\nee minutes, a task that, thé résear ers estimate, the world's most\npowerful classical supercomp ter. would take aroun\n「 ears tO completee\n, ogle's machine iS a special-\npurpose device designed tO lve a contrived r6 lem with few 、 tical uses. But t • s is nonetheless a\nmilestone.\nWhat might quantum comp ting actual Y' e used for? hat uestion is bscured b he iles of mone and\nand AI, it is one ofthe techno ogies tha{ residents, of both countries\nhyperbole that surround it. A ong with\nand 00 ” 、 pa \" ie , , 10 “ to cite. Thete is exci d talk of ; · “ 0 、 、 d ofthe r• hes an . 0 、 、 「 0 · that 0 、 ait the first to\nseize the \"Holy Grail 0f comput , g'\nFor all the talk of supremacy, qu\nm computers superlor in every d tO their classical cousins.\n玩 deed , for many tasks they 、 vill o rlittle : 0 、 , 0 ” e 丶 Yet for , 0 \" 、 0 p : 0 , 一 一 b 0 \" ly , 0 \" 、 0 一 一 010 er\n- 卜 ; 卪 oit the 一 (\nprogrammers or mathematicians can e\nlines' quantum capabilities. ln those\nspecial cases, quantum compulers offer huge gams, crunching tas s that would otherwise take millennia down to\nminutes.\nSeveral ofthese algorithms have been developed. They offer a glimpse of where quantum computers might\nexcel. ln encryption, for example, a quantum machine could quickly untangle the complex math that underlies\nmuch Of the scrambling that protects information online. A world with powerful quantum computers, in other\nwords, is one in whieh much of today's cyber-security unravels. Tech firms and governments are investigating\nnew foundations for encryption that are not known to be susceptible to quantum computers.\nAs Feynman said, classical computers struggle to simulate the quantum-mechanical processes that underpin\nphysics and chemistry. Quantum computers could do so elegantly, useful for developing everything from\npharmaceuticals tO petrochemicals. Google's machine is best thought Of as Sputnik moment for a field rone\n\n國 立 政 治 大 學 111 學 年 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文 A\n系 所 別\n共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 9 日 ( 三 ) 第 3 節\nBY itself, Sputnik did nothing but orbit Eafih while beeping. But it proved a concept, and grabbed the\nworld's attention. A great deal of engineering work remains before quantum computers can be used for real\ntasks. But that day has suddenly got closer.\n26. at did Richard Feynman imply by saying,\n· · 's a wonderfulproblem because doesn't / oo ea ” ?\n(A) Feynman thought building a quantum computer was an excitedly worthwhile challenge.\n(B) Feynman implied that he knew exactly how to build a quantum computer with ease.\n(C) Feynman revealed his reluctance to build a quantum computer that could be t00 complicated.\n(D) Feynman believed making a simulation ofnature was the main purpose of quantum computers.\n27 · lhy does the author refer to the “ Spt / i o ”\n(A) Showing disappr\noval Of this science competition.\n(B) lmplying quantum computing cou d be a dystopia.\n(C) Relating a cautionary tal with Google's machine.\n(D) Drawing a bigger pieture for quantum computers.\n28.What does the wor 7 ve / ” im y i11 the fifth paragraph?\n(A) Encryption algorl\nin cyber-security tOday remains lmpossib e t0n10 玒 O\n(B) Today's security encryption will be useful for scrambling quantum computers.\n(C) Security encryption problems to ay will be esolved innovative y tomorrow.\n(D) New matters generated y nature may bring problems to quantum com uting.\n29 · Which of the f0110\nwing may be closest in rneamn the word hype in ' rone tO hype ” ?\n(A) Extravagation.\n(B) Extraneousness.\n(C) Exceptions.\n(D) Extrapolation.\n30 · 丆 hy does the author says, 'The obscured the piles Q 丆 o “\n(A) The question is seldom discussed as quantum computing's become a chasm of investment.\n(B) The question is no longer obvious as quantum computers have solved many problems.\n(C) The question does not make any sense at all if there is sufficient money around.\n(D) The question does not include how to make quantum computing a money game.\nPassage 2\nIf nothing else, auction of a Non-Fungible Token OJFT) is enteüning—and lucrative. You may have a\nnagging doubt: what exactly d0 the owners 0fNFTs get? The best way ofthinking about this is that NFTs are a\n\n國 立 政 治 大 學 111 學 年 度 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文 A\n系 所 別\n共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 9 日 ( 三 ) 第 3 節\nway t0 unbundle property rights. Having legal title t0 a conventional asset typically confers a standard set 0f\nbenefits. With a house, car or company stock, your title brings proof Of ownership, the right t0 exclusive use, the\nability to charge for its use by others and the right t0 receive the proceeds 0f a sale.\nhigh finance it is common, with the help ofpricey lauyers, t0 slice and dice elements ofthese rights, as with a\nderivatives contract. But this kind 0f flexibility is not cheaply available t0 consumers and small firms. NFTs\nhave the potential to change that. Ⅰ 11 an auction, we can define the property rights using the default conditions on\nthe platfon-n. So, the new owner of an NFT has rights akin to a license: they can display the image in certain\nways and commercialize it (by, for instance, selling T s with the image on them). ln theory a11 NFT sale can\nembody any combination ofpropeffy rights designed b the seller There are 0ther advantages. A public\nin•evocable record of the\ntransaction exists on b ockchain an works with Other digital applications.\nYet for all their conceptual promise, N have three big practical fla · Despite the slick interface of NFT\nplatfonns, the process is a nightmareAt ifcludes settmg up a dioital wallet, funding it tO pay any fees associated\nwith creating an NFT, creating the token and fiuding a way tO o vert the proceeds · 11t0 conventional money in a\nbank account. For most legal and tax advisers thIS IS a11 V1rgn territor The process expensive: we need tO pay\nga , 、 、 cy 、 0 : d f0 「 f00 and 0the 「 le 、 , 0 ~ Ⅰ \" 0 , dex 0 b000 \" 、 0 、 ai , 丶 00 、 , appllcations in d000 ” f 「 i ∕ ed\nfinance will have to be as asy to use as iPhone and cheaper than de ing with conventional financial\nintennediaries.\nThe second problem is energy. Most platfo s are eytplori ho o wer their energy\nuse.IfNFTs are to be the\nNext Big Thing, they must inno ate their way owards a carbon- tral footprin ·\nA third concern is contract e11 r ement. ∕ e hope this will never be an issue for your token, because the asset—a\nunique digital representation Of a cove image already · wide circulation+will be used within decentralized\nfinance, and there iS no obV10us lncentive\nisuse lt. But fo FTS't at refer to assets outside this self-\ncontained world, such as a patent or a building, the property rights conferred by the NFT may conflict with other\ncontracts, and couffs may not recogmze the digital agreement.\nThis is starting to change. A flat in Kyiv changed hands this year, when NFT representing it was sold in a deal\nrecognized by Ukraine's authorities. But decentralized finance has a 1011g way to go before it is integrated with\nthe legal system. The to-do list is daunting, but ifthese problems are resolved, NFTs could yet become more than\na tOken gesture.\n31.What is the mam purpose of this article?\n(A) Revealing the complete history ofNFT development and its misuse ·\n(B) Ana1yzing contract enforcement triggered by an NFT and its benefits.\n\n國 立 政 治 大 學 111 學 年 度 讠 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n第 b 頁 , 共 6 頁\n考 試 時 間 2 月 9 日 ( 三 ) 第 3 節\n共 同 科\n系 所 別\n英 文 A\n考 試 科 目\n(C) Describing the first NFT-authorized flat in Ukraine and its legal issues•\n(D) Discussing how an NFT operates. its pros, cons' and possible future•\n32 · According t0 this reading passage, what is NOT discussed as an advantage 0fNFTs?\n(A) 1 NFT sale could slice and dice elements 0f property rightS' similar tO a derivatives contract•\n(B) A record ofthe transaction exists on a block chain and can be accessed through apps•\n(C) NFTs have greatly lowered energy use because 0f the e 0 made bY many platforms•\n(D) A license which allows displaying or commercializing the NFT will be issued tO a new owner•\n33 · Which of the following can be inferredfrom the passage t0 the last step for completing a NFT transaction\npective?\n丘 om a dealer's pers\n(A) Convelfting conventionafmoney intO tokens•\n(B) Converting the progeeds intO conventionai one\n(C) Funding a digital ; et to pay fees änd levies•\n(D) Preparing tokens t0 make a bid an auction•h\n34 · Which ofthe Ⅱ 0 Ⅵ lng is NOT discussed as oné ofthe three big practical flaws 0fNFTs?\n(A) Unbund1e property rights.\n(B) Contract enforc\nement ·\n(C) Energy consumption•\n(D) Complicated process.\n35. Which ofthe following can e inferred om this afficle?\nnot as misuse as are i\n(A) NFT assets ar ℃\nor\n( ) NFT properties may not be recognized in the real world•\n(C) NFT buyers are cu1Tently paying t00 much transaction fees•\n(D) NFTs may not become mainstream for high transaction fees•\nIV. Composition (300/0)\nlt has been suggested, \"education should be regarded as the means by which the inequalities among individuals\nare t0 be erased and by wh1Ch every desirable end is t0 be achieved• ” Use the preceding quote as the main idea\nt0 develop an article 0f approximately 300 words and make sure you provide a title for your essay•\n者 交\n作 試\n答 題\n試 隨\n上 繳\n於 請\n題 卷\n不\n備\n\n國 立 政 治 大 學 111 學 年 度 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文 B\n系 所 別 共 同 科\n第 / 頁 , 共 6 頁\n考 試 時 間 2 月 10 日 ( 四 ) 第 三 節\nor ltems 1-35 , choose the best answer for each question and write the corresponding letter on the answer card.\n選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分 。\nVocabuIary ( 30 % )\n1 · When stevia first\nthe U.S. market in 2008 , many in the nutritional community were over the moon\nabout the health potential ofthis new sugar substitute.\n(A) crashed (B) listed (C) (D) fractured\n2 · Advent is celebrated on four\nSundays, beginmng on the Sunday closest to November 30 and ending\non December 24 , Christmas Eve.\n(A) intermittent (B) consecutive (C) followed (D) chronologieal\n3. procrastination is a\n\" urge ” 、 0 \" Y 0f \" , gi 』 、 to-evew 、 hen the\nthere will be a high price to pay, we stiil puf off doing thmg\n(A) stables (B) shares (C) stakes (D stocks\nare high. That is, even ifwe know\n4 · She is an outspoken\ngeneral public.\nf vanety of health-related causes, ryln her best to promote the health ofthe\n(A) advocate (B) adversary (C) antagonlst (D) autocrat\n5 · If the local compan vvants to increase market share and profits, •t must seize this\nproducts overse as b ooperating with the international enterpri s\n(A) sign (B) indicato (C) symbol ) landmark\nopportunity tO sell\n6 · The judges had no\ntO refer t before making their decision 011 the controversial case.\n(A) afficulation (B) precedent (C) configuration (D) alignment\n7 · The\nOf your solution IS about w ether ofnot you are ab e to imple ent your pl 1 to solve the\nproblem in an effec\ntive 1 ler ·\n(A) feasibility (B) convemence (C) seriousness (D) uniformity\n8 · J01 通 has been trying to\nSue's reputation by spreading rumors about her.\n(A) underestimate (B ) undertake ( C ) ; Ae 一 (D) ndermine\n9 · A rich merchant\nthe famous art1St to paint her portrait at a price of six figures.\n(A) prescribed (B) commissioned (C) annihilated (D) imparted\n10 · ltwas\nof him to open a store at that part of the city. He should have conducted a thorough market\nanalysis beforehand.\n(A) rash (B) mxious (C) provocative (D) invasive\n11. Ⅰ didn't get a wink ofsleep the whole night last night because ofthe dog's\nbarking.\n(A) enlightened (B) ultimate (C) incessant (D) extraneous\n12 · A sauce can enhance and\ningredients through flavor, texture and moisture.\n(A) complement (B) compliment (C) comprise (D) compose\n13 · The prevalence of excessive purchasing is on the rise, thanks to societyts focus on everything material.\nThe prevalence ” is closest in meaning tO\n(A) pop ㄖ i (B) generality (C) phenomenon (D) sensation\n\n國 立 政 治 大 學 111 學 年 度 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文 B\n系 所 別 共 同 科\n第 Z 頁 , 共 6 頁\n考 試 時 間 2 月 10 日 ( 四 ) 第 三 節\n1 One audience refuted the speaker' s claim by refe1Ting tO opposing arguments from a recent study• The\nword \"refute ” means\n(B) tO prove tO be false or incorrect\n(A) t0 get a second opinion\n(C) t0 s po with examples (D) t0 humiliate publicly\n15 · Students are required tO write an essay based on a prompt• The word \"prompt ” means\n(A) an organization ofresources\n(B) a reminder tO complete a task on time\n(C) a recap Of important points\n(D) a cue to begin something\nI. Grammar ( 20 % )\n16 · lt's pouring rain outsid , Ⅰ canit lmagine Tim\ngoing (D) gone\n(A) go (B) to go\nby bike.\nin paris for five year next week. Ⅰ wou d say four yearS a most•\n17 · Mary\nbegn living (B couldn't have Jived (C) mustn't live (D) shouldn't have been living\n(A) won't have\n; 「 gp 卩 0 ye 0 : ·\n1 8 · The photo was ta én in a(n)\n(A) 01d beautiful Russian (B\n(C) Russian 01d beautiful (D) ld Russia beautiful\n19. Congratulation\n(A) by (B) on (C) for D) at\n20 · The book contains poems that are romanticosoothing;and\njoyed ()J enjoying (D) enjoyable\n(A) enjoy (B) en\n21. Many young people, when facing difficultie •n & , may not seek elp\nthreat tO their self esteem.\n(D) because that\n(C) because 0f\n(B) because so\n(A) because\nfear Of embarrassment or\ntO make people anxious that they are not\n22 · Headlee's b00k DO N0thing discusses ways that software\nproductive enough in their own lives•\n(C) is designed (D) be designed\n(A) designs (B) designed\nall the work required by his boss, Joshua is now ready for a vacation away from the office•\n23 ·\n(C) Being completed (D) Having completed\n(B)TO complete\n(A) Completed\nbetter recipe for building someone' s confidence than tO administer regular dosages of success•\n24 ·\n(C) There is no\n(B) N0t having\n(A) Have no\n(D) There has not\nthe interview if he did not dO all the research and learn sO much about the company's history•\n25. Simon\n(A) did not pass (B) could not be passed (C) were 0t able t0 pass (D) could not have passed\n\n國 立 政 治 大 學 111 學 年 度 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文 B\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 10 日 ( 四 ) 第 三 節\nI. Reading comprehension ( 20 % )\nassa e 1\nWhen you express negative feelings indirectly instead of openly talking about them, yo are being passive-\naggressive. Someone whO uses passive aggression may feel angry, resentful, or frustrated, but they act neutral,\npleasant, or even cheerful. They then find indirect ways to show how they really feel. Passive aggression is not\na mental illness, but people with mental health conditions may act that way. Passive aggression could damage\nyour personal and professional relationships.\nWhen someone uses\npasslve aggression, they ghcsa one thmg, like \"Sure, l'd be happy to! \" and do\nanother, like brood and complain while com leting the task:They might also do something that seems kind on\nthe surface but is opposite tO another person's wishes. For example, you tell a co-worker you're trying to lose\nweight, a passive-aggress\nive colleague mght bring you a cake the next da\nAnger, frustration, and disp easure are normal emotions: People who rely on assive aggression rather than\ndirect communication tO\nsh w these emotions often grew up in a family where that eh\navror was con 110n · lt\nmight not have felt safe for them to directl express their feelings as child. But peo le can also pick up this\nbehavior as adults. They may act this wa because it helps them get w at they wan or they may do it to avoid\nconfrontation. Many peop e Åre 0 y passive-aggresslve 毋 some situations—for example, at work—but not in\nothers.\nMany people don't r\nealize that theyfr%being passive-aggressive.\ne behavior may feel \"normal\" to them.\nOr they might think it's the best ay to avoid hurting someone's feelings or to prevent something bad from\nhappening, like losing their jOb Everyone can ehave passive ggressively 0 time to time. But if it's a\npattern, that's when it's a problem. lfthe passive aggression of a friend, family ember\n, or colleague iS\ntroubling you, try being direct about what you want or need without labeling them. Using \" Ⅰ \" statements can\nbe helpful. For example, \" Ⅰ don't like lt,when you regularl ow up for meetings late. lt makes me feel like this\nisn't important tO yo Would you please try to e 0 tlrne gomg orward9t' Sometimes, behaving assertively can\nshow the Other person how to behave that way, too. You may have to keep telling a passive-aggressive person\nYO needs before you see an lmprovement in the way they act.lf the behavior doesn't change, consider getting\nthe advice of a therapist.\n26 · What is this passage mainly about?\n(A) The development of a special mental disease.\n(B) An introduction to a specific interpersonal behavior.\n(C) HOW emotions can be controlled through therapeutic interventions.\n(D) The att and techniques of communication and relationship building.\n\n國 立 政 治 大 學 111 學 年 度 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文 B\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 10 日 ( 四 ) 第 三 節\n27 · Wffch of the following properly represents the four paragraphs as they appear in the passage?\n(A) signs, causes, management, definition\n(B) causes, management, definition, signs\n(C) definition, signs, causes, management\n(D) management, definition, signs, causes\n28 · Which ofthe following words is closest in meaning to \"brood ” in the second paragraph?\n(A) agonize\n(B) forecast\n(C) expose\n(D) convert\n29 · Based on the passage, which Of the ollowing statement is e?\n(A) passive aggressors are Olen or tend tO react negatively 0 Ofthe time•\n(B) If passive aggression is not genetic, it has t0 be rooted in childhoo& auma•\n(C) The most common venue for passive aggression tO a pen is the workplace.\n(D) Constant pracåce is necessary 0 help Others tO be less passive aggressw .\n30. Which ofthe following could be an ekample ofthe \"I\" statements discussed 八 the final paragraph?\n(A) “ Ⅰ dO not wan a cake now. want tO have control over my alorie intake\n(B) ' ' Ⅰ can't believe 0 0 , 0 bnnging 、 0 0 00k0 , Don't you know am on a ie\ntO ”\n(C) “ Ⅰ think you\n(D) “ Ⅰ am so happy you brought me a cake. Ⅰ ' Ⅱ worry abou osing weight tomo OW · '\nPassa e 2\nt want tO work as a\nwas origmally a software engineer by trade. BY 2004 , he didn'\nTobias Lütke\nn a11 online store called\nprogrammer anymore—he was burned out. He decided t0 pursue a pasS10n and ope\nwould sell snowboard om third p 1es.•RIEht he ran a huge problem• Every\nSnowdevil where he\nsoftware t001 that Lütke tried t0 use t0 build Snowdevil frustrated him• What he really wanted was a simpl%\nuser-friendly t001 一 一 one that didn't exist yet. Lütke decided that instead 0f using an off-the-shelf solution like\nYahoo ! stores, he would build the online store infrastructure for Snowdevil from the ground up• Lütke and his\nearly team built easy-to-use product Sh0Pify and also gave 0ther small merchants the t001s t0 solve their\nproblems. This created a new market ofpeople wh0 had never been able t0 successfully sell online before—but\nnow had everything they needed.\nThey had a profitable season Of snowboard gear sales in 2004 , but the initial response t0 Sh0PifY st00d\n0 tO them even more than their store. They passed their e-commerce platform around and got numerous\ninquiries about how they had built the website• Lütke saw 0PP01tUnitY t0 help other people sell online• He\nand his cofounder then realized they were more interested in helping other merchants than running their online\nsnowboard store. They shelved Snowdevil and refocused 011 creating a product that would help people build\n\n國 立 政 治 大 學 111 學 年 度 饣 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n第 5 頁 , 共 6 頁\n試 科 目 英 文 B\n系 所 別 共 同 科\n考 試 時 間 2 月 10 日 ( 四 ) 第 三 節\ntheir own online stores.\nAt first, Shopify's goal was, \"making it easy for anyone to create a beautiful and powerful online store.\nBut t0 continue growing, Shopify expanded their vision to an even wider audience. lnstead of focusing only on\ne-commerce software, which benefitted online sellers, they worked towards \"making commerce better for\neveryone. ” Today, their platform Shopify hosts over 325 , 000 shops for individual sellers and internet giants like\nGoogle and TesIa. The company generates over $ 20 million in revenue each month.\n31. Which ofthe following statements is true about the beginning of Shopify?\n(A) lts interface targeted third pafiies.\n(B) lt was 0 Of fiustration with existing t001s ·\n(C) lts initial goal was tO share business opportunities.\n(D) lt was meant to prevent oung people from j ob burnout.\n32. Which ofthe Ⅱ ow\n(A) J0ining other merc ants to rival big players like Yahoo an Google.\n(B) Expanding from t001 to a platfo to an online/offline ecos stem.\n(C) Combining computer programmlng and sports gear in one busmess.\n(D) Generat1ng revenue by disrupting traditional e-commerce business models.\n33 · Which ofthe following best describes Snowdevil?\n(A) lt sold snowboards bu later became a shelf company.\n(B) lt was origlnally built boost Yah 0 s snowboard business.\n(C) lt started as Lütke's si e hustle when he as.ngogrammer.\n(D) lt was a business that invired Lütke to build ä user-friendly pIatf01\n34. Which ofthe 110w\nmg words •s closest in meanino tO the word \"off-the-shelf\" in the first paragraph?\n(A) Hybrid.\n(B) Prompt.\n(C) SheIfless.\n(D) Ready-made ·\n35. Who are the maj or clients of Shopify?\n(A) SmaII merchants.\n(B) lntemet celebrities.\n(C) Passionate audience.\n(D) Winter sports athletes.\n\n國 立 政 治 大 學 Ⅲ 學 年 度 ; 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n第 頁 , 共 6 頁\n考 試 時 間 2 月 10 日 ( 四 ) 第 三 節\n系 所 別 共 同 科\n考 試 科 目 英 文 B\nⅣ · Writing ( 30 % )\nNowadays, communicating online seems tO become the norm• people are writing blogs' creating\nFacebook profiles, sharing videos on YouTube and tweeting on Twitter• ln particular' social media has\ngiven people the power tO share and stay connected; however' social media may also promote negative\nexperiences such as feeling inadequate about your life or appearance• Please write an essay of about\n300 words tO illustrate hOW people can minimize the negative effects Of social media•\n者 交\n答 題\n試 隨\n題 卷\n上 繳\n\n國 立 政 治 大 學 111 學 年 剫 頁 碩 士 在 職 專 班 招 生 考 試 試 題\n考\n試 科 目 英 文 C\n系 所 別 共 同 科\n第 ~ 頁 , 共 6 頁\n考 試 時 間 2 月 11 日 ( 五 ) 第 3 節\n選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分 。\nor ltems 1-35 , choose the best answer for each question and write the corresponding letter on the\nanswer card.\nⅠ · VocabuIary ( 30 % )\n1. As Christiamty's most\nattraction.\nplace in the world, the city JerusaIem is much more than an ordinary tourist\n(A) validated (B) vignettes (C) voracious (D) venerated\n2 · Jobs in private security firms here cannot be as\nas they are ln some other parts of the world where\nthere are higher demands by the rich and impo a11 ·\n(A) lubricate (B) lucrative (C) fluent D) fractured\n3 · lt is often the case that a coach knows hat your athletic prospecfs are, and a good\none would\nthis or that ability quadrant.\n(A) regret (B) releg\n卜 ) regurgitate (D) rege ” era\nate\nyo tO\n4 · The library is proud to arry extraordinarily\ncollectio · over the pas years presents of books\nwere showered upon n great quantitles.\n(A) credit (B) copious C) corporal D) coronary\n5 · The Japanese workmanship reminds s a smart sayinÉ -=\"The craftsman of old time did not hurry, because\nthe perfect takes no account Oftime d 一 一 」 一 一 一 work is a reproach t characte\ndy (C) timate (D immacuiate\n(A) tiered (B) shod\n6 · ln contrast tO the recent ord r to\nvaccines U.s. workers, Taiwan S ems tO have 1 ore patience with\nthose individuals ' hO WiSh 0 make their own ecisio\n(A) mandate (B) manifest ( meditate ) minimize\n7 · Ⅰ seldom see any plac\nSiCk.\nas the old market place. Serious cleanin is needed before somebody gets\n(A) insanitary (B) insulated (C) specific (D) speculated\n8 , The ceremonial worshlps in the world may be\ni 0 insignificance sooner than many people are ready\ntO admit.\n(A) evicting (B) folding (C) swelling (D) dwindling\n9 · With the unexpected delay, we were le with very little time for the preparatlon needed for the presentation•,\nin fact, we had 110 choice but to\n(A) repulse (B) improvise (C) impoverish (D) impulse\n10.Asamajor\nofdepression and alcoholism, loneliness as an emotional problem really cannot be taken\nlightly.\n(A) epitome (B) devotion (C) precipitant (D) dedication\n\n國 立 政 治 大 學 111 學 年 度 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n第 2 頁 , 共 6 頁\n考 試 科 目 英 文 C\n系 所 別 共 同 科\n考 試 時 間 2 月 11 日 ( 五 ) 第 3 節\n11. Gett1ng a post-graduate education used to be a serious decision for those who are interested in a research\npositlon in umversities or\n(A) fields (B) scholars (C) syllabi (D) academia\n12 · If a baby is considered the\nofvulnerability, 01d person should be too. After all, both can be easily\nhuft by anyone who has the intention to do harm.\n(A) enactment (B) embodiment (C) extension (D) embeddedness\n13 · Despite the looming\nahead, l've found my time at grad school to be quite rewarding.\n(A) precarity (B) vibrancy (C) efficiency (D) buoyancy\n14 · At the end of the previous century investigations on the conduction of electricity by gases led to\nthe\nofthe electron as the fundamental-unitof lectricity.\n(A) ideology (B)\nidealization (C) idiosyncrasy (D) ldentification\n15 · With t00 many unexpected change , international travelling as become risky, even with\nproper\nvaccmations ,\n(A) succinctly (B) summarlly (C) presumably,(D) presumptuously\nⅡ · Grammar ( 20 % )\n16 · Jenny walked up t the professor and said that she'd greatly ap reciate it\nany one ofthem would\nwrite a review Of her new bOOk.\n(A) which (B) if (C 。 (D) then\n17 · Even though he\n•ever work S\nas any of his siblings, he e joys all the benefits as a member of\nthe richest family in the ountw.\n(A) hard … hard (B) har 一 hardly (C) ardl\n, hard\nardly … hardly\n18 · Ⅰ found it difficul\nt tO get sed tO\nin another country.\n(A) have lived (\nB) live ( &being lived (D) living\n19 · The candidate failed to get the 0 portunity becaus h1S work shows\nOf cr\nitical thinking skills ·\n(A) a serious lacking (B) a serzous ac (C) serious lacks (D) serious lack\n20 · Having set global warming in irreversible motion, we are\nthe possibility 0f ecological catastrophe.\n(A) faced (B) facing (C) challenging (D) challenged\n21. Daoism has strongly influenced the culture and religious life of China and other East Asian countries\nthe 6th century BCE.\n(A) before (B) as (C) at (D) since\n22. Andrea was fazed after an encounter with a man who looked much like her deceased father. She was so\nconfused that she had difficulty\n(A) collecting herself (B) collecting himself (C) collect her thoughts (D) collect his thoughts\n23 · They propose a what-if approach that allows interactive exploration ofthe effects of system changes,\ncomplex tuning problems intO simpler search problems.\n(A) convefts (B) converted (C) converting (D) have converted\n\n國 立 政 治 大 學 111 學 年 度 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文 C\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 11 日 ( 五 ) 第 」 3 節\n24 · A range of ointments and creams were 皿 d available for the treatment of the\ndifficult skin problem.\n(A)seems (B) seemed (C) seeming (D) seemingly\nthe depth 0f his knowledge in linguistics, given that he was just an undergraduate\n25 · The c01 ee\nstudent.\n(A)was amazed at (B) amazed at (C) was amazed (D) amazed\nⅠ Ⅱ · Reading Comprehension ( 20 % )\nPassage 1\nlt is perhaps indicative ofmy reluctance t0 plumb the origins ofmy trave! addiction that it was only recently\n一 while searching for some way tO frame this idea Of accumu atmg experience tO fill a VOid 一 that Ⅰ came across\nthe work of Daniel Kahn\neman. An lsraeli psychologist and N0bellaureate, Kahneman is renowned as the father\nOf behavioural econor IC\ns. The writer tvfichael Lewis calls him omoisseur of h\numan error9. Some Of hiS\nmost infriguing theories have been in thefield of hedonic psychology, the stu y 0f hap\npmess ·\nOver decades ofresearc 田 ld experimentatio , ahneman identified a schism 1 the way people experience\nwellbeing. ln his bestselling memoir, Thinkin@, Fast and Slow ( 20 1 he articulates this dichotomy in terms of\nthe 'experiencmg selP and the 'remembering selm The experiencin self describe our cognition as it exists\nin the psychological present'. That present kahneman estimates, las\nå\nee seconds, meanmg 1\n01 · aroun\naverage human life comprises around 600 million 0f such fragments. HOW we el in this three-second window\ndenotes our level Of happiness in any glven moment.\nThe remembering self, by ontrast; escribes how the mind metabolises II of th\nose moments in the rear-\n0 \" resulting 丘 0 · thi “ 00 \" d , ” 0 ic ” \" ld be be åescribe\nview n111T0r · The sensati\nd, not as happiness, but\nrather 'life satisfaction ·\nKahneman's crucial observation was that the way we recall events s invariably divorced om the\nexpenence itself. One might expect the memory 0 sa sW1tnessing the Nort ern Lights t0 directly correlate with\nou feelinas at the time 一 to comprise an ggregation of the experlenclng selPs emotional responses to sensory\nstimuli. lnstead, the remembering self is susceptible tO all kinds Of 'cognitive illusions'. ln its urge tO weave\ndiscrete experiences into a desirable narrative, the memory will edit and elide, embellish and deceive. The actual\nsensations, and, by extenslon, our true sense OfhOW we felt, are lOSt forever. We are le with only an adulterated\nresidue. 'This is the tyranny ofthe remembering self, 'Kahneman wrote.\n(Excerpt 丘 om “ 丆 2d 乃 · ” by Henry Wismayer)\n26 · According to the excerpt, what is considered the author' s \"travel addiction\"?\n(A) The desire to 1 an inner emptiness.\n(B) The need to create good memories.\n(C) The feeling ofbeing isolated by the world.\n(D) The courage to leave one's own homeland.\n\n國 立 政 治 大 學 111 學 年 剫 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文 C\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 11 日 ( 五 ) 第 3 節\n27 , According to Daniel Kahneman, how long does the \"psychological present ” of the \"experlencing self\" last\non average?\n(A) More than 600 million seconds per day.\n(B) 10 times more than one can remember.\n(C) Around 600 seconds per year.\n(D) Less than 10 seconds each time.\n28 · What might the word \"metabolise\" mean here?\n(A) To process nutrition in food.\n(B) To digest the past memories.\n(C) TO increase chemical reactions.\n(D) To erase images 丘 om the past.\n29 · What kind of metaphor does ahneman use to refefio the behavior o\n(A) Dictatorship ·\n(B) Gardening.\n(C) Stewardship.\n(D) Companionship\nbering self'?\nremem\n30 · What might be the rnain insight the uthor gains from Kahneman' theory ofhapp\nlness?\n(A) That life satisfaction becomes true happiness when one travels alone\n(B) That one can n\never tlIlSt other's memones unless the memories are shared.\n(C) That hOW one experiences life is never t é 冖 same as ow one remembers it.\n(D) That memory WIII 0n1 be stored in our brain ifwe try to turn it int narrative.\nassa e 2\nGiven the demands 0f this day and the pervaslveness Of technology, we inevitably experlence multiple\npersonal and professional demands at any one time. Like it or not, multitasking has become a way 0f life.\nResearch intO multitasking has focused on two different processes: s switching, where people switch their\nattention om one activity tO another (for example. between email. lnstagram and the report they are writlng);\nand a / s g , where people are engaged in two or more activities at the same time (for example, listening tO\nmusic while writing their report). ln addition, technology consultant Linda Stone describes another aspect 0f\nmultitasking: what she calls the state Of CO O partial at t · This, she says, is a stressful state where\npeople are constantly, but 0 y partially, affending t0 the information 丘 om their commumcation devices,\nmotivated by the fear 0f 'missing something'\n\n國 立 政 治 大 學 111 學 年 剫 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文 C\n系 所 別 共 同 科\n第 頁 , 共 6 頁\n考 試 時 間 2 月 11 日 ( 五 ) 第 3 節\nMultitasking is not a new phenomenon introduced by digital media. ln fact, almost all interaction\ninvolves doing more than one thing at a time. Before digital technologies became widely available in the\n1990s , researchers in Hong Kong noted that even then students rarely focused on one thing at one time.\n'When they watch television, they also listen to music and read or carry on conversations; traveling on the bus\nor Mass Transit Railway they read and listen to music 一 most commonly they \"read ” while chat-ting, watching\ntelevision and listenlng to 1 SIC on CD.'\nlt might be argued that our ability to multitask is a maj or part of what makes us human. One type of\ncognitive behaviors that plays a big role in multitasking is called 'branching' , which involves keeping a goal\nin mind over time while at the same time being able to allocate attentional resources to other tasks. ReseaI ℃ h\nsuggests that this process takes place in the anterior prefrontal cortex, a region of the brain especially well\ndeveloped in humans as compared to other mamma s. lt 1S q it likely that this evolutionary advantage was\nkey to the survival of our species, especiall ln those early years when we depended on hunting for 0 f00 山\nProfessor Appelbaum and his team 01nt to an apparent paradox in the research 0 multitaskmg. They\nnote that, according to their researc multitasking is detrimental to task completion. t , at the same time, as\nmultitasking in the 丶 0 : kpla “ b00 \" 0 \" the ris ; -0 : 0 : 丶 0 : 0g0 productivit “ i \" 0 : 00 “ d , not d00 00 “ d ·\nIf multitasking hinders tas completion, thisdoes not appear to be reflected in the overall value of\ncontributions made by workers to the companies that they work for.\nrhaps the prac ice ofrapidly switching\nbetween different project at work is ad lng some other kmd of value, llowing wor ers to provide immediate\nresponses t0 the demands 'ftheir client , for example.\nlndeed, the ability tO manage and dis ibute attention across a rang of competmg activities is increasingly\nimpoffant in the digital age. K-nowIedge orkers are expected to be ble to manage nu\nmerous different\ndiviå\\ng 0 \" tio et 丶 “ 0 ” them. At both 、 0 : k and h ” 、 0 pe\nprojects at the same time\nople are engaging with\nmuch richer media envir\n0m11e s than they used t · nvlronments like this require us to make decisions about\nwhat tO attend tO at any given moment.\n(Adapted om \"Understanding Digital Literacies ” by Jones and Hafner)\n31. According to Linda Stone in the passage, which ofthe following may be considered \"continuous partial\nattention\"?\n(A) Listening tO the music while studying for an examination.\n(B) Having emailed the professor, you put a few lines into a report.\n(C) Sitting in the bus while watching your favorite drama on Netflix.\n(D) Constantly checking LINE messages while dining with your family.\n32 · What is the \"paradox ” discussed in the essay?\n(A) MuItitasking is supposed to hurt productivity but real-world practices have shown otherwise.\n(B) MuItitasking means doing many things simultaneously but research shows that only one thing can be\ndone well at the same time.\n\n國 立 政 治 大 學 111 學 年 剫 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n第 G 頁 , 共 6 頁\n考 試 時 間 2 月 11 日 ( 五 ) 第 3 節\n系 所 別 共 同 科\n試 科 目 英 文 C\n考\n(C) MuItitasking is supposed t0 mean switching rapidly among tasks but research shows that speed does not\nmatter.\n(D) MuItitasking divides the attention but research shows that this process takes place in the anterior\nprefrontal cortex ·\n33 · According to the passage, which 0f the following is one example that shows rapidly switching between\ndifferent projects at work can be valuable?\n(A) lt immediately cuts down on the need 0f digital devices at work•\n(B) lt quickly raises the employee's overall sense OfjOb satisfaction•\n(C) lt allows the client's need tO be attende tO promptly\nowledgeable worker ·\nhe contributions 0\n(D) lt encourages t\n3 生 Why is it necessary for the authors to refer to theHong Kong study an the survival 0f our species? Their\npoint is that\n(A) multitasking is Ot just about natliral science•\n(B) multitasking is not just part 0 uman nature.\n(C) multitasking is 0t just happening Hong Kong•\n(D) multitasking is 0t just about digital technology•\n35 , Which ofthe following best represents the authors' attitude toward multltasking\nd should be banned right away.\n(A) lt hurts productivity\n(B) lt came with digital echnologies throu -- • 0 own e 0\n(C) DOing more than one tbing at the same time is impossible•\n(D) Knowing what tO atten t at any given moment is critical•\nIV. Writing ( 30 % )\nThe COVID pandemic impacts our society in various ways. HOW does it affect your mentalitY' and how d0 you\ncope with the issues caused by the pandemic situation? Please use examples tO illustrate your point and support\nyour argument ( 300 words)•\n者 交\n作 試\n答 題\n試 隨\n予\n題 卷\n上 繳\n訁 主\n",
+          "questions": [
+            {
+              "number": 1,
+              "type": "choice",
+              "question": "For ltems 35 , choose the best answer for each question and write the corresponding letter on the answer card. I. Vocabulary ( 30 % ) : Choose the answer that best and most appropriately completes the sentence. 1 · Whereas there are recent reports of declines in movie violence and fewer portrayals ofviolence as media poltraits of crime oreatly overemphasize individual acts of violence.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "graphic"
+                },
+                {
+                  "label": "B",
+                  "text": "annexed"
+                },
+                {
+                  "label": "C",
+                  "text": "negative"
+                },
+                {
+                  "label": "D",
+                  "text": "damaging"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "type": "choice",
+              "question": "6 · This topic appears hopeles because there are no ways of compar ng the urban ec01101 y of one region with that of another.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "feasible"
+                },
+                {
+                  "label": "B",
+                  "text": "1 ucrativ"
+                },
+                {
+                  "label": "C",
+                  "text": "blemishe&"
+                },
+                {
+                  "label": "D",
+                  "text": "disruptive"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "type": "choice",
+              "question": "7. This world-renowned restaurant one of the most luxurious in the city, harges prices 0 y the rich and famous can afford.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "ingrained"
+                },
+                {
+                  "label": "B",
+                  "text": "redundant"
+                },
+                {
+                  "label": "C",
+                  "text": "consecutlve"
+                },
+                {
+                  "label": "D",
+                  "text": "exorbltant"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "type": "choice",
+              "question": "8. Psych010gists have always stressed that learning is best by capturing the learner's interest in the subject matter.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "frosted"
+                },
+                {
+                  "label": "B",
+                  "text": "fostered"
+                },
+                {
+                  "label": "C",
+                  "text": "sensitized"
+                },
+                {
+                  "label": "D",
+                  "text": "sensualized"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "type": "choice",
+              "question": "9 · Bacteria have a variety ofsensory and motor adaptatlons called tactic responses, by means ofwhich they int eract with their environment.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "induced"
+                },
+                {
+                  "label": "B",
+                  "text": "evolved"
+                },
+                {
+                  "label": "C",
+                  "text": "deduced"
+                },
+                {
+                  "label": "D",
+                  "text": "revolved"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "type": "choice",
+              "question": "10. While some parents believe that their children, mostly in elite schools, are being pushed t00 hard in a hypercompetitive atmosphere, some complain of a in programs for gifted children.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "decline"
+                },
+                {
+                  "label": "B",
+                  "text": "decree"
+                },
+                {
+                  "label": "C",
+                  "text": "disgulse"
+                },
+                {
+                  "label": "D",
+                  "text": "disclosure"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "type": "choice",
+              "question": "11. The result ofthe careless storage and disposal ofwastes is the of vectors of disease.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "delaying"
+                },
+                {
+                  "label": "B",
+                  "text": "breeding"
+                },
+                {
+                  "label": "C",
+                  "text": "composing"
+                },
+                {
+                  "label": "D",
+                  "text": "polluting"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "type": "choice",
+              "question": "第 頁 , 共 6 頁 12 · When made fast and unnaturally, raisins may not be so high in iron and some other",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "products"
+                },
+                {
+                  "label": "B",
+                  "text": "produces"
+                },
+                {
+                  "label": "C",
+                  "text": "minerals"
+                },
+                {
+                  "label": "D",
+                  "text": "minimums"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "type": "choice",
+              "question": "(A) , 00i01 distanc (B) , 00i distant (C) 一 § 00i01 d ta \" 00 17 · Ⅰ didn't know I w butwhen Ⅰ a1Tived, my co leagues had lready le without me.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "latter than one hour"
+                },
+                {
+                  "label": "B",
+                  "text": "latte for one hour"
+                },
+                {
+                  "label": "C",
+                  "text": "late one hour"
+                },
+                {
+                  "label": "D",
+                  "text": "one hour late"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "type": "choice",
+              "question": "(A) equally (B) to the EU's done 19 · The federal govemment qsked that vaccinating all students unvaccinated students as oftoday.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "had been"
+                },
+                {
+                  "label": "B",
+                  "text": "be"
+                },
+                {
+                  "label": "C",
+                  "text": "hav been—"
+                },
+                {
+                  "label": "D",
+                  "text": "er"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "type": "choice",
+              "question": "20 · Although the world has had a lot of suffering, we shall no glve up",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "across"
+                },
+                {
+                  "label": "B",
+                  "text": "of"
+                },
+                {
+                  "label": "C",
+                  "text": "to"
+                },
+                {
+                  "label": "D",
+                  "text": "from"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "type": "choice",
+              "question": "wever, there are still many on•, hO the challenge. 21. The president delivered her New Year's address and wished the pandemic",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "had come"
+                },
+                {
+                  "label": "B",
+                  "text": "could come"
+                },
+                {
+                  "label": "C",
+                  "text": "comes"
+                },
+                {
+                  "label": "D",
+                  "text": "were coming"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "type": "choice",
+              "question": "to an end shortly. e King!\" is a traditional proclamation made following the accession of a 22 · \"The King long new monarch in various countries, such as the U.K.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "life"
+                },
+                {
+                  "label": "B",
+                  "text": "live"
+                },
+                {
+                  "label": "C",
+                  "text": "lives"
+                },
+                {
+                  "label": "D",
+                  "text": "living"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "type": "choice",
+              "question": "23 · Ⅰ understood what the report was saying, Ⅰ found it hard to believe there were plenty ofpeople wh0 genuinely believed the Emh is flat.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Much as"
+                },
+                {
+                  "label": "B",
+                  "text": "More than"
+                },
+                {
+                  "label": "C",
+                  "text": "Much for"
+                },
+                {
+                  "label": "D",
+                  "text": "More to"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 15,
+              "type": "choice",
+              "question": "that people become aware Ofthe serious consequences that fake news could bring• 24 · It is highly",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "desirable"
+                },
+                {
+                  "label": "B",
+                  "text": "desiring"
+                },
+                {
+                  "label": "C",
+                  "text": "desire"
+                },
+                {
+                  "label": "D",
+                  "text": "to desire"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "type": "choice",
+              "question": "第 頁 , 共 6 頁 25 · Even up to now, one year later,l still think we could have prevented such a tragedy from happening",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "in first place"
+                },
+                {
+                  "label": "B",
+                  "text": "at first place"
+                },
+                {
+                  "label": "C",
+                  "text": "i11 the first place"
+                },
+                {
+                  "label": "D",
+                  "text": "at the first place"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "type": "choice",
+              "question": "III. Reading comprehension ( 20 % ) Passage 1 In 1981 , Richard Feynman, an American physicist, introduced the idea that, by harnessing quantum mechanics, it might be possible to build a new kind of computer, capable of tackling problems that would cause a run-of-the- m 1 machine to choke. \"lf you want to make a simulation of nature you'd better make it quantum mechanical, and it's a wonderful problem beeause it doesn't loo 冖 id Feynman. NOW one of those machines, built by resea • ers at Google, has at •la shown what all the fuss is about. It appears to have performed, in just ee minutes, a task that, thé résear ers estimate, the world's most powerful classical supercomp ter. would take aroun 「 ears to completee , ogle's machine iS a special- purpose device designed to lve a contrived r6 lem with few 、 tical uses. But t • s is nonetheless a milestone. What might quantum comp ting actual Y' e used for? hat uestion is bscured b he iles of mone and and AI, it is one ofthe techno ogies tha{ residents, of both countries hyperbole that surround it. A ong with and 00 ” 、 pa \" ie , , 10 “ to cite. Thete is exci d talk of ; · “ 0 、 、 d ofthe r• hes an . 0 、 、 「 0 · that 0 、 ait the first to seize the \"Holy Grail of comput , g' For all the talk of supremacy, qu m computers superlor in every d to their classical cousins. 玩 deed , for many tasks they 、 vill o rlittle : 0 、 , 0 ” e 丶 Yet for , 0 \" 、 0 p : 0 , 一 一 b 0 \" ly , 0 \" 、 0 一 一 010 er - 卜 ; 卪 oit the 一 ( programmers or mathematicians can e lines' quantum capabilities. In those special cases, quantum compulers offer huge gams, crunching tas s that would otherwise take millennia down to minutes. Several ofthese algorithms have been developed. They offer a glimpse of where quantum computers might excel. In encryption, for example, a quantum machine could quickly untangle the complex math that underlies much of the scrambling that protects information online. A world with powerful quantum computers, in other words, is one in whieh much of today's cyber-security unravels. Tech firms and governments are investigating new foundations for encryption that are not known to be susceptible to quantum computers. As Feynman said, classical computers struggle to simulate the quantum-mechanical processes that underpin physics and chemistry. Quantum computers could do so elegantly, useful for developing everything from pharmaceuticals to petrochemicals. Google's machine is best thought of as Sputnik moment for a field rone 第 頁 , 共 6 頁 BY itself, Sputnik did nothing but orbit Eafih while beeping. But it proved a concept, and grabbed the world's attention. A great deal of engineering work remains before quantum computers can be used for real tasks. But that day has suddenly got closer. 26. at did Richard Feynman imply by saying, · · 's a wonderfulproblem because doesn't / oo ea ” ?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Feynman thought building a quantum computer was an excitedly worthwhile challenge."
+                },
+                {
+                  "label": "B",
+                  "text": "Feynman implied that he knew exactly how to build a quantum computer with ease."
+                },
+                {
+                  "label": "C",
+                  "text": "Feynman revealed his reluctance to build a quantum computer that could be t00 complicated."
+                },
+                {
+                  "label": "D",
+                  "text": "Feynman believed making a simulation ofnature was the main purpose of quantum computers."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "type": "choice",
+              "question": "27 · lhy does the author refer to the “ Spt / i o ”",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Showing disappr oval of this science competition."
+                },
+                {
+                  "label": "B",
+                  "text": "lmplying quantum computing cou d be a dystopia."
+                },
+                {
+                  "label": "C",
+                  "text": "Relating a cautionary tal with Google's machine."
+                },
+                {
+                  "label": "D",
+                  "text": "Drawing a bigger pieture for quantum computers."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "type": "choice",
+              "question": "28.What does the wor 7 ve / ” im y i11 the fifth paragraph?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Encryption algorl in cyber-security tOday remains lmpossib e t0n10 玒 O"
+                },
+                {
+                  "label": "B",
+                  "text": "Today's security encryption will be useful for scrambling quantum computers."
+                },
+                {
+                  "label": "C",
+                  "text": "Security encryption problems to ay will be esolved innovative y tomorrow."
+                },
+                {
+                  "label": "D",
+                  "text": "New matters generated y nature may bring problems to quantum com uting."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "type": "choice",
+              "question": "29 · Which of the f0110 wing may be closest in rneamn the word hype in ' rone to hype ” ?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Extravagation."
+                },
+                {
+                  "label": "B",
+                  "text": "Extraneousness."
+                },
+                {
+                  "label": "C",
+                  "text": "Exceptions."
+                },
+                {
+                  "label": "D",
+                  "text": "Extrapolation."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "type": "choice",
+              "question": "30 · 丆 hy does the author says, 'The obscured the piles Q 丆 o “",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "The question is seldom discussed as quantum computing's become a chasm of investment."
+                },
+                {
+                  "label": "B",
+                  "text": "The question is no longer obvious as quantum computers have solved many problems."
+                },
+                {
+                  "label": "C",
+                  "text": "The question does not make any sense at all if there is sufficient money around."
+                },
+                {
+                  "label": "D",
+                  "text": "The question does not include how to make quantum computing a money game."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 22,
+              "type": "choice",
+              "question": "Passage 2 If nothing else, auction of a Non-Fungible Token OJFT) is enteüning—and lucrative. You may have a nagging doubt: what exactly d0 the owners 0fNFTs get? The best way ofthinking about this is that NFTs are a 第 頁 , 共 6 頁 way to unbundle property rights. Having legal title to a conventional asset typically confers a standard set of benefits. With a house, car or company stock, your title brings proof of ownership, the right to exclusive use, the ability to charge for its use by others and the right to receive the proceeds of a sale. high finance it is common, with the help ofpricey lauyers, to slice and dice elements ofthese rights, as with a derivatives contract. But this kind of flexibility is not cheaply available to consumers and small firms. NFTs have the potential to change that. Ⅰ 11 an auction, we can define the property rights using the default conditions on the platfon-n. So, the new owner of an NFT has rights akin to a license: they can display the image in certain ways and commercialize it (by, for instance, selling T s with the image on them). In theory a11 NFT sale can embody any combination ofpropeffy rights designed b the seller There are 0ther advantages. A public in•evocable record of the transaction exists on b ockchain an works with Other digital applications. Yet for all their conceptual promise, N have three big practical fla · Despite the slick interface of NFT platfonns, the process is a nightmareAt ifcludes settmg up a dioital wallet, funding it to pay any fees associated with creating an NFT, creating the token and fiuding a way to o vert the proceeds · 11t0 conventional money in a bank account. For most legal and tax advisers thIS IS a11 V1rgn territor The process expensive: we need to pay ga , 、 、 cy 、 0 : d f0 「 f00 and 0the 「 le 、 , 0 ~ Ⅰ \" 0 , dex 0 b000 \" 、 0 、 ai , 丶 00 、 , appllcations in d000 ” f 「 i ∕ ed finance will have to be as asy to use as iPhone and cheaper than de ing with conventional financial intennediaries. The second problem is energy. Most platfo s are eytplori ho o wer their energy use.IfNFTs are to be the Next Big Thing, they must inno ate their way owards a carbon- tral footprin · A third concern is contract e11 r ement. ∕ e hope this will never be an issue for your token, because the asset—a unique digital representation of a cove image already · wide circulation+will be used within decentralized finance, and there iS no obV10us lncentive isuse It. But fo FTS't at refer to assets outside this self- contained world, such as a patent or a building, the property rights conferred by the NFT may conflict with other contracts, and couffs may not recogmze the digital agreement. This is starting to change. A flat in Kyiv changed hands this year, when NFT representing it was sold in a deal recognized by Ukraine's authorities. But decentralized finance has a 1011g way to go before it is integrated with the legal system. The to-do list is daunting, but ifthese problems are resolved, NFTs could yet become more than a tOken gesture. 31.What is the mam purpose of this article?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Revealing the complete history ofNFT development and its misuse ·"
+                },
+                {
+                  "label": "B",
+                  "text": "Ana1yzing contract enforcement triggered by an NFT and its benefits."
+                },
+                {
+                  "label": "C",
+                  "text": "Describing the first NFT-authorized flat in Ukraine and its legal issues•"
+                },
+                {
+                  "label": "D",
+                  "text": "Discussing how an NFT operates. its pros, cons' and possible future•"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "type": "choice",
+              "question": "32 · According to this reading passage, what is NOT discussed as an advantage 0fNFTs?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "1 NFT sale could slice and dice elements of property rightS' similar to a derivatives contract•"
+                },
+                {
+                  "label": "B",
+                  "text": "A record ofthe transaction exists on a block chain and can be accessed through apps•"
+                },
+                {
+                  "label": "C",
+                  "text": "NFTs have greatly lowered energy use because of the e 0 made bY many platforms•"
+                },
+                {
+                  "label": "D",
+                  "text": "A license which allows displaying or commercializing the NFT will be issued to a new owner•"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "type": "choice",
+              "question": "33 · Which of the following can be inferredfrom the passage to the last step for completing a NFT transaction pective? 丘 om a dealer's pers",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Convelfting conventionafmoney intO tokens•"
+                },
+                {
+                  "label": "B",
+                  "text": "Converting the progeeds intO conventionai one"
+                },
+                {
+                  "label": "C",
+                  "text": "Funding a digital ; et to pay fees änd levies•"
+                },
+                {
+                  "label": "D",
+                  "text": "Preparing tokens to make a bid an auction•h"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "type": "choice",
+              "question": "34 · Which ofthe Ⅱ 0 Ⅵ lng is NOT discussed as oné ofthe three big practical flaws 0fNFTs?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Unbund1e property rights."
+                },
+                {
+                  "label": "B",
+                  "text": "Contract enforc ement ·"
+                },
+                {
+                  "label": "C",
+                  "text": "Energy consumption•"
+                },
+                {
+                  "label": "D",
+                  "text": "Complicated process."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "type": "choice",
+              "question": "IV. Composition (300/0) It has been suggested, \"education should be regarded as the means by which the inequalities among individuals are to be erased and by wh1Ch every desirable end is to be achieved• ” Use the preceding quote as the main idea to develop an article of approximately 300 words and make sure you provide a title for your essay• 者 交 作 試 答 題 試 隨 上 繳 於 請 題 卷 不 備 or ltems 1-35 , choose the best answer for each question and write the corresponding letter on the answer card. VocabuIary ( 30 % ) 1 · When stevia first the U.S. market in 2008 , many in the nutritional community were over the moon about the health potential ofthis new sugar substitute.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "crashed"
+                },
+                {
+                  "label": "B",
+                  "text": "listed"
+                },
+                {
+                  "label": "C",
+                  "text": ""
+                },
+                {
+                  "label": "D",
+                  "text": "fractured"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "type": "choice",
+              "question": "2 · Advent is celebrated on four Sundays, beginmng on the Sunday closest to November 30 and ending on December 24 , Christmas Eve.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "intermittent"
+                },
+                {
+                  "label": "B",
+                  "text": "consecutive"
+                },
+                {
+                  "label": "C",
+                  "text": "followed"
+                },
+                {
+                  "label": "D",
+                  "text": "chronologieal"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 28,
+              "type": "choice",
+              "question": "(A) stables (B) shares (C) stakes (D stocks are high. That is, even ifwe know 4 · She is an outspoken general public. f vanety of health-related causes, ryln her best to promote the health ofthe",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "advocate"
+                },
+                {
+                  "label": "B",
+                  "text": "adversary"
+                },
+                {
+                  "label": "C",
+                  "text": "antagonlst"
+                },
+                {
+                  "label": "D",
+                  "text": "autocrat"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "type": "choice",
+              "question": "(A) sign (B) indicato (C) symbol ) landmark opportunity to sell 6 · The judges had no to refer t before making their decision 011 the controversial case.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "afficulation"
+                },
+                {
+                  "label": "B",
+                  "text": "precedent"
+                },
+                {
+                  "label": "C",
+                  "text": "configuration"
+                },
+                {
+                  "label": "D",
+                  "text": "alignment"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "type": "choice",
+              "question": "7 · The of your solution IS about w ether ofnot you are ab e to imple ent your pl 1 to solve the problem in an effec tive 1 ler ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "feasibility"
+                },
+                {
+                  "label": "B",
+                  "text": "convemence"
+                },
+                {
+                  "label": "C",
+                  "text": "seriousness"
+                },
+                {
+                  "label": "D",
+                  "text": "uniformity"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "type": "choice",
+              "question": "8 · J01 通 has been trying to Sue's reputation by spreading rumors about her.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "underestimate"
+                },
+                {
+                  "label": "B",
+                  "text": "undertake"
+                },
+                {
+                  "label": "C",
+                  "text": "; Ae 一"
+                },
+                {
+                  "label": "D",
+                  "text": "ndermine"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "type": "choice",
+              "question": "9 · A rich merchant the famous art1St to paint her portrait at a price of six figures.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "prescribed"
+                },
+                {
+                  "label": "B",
+                  "text": "commissioned"
+                },
+                {
+                  "label": "C",
+                  "text": "annihilated"
+                },
+                {
+                  "label": "D",
+                  "text": "imparted"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "type": "choice",
+              "question": "10 · ltwas of him to open a store at that part of the city. He should have conducted a thorough market analysis beforehand.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "rash"
+                },
+                {
+                  "label": "B",
+                  "text": "mxious"
+                },
+                {
+                  "label": "C",
+                  "text": "provocative"
+                },
+                {
+                  "label": "D",
+                  "text": "invasive"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 34,
+              "type": "choice",
+              "question": "11. Ⅰ didn't get a wink ofsleep the whole night last night because ofthe dog's barking.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "enlightened"
+                },
+                {
+                  "label": "B",
+                  "text": "ultimate"
+                },
+                {
+                  "label": "C",
+                  "text": "incessant"
+                },
+                {
+                  "label": "D",
+                  "text": "extraneous"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "type": "choice",
+              "question": "12 · A sauce can enhance and ingredients through flavor, texture and moisture.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "complement"
+                },
+                {
+                  "label": "B",
+                  "text": "compliment"
+                },
+                {
+                  "label": "C",
+                  "text": "comprise"
+                },
+                {
+                  "label": "D",
+                  "text": "compose"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "type": "choice",
+              "question": "13 · The prevalence of excessive purchasing is on the rise, thanks to societyts focus on everything material. The prevalence ” is closest in meaning to",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "pop ㄖ i"
+                },
+                {
+                  "label": "B",
+                  "text": "generality"
+                },
+                {
+                  "label": "C",
+                  "text": "phenomenon"
+                },
+                {
+                  "label": "D",
+                  "text": "sensation"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 37,
+              "type": "choice",
+              "question": "15 · Students are required to write an essay based on a prompt• The word \"prompt ” means",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "an organization ofresources"
+                },
+                {
+                  "label": "B",
+                  "text": "a reminder to complete a task on time"
+                },
+                {
+                  "label": "C",
+                  "text": "a recap of important points"
+                },
+                {
+                  "label": "D",
+                  "text": "a cue to begin something"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 38,
+              "type": "choice",
+              "question": "I. Grammar ( 20 % ) 16 · It's pouring rain outsid , Ⅰ canit lmagine Tim going (D) gone",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "go"
+                },
+                {
+                  "label": "B",
+                  "text": "to go by bike. in paris for five year next week. Ⅰ wou d say four yearS a most• 17 · Mary begn living (B couldn't have Jived"
+                },
+                {
+                  "label": "C",
+                  "text": "mustn't live"
+                },
+                {
+                  "label": "D",
+                  "text": "shouldn't have been living"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 39,
+              "type": "choice",
+              "question": "19. Congratulation",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "by"
+                },
+                {
+                  "label": "B",
+                  "text": "on"
+                },
+                {
+                  "label": "C",
+                  "text": "for"
+                },
+                {
+                  "label": "D",
+                  "text": "at"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 40,
+              "type": "choice",
+              "question": "Question 40",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "designs"
+                },
+                {
+                  "label": "B",
+                  "text": "designed all the work required by his boss, Joshua is now ready for a vacation away from the office• 23 ·"
+                },
+                {
+                  "label": "C",
+                  "text": "Being completed"
+                },
+                {
+                  "label": "D",
+                  "text": "Having completed"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 41,
+              "type": "choice",
+              "question": "the interview if he did not dO all the research and learn sO much about the company's history• 25. Simon",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "did not pass"
+                },
+                {
+                  "label": "B",
+                  "text": "could not be passed"
+                },
+                {
+                  "label": "C",
+                  "text": "were 0t able to pass"
+                },
+                {
+                  "label": "D",
+                  "text": "could not have passed"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 42,
+              "type": "choice",
+              "question": "第 頁 , 共 6 頁 I. Reading comprehension ( 20 % ) assa e 1 When you express negative feelings indirectly instead of openly talking about them, yo are being passive- aggressive. Someone whO uses passive aggression may feel angry, resentful, or frustrated, but they act neutral, pleasant, or even cheerful. They then find indirect ways to show how they really feel. Passive aggression is not a mental illness, but people with mental health conditions may act that way. Passive aggression could damage your personal and professional relationships. When someone uses passlve aggression, they ghcsa one thmg, like \"Sure, l'd be happy to! \" and do another, like brood and complain while com leting the task:They might also do something that seems kind on the surface but is opposite to another person's wishes. For example, you tell a co-worker you're trying to lose weight, a passive-aggress ive colleague mght bring you a cake the next da Anger, frustration, and disp easure are normal emotions: People who rely on assive aggression rather than direct communication to sh w these emotions often grew up in a family where that eh avror was con 110n · It might not have felt safe for them to directl express their feelings as child. But peo le can also pick up this behavior as adults. They may act this wa because it helps them get w at they wan or they may do it to avoid confrontation. Many peop e Åre 0 y passive-aggresslve 毋 some situations—for example, at work—but not in others. Many people don't r ealize that theyfr%being passive-aggressive. e behavior may feel \"normal\" to them. Or they might think it's the best ay to avoid hurting someone's feelings or to prevent something bad from happening, like losing their jOb Everyone can ehave passive ggressively 0 time to time. But if it's a pattern, that's when it's a problem. lfthe passive aggression of a friend, family ember , or colleague iS troubling you, try being direct about what you want or need without labeling them. Using \" Ⅰ \" statements can be helpful. For example, \" Ⅰ don't like It,when you regularl ow up for meetings late. It makes me feel like this isn't important to yo Would you please try to e 0 tlrne gomg orward9t' Sometimes, behaving assertively can show the Other person how to behave that way, too. You may have to keep telling a passive-aggressive person YO needs before you see an lmprovement in the way they act.lf the behavior doesn't change, consider getting the advice of a therapist. 26 · What is this passage mainly about?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "The development of a special mental disease."
+                },
+                {
+                  "label": "B",
+                  "text": "An introduction to a specific interpersonal behavior."
+                },
+                {
+                  "label": "C",
+                  "text": "HOW emotions can be controlled through therapeutic interventions."
+                },
+                {
+                  "label": "D",
+                  "text": "The att and techniques of communication and relationship building."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 43,
+              "type": "choice",
+              "question": "第 頁 , 共 6 頁 27 · Wffch of the following properly represents the four paragraphs as they appear in the passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "signs, causes, management, definition"
+                },
+                {
+                  "label": "B",
+                  "text": "causes, management, definition, signs"
+                },
+                {
+                  "label": "C",
+                  "text": "definition, signs, causes, management"
+                },
+                {
+                  "label": "D",
+                  "text": "management, definition, signs, causes"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 44,
+              "type": "choice",
+              "question": "28 · Which ofthe following words is closest in meaning to \"brood ” in the second paragraph?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "agonize"
+                },
+                {
+                  "label": "B",
+                  "text": "forecast"
+                },
+                {
+                  "label": "C",
+                  "text": "expose"
+                },
+                {
+                  "label": "D",
+                  "text": "convert"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 45,
+              "type": "choice",
+              "question": "29 · Based on the passage, which of the ollowing statement is e?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "passive aggressors are Olen or tend to react negatively 0 Ofthe time•"
+                },
+                {
+                  "label": "B",
+                  "text": "If passive aggression is not genetic, it has to be rooted in childhoo& auma•"
+                },
+                {
+                  "label": "C",
+                  "text": "The most common venue for passive aggression to a pen is the workplace."
+                },
+                {
+                  "label": "D",
+                  "text": "Constant pracåce is necessary 0 help Others to be less passive aggressw ."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 46,
+              "type": "choice",
+              "question": "30. Which ofthe following could be an ekample ofthe \"I\" statements discussed 八 the final paragraph?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "“ Ⅰ dO not wan a cake now. want to have control over my alorie intake"
+                },
+                {
+                  "label": "B",
+                  "text": "' ' Ⅰ can't believe 0 0 , 0 bnnging 、 0 0 00k0 , Don't you know am on a ie to ”"
+                },
+                {
+                  "label": "C",
+                  "text": "“ Ⅰ think you"
+                },
+                {
+                  "label": "D",
+                  "text": "“ Ⅰ am so happy you brought me a cake. Ⅰ ' Ⅱ worry abou osing weight tomo OW · '"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 47,
+              "type": "choice",
+              "question": "Passa e 2 t want to work as a was origmally a software engineer by trade. BY 2004 , he didn' Tobias Lütke n a11 online store called programmer anymore—he was burned out. He decided to pursue a pasS10n and ope would sell snowboard om third p 1es.•RIEht he ran a huge problem• Every Snowdevil where he software t001 that Lütke tried to use to build Snowdevil frustrated him• What he really wanted was a simpl% user-friendly t001 一 一 one that didn't exist yet. Lütke decided that instead of using an off-the-shelf solution like Yahoo ! stores, he would build the online store infrastructure for Snowdevil from the ground up• Lütke and his early team built easy-to-use product Sh0Pify and also gave 0ther small merchants the t001s to solve their problems. This created a new market ofpeople wh0 had never been able to successfully sell online before—but now had everything they needed. They had a profitable season of snowboard gear sales in 2004 , but the initial response to Sh0PifY st00d 0 to them even more than their store. They passed their e-commerce platform around and got numerous inquiries about how they had built the website• Lütke saw 0PP01tUnitY to help other people sell online• He and his cofounder then realized they were more interested in helping other merchants than running their online snowboard store. They shelved Snowdevil and refocused 011 creating a product that would help people build 試 科 目 英 文 B their own online stores. At first, Shopify's goal was, \"making it easy for anyone to create a beautiful and powerful online store. But to continue growing, Shopify expanded their vision to an even wider audience. lnstead of focusing only on e-commerce software, which benefitted online sellers, they worked towards \"making commerce better for everyone. ” Today, their platform Shopify hosts over 325 , 000 shops for individual sellers and internet giants like Google and TesIa. The company generates over $ 20 million in revenue each month. 31. Which ofthe following statements is true about the beginning of Shopify?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "lts interface targeted third pafiies."
+                },
+                {
+                  "label": "B",
+                  "text": "It was 0 of fiustration with existing t001s ·"
+                },
+                {
+                  "label": "C",
+                  "text": "lts initial goal was to share business opportunities."
+                },
+                {
+                  "label": "D",
+                  "text": "It was meant to prevent oung people from j ob burnout."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 48,
+              "type": "choice",
+              "question": "32. Which ofthe Ⅱ ow",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "J0ining other merc ants to rival big players like Yahoo an Google."
+                },
+                {
+                  "label": "B",
+                  "text": "Expanding from t001 to a platfo to an online/offline ecos stem."
+                },
+                {
+                  "label": "C",
+                  "text": "Combining computer programmlng and sports gear in one busmess."
+                },
+                {
+                  "label": "D",
+                  "text": "Generat1ng revenue by disrupting traditional e-commerce business models."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 49,
+              "type": "choice",
+              "question": "33 · Which ofthe following best describes Snowdevil?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "It sold snowboards bu later became a shelf company."
+                },
+                {
+                  "label": "B",
+                  "text": "It was origlnally built boost Yah 0 s snowboard business."
+                },
+                {
+                  "label": "C",
+                  "text": "It started as Lütke's si e hustle when he as.ngogrammer."
+                },
+                {
+                  "label": "D",
+                  "text": "It was a business that invired Lütke to build ä user-friendly pIatf01"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 50,
+              "type": "choice",
+              "question": "34. Which ofthe 110w mg words •s closest in meanino to the word \"off-the-shelf\" in the first paragraph?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Hybrid."
+                },
+                {
+                  "label": "B",
+                  "text": "Prompt."
+                },
+                {
+                  "label": "C",
+                  "text": "SheIfless."
+                },
+                {
+                  "label": "D",
+                  "text": "Ready-made ·"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 51,
+              "type": "choice",
+              "question": "35. Who are the maj or clients of Shopify?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "SmaII merchants."
+                },
+                {
+                  "label": "B",
+                  "text": "lntemet celebrities."
+                },
+                {
+                  "label": "C",
+                  "text": "Passionate audience."
+                },
+                {
+                  "label": "D",
+                  "text": "Winter sports athletes."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 52,
+              "type": "choice",
+              "question": "第 頁 , 共 6 頁 Ⅳ · Writing ( 30 % ) Nowadays, communicating online seems to become the norm• people are writing blogs' creating Facebook profiles, sharing videos on YouTube and tweeting on Twitter• In particular' social media has given people the power to share and stay connected; however' social media may also promote negative experiences such as feeling inadequate about your life or appearance• Please write an essay of about 300 words to illustrate hOW people can minimize the negative effects of social media• 者 交 答 題 試 隨 題 卷 上 繳 考 試 科 目 英 文 C 第 ~ 頁 , 共 6 頁 or ltems 1-35 , choose the best answer for each question and write the corresponding letter on the answer card. Ⅰ · VocabuIary ( 30 % ) 1. As Christiamty's most attraction. place in the world, the city JerusaIem is much more than an ordinary tourist",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "validated"
+                },
+                {
+                  "label": "B",
+                  "text": "vignettes"
+                },
+                {
+                  "label": "C",
+                  "text": "voracious"
+                },
+                {
+                  "label": "D",
+                  "text": "venerated"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 53,
+              "type": "choice",
+              "question": "2 · Jobs in private security firms here cannot be as as they are In some other parts of the world where there are higher demands by the rich and impo a11 ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "lubricate"
+                },
+                {
+                  "label": "B",
+                  "text": "lucrative"
+                },
+                {
+                  "label": "C",
+                  "text": "fluent"
+                },
+                {
+                  "label": "D",
+                  "text": "fractured"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 54,
+              "type": "choice",
+              "question": "ate yo to 4 · The library is proud to arry extraordinarily collectio · over the pas years presents of books were showered upon n great quantitles.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "credit"
+                },
+                {
+                  "label": "B",
+                  "text": "copious"
+                },
+                {
+                  "label": "C",
+                  "text": "corporal"
+                },
+                {
+                  "label": "D",
+                  "text": "coronary"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 55,
+              "type": "choice",
+              "question": "(A) mandate (B) manifest ( meditate ) minimize 7 · Ⅰ seldom see any plac SiCk. as the old market place. Serious cleanin is needed before somebody gets",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "insanitary"
+                },
+                {
+                  "label": "B",
+                  "text": "insulated"
+                },
+                {
+                  "label": "C",
+                  "text": "specific"
+                },
+                {
+                  "label": "D",
+                  "text": "speculated"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 56,
+              "type": "choice",
+              "question": "8 , The ceremonial worshlps in the world may be i 0 insignificance sooner than many people are ready to admit.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "evicting"
+                },
+                {
+                  "label": "B",
+                  "text": "folding"
+                },
+                {
+                  "label": "C",
+                  "text": "swelling"
+                },
+                {
+                  "label": "D",
+                  "text": "dwindling"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 57,
+              "type": "choice",
+              "question": "9 · With the unexpected delay, we were le with very little time for the preparatlon needed for the presentation•, in fact, we had 110 choice but to",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "repulse"
+                },
+                {
+                  "label": "B",
+                  "text": "improvise"
+                },
+                {
+                  "label": "C",
+                  "text": "impoverish"
+                },
+                {
+                  "label": "D",
+                  "text": "impulse"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 58,
+              "type": "choice",
+              "question": "10.Asamajor ofdepression and alcoholism, loneliness as an emotional problem really cannot be taken lightly.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "epitome"
+                },
+                {
+                  "label": "B",
+                  "text": "devotion"
+                },
+                {
+                  "label": "C",
+                  "text": "precipitant"
+                },
+                {
+                  "label": "D",
+                  "text": "dedication"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 59,
+              "type": "choice",
+              "question": "11. Gett1ng a post-graduate education used to be a serious decision for those who are interested in a research positlon in umversities or",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "fields"
+                },
+                {
+                  "label": "B",
+                  "text": "scholars"
+                },
+                {
+                  "label": "C",
+                  "text": "syllabi"
+                },
+                {
+                  "label": "D",
+                  "text": "academia"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 60,
+              "type": "choice",
+              "question": "12 · If a baby is considered the ofvulnerability, 01d person should be too. After all, both can be easily huft by anyone who has the intention to do harm.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "enactment"
+                },
+                {
+                  "label": "B",
+                  "text": "embodiment"
+                },
+                {
+                  "label": "C",
+                  "text": "extension"
+                },
+                {
+                  "label": "D",
+                  "text": "embeddedness"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 61,
+              "type": "choice",
+              "question": "13 · Despite the looming ahead, l've found my time at grad school to be quite rewarding.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "precarity"
+                },
+                {
+                  "label": "B",
+                  "text": "vibrancy"
+                },
+                {
+                  "label": "C",
+                  "text": "efficiency"
+                },
+                {
+                  "label": "D",
+                  "text": "buoyancy"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 62,
+              "type": "choice",
+              "question": "14 · At the end of the previous century investigations on the conduction of electricity by gases led to the ofthe electron as the fundamental-unitof lectricity.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "ideology"
+                },
+                {
+                  "label": "B",
+                  "text": "idealization"
+                },
+                {
+                  "label": "C",
+                  "text": "idiosyncrasy"
+                },
+                {
+                  "label": "D",
+                  "text": "ldentification"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 63,
+              "type": "choice",
+              "question": "15 · With t00 many unexpected change , international travelling as become risky, even with proper vaccmations ,",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "succinctly"
+                },
+                {
+                  "label": "B",
+                  "text": "summarlly"
+                },
+                {
+                  "label": "C",
+                  "text": "presumably,"
+                },
+                {
+                  "label": "D",
+                  "text": "presumptuously"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 64,
+              "type": "choice",
+              "question": "19 · The candidate failed to get the 0 portunity becaus h1S work shows of cr itical thinking skills ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "a serious lacking"
+                },
+                {
+                  "label": "B",
+                  "text": "a serzous ac"
+                },
+                {
+                  "label": "C",
+                  "text": "serious lacks"
+                },
+                {
+                  "label": "D",
+                  "text": "serious lack"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 65,
+              "type": "choice",
+              "question": "20 · Having set global warming in irreversible motion, we are the possibility of ecological catastrophe.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "faced"
+                },
+                {
+                  "label": "B",
+                  "text": "facing"
+                },
+                {
+                  "label": "C",
+                  "text": "challenging"
+                },
+                {
+                  "label": "D",
+                  "text": "challenged"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 66,
+              "type": "choice",
+              "question": "21. Daoism has strongly influenced the culture and religious life of China and other East Asian countries the 6th century BCE.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "before"
+                },
+                {
+                  "label": "B",
+                  "text": "as"
+                },
+                {
+                  "label": "C",
+                  "text": "at"
+                },
+                {
+                  "label": "D",
+                  "text": "since"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 67,
+              "type": "choice",
+              "question": "22. Andrea was fazed after an encounter with a man who looked much like her deceased father. She was so confused that she had difficulty",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "collecting herself"
+                },
+                {
+                  "label": "B",
+                  "text": "collecting himself"
+                },
+                {
+                  "label": "C",
+                  "text": "collect her thoughts"
+                },
+                {
+                  "label": "D",
+                  "text": "collect his thoughts"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 68,
+              "type": "choice",
+              "question": "23 · They propose a what-if approach that allows interactive exploration ofthe effects of system changes, complex tuning problems intO simpler search problems.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "convefts"
+                },
+                {
+                  "label": "B",
+                  "text": "converted"
+                },
+                {
+                  "label": "C",
+                  "text": "converting"
+                },
+                {
+                  "label": "D",
+                  "text": "have converted"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 69,
+              "type": "choice",
+              "question": "第 頁 , 共 6 頁 24 · A range of ointments and creams were 皿 d available for the treatment of the difficult skin problem.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "seems"
+                },
+                {
+                  "label": "B",
+                  "text": "seemed"
+                },
+                {
+                  "label": "C",
+                  "text": "seeming"
+                },
+                {
+                  "label": "D",
+                  "text": "seemingly"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 70,
+              "type": "choice",
+              "question": "the depth of his knowledge in linguistics, given that he was just an undergraduate 25 · The c01 ee student.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "was amazed at"
+                },
+                {
+                  "label": "B",
+                  "text": "amazed at"
+                },
+                {
+                  "label": "C",
+                  "text": "was amazed"
+                },
+                {
+                  "label": "D",
+                  "text": "amazed"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 71,
+              "type": "choice",
+              "question": "Ⅰ Ⅱ · Reading Comprehension ( 20 % ) Passage 1 It is perhaps indicative ofmy reluctance to plumb the origins ofmy trave! addiction that it was only recently 一 while searching for some way to frame this idea of accumu atmg experience to fill a VOid 一 that Ⅰ came across the work of Daniel Kahn eman. An lsraeli psychologist and N0bellaureate, Kahneman is renowned as the father of behavioural econor IC s. The writer tvfichael Lewis calls him omoisseur of h uman error9. Some of hiS most infriguing theories have been in thefield of hedonic psychology, the stu y of hap pmess · Over decades ofresearc 田 ld experimentatio , ahneman identified a schism 1 the way people experience wellbeing. In his bestselling memoir, Thinkin@, Fast and Slow ( 20 1 he articulates this dichotomy in terms of the 'experiencmg selP and the 'remembering selm The experiencin self describe our cognition as it exists in the psychological present'. That present kahneman estimates, las å ee seconds, meanmg 1 01 · aroun average human life comprises around 600 million of such fragments. HOW we el in this three-second window denotes our level of happiness in any glven moment. The remembering self, by ontrast; escribes how the mind metabolises II of th ose moments in the rear- 0 \" resulting 丘 0 · thi “ 00 \" d , ” 0 ic ” \" ld be be åescribe view n111T0r · The sensati d, not as happiness, but rather 'life satisfaction · Kahneman's crucial observation was that the way we recall events s invariably divorced om the expenence itself. One might expect the memory 0 sa sW1tnessing the Nort ern Lights to directly correlate with ou feelinas at the time 一 to comprise an ggregation of the experlenclng selPs emotional responses to sensory stimuli. lnstead, the remembering self is susceptible to all kinds of 'cognitive illusions'. In its urge to weave discrete experiences into a desirable narrative, the memory will edit and elide, embellish and deceive. The actual sensations, and, by extenslon, our true sense OfhOW we felt, are lOSt forever. We are le with only an adulterated residue. 'This is the tyranny ofthe remembering self, 'Kahneman wrote. (Excerpt 丘 om “ 丆 2d 乃 · ” by Henry Wismayer) 26 · According to the excerpt, what is considered the author' s \"travel addiction\"?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "The desire to 1 an inner emptiness."
+                },
+                {
+                  "label": "B",
+                  "text": "The need to create good memories."
+                },
+                {
+                  "label": "C",
+                  "text": "The feeling ofbeing isolated by the world."
+                },
+                {
+                  "label": "D",
+                  "text": "The courage to leave one's own homeland."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 72,
+              "type": "choice",
+              "question": "第 頁 , 共 6 頁 27 , According to Daniel Kahneman, how long does the \"psychological present ” of the \"experlencing self\" last on average?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "More than 600 million seconds per day."
+                },
+                {
+                  "label": "B",
+                  "text": "10 times more than one can remember."
+                },
+                {
+                  "label": "C",
+                  "text": "Around 600 seconds per year."
+                },
+                {
+                  "label": "D",
+                  "text": "Less than 10 seconds each time."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 73,
+              "type": "choice",
+              "question": "28 · What might the word \"metabolise\" mean here?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "To process nutrition in food."
+                },
+                {
+                  "label": "B",
+                  "text": "To digest the past memories."
+                },
+                {
+                  "label": "C",
+                  "text": "TO increase chemical reactions."
+                },
+                {
+                  "label": "D",
+                  "text": "To erase images 丘 om the past."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 74,
+              "type": "choice",
+              "question": "29 · What kind of metaphor does ahneman use to refefio the behavior o",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Dictatorship ·"
+                },
+                {
+                  "label": "B",
+                  "text": "Gardening."
+                },
+                {
+                  "label": "C",
+                  "text": "Stewardship."
+                },
+                {
+                  "label": "D",
+                  "text": "Companionship"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 75,
+              "type": "choice",
+              "question": "bering self'? remem 30 · What might be the rnain insight the uthor gains from Kahneman' theory ofhapp lness?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "That life satisfaction becomes true happiness when one travels alone"
+                },
+                {
+                  "label": "B",
+                  "text": "That one can n ever tlIlSt other's memones unless the memories are shared."
+                },
+                {
+                  "label": "C",
+                  "text": "That hOW one experiences life is never t é 冖 same as ow one remembers it."
+                },
+                {
+                  "label": "D",
+                  "text": "That memory WIII 0n1 be stored in our brain ifwe try to turn it int narrative."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 76,
+              "type": "choice",
+              "question": "assa e 2 Given the demands of this day and the pervaslveness of technology, we inevitably experlence multiple personal and professional demands at any one time. Like it or not, multitasking has become a way of life. Research intO multitasking has focused on two different processes: s switching, where people switch their attention om one activity to another (for example. between email. lnstagram and the report they are writlng); and a / s g , where people are engaged in two or more activities at the same time (for example, listening to music while writing their report). In addition, technology consultant Linda Stone describes another aspect of multitasking: what she calls the state of CO O partial at t · This, she says, is a stressful state where people are constantly, but 0 y partially, affending to the information 丘 om their commumcation devices, motivated by the fear of 'missing something' 第 頁 , 共 6 頁 Multitasking is not a new phenomenon introduced by digital media. In fact, almost all interaction involves doing more than one thing at a time. Before digital technologies became widely available in the 1990s , researchers in Hong Kong noted that even then students rarely focused on one thing at one time. 'When they watch television, they also listen to music and read or carry on conversations; traveling on the bus or Mass Transit Railway they read and listen to music 一 most commonly they \"read ” while chat-ting, watching television and listenlng to 1 SIC on CD.' It might be argued that our ability to multitask is a maj or part of what makes us human. One type of cognitive behaviors that plays a big role in multitasking is called 'branching' , which involves keeping a goal in mind over time while at the same time being able to allocate attentional resources to other tasks. ReseaI ℃ h suggests that this process takes place in the anterior prefrontal cortex, a region of the brain especially well developed in humans as compared to other mamma s. It 1S q it likely that this evolutionary advantage was key to the survival of our species, especiall In those early years when we depended on hunting for 0 f00 山 Professor Appelbaum and his team 01nt to an apparent paradox in the research 0 multitaskmg. They note that, according to their researc multitasking is detrimental to task completion. t , at the same time, as multitasking in the 丶 0 : kpla “ b00 \" 0 \" the ris ; -0 : 0 : 丶 0 : 0g0 productivit “ i \" 0 : 00 “ d , not d00 00 “ d · If multitasking hinders tas completion, thisdoes not appear to be reflected in the overall value of contributions made by workers to the companies that they work for. rhaps the prac ice ofrapidly switching between different project at work is ad lng some other kmd of value, llowing wor ers to provide immediate responses to the demands 'ftheir client , for example. lndeed, the ability to manage and dis ibute attention across a rang of competmg activities is increasingly impoffant in the digital age. K-nowIedge orkers are expected to be ble to manage nu merous different diviå\\ng 0 \" tio et 丶 “ 0 ” them. At both 、 0 : k and h ” 、 0 pe projects at the same time ople are engaging with much richer media envir 0m11e s than they used t · nvlronments like this require us to make decisions about what to attend to at any given moment. (Adapted om \"Understanding Digital Literacies ” by Jones and Hafner) 31. According to Linda Stone in the passage, which ofthe following may be considered \"continuous partial attention\"?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Listening to the music while studying for an examination."
+                },
+                {
+                  "label": "B",
+                  "text": "Having emailed the professor, you put a few lines into a report."
+                },
+                {
+                  "label": "C",
+                  "text": "Sitting in the bus while watching your favorite drama on Netflix."
+                },
+                {
+                  "label": "D",
+                  "text": "Constantly checking LINE messages while dining with your family."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 77,
+              "type": "choice",
+              "question": "32 · What is the \"paradox ” discussed in the essay?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "MuItitasking is supposed to hurt productivity but real-world practices have shown otherwise."
+                },
+                {
+                  "label": "B",
+                  "text": "MuItitasking means doing many things simultaneously but research shows that only one thing can be done well at the same time. 試 科 目 英 文 C 考"
+                },
+                {
+                  "label": "C",
+                  "text": "MuItitasking is supposed to mean switching rapidly among tasks but research shows that speed does not matter."
+                },
+                {
+                  "label": "D",
+                  "text": "MuItitasking divides the attention but research shows that this process takes place in the anterior"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 78,
+              "type": "choice",
+              "question": "prefrontal cortex · 33 · According to the passage, which of the following is one example that shows rapidly switching between different projects at work can be valuable?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "It immediately cuts down on the need of digital devices at work•"
+                },
+                {
+                  "label": "B",
+                  "text": "It quickly raises the employee's overall sense OfjOb satisfaction•"
+                },
+                {
+                  "label": "C",
+                  "text": "It allows the client's need to be attende to promptly owledgeable worker · he contributions 0"
+                },
+                {
+                  "label": "D",
+                  "text": "It encourages t"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 79,
+              "type": "choice",
+              "question": "3 生 Why is it necessary for the authors to refer to theHong Kong study an the survival of our species? Their point is that",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "multitasking is Ot just about natliral science•"
+                },
+                {
+                  "label": "B",
+                  "text": "multitasking is not just part 0 uman nature."
+                },
+                {
+                  "label": "C",
+                  "text": "multitasking is 0t just happening Hong Kong•"
+                },
+                {
+                  "label": "D",
+                  "text": "multitasking is 0t just about digital technology•"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 80,
+              "type": "choice",
+              "question": "35 , Which ofthe following best represents the authors' attitude toward multltasking d should be banned right away.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "It hurts productivity"
+                },
+                {
+                  "label": "B",
+                  "text": "It came with digital echnologies throu -- • 0 own e 0"
+                },
+                {
+                  "label": "C",
+                  "text": "DOing more than one tbing at the same time is impossible•"
+                },
+                {
+                  "label": "D",
+                  "text": "Knowing what to atten t at any given moment is critical•"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            }
+          ]
+        },
+        {
           "year": 110,
           "subject": "微積分",
           "pdfUrl": "../政大企管所乙組/政大110.pdf",
@@ -20932,6 +26527,565 @@ const EXAM_DATABASE = {
               "options": [],
               "answer": "A. Government debt-financed tax cuts do not affect aggregate demand/national saving because forward-looking households save the tax cut for future taxes  B. $S_p = 130$  C. $S_p$ rises by $20$ to $150$",
               "explanation": "<strong>📖 詳細計算：</strong>\n<br>A. <strong>李嘉圖等價定理 (Ricardian Equivalence)：</strong>在完全資本市場與前瞻性消費者假設下，政府以發行公債取代課稅來融資赤字，僅是延後課稅時點；理性消費者會將減稅所得全數儲蓄起來以支應未來增稅，因此<strong>國民儲蓄、實質利率與總需求皆不受影響</strong>。\n<br>B. <strong>私人儲蓄計算：</strong>由開放經濟恆等式 $S = S_p + S_g = I + NX$，已知政府預算赤字 $-S_g = 50 \\implies S_g = -50$，貿易赤字 $-NX = 20 \\implies NX = -20$，$I = 100$：\n$$S_p + (-50) = 100 + (-20) = 80 \\implies S_p = 130$$\nC. 若預算赤字增至 $70$（$S_g = -70$），因李嘉圖等價定理成立，國民儲蓄 $S = 80$ 不變，故私人儲蓄 <strong>$S_p$ 等額增加 $20$，升至 $150$</strong>。"
+            }
+          ]
+        },
+        {
+          "year": 110,
+          "subject": "英文",
+          "filename": "政大110英文.pdf",
+          "pdfUrl": "../政大企管所乙組/政大110英文.pdf",
+          "text": "國 立 政 治 大 學 110 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文\n系 所 別 共 同 科\n第 | 頁 , 共\n考 試 時 間 2 月 5 日 ( 五 ) 第 三 節\n選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分 。\n· VocabuIary ( 30 % )\nhoose the best answer for each question and write the corresponding letter on the answer card.\nI. This girl requires\nime taking care 0f her.\n(A) constant\nattention 丘 om doctors and nurses; this means, they need tO spend most Of thei\n) literary\n(C) short\n(D) tentative\n· I do not expect a 7-year-01d boy to understand this diffcult math theory. His performance really\ny expectations.\n(A) proceeds\n· USing a COin\n(A) toast\nThe boat\n(A) fluctuated\n(B) 。 丶 ceeds - )*&¯-¯ - 丶 - (D) intercedes\nt0 decide major life decisions may ultlmately make you happie\n(B) to sh\n(C) toss\n(D) toll\nn t e rough sea duetO thebad weather.\n) mutated\nC)\n(D) transposed\n5 · The boss ofthis company s unwilling t0 listen t0 the opinion Of h1S employees. Whenever employee tnes tO\nmake some suggestions, e bOSS\n(A) continues\n(B) misses\nthem unhelpful.\n1\n(D) desists\n(C) dismisses\n6 · This winter is unusually cold. The temperature\nfrom the orm significantly.\n(A) attributes\n(B) motivates\n7 · Not going t0 college should no 「 onger be\n(A) stigmatized\n(B facilitated\n(C) discredits\n(C) applauded\n(D) desnates\n(D) flattered\nShe has tried tO ingratiate herself with voters by promising-a tax cut The wor \"ingra\ntiate ” means\n(A) t0 implant bitter feelings in oneself\n(B) to cause persistent suffering t0 oneseif\n(C) t0 gam favor or approval by doing or saying things that people like\n(D) to get oneself t0 d0 something by gentle urging or encouragement•\n, social connection is the best antidote tO loneliness. The word \"antidote\" means\n(A) a rr al claim 0f criminal wrongdoing against a person\n(B) something that corrects or counteracts something undesirable\n(C) t0 go or come before in time\n(D) a statement saying that someone has done something wrong or illegal\n1 0 、 An imaginative genius like Shakespeare could\nOf characters ·\n(A) intu it\n(B) banter\n(C) scoff\nthe thoughts, feelings, and motives 0fa vast arra\n(D) guzzl e\n\n國 立 政 治 大 學 110 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文\n系 所 別 共 同 科\n11. There are senous questions about the accuracy ofAI, and the\nli\n(A) indent\n(B) extend\n(C) extent\n12 · Bo Frank and Tom like to go swimming. Swimming is their\n第 頁 , 共 頁\n考 試 時 間 2 月 5 日 ( 五 ) 第 三 節 .\nto which they should be used in public\n(D) intend\nlnterest.\n(D) mute\n(A) mutual\n13 · Elizabeth's\n(A) reaction\n(B) mutable\n(C) municipal\ntO this piece Of good news IS emotional. She screams and cries altemately.\n(B) tnteraction\n(C) inability\n(D) 丘 e\n14 · We would very much like to know what happens in this novel. Can you please\nthe plot for us?\n(A) colonize\n(B) deteriorate\n(C) summarize\n(D) benefit\n15 · Moving to a new city can be\n· You have töÄiömy about a 10t of things.\n(A) stressful\nI. Grammar (20%)\n(B) initial\n(C) peacefu\n(D) comfortable\n16.James\nA) is used t0\n17 ·\nA) But\ngo .Joggrng frequently. But 40w he 一 t00 busy t0 continue this healthy hobby.\nB) used to\n一 (C) was used t\nhis timely intervention, Ⅰ wou d have lOSt a Ot Of money.\n) But\n(C) For\n()? use t0\n(D) For all\n1 8 · We strongly recommend efraining\nalcohol for three days after injection.\nA) off\n19 ·\nA) Had … been\n(B) on\n(C) at\n(D) from\nn the room, he could have read the emotions ön her face at a glance.\n1\n(B ls … been\n(C) Was … been\n(D) Wasn't … .been\n0 · Customers should not have t contend\n( wi th\nA) tO\neprobiems caused by thes delays.\n(C) from\n(D) on\n1. He had told us he lt nervous about the performance but he seemed perfectly\nwhcn he walked onto the\nstage•\nA) composes\n(C) composing\n(B) to compose\n(D) compo sed\n2 · This new product offers many advantages: speed, convemence, and durability,\nA) but only\n3 ,\n(B) to name but a few (C) just only\n(D) completely done\nCharlotte I eft her office\nshe find that she forgot to lock the offce door.\nA) No until.\n· did\n(B) UntiI. … did not (C) Not until. … did\n4 · This scientist finds out how tO treat a terible disease successfully. He is a hero\nA) for whom\n(B) whoever\n(C) where\n· did\n(D) Until.\nwe feel great respect.\n(D) for what\n5 · When his car makes some strange noise, Martin stops\nA) and checking\n(B) checks\n(C) checking\nwhether something goes wrong.\n(D) to check\n\n國 立 政 治 大 學 110 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文\n系 所 別 共 同 科\n考 試 時 間\n第 頁 , 共 頁\n2 月 5 日 ( 五 ) 第 三 節\nⅠ Ⅰ · keading comprehension ( 20 % )\nassa e 1\niking is South Korea's most popular pastime. Two-thirds of its citizens own a pair of hiking boots and tackle\nountain at least once a year; nearly a third go once a month. ln 2018 they spent $ 2 · 3 billion on hiking gear, mor\nan on cinema tickets or cosmetics. The country's 22 national parks welcome around 45 million visitors every year,\nuring holidays, newspapers print pictures of long queues ofpeople waiting to take photographs next to the nationa\nflag that m many peaks\nsk a South Korean about the allure 0f mountains and you are soon deep into nationalist mysticism. \"We 1 e t\nhink ofourselves descendants Of t e mountain god, ” says Choi Won-sunk9 whO directs the center for mountain\nd culture at Gyeongsang Nat10nal University in 1nJu::A simpler explanation that going hiking is easy. Sou\norean mountains are not t00 high: the tallest peak, Hallasan, isjust short 0f2 , 000 meters. And they are everywhere\nSeoul, where halfthe pop ation lives, contains several mountams that an be conquered during a long lunch break.\n1\nculture oflong working hours and sh0 holidays encourages efficient hiking. Mountain paths tend t0 head directl\nfor the summit. South Korea has a whOl infrastructure designed tO get stressed leisure-seekers up and back dO\npossible. Some mountain enthusiasts disapprove 0f th1S approach. \"A 10t 0f people onl\ne mountain as soon as\nare about getting t0 the top d0 agæn soon as possible, ” says Ms. Park, a hiking insfructor• \"lhat's 0\neally the point, ” she adds. Mr. Ch0i, a geograp evconcurs that the focus on reaching the t0P is misguided• Mr•\nonizers 一 一 WhO, in tum, go\nh0i argues that the desire t0 rush uphill was imported t0 South Korean by Japanese col\nt 丘 om the West. the past, he says, climbing mountains was about finding harmony with nature and reflecting 0\n\"lt's not about ge!!jpg up-i0 the top and winning but about 100king up t0 the top thinking\nour own short-comings.\nm Ot there yet. I need tO OW more.'\n(excerpted from The CO 0 , with minor revisions\n6 , What details does the author ofthis passage use to illustrate how popular mountain-climbing is in South Korea ·\n(A) How many people own hiking boots\n(B) How many people visit South Korean national parks\n(C) How many people wait for a chance to take a ph0t0 near a peak\n(D) AII ofthe above.\n\n國 立 政 治 大 學 110 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文\n系 所 別 共 同 科\n第 頁 , 共 頁\n考 試 時 間 2 月 5 日 ( 五 ) 第 三 節 ,\n7 · According to this passage, which of the following sentence CANNOT explain why south Koreans lov\nountain-climbing?\n(A) South Koreans i that the mountain god is their ancestor.\n(B) There are t00 many national parks in South Korea.\n(C) Mountains South Korea are not t00 high.\n(D) Climbing mountains in Seoul is not very time-consuming.\n8 · Why do many South Koreans prefer climbing mo s effciently?\n(A) because they are physic ally weak\n(B) because they do n\nOt have enough money\n(C) because they spend a 10t oftime working and have short holidays\n(D) because they 110w the rules of the government to do so\n9 · Which ofthe following sentences correctly des b 心 e - op 0 of Ms. Park and Mr. Choi towards effcient\nmountain climbing?\n(A) Both think that it misguided to · sist 0 climbing mountains effciently.\n(B) Both approve of the practice of c lmbing mountains effciently.\n(C) Ms. Park cnticizes ff1Cient mountain-climbing, while Mr. Choi upports it.r\n(D) Mr. ChOi criticizes emcient mountain-climbing, while Ms. Park supports 眺\n30 · What does the word allure mean in this passage?\n(A) attraction (B) advancement (C) distaste•••••••'\"(D) price\nPassa e 2\nn previous recesslons, billionaires were hit a10 g with the rest Of us; it tOOk almost three years for Forbes's 400\nichest people tO recover losses incurred in 2008 ' s Great Recession. But in the coronavirus recession 0f2020 , mos\nillionaires have not lost their shirts. lnstead, they've put on bejeweled overcoats and gloves made 0f spun gold\nhat is, they've gotten richer than ever before.\nillionaires amassed their new billions Just millions Of Other Americans plunged i 0 dire financial straits. Mor\nhan 20 million people lost their j0bs at the start 0f the pandemic. F00d banks across the country are bracing\nother surge in demand. Why are American billionaires doing so well while so many other Americans suffer? P\nfthe story is garden-variety American inequality. Stocks are overwhelmingly owned by the wealthy, and the stoc\narket has recovered 丘 om its early-pandemic depths much more quickly than other parts 0f the economy.\n\n國 立 政 治 大 學 110 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文\n系 所 別 共 同 科\n第 5 頁 , 共 頁\n考 試 時 間 2 月 5 日 ( 五 ) 第 三 節\nut some billionaires are also benefiting from economic and technological trends that were accelerated bY 小\nandemic. ong these are the owners and investors ofretall giants like Walmart' Target' D011ar Tree\noll General, which have reported huge profits this year while many oftheir smaller competitors were clobbere\nthe coronavirus spread.\nen there are companies that have bet on the rapid digitization Of everything• Eric Yuan the chief executive 0\noom, became a billionaire in 2019 · NOW he is worth almost $ 20 billio Apoorva Mehta' the founder ofthe grocery\nelivery company lnstacart, was not a billionaire last year; this year, after a spike in orders that led tO a new roun\nfinvestment that pumped up the value ofhis company, he's ly in the club• Dan the chairman 0fQuicke\n0 s , was worth less than $ 7 billion March$now he commands more than $ 43 billion. But like in the rest 0f\nconomy, there is a great deal Of stratification even 0 g billionalres 一 一 richer billionaires got even richer in 202\nhan the poorer ones di d.\nSome 0f the numbers are staggering. Jeff Bezos, Amazon's founder 丶 was worth about 1 13 billion at the start Of th\nandemic. Now he is worth $ 182 billion increase 0f about $ 69 billion. Jim, Ahce and R0b Walton' three 0\ne largest shareholders 0f Walmart, saw their combined wealth grow bY $ 47 billion dunng the pandemic• Two ye\nago, Bezos was the only centibillionaire on earth 一 the trendy neologism for peopl whose wealth exceeds $ 10\nillion.\n0 , https ” ” ” 、 yti , 0 、 · 00 , / 2020 / Ⅱ / 25 / opi \" i0 0 、 0 ” “ i ” , i Ⅲ 0 ” ai : 0 , h 1 ? “ , 0hR00 tP0 , iti0 ” = 2\n(Modified\nl. What is this reading mainly about?\n(A) Even in a pandemic, 400 richest people recovered om losses•\n(B) Even in a pandemic, the richest kept getting richer.\n(C) The stock market has recovered before the pandemi started•\n(D) F00d banks are suffcient in the United States.\n2. What does \"lost their shirts ” mean? (Paragraph 1)\n(A) t0 become lack 0f shirts due t0 a bad accident\n(B) tO lose a 10t ofmoney because Of a bad investment tO something\n(C) tO hide one's shirt due tO anger or a bad emotion toward somethmg\n(D) to wear one's shirt properly durmg the time 0f pandemic\n\n國 立 政 治 大 學 110 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文\n系 所 別 共 同 科\n考 試 時 間\n第 頁 , 共\n2 月 5 日 ( 五 ) 第 三 節\n3 · Which ofthe following is NOT part 0fthe changes during the pandemic.\n(A) Rapid digitization 0f everything.\n(B) High profit earned by the grocery-delivery company.\n(C) Food banks are getting low in demand.\n(D)Loans are on the increase.\n4 · Why does the author refer t0 \"centibillionaire ” a \"neologism\"?\n(A) lt is a new term for people whose wealth exceeds $ 100 billion.\n) lt is a new way of solution t0 poverty.\n(C) lt is a newly established company dunng the pandemic.\n(D) lt is a new title in the stock market after\n5 · What does the Ⅱ 0 ng phrase mean.vftechnological trends that were accelerated by the pandemic ” ?\n(Paragraph 3 )\n(A) some technological appliances that were •mvented quicker than usual.\n(B) some technological misconducts a were created at a faster rate usual.\n(C) some technological needs that decreased at a faster rate usual\n(D) some technological developments that were occurnng at a faster rate than usual,\nWriting ( 30 % )\ngift 丘 om others? Have you evefélven a gift t0 others How important is gift-giving i\nave YO ever received a\nvrite two paragraphs about gift-giving. the firs paragraph, please describe YO\nOdem society? PI ease 、\neiving a gift. ln the second paragraph, please comment on the role ofgift-giving in mode\nxpenence ofgving or rec\nOCiety.\n備\n註\n、 作 答 於 試 題 上 者 , 不 予 計 分 。\n、 試 題 請 隨 卷 繳 交 。\n",
+          "questions": [
+            {
+              "number": 1,
+              "type": "choice",
+              "question": "(A) toast The boat",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "fluctuated"
+                },
+                {
+                  "label": "B",
+                  "text": "。 丶 ceeds - )*&¯-¯ - 丶 - (D) intercedes to decide major life decisions may ultlmately make you happie (B) to sh"
+                },
+                {
+                  "label": "C",
+                  "text": "toss"
+                },
+                {
+                  "label": "D",
+                  "text": "toll"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "type": "choice",
+              "question": "(D) flattered She has tried to ingratiate herself with voters by promising-a tax cut The wor \"ingra tiate ” means",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "to implant bitter feelings in oneself"
+                },
+                {
+                  "label": "B",
+                  "text": "to cause persistent suffering to oneseif"
+                },
+                {
+                  "label": "C",
+                  "text": "to gam favor or approval by doing or saying things that people like"
+                },
+                {
+                  "label": "D",
+                  "text": "to get oneself to d0 something by gentle urging or encouragement•"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "type": "choice",
+              "question": ", social connection is the best antidote to loneliness. The word \"antidote\" means",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "a rr al claim of criminal wrongdoing against a person"
+                },
+                {
+                  "label": "B",
+                  "text": "something that corrects or counteracts something undesirable"
+                },
+                {
+                  "label": "C",
+                  "text": "to go or come before in time"
+                },
+                {
+                  "label": "D",
+                  "text": "a statement saying that someone has done something wrong or illegal"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "type": "choice",
+              "question": "1 0 、 An imaginative genius like Shakespeare could of characters ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "intu it"
+                },
+                {
+                  "label": "B",
+                  "text": "banter"
+                },
+                {
+                  "label": "C",
+                  "text": "scoff the thoughts, feelings, and motives 0fa vast arra"
+                },
+                {
+                  "label": "D",
+                  "text": "guzzl e"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "type": "choice",
+              "question": "11. There are senous questions about the accuracy ofAI, and the li",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "indent"
+                },
+                {
+                  "label": "B",
+                  "text": "extend"
+                },
+                {
+                  "label": "C",
+                  "text": "extent 12 · Bo Frank and Tom like to go swimming. Swimming is their 第 頁 , 共 頁 to which they should be used in public"
+                },
+                {
+                  "label": "D",
+                  "text": "intend"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "type": "choice",
+              "question": "(A) mutual 13 · Elizabeth's",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "reaction"
+                },
+                {
+                  "label": "B",
+                  "text": "mutable"
+                },
+                {
+                  "label": "C",
+                  "text": "municipal to this piece of good news IS emotional. She screams and cries altemately. (B) tnteraction (C) inability"
+                },
+                {
+                  "label": "D",
+                  "text": "丘 e"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "type": "choice",
+              "question": "14 · We would very much like to know what happens in this novel. Can you please the plot for us?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "colonize"
+                },
+                {
+                  "label": "B",
+                  "text": "deteriorate"
+                },
+                {
+                  "label": "C",
+                  "text": "summarize"
+                },
+                {
+                  "label": "D",
+                  "text": "benefit"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "type": "choice",
+              "question": "15 · Moving to a new city can be · You have töÄiömy about a 10t of things.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "stressful I. Grammar (20%)"
+                },
+                {
+                  "label": "B",
+                  "text": "initial"
+                },
+                {
+                  "label": "C",
+                  "text": "peacefu"
+                },
+                {
+                  "label": "D",
+                  "text": "comfortable"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "type": "choice",
+              "question": "(A) is used to 17 ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "But go .Joggrng frequently. But 40w he 一 t00 busy to continue this healthy hobby."
+                },
+                {
+                  "label": "B",
+                  "text": "used to 一"
+                },
+                {
+                  "label": "C",
+                  "text": "was used t his timely intervention, Ⅰ wou d have lOSt a Ot of money. ) But (C) For ()? use to"
+                },
+                {
+                  "label": "D",
+                  "text": "For all"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "type": "choice",
+              "question": "(A) off 19 ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Had … been"
+                },
+                {
+                  "label": "B",
+                  "text": "on"
+                },
+                {
+                  "label": "C",
+                  "text": "at"
+                },
+                {
+                  "label": "D",
+                  "text": "from"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "type": "choice",
+              "question": "2 · This new product offers many advantages: speed, convemence, and durability,",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "but only 3 ,"
+                },
+                {
+                  "label": "B",
+                  "text": "to name but a few"
+                },
+                {
+                  "label": "C",
+                  "text": "just only"
+                },
+                {
+                  "label": "D",
+                  "text": "completely done"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "type": "choice",
+              "question": "(A) No until. · did (B) UntiI. … did not (C) Not until. … did 4 · This scientist finds out how to treat a terible disease successfully. He is a hero",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "for whom"
+                },
+                {
+                  "label": "B",
+                  "text": "whoever"
+                },
+                {
+                  "label": "C",
+                  "text": "where · did"
+                },
+                {
+                  "label": "D",
+                  "text": "Until."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "type": "choice",
+              "question": "we feel great respect. (D) for what 5 · When his car makes some strange noise, Martin stops",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "and checking"
+                },
+                {
+                  "label": "B",
+                  "text": "checks"
+                },
+                {
+                  "label": "C",
+                  "text": "checking whether something goes wrong."
+                },
+                {
+                  "label": "D",
+                  "text": "to check"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "type": "choice",
+              "question": "第 頁 , 共 頁 2 月 5 日 ( 五 ) 第 三 節 Ⅰ Ⅰ · keading comprehension ( 20 % ) assa e 1 iking is South Korea's most popular pastime. Two-thirds of its citizens own a pair of hiking boots and tackle ountain at least once a year; nearly a third go once a month. In 2018 they spent $ 2 · 3 billion on hiking gear, mor an on cinema tickets or cosmetics. The country's 22 national parks welcome around 45 million visitors every year, uring holidays, newspapers print pictures of long queues ofpeople waiting to take photographs next to the nationa flag that m many peaks sk a South Korean about the allure of mountains and you are soon deep into nationalist mysticism. \"We 1 e t hink ofourselves descendants of t e mountain god, ” says Choi Won-sunk9 whO directs the center for mountain d culture at Gyeongsang Nat10nal University in 1nJu::A simpler explanation that going hiking is easy. Sou orean mountains are not t00 high: the tallest peak, Hallasan, isjust short 0f2 , 000 meters. And they are everywhere Seoul, where halfthe pop ation lives, contains several mountams that an be conquered during a long lunch break. 1 culture oflong working hours and sh0 holidays encourages efficient hiking. Mountain paths tend to head directl for the summit. South Korea has a whOl infrastructure designed to get stressed leisure-seekers up and back dO possible. Some mountain enthusiasts disapprove of th1S approach. \"A 10t of people onl e mountain as soon as are about getting to the top d0 agæn soon as possible, ” says Ms. Park, a hiking insfructor• \"lhat's 0 eally the point, ” she adds. Mr. Ch0i, a geograp evconcurs that the focus on reaching the t0P is misguided• Mr• onizers 一 一 WhO, in tum, go h0i argues that the desire to rush uphill was imported to South Korean by Japanese col t 丘 om the West. the past, he says, climbing mountains was about finding harmony with nature and reflecting 0 \"It's not about ge!!jpg up-i0 the top and winning but about 100king up to the top thinking our own short-comings. m Ot there yet. I need to OW more.' (excerpted from The CO 0 , with minor revisions 6 , What details does the author ofthis passage use to illustrate how popular mountain-climbing is in South Korea ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "How many people own hiking boots"
+                },
+                {
+                  "label": "B",
+                  "text": "How many people visit South Korean national parks"
+                },
+                {
+                  "label": "C",
+                  "text": "How many people wait for a chance to take a ph0t0 near a peak"
+                },
+                {
+                  "label": "D",
+                  "text": "All ofthe above."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 15,
+              "type": "choice",
+              "question": "第 頁 , 共 頁 7 · According to this passage, which of the following sentence CANNOT explain why south Koreans lov ountain-climbing?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "South Koreans i that the mountain god is their ancestor."
+                },
+                {
+                  "label": "B",
+                  "text": "There are t00 many national parks in South Korea."
+                },
+                {
+                  "label": "C",
+                  "text": "Mountains South Korea are not t00 high."
+                },
+                {
+                  "label": "D",
+                  "text": "Climbing mountains in Seoul is not very time-consuming."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "type": "choice",
+              "question": "8 · Why do many South Koreans prefer climbing mo s effciently?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "because they are physic ally weak"
+                },
+                {
+                  "label": "B",
+                  "text": "because they do n Ot have enough money"
+                },
+                {
+                  "label": "C",
+                  "text": "because they spend a 10t oftime working and have short holidays"
+                },
+                {
+                  "label": "D",
+                  "text": "because they 110w the rules of the government to do so"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "type": "choice",
+              "question": "9 · Which ofthe following sentences correctly des b 心 e - op 0 of Ms. Park and Mr. Choi towards effcient mountain climbing?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Both think that it misguided to · sist 0 climbing mountains effciently."
+                },
+                {
+                  "label": "B",
+                  "text": "Both approve of the practice of c lmbing mountains effciently."
+                },
+                {
+                  "label": "C",
+                  "text": "Ms. Park cnticizes ff1Cient mountain-climbing, while Mr. Choi upports it.r"
+                },
+                {
+                  "label": "D",
+                  "text": "Mr. ChOi criticizes emcient mountain-climbing, while Ms. Park supports 眺"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "type": "choice",
+              "question": "30 · What does the word allure mean in this passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "attraction"
+                },
+                {
+                  "label": "B",
+                  "text": "advancement"
+                },
+                {
+                  "label": "C",
+                  "text": "distaste•••••••'\""
+                },
+                {
+                  "label": "D",
+                  "text": "price"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "type": "choice",
+              "question": "Passa e 2 n previous recesslons, billionaires were hit a10 g with the rest of us; it tOOk almost three years for Forbes's 400 ichest people to recover losses incurred in 2008 ' s Great Recession. But in the coronavirus recession 0f2020 , mos illionaires have not lost their shirts. lnstead, they've put on bejeweled overcoats and gloves made of spun gold hat is, they've gotten richer than ever before. illionaires amassed their new billions Just millions of Other Americans plunged i 0 dire financial straits. Mor han 20 million people lost their j0bs at the start of the pandemic. F00d banks across the country are bracing other surge in demand. Why are American billionaires doing so well while so many other Americans suffer? P fthe story is garden-variety American inequality. Stocks are overwhelmingly owned by the wealthy, and the stoc arket has recovered 丘 om its early-pandemic depths much more quickly than other parts of the economy. 第 5 頁 , 共 頁 ut some billionaires are also benefiting from economic and technological trends that were accelerated bY 小 andemic. ong these are the owners and investors ofretall giants like Walmart' Target' D011ar Tree oll General, which have reported huge profits this year while many oftheir smaller competitors were clobbere the coronavirus spread. en there are companies that have bet on the rapid digitization of everything• Eric Yuan the chief executive 0 oom, became a billionaire in 2019 · NOW he is worth almost $ 20 billio Apoorva Mehta' the founder ofthe grocery elivery company lnstacart, was not a billionaire last year; this year, after a spike in orders that led to a new roun finvestment that pumped up the value ofhis company, he's ly in the club• Dan the chairman 0fQuicke 0 s , was worth less than $ 7 billion March$now he commands more than $ 43 billion. But like in the rest of conomy, there is a great deal of stratification even 0 g billionalres 一 一 richer billionaires got even richer in 202 han the poorer ones di d. Some of the numbers are staggering. Jeff Bezos, Amazon's founder 丶 was worth about 1 13 billion at the start of th andemic. Now he is worth $ 182 billion increase of about $ 69 billion. Jim, Ahce and R0b Walton' three 0 e largest shareholders of Walmart, saw their combined wealth grow bY $ 47 billion dunng the pandemic• Two ye ago, Bezos was the only centibillionaire on earth 一 the trendy neologism for peopl whose wealth exceeds $ 10 illion. 0 , https ” ” ” 、 yti , 0 、 · 00 , / 2020 / Ⅱ / 25 / opi \" i0 0 、 0 ” “ i ” , i Ⅲ 0 ” ai : 0 , h 1 ? “ , 0hR00 tP0 , iti0 ” = 2 (Modified l. What is this reading mainly about?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Even in a pandemic, 400 richest people recovered om losses•"
+                },
+                {
+                  "label": "B",
+                  "text": "Even in a pandemic, the richest kept getting richer."
+                },
+                {
+                  "label": "C",
+                  "text": "The stock market has recovered before the pandemi started•"
+                },
+                {
+                  "label": "D",
+                  "text": "F00d banks are suffcient in the United States."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "type": "choice",
+              "question": "2. What does \"lost their shirts ” mean? (Paragraph 1)",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "to become lack of shirts due to a bad accident"
+                },
+                {
+                  "label": "B",
+                  "text": "to lose a 10t ofmoney because of a bad investment to something"
+                },
+                {
+                  "label": "C",
+                  "text": "to hide one's shirt due to anger or a bad emotion toward somethmg"
+                },
+                {
+                  "label": "D",
+                  "text": "to wear one's shirt properly durmg the time of pandemic"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "type": "choice",
+              "question": "第 頁 , 共 2 月 5 日 ( 五 ) 第 三 節 3 · Which ofthe following is NOT part 0fthe changes during the pandemic.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Rapid digitization of everything."
+                },
+                {
+                  "label": "B",
+                  "text": "High profit earned by the grocery-delivery company."
+                },
+                {
+                  "label": "C",
+                  "text": "Food banks are getting low in demand."
+                },
+                {
+                  "label": "D",
+                  "text": "Loans are on the increase."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 22,
+              "type": "choice",
+              "question": "5 · What does the Ⅱ 0 ng phrase mean.vftechnological trends that were accelerated by the pandemic ” ? (Paragraph 3 )",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "some technological appliances that were •mvented quicker than usual."
+                },
+                {
+                  "label": "B",
+                  "text": "some technological misconducts a were created at a faster rate usual."
+                },
+                {
+                  "label": "C",
+                  "text": "some technological needs that decreased at a faster rate usual"
+                },
+                {
+                  "label": "D",
+                  "text": "some technological developments that were occurnng at a faster rate than usual,"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
             }
           ]
         },
@@ -21474,6 +27628,440 @@ const EXAM_DATABASE = {
           ]
         },
         {
+          "year": 109,
+          "subject": "英文",
+          "filename": "政大109英文.pdf",
+          "pdfUrl": "../政大企管所乙組/政大109英文.pdf",
+          "text": "國 立 政 治 大 學 109 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n第 | 頁 , 共 6 頁\n英 文\n考 試 時 間 2 月 7 日 ( 五 ) 第 一\n共 同 科\n二 節\n系 所 別\n考\n試 科 目\nChoose the best answer for each question.\n選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分\nVocabuIary ( 30 % )\nthat the island may be named after a figure Greek mythology; others believe there's\nSome scholars\na different source Of origin.\n(D) convict\n(A) condemn (B) console\n(C) contend\ntO check progress Of its projects, SO now things run under\n2 ·\nThe institution has developed a monitoring\nthe system smoothly.\n(A) dedication\n(D) transparency\n(B) mechanism\nprojectl()\n3 ·\nAs the number Of people coming for wor from suburban areas explodes, commuter traffic\nthe city's\nmajor roads every morning.\n(A) formulates\n(B) manipulates (C)navigates\n(D) para Yzes\n4 ·\nlt's generally believed that children's\ntha IS OW the are educated treated, may influence them\nfor a lifetime.\n(B ) therapy\nupbringing 一 (DIvitaIity\n(A) sentiment\n鬥\nattitude, s if he were more important and\n5 ,\nThe supervisor treats is, staff with an unpleasantly\nintelligent than Others\n(B) condescending (C) conscientious (D) conspicuous\n(A) consti tuent\nand could be depleted soon That's why sustainability\n6 ·\nMOSt natural resources on our planet are\nbecomes an impoflan\nt lS.su ·\n(A) fi nite\n(B) ospitable\niberate\n(D) neutral\nsetbackÅ the athlete did not give and\nthrough the half-year training,\n7 ·\nDespite a number 0f\neventually breaking record in the triathlon.\n(B) reconciled••••••••(C) speculateda••••—(D tranquilized\n(A) perseve red\nin a local church, where they are provided with necessities and well\n8 ·\nThe stom's survlvors tOOk\nprotected.\n(A) prescription\n(B) radiation\n(C) sanctuary (D) turmoil\n9.\nBerber iS\ntO Morocco and entirely distinct 丘 om Arabic music.\n(A) objective\n(B) indigenous\n(C) conservative (D) maladjusted\nOf a child is one Of the most horrible crimes a person can commit.\n10 , The\n(A) abduction\n(B) abstraction\n(C) diffusion\n(D) attainment\n11. Artists use\nin their paintings tO make them appear balanced.\n(B) rift\n(A) temperament\n(C) symmetry (D) impediment\n12 · After taking a ballet class, the professional basketball player appreciated the dancers\n(A) proscription\n(B) anemia\n(D) stamina\n(C) contention\n、 作 答 於 試 上 者 , 不 予 計 分 。\n試 題 請 隨 卷 繳 交\n\n國 立 政 治 大 學 109 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文\n系 所 別\n共 同 科\n第 頁\n共 6 頁\n考 試 時 問 2 月 7 日 ( 五 ) 第 三 節\n1 3 , Tens of thousands 0f people\n(B) crashed\n(A) required\ntO the town tO take part a music festival•\n(C) flocked\n(D) dissolved\nwould be punished.\n14 · She wamed her children before their visit t0 her uncle that any\n(D) malady\n(C) misbehavior\n(B) malefactor\n(A) malfunction\na long list Of names in her mind•\n15 · AIthough Emma could not read or write, she could\n(A) re stri ct\nⅡ · Grammar ( 20 % )\n(B) retai n\n(C) replica\n(D) revival\nway, he has tO take responsibility\n16 」 o could accept the unfavorable situauon or lghtfo his rights•\nfor himself.\n(A) B oth\nD) Neither\n(C) Either\n(B) Nor\nbecause they honestly don't\n17 · Some people plagiarize because they think they can get away\nknow what it means.\n(D) others so d\nB) so do others C) d0 so 0thers\n(A) others d0 so\n1 8 · For some college freshmen whO feel ex austed after the entrance examination' college gives them an\nopportunity\n(A) 100Se\n(B) to loose\n(D) to let loosen\n(C) to let loose\na healthy start t0 the day means a hearty breakfast•\n19 , Not everyone is hungry in the mornmg' but for\n( those 、 ho are\n(C) who are\n(B) those\n(A) whom\n20 · Sharing yo \" 「 t 、 0 f001i ” g , 'ith othe may f001 like laying YO \" 「 ody 0 \" 0 dartboard' waiting to\n(A) hit\n21. The door\n(A) which\n(B) hit i\n(D) get you hit i\n(C) geV hit\nthey entered the building was marked \"NO Entrance•'\n(B) through which (C) that\nand Ⅰ feel terrible, t00 」\n22 · James is very upset,\n(D) where\nhim so directl ihat Ⅰ already have a boyfriend•\n(A) to 1 d\n(C shouldn t tell (D shouldn't have\n(B) have toid\nbullied at that suburb.\nten children\n23 · The survey indicates that one\n(A) in … is\n(D) by … are\n(C) at … are\n(B) with … is\nsubstances banned by the league' such as anabolic steroidS' diuretics and\n24 · Urine tests are widely used\ncertain stimulants.\n(A) detects\n(C) detected\n(B) to detect\n25. Tokyo will host the 2020 Olympic Games because it got\n(D) detecting\nin2018.\n(B) less support than any city\n(A) as much support as any city\n(C) more support than any other city (D) least support\n\n國 立 政 治 大 學 川 9 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文\n系 所 別\n共 同 科\n考 試 時 間 2 月 7 日 ( 五 ) 第 三 節\nIII. Reading Comprehension ( 20 % )\nPassage 1\nA universal basic lncome is a g()vernment guarantee that each citizen receives a\nintention behind the payment is t0 provide financial security and cover the basic cost of living• The concept has\n, egai ” ed popularity “ 0 ” ay t0 0 “ t jOb losses 00 , ” ed by technology• P10 \" , differ 0 \" 丶 , ho 「 000i \" “ the i ” 00 , 0 ·\nSome would pay every citizen, regardless 0f income• Others would only pay those who are belo 、 the po 、 ℃ y\nli ” 0 , whether they are working or not• The government sends the check' but plans differ 0 who funds the\nincome. some plans call for a tax increase on the wealthY' while others say corporations should be taxed•\no-founder Chris Hughes outline is 、 plan in his b00k \"Fair Shot• ” He argues that U•S•\nln 201 Facebook c\n0 丶 0 丶 0 : : 、 aki , 屵 ~ 5 , 000 0d0 0 、 0 丶 should 「 000 讨 0 0 0 00d 00 、 0 of $ 500 0\nworkers, students, and c\nelse is struggling t0\ngroup Of people are getting extremely wealthy while everyone\nmonth because \"a small\nmake ends meet.\" The increasln number Of positions in part-time' contrac 一 temporary jobs can't provide\n0 ” 0 \" gh f0 , 、 d000 \" t , ta ” da 「 fl , 丶 i ” g · Mark 7 」 0k0 「 ånd Bill Gates ag 「 00 : - They 0 「 g \" 0 that 0 \" to 、 atio ” ,\nrobotics, and artificial inte ligence have 、 damentally changed t e structure of the economy' and 0\nunlversal income iS the onl solution•\np 「 0p0 \" 0 \" t , argue tha an unconditional basic i \" 00 \" 、 e would e ” 0b1 workers to 丶 for a better job 0 ,\nimprove their ,0 「 ketabili bv going ack to school• lt ” 0 ㄖ d , 0 「 0 ” 、 、 , 0 the p 「 0 le , 0 , of 0 丶 isting 、 01f , 0\nponents argue that it\ncas payment t at can cut down on Howeve , op\nprograms with a simple\nwould create inflation if everyone suddenl received a basic income + igher pnces would soon make the basics\nthe bOttom Of the income pyramiå•ln the long run' a uarante\ned income would not ralse\nunaffordable to those at\nipation rate.\ntheir standard 0f living• Moreover' it could alling labor forc partic\nited states, Canada, and\nlJniversal basic income is experimental in ∕ eral countries' including the Un\nFinland. lt's t00 early t0 tell if these pilot programs will work• The universa income's simplicity makes it an\n、 velf 、 åre programss&lé!.#s pröponents»yg»»uggested solutions to its several potential\nattractive alternative tO\nlssues.\n26. What is the main problem t0 be addressed in this passage?\n(A) Lack 0f market niche for artificial intelligence•\n(B) Disparity ofemployment rates among nauons•\n(C) Poverty caused by the new economy structure•\n(D) Universal tax inequality betwecn rich and poor•\n27. Which of the following is N()T lrue about universal basic income?\n(A) lt may cause inflation and therefore failto achieve its goals•\n(B) lt is supported by some internationallv renowned entrepreneurs•\n(C) lt is guaranteed tO succeed with higher tax revenue from the wealthy•\n(D) lt reduces bureaucratic procedures inherent in existing welfare programs•\n\n國 立 政 治 大 學 川 9 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目\n英 文\n系 所 別\n共 同 科\n考 試 時 間\n第 頁 , 共 6 頁\n2 月 7 日 ( 五 ) 第 一\n, 二 即\n28. Who would receive money from the said plan?\n(A) Charities.\n(B) lndividuals.\n(C) Corporations.\n(D) Governments.\n29 」 n what way could the plans be similar across countries?\n(A) When the scheme kicks off.\n(B) Who disseminates the money.\n(C) Where the funding comes from.\n(D) What qualifies someone to be paid.\n30. If the proposed plan works, what may. ecome obsolete?\nedia.\n(A) Popular social m\nrobot1CS.\n(B) Automation and\n(C) National income ta systems.\n(D) Current social we are programs.\nPassage 2\nAndrei Gromyko's career in the SO iet govemment has spanned well over twenty years. The press\ngenerally disliked Gromyk0, Om som • 一 fthem called \"Stoneface. ”\nle was not talkative when dealing with\nthe media, a characteristic that nraged reporters. At the negotiatio table GrOl 'kO was very witty, friendly, and\neven charming; however he CO ld alSO be an lron-wil)geuaegotlator, if necessa .lt is probably this iron will\nthat assured his survival\nas a ma or,political figure in Russia.\nGromyk0 was born a Belorussian village, the son Of a peasant, and attended an agricultural sch001 in\nMinsk. Though graduated with a degree 每 economi , heN+s!yglyl»interested in politics. Recognizing the\nbetter opportunities in the Foreign Office, he entered that branch 0f the SOViet government in 1939 」 n 1940\nGromyko was sent tO Washington, D.C 一 tO serve the embassy there. His solid competence and loyalty won\nStalin's confldence.\nAs the war stretched on, Gromyko was trusted more and more. He was with Stalin at the Yalta conference,\nwhere the three superpowers Of the United States, Britain, and Russia agreed on final strategies för wmning the\nwar. He adjusted quicklv t0 the new relationships betwecn these three powers after the end 0f the war. Gromyk0\nwas a vital member 0f the postwar conferences. He helped write the founding charter for the United Nations,\nand was appointed as the first SOViet ambassador tO the United Nations. Appointed foreign mimster under\nMaIenkov, Gromyk0 served through the de-Stalinization period and was involved in the events of the\nKhrushchev years until the coming of the Gorbachev regimc in 1985 ·\nThe combination of loyalty, competence, long service, and tight-lipped seriousness made Gromy'k0 sound\ndull, but he was far from dull. lle developed a great taste for American and British culture during his years of\n\n國 立 政 治 大 學 109 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n第 頁 , 共 6 頁\n考 試 時 問 2 月 7 日 ( 五 ) 第 :\n英 文\n共 同 科\n系 所 別\n一 即\n考 試 科 目\nservice as ambassador; he became an expert on and British 丘 political\ndealings down t0 the popular culture 0f b0th countries• ObviouslY' some 0f this knowledge was required for his\nposition, but he pursued this knowledge with relish• He could read' speak' and English quite well' and he\ndelighted in quoting Shakespeare and R0bert Frost at well-timed moments• is much more to this\nparadoxical man than we might guess from our occasional glimpses 0f him as a vague figure in the background\nat press conferences.\n31. Which of the following is the main idea 0f the passage?\n(A) Discussing the virtues 0f loyalty•\n(B) Describing Gromyk0's relationship t0 the press•\nkO's rise tO the pos 10 1 Of foreign minister\n(C) Tracing Gromy\n(D) Explaining Gromyk0's adaptability t0 Western culture•\n32 · We can infer om the passage that—\n(A) Gromyk0 was largeTy responsible for the success 0f the Yalta Conferenc\n(B) GromykO remained successful because he had proved a aptable t0 the ever-changing power structure in\nRussia.\n(C) Gromyk0 was the second most powerful officiafin Russia•\n(D) Gromyko was more interested ln art than in diplomacy•\n33 · Which of the following conclusion does this passage support?\n(A) Gromyk0 was made bitter by long service•\n(B) Gromyk0 was successful because was always willing t0 comprormse•\n(C) Russia chose 0 y \"stone-faced ” diplomatsto serve the United Nations•\nmpetence are necessary for success in diPlOmatiC circ es•\n(D) Loyalty and co\n34 · As used in this passage, what does the word relish mean?\n(A) Fervor.\n(B) Sustenance.\n(C) Boredom.\n(D) Sufficiency.\n35 · Which of the following is NOT true about Gromyk0?\n(A) Gromyk0 was an important figure 0f the postwar conferences•\n(B) Gromyko was fluent in both Russian and English•\n(C) Gromyk0 was renowned for his negotiating skills•\n(D) Gromyk0 was a very eloquent diplomat when dealing with the press•\n\n考 試 科 目\n國 立 政 治 大 學\n英 文\n109 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n系 所 別\n共 同 科\n第 L 頁 , 共 6 頁\n考 試 時 間 2 月 7 日 ( 五 ) 第 三 節\nIV. Writing ( 30 % )\nIf you could go back in time and start your college life all o 、 er again• what would be one thing you would\nlike to change (e.g• a different major/college/habit)? Why do you want to change it? How would you go about\ndOing it? Please write an essay Of about 300 words to answer the above questions•\n",
+          "questions": [
+            {
+              "number": 1,
+              "type": "choice",
+              "question": "(B) mechanism projectl() 3 · As the number of people coming for wor from suburban areas explodes, commuter traffic the city's major roads every morning.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "formulates"
+                },
+                {
+                  "label": "B",
+                  "text": "manipulates"
+                },
+                {
+                  "label": "C",
+                  "text": "navigates"
+                },
+                {
+                  "label": "D",
+                  "text": "para Yzes"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "type": "choice",
+              "question": "4 · It's generally believed that children's tha IS OW the are educated treated, may influence them for a lifetime. (B) therapy upbringing 一 (DIvitaIity",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "sentiment 鬥 attitude, s if he were more important and 5 , The supervisor treats is, staff with an unpleasantly intelligent than Others"
+                },
+                {
+                  "label": "B",
+                  "text": "condescending"
+                },
+                {
+                  "label": "C",
+                  "text": "conscientious"
+                },
+                {
+                  "label": "D",
+                  "text": "conspicuous"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "type": "choice",
+              "question": "(A) perseve red in a local church, where they are provided with necessities and well 8 · The stom's survlvors tOOk protected.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "prescription"
+                },
+                {
+                  "label": "B",
+                  "text": "radiation"
+                },
+                {
+                  "label": "C",
+                  "text": "sanctuary"
+                },
+                {
+                  "label": "D",
+                  "text": "turmoil"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "type": "choice",
+              "question": "9. Berber iS to Morocco and entirely distinct 丘 om Arabic music.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "objective"
+                },
+                {
+                  "label": "B",
+                  "text": "indigenous"
+                },
+                {
+                  "label": "C",
+                  "text": "conservative"
+                },
+                {
+                  "label": "D",
+                  "text": "maladjusted"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "type": "choice",
+              "question": "of a child is one of the most horrible crimes a person can commit. 10 , The",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "abduction"
+                },
+                {
+                  "label": "B",
+                  "text": "abstraction"
+                },
+                {
+                  "label": "C",
+                  "text": "diffusion"
+                },
+                {
+                  "label": "D",
+                  "text": "attainment"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "type": "choice",
+              "question": "(A) malfunction a long list of names in her mind• 15 · Although Emma could not read or write, she could",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "re stri ct Ⅱ · Grammar ( 20 % )"
+                },
+                {
+                  "label": "B",
+                  "text": "retai n"
+                },
+                {
+                  "label": "C",
+                  "text": "replica"
+                },
+                {
+                  "label": "D",
+                  "text": "revival"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "type": "choice",
+              "question": "(A) hit 21. The door",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "which"
+                },
+                {
+                  "label": "B",
+                  "text": "hit i (D) get you hit i"
+                },
+                {
+                  "label": "C",
+                  "text": "geV hit they entered the building was marked \"NO Entrance•' (B) through which (C) that and Ⅰ feel terrible, t00 」 22 · James is very upset,"
+                },
+                {
+                  "label": "D",
+                  "text": "where"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "type": "choice",
+              "question": "III. Reading Comprehension ( 20 % ) Passage 1 A universal basic lncome is a g()vernment guarantee that each citizen receives a intention behind the payment is to provide financial security and cover the basic cost of living• The concept has , egai ” ed popularity “ 0 ” ay to 0 “ t jOb losses 00 , ” ed by technology• P10 \" , differ 0 \" 丶 , ho 「 000i \" “ the i ” 00 , 0 · Some would pay every citizen, regardless of income• Others would only pay those who are belo 、 the po 、 ℃ y li ” 0 , whether they are working or not• The government sends the check' but plans differ 0 who funds the income. some plans call for a tax increase on the wealthY' while others say corporations should be taxed• o-founder Chris Hughes outline is 、 plan in his b00k \"Fair Shot• ” He argues that U•S• In 201 Facebook c 0 丶 0 丶 0 : : 、 aki , 屵 ~ 5 , 000 0d0 0 、 0 丶 should 「 000 讨 0 0 0 00d 00 、 0 of $ 500 0 workers, students, and c else is struggling to group of people are getting extremely wealthy while everyone month because \"a small make ends meet.\" The increasln number of positions in part-time' contrac 一 temporary jobs can't provide 0 ” 0 \" gh f0 , 、 d000 \" t , ta ” da 「 fl , 丶 i ” g · Mark 7 」 0k0 「 ånd Bill Gates ag 「 00 : - They 0 「 g \" 0 that 0 \" to 、 atio ” , robotics, and artificial inte ligence have 、 damentally changed t e structure of the economy' and 0 unlversal income iS the onl solution• p 「 0p0 \" 0 \" t , argue tha an unconditional basic i \" 00 \" 、 e would e ” 0b1 workers to 丶 for a better job 0 , improve their ,0 「 ketabili bv going ack to school• It ” 0 ㄖ d , 0 「 0 ” 、 、 , 0 the p 「 0 le , 0 , of 0 丶 isting 、 01f , 0 ponents argue that it cas payment t at can cut down on Howeve , op programs with a simple would create inflation if everyone suddenl received a basic income + igher pnces would soon make the basics the bOttom of the income pyramiå•In the long run' a uarante ed income would not ralse unaffordable to those at ipation rate. their standard of living• Moreover' it could alling labor forc partic ited states, Canada, and lJniversal basic income is experimental in ∕ eral countries' including the Un Finland. It's t00 early to tell if these pilot programs will work• The universa income's simplicity makes it an 、 velf 、 åre programss&lé!.#s pröponents»yg»»uggested solutions to its several potential attractive alternative to lssues. 26. What is the main problem to be addressed in this passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Lack of market niche for artificial intelligence•"
+                },
+                {
+                  "label": "B",
+                  "text": "Disparity ofemployment rates among nauons•"
+                },
+                {
+                  "label": "C",
+                  "text": "Poverty caused by the new economy structure•"
+                },
+                {
+                  "label": "D",
+                  "text": "Universal tax inequality betwecn rich and poor•"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "type": "choice",
+              "question": "27. Which of the following is N()T lrue about universal basic income?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "It may cause inflation and therefore failto achieve its goals•"
+                },
+                {
+                  "label": "B",
+                  "text": "It is supported by some internationallv renowned entrepreneurs•"
+                },
+                {
+                  "label": "C",
+                  "text": "It is guaranteed to succeed with higher tax revenue from the wealthy•"
+                },
+                {
+                  "label": "D",
+                  "text": "It reduces bureaucratic procedures inherent in existing welfare programs•"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "type": "choice",
+              "question": "第 頁 , 共 6 頁 2 月 7 日 ( 五 ) 第 一 , 二 即 28. Who would receive money from the said plan?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Charities."
+                },
+                {
+                  "label": "B",
+                  "text": "lndividuals."
+                },
+                {
+                  "label": "C",
+                  "text": "Corporations."
+                },
+                {
+                  "label": "D",
+                  "text": "Governments."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "type": "choice",
+              "question": "29 」 n what way could the plans be similar across countries?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "When the scheme kicks off."
+                },
+                {
+                  "label": "B",
+                  "text": "Who disseminates the money."
+                },
+                {
+                  "label": "C",
+                  "text": "Where the funding comes from."
+                },
+                {
+                  "label": "D",
+                  "text": "What qualifies someone to be paid."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "type": "choice",
+              "question": "30. If the proposed plan works, what may. ecome obsolete? edia.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Popular social m robot1CS."
+                },
+                {
+                  "label": "B",
+                  "text": "Automation and"
+                },
+                {
+                  "label": "C",
+                  "text": "National income ta systems."
+                },
+                {
+                  "label": "D",
+                  "text": "Current social we are programs."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "type": "choice",
+              "question": "Passage 2 Andrei Gromyko's career in the so iet govemment has spanned well over twenty years. The press generally disliked Gromyk0, Om som • 一 fthem called \"Stoneface. ” le was not talkative when dealing with the media, a characteristic that nraged reporters. At the negotiatio table GrOl 'kO was very witty, friendly, and even charming; however he CO ld alSO be an lron-wil)geuaegotlator, if necessa .It is probably this iron will that assured his survival as a ma or,political figure in Russia. Gromyk0 was born a Belorussian village, the son of a peasant, and attended an agricultural sch001 in Minsk. Though graduated with a degree 每 economi , heN+s!yglyl»interested in politics. Recognizing the better opportunities in the Foreign Office, he entered that branch of the SOViet government in 1939 」 n 1940 Gromyko was sent to Washington, D.C 一 to serve the embassy there. His solid competence and loyalty won Stalin's confldence. As the war stretched on, Gromyko was trusted more and more. He was with Stalin at the Yalta conference, where the three superpowers of the United States, Britain, and Russia agreed on final strategies för wmning the war. He adjusted quicklv to the new relationships betwecn these three powers after the end of the war. Gromyk0 was a vital member of the postwar conferences. He helped write the founding charter for the United Nations, and was appointed as the first SOViet ambassador to the United Nations. Appointed foreign mimster under MaIenkov, Gromyk0 served through the de-Stalinization period and was involved in the events of the Khrushchev years until the coming of the Gorbachev regimc in 1985 · The combination of loyalty, competence, long service, and tight-lipped seriousness made Gromy'k0 sound dull, but he was far from dull. lle developed a great taste for American and British culture during his years of 第 頁 , 共 6 頁 考 試 時 問 2 月 7 日 ( 五 ) 第 : 一 即 service as ambassador; he became an expert on and British 丘 political dealings down to the popular culture of b0th countries• ObviouslY' some of this knowledge was required for his position, but he pursued this knowledge with relish• He could read' speak' and English quite well' and he delighted in quoting Shakespeare and R0bert Frost at well-timed moments• is much more to this paradoxical man than we might guess from our occasional glimpses of him as a vague figure in the background at press conferences. 31. Which of the following is the main idea of the passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Discussing the virtues of loyalty•"
+                },
+                {
+                  "label": "B",
+                  "text": "Describing Gromyk0's relationship to the press• kO's rise to the pos 10 1 of foreign minister"
+                },
+                {
+                  "label": "C",
+                  "text": "Tracing Gromy"
+                },
+                {
+                  "label": "D",
+                  "text": "Explaining Gromyk0's adaptability to Western culture•"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "type": "choice",
+              "question": "32 · We can infer om the passage that—",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Gromyk0 was largeTy responsible for the success of the Yalta Conferenc"
+                },
+                {
+                  "label": "B",
+                  "text": "GromykO remained successful because he had proved a aptable to the ever-changing power structure in Russia."
+                },
+                {
+                  "label": "C",
+                  "text": "Gromyk0 was the second most powerful officiafin Russia•"
+                },
+                {
+                  "label": "D",
+                  "text": "Gromyko was more interested In art than in diplomacy•"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 15,
+              "type": "choice",
+              "question": "33 · Which of the following conclusion does this passage support?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Gromyk0 was made bitter by long service•"
+                },
+                {
+                  "label": "B",
+                  "text": "Gromyk0 was successful because was always willing to comprormse•"
+                },
+                {
+                  "label": "C",
+                  "text": "Russia chose 0 y \"stone-faced ” diplomatsto serve the United Nations• mpetence are necessary for success in diPlOmatiC circ es•"
+                },
+                {
+                  "label": "D",
+                  "text": "Loyalty and co"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "type": "choice",
+              "question": "34 · As used in this passage, what does the word relish mean?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Fervor."
+                },
+                {
+                  "label": "B",
+                  "text": "Sustenance."
+                },
+                {
+                  "label": "C",
+                  "text": "Boredom."
+                },
+                {
+                  "label": "D",
+                  "text": "Sufficiency."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "type": "choice",
+              "question": "35 · Which of the following is NOT true about Gromyk0?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Gromyk0 was an important figure of the postwar conferences•"
+                },
+                {
+                  "label": "B",
+                  "text": "Gromyko was fluent in both Russian and English•"
+                },
+                {
+                  "label": "C",
+                  "text": "Gromyk0 was renowned for his negotiating skills•"
+                },
+                {
+                  "label": "D",
+                  "text": "Gromyk0 was a very eloquent diplomat when dealing with the press•"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            }
+          ]
+        },
+        {
           "year": 108,
           "subject": "微積分",
           "pdfUrl": "../政大企管所乙組/政大108.pdf",
@@ -22004,6 +28592,415 @@ const EXAM_DATABASE = {
           ]
         },
         {
+          "year": 108,
+          "subject": "英文",
+          "filename": "政大108英文.pdf",
+          "pdfUrl": "../政大企管所乙組/政大108英文.pdf",
+          "text": "國 立 政 治 大 學 108 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文\n系 所 別 共 同 科\n第 丨 頁 , 共 5 頁\n考 試 時 間 2 月 18 日 ( 一 ) 第 2 節\nVocabulary ( 30 % ) Choose the best answer for each question and write the corresponding letter on the\nanswercard. 選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分\nMany people doing extra j0bs outside their regular j0bs t0\n(B) restrict\n(A) supplement\n(C) presume\ntheir incomes.\n(D) intervene\nbetween the unions the employers.\n2 ·\n3 ·\n4.\n5.\n6.\n7.\n8 ·\n9 ·\n10.\n11.\n12 ·\n13.\n14.\nAn independent advisor has been brought in t0\n(A) legislate\n(B) conciliate\n(C) participate (D) subordinate\nto the stadium and are allowed its use free Of\nThey are assigned t0 a parking 10t\ncharge ·\n(B) adgacent\n(A) consequent\nOur new supervisor wants us tO take\n(B) empiriclsm\n(A) complimen\nt\nabsorbed an\nMinerals can be\n(C ultimate\n(C) practitione\n(D ) dominant\nin trying tO solve the problem.\n(D) initiative\nby the b0d in a variety 0f different forms.\n(A) utilized\nB assessed\n.(C) inferred\nTO ease financial difficulties, farmers ouTd be\n(C) compensated\n(B) exploite\n(A) diminished\nMary's job will be hept 0p0 \" 「 0 : return after\n(C) conceivable\n(B) matern ty\n(A) successor\nMany developing ountries are already battling t0\nC) eradicate\nB fluctuate\n(A) i 11 ustrate\nLike most Other international companies with a rigid\nstrictly defined duties.\n一 (D) disiorted\nfor their loss ofsubsidies.\n(D) simulate\nleave\n) extemal\nmalarra and Other m or diseases.\n(D) penetrate\nworkers and managers had\n(D) hierarchy\n(A) academy\nFinancial\nperformance\n(A) in centive s\n(B commodity\n(C ln rastructure\nare in monetary form and help in mouvating the people for better\n(B) controversre\n(D) mini stri e s\nC) enorrnlfie\nThe increase in pay costs was hugely\n(B) engaged\n(A) retrieved\nTO use a sporting\n(B) incident\n(A) termination\n(C) sought\nby higher productivity.\n(D) offset\nmiddle age is like half-time at a football match•\n(C) analogy\n(D) contrast\nGovernment officials visited the earthquake zone on Thursday moming tO help\nemergency supplies.\n(C) anticipate (D) impose\n(B) coordinate\n(A) deviate\nThe first stars began to form when hydrogen and helium gas left over from the Big Bang\nthe\nintO dense clouds.\n(B) CO nducted\n(A) aggregated\n(D) prohibited\n(C) immigrated\n\n國 立 政 治 大 學 川 8 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考\n試 科 目 英 文\n系 所 別 共 同 科\n第 z 頁 , 共 5 頁\n考 試 時 間 2 月 18 日 ( 一 ) 第 2 節\n1 5 · The victim's wife made emotional public appeal on her husband's\n(A) context\nII. Grammar ( 20 % )\n(B) erosion\n(C) affect\n(D) behalf\n16. Jason is very good at swimming\nhiS younger sister does not even dare tO go near a\npool.\n(A) while\n(B) because\n17 · Yo should not underestimate her achievement• lt\n(C) in spite of\na lot of efforts\n(D) after\na new company.\n. to establish\n· to establish (C) takes ·\n(A) take · … establishing (B) have taken ·\n· establish\n(D) taking ·\n1 8 · This book is centrally\nhe history 0f Engian You should read it if you are interested i\nknowing what happened in England the 15th century•\n(A) concerned t0\nB) concern\n(C) concerned with (D) concerns\n19.\nexperience different culture all her i e;•she was thrilled find that a foreign compan\noffered her a chance tO work abroa\n(A) Want to\n) She wants t\n(B) Hav•ng wanted tO\nyou can meet people from differen countries•\n20 · This is an internati nal city\nWher e\n(D) Wanted to\n(D) who\n(A) when\n21.\n(A) What\n(B) wh1Ch\ndelights he arents OSt is her decision not tO gi up easil\n1\n(B) How\nple fal Ⅲ d0 they realize the value 0f health.\n22 · ——P eo\n(A) Until\n(B) UntiI not\n(C) Wh\n(C) Not ecause\n23. We need yo approval r e ly. Please respond t0 our e-mail\nsoon\n(D)That\n(D) Not until\n(D) as possible ,\n(B)as.\n· as possibl\n(A) as\n· as can you\nwas the entrance ex\n. that (B) SO easy · … that\n(A) So difficult ·\nas possibly\n(C) as\n24 ·\nonly empercent 0f all participants passed it•\n· if (D) So easy ·\n(C) So difficult ·\nif\n25 · The manager had a serious argument with him yesterday• But ten minutes ago they walked in the 0 伍 c\ntogether happily,\n(A) as\nㄦ Reading Comprehension\nPassa e 1\nnothing had happened.\n(B) as long as\n(C) as if\n(D) as such\n20 % Choose the best answer for each question.\nRoboScience, a UK company specializing in commercial robotic technology' recently launched its R0b0Dog\nthe world's most powerful, most advanced and largest commerciallegged robot• A small team of highly-skilled\n\n國 立 政 治 大 學 108 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文\n系 所 別 共 同 科\n第 頁 , 共 5 頁\n考 試 時 問 2 月 18 日 ( 一 ) 第 2 節\npecialists created the RoboDog in 0 y seven months using a state-of-the-art computer-aided design tool•\nechnical and design breakthroughs made during the creation 0f this remarkable new robot will the platform\nor next-generation lightweight robots.\nMark Oates, the co-founder and marketing director of R0b0Science said, \"Alllegged robots ow for sale are\nOthing more than entertainment. This is advanced computer animal form · it's history in the making• 丆\nave done what was thought impossible - creating a robot that is light and strong, yet large enough tO show the\nrue potential 0f legged robotics that are genuinely useful t0 human life•\" The R0b0Dog will be sold as a hand-\nade limited edition product tailored tO the customers' requirements.\nThe RoboDog is the size of adult Labrador and is powerful enough t0 ralse itself from the ground carrying\nfive-year old child. lts sophisticated motor capabilities-an alancing software allow lt t0 climb obstacles and\nsmotion 0 ” d 0010 tecuon sensors 0 ” able it t0 find 0 ” d kick · otba ㄦ lt connects t0\nerform handstands, and it\nnetwork, and c be controlled om a pc• t can also recognize sixty oral commands•\ne lnternet Via a wireless\nanies in fields as diverse as\ntend t0 license-elements 0f the R0b0Dog tec og t0 comp\nmanufacturers in\nndustrial automation, special 一\nects, security and militaryservices. For companre struggling with the limitations\nroves that legged robots can\nf current robotic technolog , th1S can be the s ution. The creation 0fR0b0Dog als\n26 · What is this reading mainly ab t?\n(A) The benefits 0f 0b0ts t0 the environment\nn of robotic pets •n hun 、 an iife\n(B) The creatio\nOf computer in next-generation robots\n(C) The power\nvelopment in commercl robots\n(D) The new de\n27 · What is the purpose ofthe second and third paragraphs?\n(A) TO illustrate how R0b0Dog can help create new forms 0f entertainment\n(B) To show the capability 0f R0b0Dog in performing complex sks\n(C) TO give examples ofthe increasing POPUlantY 0f RO 0Dog\n(D) TO explain why R0b0Dog is useful in providing high quality child care\n28 · Which of the following is closest in meaning t0 the phrase \"in the making ” in the second paragraph?\n(A) Tailoring t0\n(B) Cutting-edge\n(C) lmporting\n(D) Taking place\n29 · After which paragraph would the following sentence best be placed? \" all' the loss ofa robotis an\ninconvenience; the death Ofa ma being a tragedy\n(A) The first paragraph\n(B) The second paragraph\n\n國 立 政 治 大 學 108 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文\n(C) The third paragraph\n(D) The last paragraph\n系 所 別 共 同 科\n第 頁 , 共 5 頁\n考 試 時 間 2 月 18 日 ( 一 ) 第 2 節\n30 · Which of the following feature about RoboDog is NOT mentioned in the passage?\n(A) Generating electricity for power stations\n(B) FoIIowing numerous voice commands\n(C) Moving and balancing on its front feet\n(D) CIimbing and lifting heavy weights\nPassa e 2\nAs we roll into 2019 , many people will e trying out new ie plans. For many 0f us, sticking t0 a nut-filled,\nediterranean-stylf diet 、 ill only last 0 , 0 of days befo 「 0 、 0 return to the : 001 , , of\nurger-free, fish-heavy M\n、 heesecake and cheese boards. Thoug eating right over the long-terrn +educe the risk\nOf cardiovascular\nles a out hOW a fluctuating-dietar lan impacts our heart health.\nroblems, we know much\nA research team fro\nm urdue Universit m the_y S set out 0 nvestigate the effect Of fluctuating fOOd\nlabits on markers Of cardiovascular diseas TO investigate 丶 the scientlsts inspected data om tWO previous studies\nintO dietary interventions c rried out by th same group ofresearchers a Purdue Univ rsity. The participants Of\nhese studies followed one 0 two healthy eating pattems, b0th ofwhich ere rich in uits, vegetables, and wh01e\nrains. Participants followed the eating patterns for 5 or 6 weeks. After is periOd ••t e scientists assessed their\nls of fats. FoIIowing the 5 一\nardiovascular risk by measurin a range 0 arameters such as blOOd ressure and leve\nweeks Of dieting, participants ent back tO eir standard eating atterns for further 4 weeks. Then, after\nanother cardiovascular assessment, they were res on thehealthy dietary plans for an additional 5 一 6 weeks.\nFinally, they had one more check p the end 0f this penod.\nThe analysis showed that, as expected, the cardiovascular markers improved whe\nn the indivi dual stuck to\nhe healthy diet. Then, 0 \" 00 they had et 4. , 4. 龕 thful eating , 0 \" 0 , the bio 、 , ke ” b000 , e less\nfavorable again. Then, once the healthful dlets were restafied, the metabolic markers once again improved.\nOveraII, the results are bittersweet; they show that just a few weeks 0f dietary change can produce measurable\nimprovements in health markers. On the flip side, after just a few weeks following the abandon-ment Of a new diet,\nhose benefits are lost. However, if a person restarts their healthful eating plan, the benefits can be won back the\nsame short amount Of time.\nMore research will be needed t0 explore whether YO-YO dieting has impact on long-term health. Some\nstudies have shown that losing and gaining weight again in a or weight cycling, could cause stress t0 the\n、 ardiovascular system. However, the evidence iS certainly not overwhelming, and some scientists question\nhether weight cycling has any adverse effects at all.\n\n國 立 政 治 大 學 108 學 年 度 碩 士 暨 碩 士 在 職 專 班 招 生 考 式 式 題\n第\n頁\n共\n頁\n試 科 目 英 文\n系 所 別 共 同 科\n考 試 時 間 2 月 18 日 ( ) 第 2 節\n31.\nWhat is the best way to summarize the reading passage?\n(A) The health benefit of a Mediterranean-style diet\n(B) The challenge of sticking to a strict eating pattern\n(C) The effect of diet changes on cardiovascular health\n(D) The adverse impact of weight cycling and stress\n32.\nAccording tO the passage, how did the scientists determine the improvement of the participants' health?\n(A) By examining a number of bio parameters\n(B) By inspecting the types of od they consumed\n(C) By measuring their changes in body weight\n(D) By identifying the dietary interventionS'théYYece•ved\n33 ·\nWhich of the following is closest in meaning to the wor t\\' tandard ” in the second paragraph?\n(A) Hi gh-quality\n(B ) Ordinary\n(C) ControIIed\n(D) Wholesome\n34 ·\nWhich of the foll wing statement s true about the new study described in the passage?\n(A) lt suppons th Åbandonmen of the meat-free and nut-filled diet.\n(B) lt indicates that fluctuating ating patterns may have heal\nbenefits.\n(C) lt involved t\nWO revious Of researchers at purdue mversity.\n(D) lt shows that the amount oftlme devoted to a new diet · a cruci factor.\n35 ·\nWhat is the main idea the last paragraph.\n(A) The concept of yo• 0 dieting has beenAuestione by many researchers.\n(B) More evidence is needed to support the negative effects of weigh loss.\n(C) Future research needs 0 focus on the impact of stress on the cardiovascular system.\n(D) The issue of how change ln@ggupattern ffeg_bgart health remains\nunresolved.\nV. Composition ( 30 % )\nWhat do you think is the most difficult problem facing young people in Taiwan nowadays? Please write 「 0\nparagraphs in response to this question. ln the first paragraph, please describe this problem. ln the second, please\nffer potential solutions to it.\n· 乍 式\n答 題\n者 交\n於 請\n題 卷\n上 繳\n予\n不\n",
+          "questions": [
+            {
+              "number": 1,
+              "type": "choice",
+              "question": "between the unions the employers. 2 · 3 · 4. 5. 6. 7. 8 · 9 · 10. 11. 12 · 13. 14. An independent advisor has been brought in to",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "legislate"
+                },
+                {
+                  "label": "B",
+                  "text": "conciliate"
+                },
+                {
+                  "label": "C",
+                  "text": "participate"
+                },
+                {
+                  "label": "D",
+                  "text": "subordinate"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "type": "choice",
+              "question": "(C) immigrated 考 試 科 目 英 文 1 5 · The victim's wife made emotional public appeal on her husband's",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "context II. Grammar ( 20 % )"
+                },
+                {
+                  "label": "B",
+                  "text": "erosion"
+                },
+                {
+                  "label": "C",
+                  "text": "affect"
+                },
+                {
+                  "label": "D",
+                  "text": "behalf"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "type": "choice",
+              "question": "16. Jason is very good at swimming hiS younger sister does not even dare to go near a pool.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "while"
+                },
+                {
+                  "label": "B",
+                  "text": "because 17 · Yo should not underestimate her achievement• It"
+                },
+                {
+                  "label": "C",
+                  "text": "in spite of a lot of efforts"
+                },
+                {
+                  "label": "D",
+                  "text": "after"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "type": "choice",
+              "question": "1 8 · This book is centrally he history of Engian You should read it if you are interested i knowing what happened in England the 15th century•",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "concerned to"
+                },
+                {
+                  "label": "B",
+                  "text": "concern"
+                },
+                {
+                  "label": "C",
+                  "text": "concerned with"
+                },
+                {
+                  "label": "D",
+                  "text": "concerns"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "type": "choice",
+              "question": "(A) What (B) wh1Ch delights he arents OSt is her decision not to gi up easil 1 (B) How ple fal Ⅲ d0 they realize the value of health. 22 · ——P eo",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Until"
+                },
+                {
+                  "label": "B",
+                  "text": "UntiI not"
+                },
+                {
+                  "label": "C",
+                  "text": "Wh (C) Not ecause 23. We need yo approval r e ly. Please respond to our e-mail soon"
+                },
+                {
+                  "label": "D",
+                  "text": "That"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "type": "choice",
+              "question": "(C) So difficult · if 25 · The manager had a serious argument with him yesterday• But ten minutes ago they walked in the 0 伍 c together happily,",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "as ㄦ Reading Comprehension Passa e 1 nothing had happened."
+                },
+                {
+                  "label": "B",
+                  "text": "as long as"
+                },
+                {
+                  "label": "C",
+                  "text": "as if"
+                },
+                {
+                  "label": "D",
+                  "text": "as such"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "type": "choice",
+              "question": "20 % Choose the best answer for each question. RoboScience, a UK company specializing in commercial robotic technology' recently launched its R0b0Dog the world's most powerful, most advanced and largest commerciallegged robot• A small team of highly-skilled 第 頁 , 共 5 頁 考 試 時 問 2 月 18 日 ( 一 ) 第 2 節 pecialists created the RoboDog in 0 y seven months using a state-of-the-art computer-aided design tool• echnical and design breakthroughs made during the creation of this remarkable new robot will the platform or next-generation lightweight robots. Mark Oates, the co-founder and marketing director of R0b0Science said, \"Alllegged robots ow for sale are Othing more than entertainment. This is advanced computer animal form · it's history in the making• 丆 ave done what was thought impossible - creating a robot that is light and strong, yet large enough to show the rue potential of legged robotics that are genuinely useful to human life•\" The R0b0Dog will be sold as a hand- ade limited edition product tailored to the customers' requirements. The RoboDog is the size of adult Labrador and is powerful enough to ralse itself from the ground carrying five-year old child. lts sophisticated motor capabilities-an alancing software allow It to climb obstacles and smotion 0 ” d 0010 tecuon sensors 0 ” able it to find 0 ” d kick · otba ㄦ It connects to erform handstands, and it network, and c be controlled om a pc• t can also recognize sixty oral commands• e lnternet Via a wireless anies in fields as diverse as tend to license-elements of the R0b0Dog tec og to comp manufacturers in ndustrial automation, special 一 ects, security and militaryservices. For companre struggling with the limitations roves that legged robots can f current robotic technolog , th1S can be the s ution. The creation 0fR0b0Dog als 26 · What is this reading mainly ab t?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "The benefits of 0b0ts to the environment n of robotic pets •n hun 、 an iife"
+                },
+                {
+                  "label": "B",
+                  "text": "The creatio of computer in next-generation robots"
+                },
+                {
+                  "label": "C",
+                  "text": "The power velopment in commercl robots"
+                },
+                {
+                  "label": "D",
+                  "text": "The new de"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "type": "choice",
+              "question": "27 · What is the purpose ofthe second and third paragraphs?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "TO illustrate how R0b0Dog can help create new forms of entertainment"
+                },
+                {
+                  "label": "B",
+                  "text": "To show the capability of R0b0Dog in performing complex sks"
+                },
+                {
+                  "label": "C",
+                  "text": "TO give examples ofthe increasing POPUlantY of RO 0Dog"
+                },
+                {
+                  "label": "D",
+                  "text": "TO explain why R0b0Dog is useful in providing high quality child care"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "type": "choice",
+              "question": "28 · Which of the following is closest in meaning to the phrase \"in the making ” in the second paragraph?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Tailoring to"
+                },
+                {
+                  "label": "B",
+                  "text": "Cutting-edge"
+                },
+                {
+                  "label": "C",
+                  "text": "lmporting"
+                },
+                {
+                  "label": "D",
+                  "text": "Taking place"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "type": "choice",
+              "question": "29 · After which paragraph would the following sentence best be placed? \" all' the loss ofa robotis an inconvenience; the death Ofa ma being a tragedy",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "The first paragraph"
+                },
+                {
+                  "label": "B",
+                  "text": "The second paragraph"
+                },
+                {
+                  "label": "C",
+                  "text": "The third paragraph"
+                },
+                {
+                  "label": "D",
+                  "text": "The last paragraph"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "type": "choice",
+              "question": "第 頁 , 共 5 頁 30 · Which of the following feature about RoboDog is NOT mentioned in the passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Generating electricity for power stations"
+                },
+                {
+                  "label": "B",
+                  "text": "FoIIowing numerous voice commands"
+                },
+                {
+                  "label": "C",
+                  "text": "Moving and balancing on its front feet"
+                },
+                {
+                  "label": "D",
+                  "text": "CIimbing and lifting heavy weights"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "type": "choice",
+              "question": "Passa e 2 As we roll into 2019 , many people will e trying out new ie plans. For many of us, sticking to a nut-filled, editerranean-stylf diet 、 ill only last 0 , 0 of days befo 「 0 、 0 return to the : 001 , , of urger-free, fish-heavy M 、 heesecake and cheese boards. Thoug eating right over the long-terrn +educe the risk of cardiovascular les a out hOW a fluctuating-dietar lan impacts our heart health. roblems, we know much A research team fro m urdue Universit m the_y S set out 0 nvestigate the effect of fluctuating fOOd labits on markers of cardiovascular diseas TO investigate 丶 the scientlsts inspected data om tWO previous studies intO dietary interventions c rried out by th same group ofresearchers a Purdue Univ rsity. The participants of hese studies followed one 0 two healthy eating pattems, b0th ofwhich ere rich in uits, vegetables, and wh01e rains. Participants followed the eating patterns for 5 or 6 weeks. After is periOd ••t e scientists assessed their ls of fats. FoIIowing the 5 一 ardiovascular risk by measurin a range 0 arameters such as blOOd ressure and leve weeks of dieting, participants ent back to eir standard eating atterns for further 4 weeks. Then, after another cardiovascular assessment, they were res on thehealthy dietary plans for an additional 5 一 6 weeks. Finally, they had one more check p the end of this penod. The analysis showed that, as expected, the cardiovascular markers improved whe n the indivi dual stuck to he healthy diet. Then, 0 \" 00 they had et 4. , 4. 龕 thful eating , 0 \" 0 , the bio 、 , ke ” b000 , e less favorable again. Then, once the healthful dlets were restafied, the metabolic markers once again improved. OveraII, the results are bittersweet; they show that just a few weeks of dietary change can produce measurable improvements in health markers. On the flip side, after just a few weeks following the abandon-ment of a new diet, hose benefits are lost. However, if a person restarts their healthful eating plan, the benefits can be won back the same short amount of time. More research will be needed to explore whether YO-YO dieting has impact on long-term health. Some studies have shown that losing and gaining weight again in a or weight cycling, could cause stress to the 、 ardiovascular system. However, the evidence iS certainly not overwhelming, and some scientists question hether weight cycling has any adverse effects at all. 第 頁 共 頁 試 科 目 英 文 31. What is the best way to summarize the reading passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "The health benefit of a Mediterranean-style diet"
+                },
+                {
+                  "label": "B",
+                  "text": "The challenge of sticking to a strict eating pattern"
+                },
+                {
+                  "label": "C",
+                  "text": "The effect of diet changes on cardiovascular health"
+                },
+                {
+                  "label": "D",
+                  "text": "The adverse impact of weight cycling and stress"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "type": "choice",
+              "question": "32. According to the passage, how did the scientists determine the improvement of the participants' health?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "By examining a number of bio parameters"
+                },
+                {
+                  "label": "B",
+                  "text": "By inspecting the types of od they consumed"
+                },
+                {
+                  "label": "C",
+                  "text": "By measuring their changes in body weight"
+                },
+                {
+                  "label": "D",
+                  "text": "By identifying the dietary interventionS'théYYece•ved"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "type": "choice",
+              "question": "33 · Which of the following is closest in meaning to the wor t\\' tandard ” in the second paragraph?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Hi gh-quality"
+                },
+                {
+                  "label": "B",
+                  "text": "Ordinary"
+                },
+                {
+                  "label": "C",
+                  "text": "ControIIed"
+                },
+                {
+                  "label": "D",
+                  "text": "Wholesome"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 15,
+              "type": "choice",
+              "question": "34 · Which of the foll wing statement s true about the new study described in the passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "It suppons th Åbandonmen of the meat-free and nut-filled diet."
+                },
+                {
+                  "label": "B",
+                  "text": "It indicates that fluctuating ating patterns may have heal benefits."
+                },
+                {
+                  "label": "C",
+                  "text": "It involved t WO revious of researchers at purdue mversity."
+                },
+                {
+                  "label": "D",
+                  "text": "It shows that the amount oftlme devoted to a new diet · a cruci factor."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "type": "choice",
+              "question": "35 · What is the main idea the last paragraph.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "The concept of yo• 0 dieting has beenAuestione by many researchers."
+                },
+                {
+                  "label": "B",
+                  "text": "More evidence is needed to support the negative effects of weigh loss."
+                },
+                {
+                  "label": "C",
+                  "text": "Future research needs 0 focus on the impact of stress on the cardiovascular system."
+                },
+                {
+                  "label": "D",
+                  "text": "The issue of how change In@ggupattern ffeg_bgart health remains"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            }
+          ]
+        },
+        {
           "year": 107,
           "subject": "微積分",
           "pdfUrl": "../政大企管所乙組/政大107.pdf",
@@ -22530,6 +29527,840 @@ const EXAM_DATABASE = {
               "options": [],
               "answer": "A. Equilibrium exists and is unique under standard monotonicity ($F_{NN}<0, C_y \\in (0,1), I_r<0, m_r<0$)  B. Unstable if $I_y$ is excessively large relative to $(1 - C_y)$ (Keynesian instability / Kaldor condition)  C. $\\Delta G > 0 \\implies y \\uparrow, r \\uparrow, P \\uparrow$; $\\Delta M > 0 \\implies y \\uparrow, r \\downarrow, P \\uparrow$",
               "explanation": "<strong>📖 詳細分析（凱因斯總體結構模型比較靜態）：</strong>\n<br>A. <strong>均衡存在與唯一性：</strong>由生產函數與勞動需求決定總供給曲線 $y = y^s(P)$（因名目工資 $W$ 固定，$\\displaystyle P \\uparrow \\implies \\frac{W}{P} \\downarrow \\implies N \\uparrow \\implies y \\uparrow$，故 AS 嚴格正斜率）；由商品市場與貨幣市場聯立導出總需求曲線 $y = y^d(P)$（通常因 Keynes 利率效果為負斜率）。兩條嚴格單調相反的曲線至多僅有一交點，故均衡存在且唯一。\n<br>B. <strong>不穩定之充分條件：</strong>若投資對所得極度敏感（即<strong>邊際投資傾向 $I_y$ 過大，使得 $C_y + I_y > 1$</strong>，IS 曲線變成正斜率且比 LM 曲線更陡峭），當價格下跌或產出擴張時將引發發散的乘數-加速循環，導致 AD 曲線變成正斜率且比 AS 更平坦，造成動態不穩定。\n<br>C. <strong>比較靜態（假設為正常穩定均衡）：</strong>\n<ul>\n<li><strong>政府支出增加 ($\\Delta G > 0$)：</strong>IS 右移 $\\implies$ AD 右移 $\\implies$ 均衡 <strong>$y \\uparrow$、$r \\uparrow$、$P \\uparrow$</strong>。</li>\n<li><strong>貨幣供給增加 ($\\Delta M > 0$)：</strong>LM 右移 $\\implies$ AD 右移 $\\implies$ 均衡 <strong>$y \\uparrow$、$r \\downarrow$、$P \\uparrow$</strong>。</li>\n</ul>"
+            }
+          ]
+        },
+        {
+          "year": 107,
+          "subject": "英文",
+          "filename": "政大107英文.pdf",
+          "pdfUrl": "../政大企管所乙組/政大107英文.pdf",
+          "text": "國 立 政 治 大 學 107 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文\n第 頁 , 共 6 頁\n系 所 別 同 忄\n考 試 時 間 2 月 2 日 ( 五 ) 第 2 節\nI. Vocabulary: 30% ln each question, please choo the best answer to fillin the blank.\n選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分 。\nPumpkin pie is iconic Thanksgiving dish, and a symbol Ofthe struggle t0\nthrough the harvest holiday.\n(A) revolt (B) define (C) experiment (D) assassinate\nAmerican i dentity\n2 ·\n3 ·\n4 ·\n5 ·\n6 ·\n7 ·\n8 ·\n9 ·\nose who say that Chinese philosophy is lrrational, do not bother t0 read it, and simply dismiss it in\n(A) ecstasy (B) trouble (C) disappointment (D) ignorance\nFew serious scientists doubt that climate change is happenmg, or that it is man-made, but many still have\na hard time graspmg global warmrng, partly«åZ6nvenient way 0f ignoring the\npredicted t0 have.\n(A) destructive (B) dependent (C) re iable (D) positive\nmpact it iS\nAccording tO The OO O C riO , the beings that inhabit remote regions are monsters because they\nare\n, transgressons Of the border tween human and animal.\n(A) fairies (B) soldiers (C) dwarfs (D ybrids\nThe trend t0 apply husband's narne t0 a wife is recent, one 0 the earliest examples bemg in Jane\nAusten's Sense hich Mrs. J0hn Dashwood is o-called t\nher om the more\nsenior Mrs. Dashwood.\n(A) distinguish (B) exclude (C) wlthdraw (D) prevent\nScientific research seem 0 suggest that bees dO have a kind Of consciousness, even myths and\nabout their capacities persist.\n(A)acrimony (B) autonomies (C) authoritres (D)msconceptions\nln the past, strong discipllpe merged intO\nsticking out ofthe side 0f a Wagon.\n· If a man fainted on a march, he'd be tied to a pole\n(A) encouragement (B) punishment (C) productlon (D)gonsumpt1()11\nWith every new expenence, your orgamsm engages in\npattem.\n(A) laboratory (B) abundance (C) inference (D) revolution\nto what's happenmg into a familiar\n10 · The tnumph of scientific progress ld sustained economic growth was no more\nevolution Of b sapiens dominant on the planet.\n(A)responsive (B) economic (C) possessive (D) predetermined\n11. Sartre, Camus and their intellectual compamons rejected religion, staged new and\nchallenged readers to live authentically, and wrote about the absurdity of the world 一 a world wlthout\n、 作 答 於 試 題 上 者 , 不 予 計 分 。\n、 試 題 請 隨 卷 繳 交 。\nRegardless 0f the progress made by prominent African-Amencans, American capitalism is structured t0\n0f society ahead ofthe remamrng marginalized many.\nkeep a white\n(A) commodity (B) segment (C) conjunction (D) savage\nthe\nplays,\n\n國 立 政 治 大 學 107 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n英 文\n考 試 科 目\n系 所 別 ) 司\n第 頁 , 共 6 頁\n考 試 時 問 2 月 2 日 ( 五 ) 第 2 節\npurpose and without value.\n(A) superfluous (B) conforming (C) unnerving (D) meaning\n12 · Crowded, crooked, misaligned and impacted teeth are huge problems that have clear aesthetic\nchewing and lead to decay.\nconsequences, but can alSO\n(A) affect (B) effect (C) enhance (D) dissect\n13 · According to the 18th-century Samurai manualthe ag \" : \"A real man does not think of victory or\ndefeat. He plunges recklessly towards an irrational death. By d0ing this you will\n(A) vanquish (B) slumber through (C) awaken from (D) suffer from\nyour dreams.'\n14 , Health,\nand the willingness and ability tO invest in parenting are not exclusively or inevitably\ndesired in a panner but they are reliably foundattracti e across different popula\ntions.\n(A) hostility (B) mentality (C) brutality (D) fecundity\n15 · Attention is what you use tO\nfocus on.\ndistracting sights and sounds, tO focus on whatever it is you need tO\n(A) paflake in (B) dro\nout (C) depart for )revel •\nⅡ · Grammar: 20 % ln ach question, e choose the best answer t0 fill in the blank.\n16.\ntrying tO sweep away th mystery ormind by attnbutin it tO the mee anisms ofmatter, we must\ngrapple with the intertwined natur Of the two.\n(A) With regard to (B) Rather than C) Due to (D) ln spite of -\n17 · Today, people are less confident that istory moves\ndestination.\n(A) through (B) out (C) u (D) underneath\na series Of et stages toward a single\n18 ·\neveryone can now buy designer handbags and new cars the rich have\ntaken tO us ing much more\ntacit signifiers Of their SOCial posiuon.\n(A) Because 0f (B) Although (C) Up to (D) Given that\n19. lnstead 0f responding t0 extemally generated discomfort, under siege the bram\nthe pain.\n(A) itself (B) oneself (C) himself (D) herself\nbegins tO generate\n20 · Aimons continue t0 play a vital role in teaching people. including children, about the interconnected\nworl d\nwe live.\n(A) on that (B) in which (C) for what (D) 0f which\n21. The observable Universe extends\ntens of billions 0f light years, but the only way to really\ncomprehend this, as humans, is tO break matters intO a series Of steps, starting\nour V1sceral\nunderstanding 0f the size 0f the Earth\n(A) for, of (B) om , on (C) through, at (D) for, with\n\n國 立 政 治 大 學 107 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 目 英 文\n第 3 頁 , 共 6 頁\n考 試 時 問 2 月 2 日 ( 五 ) 第 2 節\n系 所 別\nin public debates over contending notions Of\n22. Underlying concerns for authentic lslam\n\"moderate\" and \"extreme\" lslam\n(A) remains (B) appear (C) appears (D) remaining\nthese examples have in common is that knowledge seems to arise from within the mind' rather\n23 ·\nthan from s01 e extemal source.\n(A) Which (B) How (C) When (D) What\n24 · Every mutation or Other rearrangement Of our DNA that brought one of our ancestors closer to being\nabnormal.\nhuman, When it first occurred, must necessarily have been unique' and\n(A) therefore (B) despite (C) albeit (D) nevertheless\nomen studied art more or - e 0 al pleasure than profession' the sisters readily sold\nmany W\ntheir art works.\n(A) Whereas (B) Whatever (C) NO atter when (D) Whether\nIII. Reading comprehension ()0 % )\nPassage 1\nthe news stories talked Of\nly woman t0 wi the Fields Medal 一 = the mathematical eqwvalent of a Nobel prize 一 and\nher as a genius. on\nn a Oll since she started\na stanford professor since th age Of 1 , this lranian-born academic ha\neen O\nt mat Olympiads her teens• lt• would easy to a sume that someone as special as\nwinning gold medals a\nbeen one 0f those gifte from baby 00d ·\nMirzakhani must have\nBut 100k closer and a different story emerges: Mirzakhani was born i Tehran' one of three siblings in a\nmiddle-class family whose father 、 an engineer• The only part of her chlldhood that was out of the ordinary\n、 、 'hich · 0d0 卜 h 氵 . - 「 ly years• Tha ” kfully it ended 0 「 0 \" ” d the\nwas the lran-lraq war,\ntime she went tO secondary schOOl•\nMirzakhani did go t0 a highly selective girls' school but math wasn't her interest 一 reading was• She\nloved novels and would read anything she could lay her hands on; together with her best friend she would\nprowl the b00k stores on the way home from sch001 for works to buy and consume•\nAs for math, she did rather poorly at it for the first couple of years in her middle school' but became\ninterested when her elder brother t01d her about what he' d learned• He shared a famous math problem from a\nmagazine that fascinated her 一 and she was hooked• The rest is mathematical\nls her background unusual? ApparentlY not• MOSt N0bellaureates were unexceptional in childhood•\nEinstein was slow t0 talk and was dubbed the dopey one by the family maid• He failed the general part of the\nentry test t0 zurich P01Y'teclmic 一 though they let him in because of high physics and math scores• He\nstruggled at work initiallY' failing tO get academic post and being passed over for promotion at the\n\n國 立 政 治 大 學 107 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n考 試 科 目 英 文\n第 頁 , 共 6 頁\n系 所 別 同\n考 試 時 問 2 月 2 日 ( 五 ) 第 2 節\nPatent Office because he wasn't good enough at machine technology. But he kept plugging away and\neventually rewrote the laws Of Newtonian mechanics with his theory Of relativity.\nThere is a canon Of research on high performance, built over the last century, that suggests it goes way\nbeyond tested intelligence. On top of that, research is clear that brains are malleable, new neural pathways can\nbe forged, and IQ (intelligent quotient) isn't fixed. Just because you can read Harry Potter at five doesn't mean\nyou will still be ahead ofyour contemporaries in vour teens. What a child needs most are the nght attitudes and\napproaches tO learning: curiosity, persistence and hard work.\nEinstein, the epitome Of a genius, clearly had curiosity, character and determination. He struggled against\nreJection in early life but was undeterred. Did he think he was a genius or even gifted? NO. He once wrote.\"lt's\nnot that l'm so smart, it s just that I stay with problem nger. Most people say that it is the intellect which\nThey are wrong: it is€haracter.\nmakes a great scientist.\n26 · What is the main idea of hese paragraphs?\n(A) There is no such thmg as a born geni\n(B) N0belIaureates a • 0n1 genius;r\n(C) lt is important tO ead novels at e age oftive.\n(D) IQ tests are 、 rery eful for eval ating a , s potential.\nxcerpted and adapted om The Guardian\n27 , ∕ hich of the following statements a out is correct?\n(A) She is an expert\n(B) She became a Stanfor professor at theage of 40.\n(C) She Ⅱ in love with math as soon as she- entered a gffl's high school.\n(D) When she was a child, her family had a diffcult life because of the ran-lraq war.\n28 · Which of the following statements aboui instem is co e ℃\n(A) He showed great intellectual power in his childhood.\n(B) He never failed a single test his life.\n(C) He never encountered any frustration in his professional career.\n(D) His theory 0f relativity transformed the laws ofNe 、 vtonian mechanics.\n29 · What does the phrase \"keep plugging away ” mean in the 5th paragraph?\n(A) to idle time away\n(B) t0 give up easily\n(C) to continue working diligently\n(D) to complain a 10t\n\n國 立 政 治 大 學 川 7 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n英 文\n考 試 科 目\n第 頁 , 共 6 頁\n系 所 別 同\n考 試 時 問 2 月 2 日 ( 五 ) 第 2 節\n30 · According to the paragraphs above, what makes a person shine in his/her chosen field?\n(A) High IQ\n(B) Right attitudes\n(C) A lot ofmoney\n(D) Advanced technologies\nPassage 2\nNearly tWO centunes after the first modern 70 0 ened in London's Regent's Park' the very concept Of a\nplace where families can visit and ()bserve bein questioned like never before• Across the U•S• and\nentertainment, education and iS\naround the world, zoos are finding that alancing the demands\nincreasingly diffcult.\nEthical concerns hav een coupled with- safet fears--both for people and for animals--followmg an\nincident in May when 0f lcials at the cincumati ZOO sh0t and killed a 17-year-old gorilla named Harambe to\ngreater sensitivity tO the\nprotect a child wh0 'd fallen into the lmal's cage:- More . 〔 oa y , there•\nenvironmental implicat 04s Of ZOOS•\nore el g than previously\nstudy after study as shown that many animal spec 】 es are far smarter an\nunderstood, giving new lnsights int0 how they may suffer from anxiety and depression when they are removed\nom nature. That has force a diffic lt exlstential question: If w acknow edge that creatures suffer when\nthey're confined, should th lbe hel in captivity? tNOt eye those wh0 have advanced the cause for\nmore-humane exhibits n arlSWer. e the best ZOOS day are base on and says\nJon Coe, the legendary zoo de igner wh0 invente t e 00360 concept• \"TO that's the fundamental flaw•'\nResearch in just about every discipline Of science relevant tO ZOO animals over the past few decades\narguments gainst captivity. ehavioral studi ave demonstrated that some species\nbolstered the moral\nexperience social relations previous 0 • erstOOd• psychologists have concluded that animal\nexperience many 0f the same mental-health ailments suffered bY humans• MOSt ZOO OfficialS' unsurprisingly\ndon't agree. Many have dedicated their life t0 working with animals and have formed deep bonds with\ncreatures under their care.\nOn the human side 0f the equation, one thing remains clear: people still enJOY a chance t0 see and get\nclose t0 animals. More than 170 million people visited zoos in the U•S• in 2015 , according t0 the Association\nof zoos and Aquanums, up 10 million from 10 years prior• And many zoos have experienced record\nsays David Walsh, wh0\nattendance. \"The business continues tO change and evolve--like any business'\nfounded z00 Advisors, a ZOO financial-consulting firm• But he addS' \"people are still going t0 ZOOS• And\nthey're going in bigger numbers than they were before• ”\nexcerpted and adapted from e\n\n國 立 政 治 大 學 107 學 年 度 碩 士 班 暨 碩 士 在 職 專 班 招 生 考 試 試 題\n英 文\n考 試 科 目\n第 6 頁 , 共 6 頁\n系 所 別 同\n考 試 時 間 2 月 2 日 ( 五 ) 第 2 節\n31. What is the main subject ofthese paragraphso\n(A) Different opinions about ZOOS\n(B) ZOOS different countries\n(C) HOW tO attract more visitors tO ZOOS\n(D) How t0 develop interests in zoology\n32 , What incident does the author use t0 illustrate the idea that a zoo can be a dangerous place for both humans\nand animals alike?\n(A) Animals don't have enough f00d t0 eat•\n(B) ZOO officials kill a gorilla after they lnd thatechil a fallen i 0 the animal's cage•\n(C) A gorilla runs out 0f its cage and hurts humans•\n(D) Visitors tO ZOOS treat animals cruelly•\n33. What question threatens the very existenc Of zoos?\n(A) HOW many ZOOS are needed in a OuntryO\nd a person pa O VlSit a ZOO\n(B) How much sho\n(C) If 、 0 k \" 0 丶 , that ; 、 i 、 0 , “ 舵 in capti 、 litY' 0 d 、 0 00 , ” them ∕ 00 ·\n(D) HOW many ZOCS are in need O improvement?\n34 · What does the word \"bol tered ” mea in the paragraph?\n(A) t0 suppon something\n(B) tO contradict somethin ,\n(C) t0 ignore something\n(D) to ridicule something\n3 5 · According t0 the paragraphs above' which Of the following statements is\n(A) The number 0f visitors t0 zoos has declined since 2005.\n(B) Ⅱ is easy for ZOOS tO balance the demands of entertainment' education' and conservation•\n(C) Animals can never experience the same mental-health illnesses suffered by humans•\n(D) Many z00 officials become emotionally close to the animals under their care•\nIV. Composition ( 30 % )\nHow would you define '•success\"'? What kind Of person would you consider •'successful ” ? Please respond to\nthese questions with a essay 0f about 300 words•\n",
+          "questions": [
+            {
+              "number": 1,
+              "type": "choice",
+              "question": "第 頁 , 共 6 頁 I. Vocabulary: 30% In each question, please choo the best answer to fillin the blank. Pumpkin pie is iconic Thanksgiving dish, and a symbol Ofthe struggle to through the harvest holiday.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "revolt"
+                },
+                {
+                  "label": "B",
+                  "text": "define"
+                },
+                {
+                  "label": "C",
+                  "text": "experiment"
+                },
+                {
+                  "label": "D",
+                  "text": "assassinate"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "type": "choice",
+              "question": "American i dentity 2 · 3 · 4 · 5 · 6 · 7 · 8 · 9 · ose who say that Chinese philosophy is lrrational, do not bother to read it, and simply dismiss it in",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "ecstasy"
+                },
+                {
+                  "label": "B",
+                  "text": "trouble"
+                },
+                {
+                  "label": "C",
+                  "text": "disappointment"
+                },
+                {
+                  "label": "D",
+                  "text": "ignorance"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "type": "choice",
+              "question": "Few serious scientists doubt that climate change is happenmg, or that it is man-made, but many still have a hard time graspmg global warmrng, partly«åZ6nvenient way of ignoring the predicted to have.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "destructive"
+                },
+                {
+                  "label": "B",
+                  "text": "dependent"
+                },
+                {
+                  "label": "C",
+                  "text": "re iable"
+                },
+                {
+                  "label": "D",
+                  "text": "positive"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "type": "choice",
+              "question": "(A) fairies (B) soldiers (C) dwarfs (D ybrids The trend to apply husband's narne to a wife is recent, one 0 the earliest examples bemg in Jane Austen's Sense hich Mrs. J0hn Dashwood is o-called t her om the more senior Mrs. Dashwood.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "distinguish"
+                },
+                {
+                  "label": "B",
+                  "text": "exclude"
+                },
+                {
+                  "label": "C",
+                  "text": "wlthdraw"
+                },
+                {
+                  "label": "D",
+                  "text": "prevent"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "type": "choice",
+              "question": "Scientific research seem 0 suggest that bees dO have a kind of consciousness, even myths and about their capacities persist.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "acrimony"
+                },
+                {
+                  "label": "B",
+                  "text": "autonomies"
+                },
+                {
+                  "label": "C",
+                  "text": "authoritres"
+                },
+                {
+                  "label": "D",
+                  "text": "msconceptions"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "type": "choice",
+              "question": "In the past, strong discipllpe merged intO sticking out ofthe side of a Wagon. · If a man fainted on a march, he'd be tied to a pole",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "encouragement"
+                },
+                {
+                  "label": "B",
+                  "text": "punishment"
+                },
+                {
+                  "label": "C",
+                  "text": "productlon"
+                },
+                {
+                  "label": "D",
+                  "text": "gonsumpt1()11"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "type": "choice",
+              "question": "With every new expenence, your orgamsm engages in pattem.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "laboratory"
+                },
+                {
+                  "label": "B",
+                  "text": "abundance"
+                },
+                {
+                  "label": "C",
+                  "text": "inference"
+                },
+                {
+                  "label": "D",
+                  "text": "revolution"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "type": "choice",
+              "question": "to what's happenmg into a familiar 10 · The tnumph of scientific progress ld sustained economic growth was no more evolution of b sapiens dominant on the planet.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "responsive"
+                },
+                {
+                  "label": "B",
+                  "text": "economic"
+                },
+                {
+                  "label": "C",
+                  "text": "possessive"
+                },
+                {
+                  "label": "D",
+                  "text": "predetermined"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "type": "choice",
+              "question": "11. Sartre, Camus and their intellectual compamons rejected religion, staged new and challenged readers to live authentically, and wrote about the absurdity of the world 一 a world wlthout 、 作 答 於 試 題 上 者 , 不 予 計 分 。 、 試 題 請 隨 卷 繳 交 。 Regardless of the progress made by prominent African-Amencans, American capitalism is structured to of society ahead ofthe remamrng marginalized many. keep a white",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "commodity"
+                },
+                {
+                  "label": "B",
+                  "text": "segment"
+                },
+                {
+                  "label": "C",
+                  "text": "conjunction"
+                },
+                {
+                  "label": "D",
+                  "text": "savage"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "type": "choice",
+              "question": "the plays, 第 頁 , 共 6 頁 考 試 時 問 2 月 2 日 ( 五 ) 第 2 節 purpose and without value.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "superfluous"
+                },
+                {
+                  "label": "B",
+                  "text": "conforming"
+                },
+                {
+                  "label": "C",
+                  "text": "unnerving"
+                },
+                {
+                  "label": "D",
+                  "text": "meaning"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "type": "choice",
+              "question": "12 · Crowded, crooked, misaligned and impacted teeth are huge problems that have clear aesthetic chewing and lead to decay. consequences, but can alSO",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "affect"
+                },
+                {
+                  "label": "B",
+                  "text": "effect"
+                },
+                {
+                  "label": "C",
+                  "text": "enhance"
+                },
+                {
+                  "label": "D",
+                  "text": "dissect"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "type": "choice",
+              "question": "13 · According to the 18th-century Samurai manualthe ag \" : \"A real man does not think of victory or defeat. He plunges recklessly towards an irrational death. By d0ing this you will",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "vanquish"
+                },
+                {
+                  "label": "B",
+                  "text": "slumber through"
+                },
+                {
+                  "label": "C",
+                  "text": "awaken from"
+                },
+                {
+                  "label": "D",
+                  "text": "suffer from"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "type": "choice",
+              "question": "your dreams.' 14 , Health, and the willingness and ability to invest in parenting are not exclusively or inevitably desired in a panner but they are reliably foundattracti e across different popula tions.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "hostility"
+                },
+                {
+                  "label": "B",
+                  "text": "mentality"
+                },
+                {
+                  "label": "C",
+                  "text": "brutality"
+                },
+                {
+                  "label": "D",
+                  "text": "fecundity"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "type": "choice",
+              "question": "(A) paflake in (B) dro out (C) depart for )revel • Ⅱ · Grammar: 20 % In ach question, e choose the best answer to fill in the blank. 16. trying to sweep away th mystery ormind by attnbutin it to the mee anisms ofmatter, we must grapple with the intertwined natur of the two.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "With regard to"
+                },
+                {
+                  "label": "B",
+                  "text": "Rather than"
+                },
+                {
+                  "label": "C",
+                  "text": "Due to"
+                },
+                {
+                  "label": "D",
+                  "text": "In spite of -"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 15,
+              "type": "choice",
+              "question": "17 · Today, people are less confident that istory moves destination.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "through"
+                },
+                {
+                  "label": "B",
+                  "text": "out"
+                },
+                {
+                  "label": "C",
+                  "text": "u"
+                },
+                {
+                  "label": "D",
+                  "text": "underneath"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "type": "choice",
+              "question": "a series of et stages toward a single 18 · everyone can now buy designer handbags and new cars the rich have taken to us ing much more tacit signifiers of their SOCial posiuon.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Because of"
+                },
+                {
+                  "label": "B",
+                  "text": "Although"
+                },
+                {
+                  "label": "C",
+                  "text": "Up to"
+                },
+                {
+                  "label": "D",
+                  "text": "Given that"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "type": "choice",
+              "question": "19. lnstead of responding to extemally generated discomfort, under siege the bram the pain.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "itself"
+                },
+                {
+                  "label": "B",
+                  "text": "oneself"
+                },
+                {
+                  "label": "C",
+                  "text": "himself"
+                },
+                {
+                  "label": "D",
+                  "text": "herself"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "type": "choice",
+              "question": "begins to generate 20 · Aimons continue to play a vital role in teaching people. including children, about the interconnected worl d we live.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "on that"
+                },
+                {
+                  "label": "B",
+                  "text": "in which"
+                },
+                {
+                  "label": "C",
+                  "text": "for what"
+                },
+                {
+                  "label": "D",
+                  "text": "of which"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "type": "choice",
+              "question": "21. The observable Universe extends tens of billions of light years, but the only way to really comprehend this, as humans, is to break matters intO a series of steps, starting our V1sceral understanding of the size of the Earth",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "for, of"
+                },
+                {
+                  "label": "B",
+                  "text": "om , on"
+                },
+                {
+                  "label": "C",
+                  "text": "through, at"
+                },
+                {
+                  "label": "D",
+                  "text": "for, with"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "type": "choice",
+              "question": "考 試 目 英 文 考 試 時 問 2 月 2 日 ( 五 ) 第 2 節 in public debates over contending notions of 22. Underlying concerns for authentic lslam \"moderate\" and \"extreme\" lslam",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "remains"
+                },
+                {
+                  "label": "B",
+                  "text": "appear"
+                },
+                {
+                  "label": "C",
+                  "text": "appears"
+                },
+                {
+                  "label": "D",
+                  "text": "remaining"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "type": "choice",
+              "question": "these examples have in common is that knowledge seems to arise from within the mind' rather 23 · than from s01 e extemal source.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Which"
+                },
+                {
+                  "label": "B",
+                  "text": "How"
+                },
+                {
+                  "label": "C",
+                  "text": "When"
+                },
+                {
+                  "label": "D",
+                  "text": "What"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 22,
+              "type": "choice",
+              "question": "24 · Every mutation or Other rearrangement of our DNA that brought one of our ancestors closer to being abnormal. human, When it first occurred, must necessarily have been unique' and",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "therefore"
+                },
+                {
+                  "label": "B",
+                  "text": "despite"
+                },
+                {
+                  "label": "C",
+                  "text": "albeit"
+                },
+                {
+                  "label": "D",
+                  "text": "nevertheless"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "type": "choice",
+              "question": "omen studied art more or - e 0 al pleasure than profession' the sisters readily sold many W their art works.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Whereas"
+                },
+                {
+                  "label": "B",
+                  "text": "Whatever"
+                },
+                {
+                  "label": "C",
+                  "text": "NO atter when"
+                },
+                {
+                  "label": "D",
+                  "text": "Whether"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "type": "choice",
+              "question": "III. Reading comprehension ()0 % ) Passage 1 the news stories talked of ly woman to wi the Fields Medal 一 = the mathematical eqwvalent of a Nobel prize 一 and her as a genius. on n a Oll since she started a stanford professor since th age of 1 , this lranian-born academic ha een O t mat Olympiads her teens• It• would easy to a sume that someone as special as winning gold medals a been one of those gifte from baby 00d · Mirzakhani must have But 100k closer and a different story emerges: Mirzakhani was born i Tehran' one of three siblings in a middle-class family whose father 、 an engineer• The only part of her chlldhood that was out of the ordinary 、 、 'hich · 0d0 卜 h 氵 . - 「 ly years• Tha ” kfully it ended 0 「 0 \" ” d the was the lran-lraq war, time she went to secondary schOOl• Mirzakhani did go to a highly selective girls' school but math wasn't her interest 一 reading was• She loved novels and would read anything she could lay her hands on; together with her best friend she would prowl the b00k stores on the way home from sch001 for works to buy and consume• As for math, she did rather poorly at it for the first couple of years in her middle school' but became interested when her elder brother t01d her about what he' d learned• He shared a famous math problem from a magazine that fascinated her 一 and she was hooked• The rest is mathematical ls her background unusual? ApparentlY not• MOSt N0bellaureates were unexceptional in childhood• Einstein was slow to talk and was dubbed the dopey one by the family maid• He failed the general part of the entry test to zurich P01Y'teclmic 一 though they let him in because of high physics and math scores• He struggled at work initiallY' failing to get academic post and being passed over for promotion at the 第 頁 , 共 6 頁 考 試 時 問 2 月 2 日 ( 五 ) 第 2 節 Patent Office because he wasn't good enough at machine technology. But he kept plugging away and eventually rewrote the laws of Newtonian mechanics with his theory of relativity. There is a canon of research on high performance, built over the last century, that suggests it goes way beyond tested intelligence. On top of that, research is clear that brains are malleable, new neural pathways can be forged, and IQ (intelligent quotient) isn't fixed. Just because you can read Harry Potter at five doesn't mean you will still be ahead ofyour contemporaries in vour teens. What a child needs most are the nght attitudes and approaches to learning: curiosity, persistence and hard work. Einstein, the epitome of a genius, clearly had curiosity, character and determination. He struggled against reJection in early life but was undeterred. Did he think he was a genius or even gifted? NO. He once wrote.\"It's not that l'm so smart, it s just that I stay with problem nger. Most people say that it is the intellect which They are wrong: it is€haracter. makes a great scientist. 26 · What is the main idea of hese paragraphs?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "There is no such thmg as a born geni"
+                },
+                {
+                  "label": "B",
+                  "text": "N0belIaureates a • 0n1 genius;r"
+                },
+                {
+                  "label": "C",
+                  "text": "It is important to ead novels at e age oftive."
+                },
+                {
+                  "label": "D",
+                  "text": "IQ tests are 、 rery eful for eval ating a , s potential."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "type": "choice",
+              "question": "xcerpted and adapted om The Guardian 27 , ∕ hich of the following statements a out is correct?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "She is an expert"
+                },
+                {
+                  "label": "B",
+                  "text": "She became a Stanfor professor at theage of 40."
+                },
+                {
+                  "label": "C",
+                  "text": "She Ⅱ in love with math as soon as she- entered a gffl's high school."
+                },
+                {
+                  "label": "D",
+                  "text": "When she was a child, her family had a diffcult life because of the ran-lraq war."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "type": "choice",
+              "question": "28 · Which of the following statements aboui instem is co e ℃",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "He showed great intellectual power in his childhood."
+                },
+                {
+                  "label": "B",
+                  "text": "He never failed a single test his life."
+                },
+                {
+                  "label": "C",
+                  "text": "He never encountered any frustration in his professional career."
+                },
+                {
+                  "label": "D",
+                  "text": "His theory of relativity transformed the laws ofNe 、 vtonian mechanics."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "type": "choice",
+              "question": "29 · What does the phrase \"keep plugging away ” mean in the 5th paragraph?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "to idle time away"
+                },
+                {
+                  "label": "B",
+                  "text": "to give up easily"
+                },
+                {
+                  "label": "C",
+                  "text": "to continue working diligently"
+                },
+                {
+                  "label": "D",
+                  "text": "to complain a 10t"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 28,
+              "type": "choice",
+              "question": "第 頁 , 共 6 頁 考 試 時 問 2 月 2 日 ( 五 ) 第 2 節 30 · According to the paragraphs above, what makes a person shine in his/her chosen field?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "High IQ"
+                },
+                {
+                  "label": "B",
+                  "text": "Right attitudes"
+                },
+                {
+                  "label": "C",
+                  "text": "A lot ofmoney"
+                },
+                {
+                  "label": "D",
+                  "text": "Advanced technologies"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "type": "choice",
+              "question": "Passage 2 Nearly tWO centunes after the first modern 70 0 ened in London's Regent's Park' the very concept of a place where families can visit and ()bserve bein questioned like never before• Across the U•S• and entertainment, education and iS around the world, zoos are finding that alancing the demands increasingly diffcult. Ethical concerns hav een coupled with- safet fears--both for people and for animals--followmg an incident in May when of lcials at the cincumati ZOO sh0t and killed a 17-year-old gorilla named Harambe to greater sensitivity to the protect a child wh0 'd fallen into the lmal's cage:- More . 〔 oa y , there• environmental implicat 04s of ZOOS• ore el g than previously study after study as shown that many animal spec 】 es are far smarter an understood, giving new lnsights int0 how they may suffer from anxiety and depression when they are removed om nature. That has force a diffic It exlstential question: If w acknow edge that creatures suffer when they're confined, should th lbe hel in captivity? tNOt eye those wh0 have advanced the cause for more-humane exhibits n arlSWer. e the best ZOOS day are base on and says Jon Coe, the legendary zoo de igner wh0 invente t e 00360 concept• \"TO that's the fundamental flaw•' Research in just about every discipline of science relevant to ZOO animals over the past few decades arguments gainst captivity. ehavioral studi ave demonstrated that some species bolstered the moral experience social relations previous 0 • erstOOd• psychologists have concluded that animal experience many of the same mental-health ailments suffered bY humans• MOSt ZOO OfficialS' unsurprisingly don't agree. Many have dedicated their life to working with animals and have formed deep bonds with creatures under their care. On the human side of the equation, one thing remains clear: people still enJOY a chance to see and get close to animals. More than 170 million people visited zoos in the U•S• in 2015 , according to the Association of zoos and Aquanums, up 10 million from 10 years prior• And many zoos have experienced record says David Walsh, wh0 attendance. \"The business continues to change and evolve--like any business' founded z00 Advisors, a ZOO financial-consulting firm• But he addS' \"people are still going to ZOOS• And they're going in bigger numbers than they were before• ” excerpted and adapted from e 31. What is the main subject ofthese paragraphso",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Different opinions about ZOOS"
+                },
+                {
+                  "label": "B",
+                  "text": "ZOOS different countries"
+                },
+                {
+                  "label": "C",
+                  "text": "HOW to attract more visitors to ZOOS"
+                },
+                {
+                  "label": "D",
+                  "text": "How to develop interests in zoology"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "type": "choice",
+              "question": "32 , What incident does the author use to illustrate the idea that a zoo can be a dangerous place for both humans and animals alike?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Animals don't have enough f00d to eat•"
+                },
+                {
+                  "label": "B",
+                  "text": "ZOO officials kill a gorilla after they lnd thatechil a fallen i 0 the animal's cage•"
+                },
+                {
+                  "label": "C",
+                  "text": "A gorilla runs out of its cage and hurts humans•"
+                },
+                {
+                  "label": "D",
+                  "text": "Visitors to ZOOS treat animals cruelly•"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "type": "choice",
+              "question": "33. What question threatens the very existenc of zoos?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "HOW many ZOOS are needed in a OuntryO d a person pa O VlSit a ZOO"
+                },
+                {
+                  "label": "B",
+                  "text": "How much sho"
+                },
+                {
+                  "label": "C",
+                  "text": "If 、 0 k \" 0 丶 , that ; 、 i 、 0 , “ 舵 in capti 、 litY' 0 d 、 0 00 , ” them ∕ 00 ·"
+                },
+                {
+                  "label": "D",
+                  "text": "HOW many ZOCS are in need O improvement?"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "type": "choice",
+              "question": "34 · What does the word \"bol tered ” mea in the paragraph?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "to suppon something"
+                },
+                {
+                  "label": "B",
+                  "text": "to contradict somethin ,"
+                },
+                {
+                  "label": "C",
+                  "text": "to ignore something"
+                },
+                {
+                  "label": "D",
+                  "text": "to ridicule something"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "type": "choice",
+              "question": "3 5 · According to the paragraphs above' which of the following statements is",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "The number of visitors to zoos has declined since 2005."
+                },
+                {
+                  "label": "B",
+                  "text": "Ⅱ is easy for ZOOS to balance the demands of entertainment' education' and conservation•"
+                },
+                {
+                  "label": "C",
+                  "text": "Animals can never experience the same mental-health illnesses suffered by humans•"
+                },
+                {
+                  "label": "D",
+                  "text": "Many z00 officials become emotionally close to the animals under their care•"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
             }
           ]
         },
@@ -23068,6 +30899,915 @@ const EXAM_DATABASE = {
               "options": [],
               "answer": "A. (a) $Y = 1125$  (b) Balanced budget multiplier $= 1$ (if lump-sum) or $0.25$ (with proportional tax $t=0.25$? Wait: $\\displaystyle \\Delta Y = \\frac{1-c}{1-c(1-t)} = \\frac{0.2}{0.4} = 0.5$!)  B. (a) $S = 300$ (b) $I = 400$ (c) $G = 1200$",
               "explanation": "<strong>📖 詳細計算：</strong>\n<br>A. <strong>(a) 均衡所得：</strong>$Y_d = Y - 0.25Y + 62.5 = 0.75Y + 62.5$。\n$$Y = \\big[100 + 0.8(0.75Y + 62.5)\\big] + 200 + 100 = 450 + 0.6Y \\implies 0.4Y = 450 \\implies \\mathbf{Y^* = 1125}$$\n<strong>(b) 平衡預算乘數：</strong>若政府同時增加等額支出與定額稅（$\\Delta G = \\Delta T_0$），由於乘數分母為 $1 - 0.8(1 - 0.25) = 0.4$，故平衡預算乘數 $= \\dfrac{1 - 0.8}{0.4} = \\dfrac{0.2}{0.4} = \\mathbf{0.5}$（若以維持預算恆等式 $\\Delta G = \\Delta T$ 同時調整總稅收，則 $\\Delta Y = \\Delta G$，乘數為 $1$，建議兩者皆簡述）。\n<br>B. <strong>國民所得會計恆等式：</strong>\n<ul>\n<li>已知 $Y = 5000, Y_d = 4000 \\implies$ 淨稅收 $T = Y - Y_d = 1000$。</li>\n<li>私人儲蓄 $S_p = Y_d - C = 4000 - 3500 = 500$；政府儲蓄 $S_g = -200$（預算赤字 $200$）。</li>\n<li>(a) <strong>國民儲蓄 $S = S_p + S_g = 500 - 200 = \\mathbf{300}$</strong>（若指私人儲蓄則為 $500$）。</li>\n<li>(c) 由政府赤字 $G - T = 200 \\implies \\mathbf{G = 1000 + 200 = 1200}$。</li>\n<li>(b) 由開放經濟儲蓄投資恆等式 $S = I + NX$（貿易赤字 $-NX = 100 \\implies NX = -100$）：$\\mathbf{I = S - NX = 300 - (-100) = 400}$（驗算：$C + I + G + NX = 3500 + 400 + 1200 - 100 = 5000 = Y$！）。</li>\n</ul>"
+            }
+          ]
+        },
+        {
+          "year": 106,
+          "subject": "英文",
+          "filename": "政大106英文.pdf",
+          "pdfUrl": "../政大企管所乙組/政大106英文.pdf",
+          "text": "106 學 年 度 碩 士 班 招 生 考 試 試 題\n國 立 政 治 大 學\n第 | 頁 , 共 6 頁\n考 試 科 目 英 文\n系 所 別 共 同 科 目\n考 試 時 間 2 月 18 日 ( 六 ) 第 二 節\nChoose the most appropriate answer and write its corresponding letter on the answer card.\n選 擇 題 請 在 答 案 卡 上 作 答 , 否 則 不 予 計 分 。\nI. Vocabulary ( 30 % )\nl. Mary and Susan are identical twins. lt is little wonder that Mary closely\nher sisters.\n(A) resembles\n(B) assembles\n(C) preambles\n2. Earning 10w wages, Nich01as often finds his monthly income\n(D) disqualifies\nfor the needs of livmg in an\n(D) tiresome\nexpensive city.\n(A) ethnic\n3. This cathedral suffered\nappearance•\n(A) version\n(B) humanitarian\n(C) inadequate\nfor 2r0 centuries. Ⅰ the past tWO hundred years, no one cared about its\n(B) neglect\n(C) genius\n4 · Some children tend tO express their opinion without considering others' feelings. They may\n(D) enthusiasm\n(D) bluntly\ntell\ntheir chubby teacher that she should lose weight.\n(B) globally\n(A) healthily\n(C) beautifully\n5 · The popularity 0f a movie may\nmovle and move on tO love new ones.\nwith time. As time goes by, people may gradually forget an 01d\n(A) dimini sh\n(B) transcribe\n(C) enlarge\n(D) desire\n6 · Professor Maxwell is very\nabout Korean culture. He has been researching this topic for\ntwenty years and has published six books about it.\n(A) domestic\n(B) equivalent\n(C) excessive\n7 · I am sorry that I cannot respond to your question directly. ConfidentiaIity\nallowed t0 reveal the names 0f any participants.\n(C) restrictions\n(D) knowledgeable\ndictate that Ⅰ am not\n(D) ambitions\n(A) conclusions\n8 · Many psychologists\n(B) distractions\npraising your children when they behave well. These experts support this\nstrategy because they believe that it can help children learn good moral principles.\n(A) advocate\n9 · The use of smart phones is\n(B) impoverish\n(C) disguise\n(D) remove\nin this schOOl. Almost every student there has one.\n(A) superstiti ous\n訁 主\n(B) scientific\n、 作 答 於 試 題 上 者 , 不 予 計 分\n、 試 題 請 隨 卷 繳 交 。\n(C) scanty\n(D) widespread\n\n106 學 年 度 碩 士 班 招 生 考 試 試 題\n國 立 政 治 大 學\n第 z 頁 , 共 6 頁\n考 試 科 目 英 文\n10 · This lawyer\ntalkmg about.\n(A) refuses\n系 所 別 共 同 料 目\n考 試 時 間 2 月 18 日 ( 六 ) 第 二 節\nhis clients with too much legal jargon. His clients do not understand what he is\n(B) confuses\n(C) defuses\n(D) transfuses\n11. My teacher reads students' essays\nspot mmor grammatical mistakes.\n(B) abstractly\n(A) meticulously\nShe pays close attention tO every sentence and is able tO\n(C) disastrously\n(D) supposedly\n12. Sitting at the back of this classroom, Ⅰ can 0 y hear a\ncatch a small part ofwhat the lecturer says.\nof the lecture. ln other words, I can 0 y\n(A) fragment\n(B) habitation\n(C) possession\n(D) terminal\n13. Because Of a recession, this car factory decides tO\nmoves tO another country\n(A) consult\n(B) nominate\n(C) expand\nmakmg new cars. lt stops its business and\n(D) cease\n14 · This co y is famous for its religious tolerance. lt encourages its ciuzens Of different religious\nbackgrounds t0 live in the same neighborhood\n(A) undoubtedly\n(B) dangerously\n(C) aggressively\n(D) peacefully\n15 · You should keep your food in\nconditions. Otherwise, your f00d may be contaminated with\nbacteria.\n(A) introductory\nⅡ · Grammar ( 20 % )\n(B) biannual\n(C) hygienic\n(D) presidential\n16 · You look very ill today. Ⅰ recommend that YO\na doctor for medical assistance.\n(A) seeing\n(B) have see\n(C) saw\n(D) see\n17 · If you wish to apply for this jOb, you need tO send all the required documents tO 0 company\nnext\nTuesday. lfwe dO not receive your documents before or 0 that day, we cannot accept your application.\n(A) by\n(B) of\n(C) over\n(D) for\n18 · This course will familiarize students\nthe psychology 0f children. After taking this course,\nstudents are expected tO know a lOt about what children tend tO dO certain circumstances.\n(A) with\n(B) to\n(C) up\n(D) down\n\n106 學 年 度 碩 士 班 招 生 考 試 試 題\n國 立 政 治 大 學\n第 3 頁 , 共 6 頁\n考 試 科 目 英 文\n系 所 別 共 同 科 目\nwith care, this kind of flower can live for a long time.\n考 試 時 間 2 月 18 日 ( 六 ) 第 二 節\n(A) Looking after\n(B) To look after\n(C) Lo oked after\n20 , Yo should not misinterpret your parents' silence. Your parents love yo dearly\nnever say SO openly.\n(A) if\n(B) even though\n(C) after\n(D) Look after\nthey may\n(D) even\n21. This restaurant is very famous because of its\nvery friendly and are willing to help customers.\natmosphere. All employees in this restaurant are\n(A) having welcomed\n(B) to welcome\n22 · Having nothing meaningful to do, she feels very\n(A) borin g\n(B) bored\n(C) welcoming\n(C) bore\n23 · This powerful earthquake has\nhundreds of houses being damage\n(C) resulted from\n(A) result\n24 ·\n(A) Only after\n(B) to re sult\nhis wife le him did he realize how important she was to him.\n(B) Because\n(C )Never\n(D) welcome\n(D) to bore\n(D) resulted in\n(D) At no time\nshrimps. Because of allergy problem, Ⅰ always avoid eating shnmps.\n25 · Ⅰ can eat any type offood\n(A) apart\n(B ) in addition to\n(D) in additi on\n(C ) exc ept\nIII. Reading comprehension ( 20 % )\nChoose the most appropnate answer and wrlte lts corresponding letter on the answer card.\nassa el\nAS a consumer, or buyer, you have been in a tremendous number Of stores in your life. Have you ever given\na thought tO hOW those stores are arranged?\nCarefulIy considered choices are made about where to display each type of merchandise. Where should the\nbasic items go? HOW can you be made tO notice items that you may not be looking for, and hOW can you be\npersuaded tO make an unplanned purchase? These are questions that a store planner must answer.\nThink about the stores that most people go into frequently: drug stores and supermarkets. Where are the\nbasic items such as prescriptions, dairy produce, produce, and meat situated? They are ally toward the back,\nforcing you t0 pass by numerous 0ther products that may catch your eye.\nThere is even a whole category of products that are displayed where yo are most likely to notice them: at\n\n國 立 政 治 大 學\n106 學 年 度 碩 士 班 招 生 考 試 試 題\n第 屮 頁 , 共 6 頁\n考 試 科 目 英 文\n系 所 別 共 同 科 目\n考 試 時 間 2 月 18 日 ( 六 ) 第 二 節\nthe checkout counter. They are referred tO as impulse items. The thmking is that when you spot one of these\ninexpensive items, you will decide YO want it. Some con n10 rmpulse items are magazmes, candy, ld\nbatteries.\nln a technique called scrambled merchandising, stores sometimes Offer the same item in several places.\nFor example, batteries might be placed in the hardware section as well as near the register. Seasons, t00 , affect\nthe placement Of merchandise. ln summer, picnic supplies might stand in the busy front section Of the store,\nwhile in November and December, holiday decorations occupy that space. SO, when yo walk into a drug store\nnext summer, remember that it is 0 accident that the sunglasses are right up in front.\n26 · Where should vegetables go? (A) ln the hardware section (B) ln the back section ofthe store (C) ln\nthe busy front section 0f the store (D) At the checkout counter\n27 · What may you d in a prescription section? (A) Mouthwash (B) Detergent (C) Toothbrush (D)\nHardware\n28 · What is scrambled rnerchandising? Scrambled merchandising is the item that (A) most consumers\nneed (B) are inexpensive (C) will be placed the differently by season (D) stores offer in several\nplaces\n29 · What does the word 'impulse' in \"impulse items ” mean? (A) attraction (B) common (C) incitement\n(D) cheap ·\n30 · Where will yo buy Christmas decorations after Thanksgiving? (A) the hardware section (B) ln\nthe busy fr0 section of the store (C) ln the back section of the store (D) At the checkout counter\n31. What may be the main purpose ofthis passage? (A) To cut down on the number of unnecessary\npurchases\n(B) To buy the suitable items under a reasonable price (C) To learn how to be a good store planner\n(D) To know the placernent of items and find them easily.\nassa e2\nArchaeologists sald they have strong new evidence 丘 om campfire remains at a southern Virgima sand\ndune that humans inhabited the Western Hemisphere as early as 17 , 000 years ago, adding further fuel to the\nbitter debate over whO the first Amencans were and where they came 丘 om ·\nTeam leader Joseph M. McAvoy said that new lab tests of material 丘 om Cactus Hill, some 45 miles south\nof Richmond, confirmed human habitation at two levels. The more recent is 10 , 920 years 01d , while the oldest\nis at least 15 , 000 years 01d and may be as 01d as 17 , 000 years.\nThe later level corresponds closely in tlme to the so-called Clovis culture, for decades regarded as\nAmerica's first, created by immigrants wh0 crossed a land bridge from Asia 11 , 200 years ago and over the next\n500 years to have peopled the entire land mass 丘 om the Arctic to the tip of South America.\nBut the lower level is roughly comparable in time tO a site in southwestern Pennsylvania called\nMeadowcroft Rockshelter. While archaeologists have scattered indications of far older American settlements,\n\n國 立 政 治 大 學\n考 試 科 目 英 文\n106 學 年 度 碩 士 班 招 生 考 試 試 題\n系 所 別 共 同 科 目\n第 頁 , 共 6 頁\n考 試 時 問 2 月 18 日 ( 六 ) 第 二 節\nCactus Hill and Meadowcroft are the only ones presenting extensive evidence of a pre-Clovis ” culture.\nAnd 0f more importance, Cactus Hill has \"a very well documented Clovis level, and something under it\nthat is not CIovis, ” McAvoy said, and can be used to suggest that someone · either 丘 om Asia or elsewhere ~\nsettled the Americas before Clovis.\n32 · What is the main topic of the passage? (A) Archaeologists found the first Americans. (B) people in\nClovis were the first Americans. (C) The first Amencans should be before Clovis. (D) Southern\nVirginia was the hometown Of the first Americans.\n33 · What does the word 'dune' in \"Virginia sand dune ” mean? (A) beach (B) hill (C) marsh (D) tent\n3 According to the passage, where did the first Americans come 丘 om ?\n(A) Asia (B) Europe (C) Western Hemisphere (D) We don't ow\n35 · Which ofthe following can be considered most appropriate to explain the meaning ofthe word 'fuel'\nin \"adding further fuel ” ? (A) campfire (B) campfire remains (C) evidence (D) inhabitation\n36. When did America's habitants create Clovis culture? About (A) 1 7 , 000 years ago (B) 15 , 000 years\nago (C) 1 1 , 200 years ago (D) 10 , 700 years ago\n37 · According to the passage, the inhabitants in pre-Clovis lived (A) in cactus HiIl and Meadowcroft\n(B) Southern Virginia (C) South America (D) 丘 om the Arctic to the tip of South Amenca\n3 8 · The author of this passage creates a tonc that can be best described as\n(A) indignant (B) frustrated (C) nonaligned (D) obsequious\nassa e3\nCriticism Of research lays a significant foundation for future investigative work, but when students begin\ntheir own projects, they are likely to find that the standards of validity in field work are considerably more\nrizorous than the standards for most library research. When students are faced with the concrete problem of\nproof by field demonstration, they usually discover that many of the \"important relationships ” they may have\ncnticized 0ther researchers for failing to demonstrate are very elusive indeed. They will find, if they submit an\noutline or questionnaire to their classmates for crltlclsm, that other students make comments similar to some\nthey themselves may have made in discussing previously published research. For example, student researchers\nare likely to begin with a general question but find themselves forced to narrow its c · They may learn that\nquestions whose meanings seem perfectly obvious to them are ot clearly understood by others, or that\nquestions which seemed entirely obJective to them appear to be highly biased to someone else. They usually\nfind that the formulation of good research questions is a much more subtle and frustrating task than is generally\nbelieved by those who have not actually attempted it.\n39 · What may the author think when students criticize other people's research? (A) lt is helpful for\nfuture research. (B) lt may help the researchers avoid making the same mistakes. (C) lt is a\nnecessary step for a student tO become a researcher. (D) lt is immoral to criticize other people's\nresearch.\n\n106 學 年 度 碩 士 班 招 生 考 試 試 題\n第 頁 , 共 6 頁\n考\n國 立 政 治 大 學\n試 科 目 英 文\n系 所 別 共 同 科 目\n考 試 時 問 2 月 18 日 ( 六 ) 第 二 節\n40 n line 3 , the word \"rigorous ” means (A) ambiguous (B) obvious (C) strict (D) broad\n41. According tO the passage, what may be one Of the major weaknesses when students cnticize\npublished research? (A) The researcher 0 e wrote their research in a boring way. (B) The research\nhas been done in the similar formula. (C) The research was not practical. (D) The researchers failed\nto establish the relationships involved.\n42 , According tO the passage, how d0 students in class 0ften react t0 another student's research? (A)\nThey often 0 r good suggestions. (B) They react the way they d0 t0 any other research. (C) They\noften il to offer appropriate comment. (D) They criticize the quality 0f their classmates' research.\n43 · A novice researcher may find formulating good research questions very subtle. Which of the\nfollowing can be considered most appropriate t0 explain the meaning of the word 'subtle'? (A)\nenlightemng (B) equivo cal (C) c onducive (D) constructive\n44. Why may student researchers have to change their research projects? Because (A) their projects may\ntake t00 much money (B) they d0 not have enough time (C) their projects are highly biased (D) their\noriginal questions are t00 broad.\n45 · What is the author's conclusion about preparing suitable questions for a research project?\n(A) lt is harder than student researchers may realize. (B) lt is not too difficult for student\nresearchers t0 leam. (C) Student researcher should Ⅱ ow formulas closely. (D) Student researchers\nshould try t0 get others' help.\nIV. Composition ( 30 % )\nDrug and a1c0h01 abuse among teenagers can be traced t0 the following causes: lack ofparental supervision,\nlax enforcement 0f drug laws, and the social and psychological problems ofteenagers themselves. ” Use the\npreceding sentence as the main idea t0 develop an article 0f approximately 300 words and make sure you\nprovide a title for your essay.\n、 作 答 於 試 題 上 者 , 不 予 計 分 。\n註\n試 題 請 隨 卷 繳 交 。\n",
+          "questions": [
+            {
+              "number": 1,
+              "type": "choice",
+              "question": "Choose the most appropriate answer and write its corresponding letter on the answer card. I. Vocabulary ( 30 % ) l. Mary and Susan are identical twins. It is little wonder that Mary closely her sisters.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "resembles"
+                },
+                {
+                  "label": "B",
+                  "text": "assembles"
+                },
+                {
+                  "label": "C",
+                  "text": "preambles 2. Earning 10w wages, Nich01as often finds his monthly income"
+                },
+                {
+                  "label": "D",
+                  "text": "disqualifies"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 2,
+              "type": "choice",
+              "question": "(A) ethnic 3. This cathedral suffered appearance•",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "version"
+                },
+                {
+                  "label": "B",
+                  "text": "humanitarian"
+                },
+                {
+                  "label": "C",
+                  "text": "inadequate for 2r0 centuries. Ⅰ the past tWO hundred years, no one cared about its (B) neglect (C) genius 4 · Some children tend to express"
+                },
+                {
+                  "label": "D",
+                  "text": "enthusiasm"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 3,
+              "type": "choice",
+              "question": "(A) healthily (C) beautifully 5 · The popularity of a movie may movle and move on to love new ones. with time. As time goes by, people may gradually forget an 01d",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "dimini sh"
+                },
+                {
+                  "label": "B",
+                  "text": "transcribe"
+                },
+                {
+                  "label": "C",
+                  "text": "enlarge"
+                },
+                {
+                  "label": "D",
+                  "text": "desire"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 4,
+              "type": "choice",
+              "question": "6 · Professor Maxwell is very about Korean culture. He has been researching this topic for twenty years and has published six books about it.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "domestic"
+                },
+                {
+                  "label": "B",
+                  "text": "equivalent"
+                },
+                {
+                  "label": "C",
+                  "text": "excessive 7 · I am sorry that I cannot respond to your question directly. ConfidentiaIity allowed to reveal the names of any participants."
+                },
+                {
+                  "label": "D",
+                  "text": "knowledgeable"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 5,
+              "type": "choice",
+              "question": "(A) conclusions 8 · Many psychologists (B) distractions praising your children when they behave well. These experts support this strategy because they believe that it can help children learn good moral principles.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "advocate 9 · The use of smart phones is"
+                },
+                {
+                  "label": "B",
+                  "text": "impoverish"
+                },
+                {
+                  "label": "C",
+                  "text": "disguise"
+                },
+                {
+                  "label": "D",
+                  "text": "remove"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 6,
+              "type": "choice",
+              "question": "in this schOOl. Almost every student there has one.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "superstiti ous 訁 主"
+                },
+                {
+                  "label": "B",
+                  "text": "scientific 、 作 答 於 試 題 上 者 , 不 予 計 分 、 試 題 請 隨 卷 繳 交 。"
+                },
+                {
+                  "label": "C",
+                  "text": "scanty"
+                },
+                {
+                  "label": "D",
+                  "text": "widespread"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 7,
+              "type": "choice",
+              "question": "10 · This lawyer talkmg about.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "refuses his clients with too much legal jargon. His clients do not understand what he is"
+                },
+                {
+                  "label": "B",
+                  "text": "confuses"
+                },
+                {
+                  "label": "C",
+                  "text": "defuses"
+                },
+                {
+                  "label": "D",
+                  "text": "transfuses"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 8,
+              "type": "choice",
+              "question": "12. Sitting at the back of this classroom, Ⅰ can 0 y hear a catch a small part ofwhat the lecturer says. of the lecture. In other words, I can 0 y",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "fragment"
+                },
+                {
+                  "label": "B",
+                  "text": "habitation"
+                },
+                {
+                  "label": "C",
+                  "text": "possession"
+                },
+                {
+                  "label": "D",
+                  "text": "terminal"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 9,
+              "type": "choice",
+              "question": "13. Because of a recession, this car factory decides to moves to another country",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "consult"
+                },
+                {
+                  "label": "B",
+                  "text": "nominate"
+                },
+                {
+                  "label": "C",
+                  "text": "expand makmg new cars. It stops its business and"
+                },
+                {
+                  "label": "D",
+                  "text": "cease"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 10,
+              "type": "choice",
+              "question": "14 · This co y is famous for its religious tolerance. It encourages its ciuzens of different religious backgrounds to live in the same neighborhood",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "undoubtedly"
+                },
+                {
+                  "label": "B",
+                  "text": "dangerously"
+                },
+                {
+                  "label": "C",
+                  "text": "aggressively"
+                },
+                {
+                  "label": "D",
+                  "text": "peacefully"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 11,
+              "type": "choice",
+              "question": "15 · You should keep your food in conditions. Otherwise, your f00d may be contaminated with bacteria.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "introductory Ⅱ · Grammar ( 20 % )"
+                },
+                {
+                  "label": "B",
+                  "text": "biannual"
+                },
+                {
+                  "label": "C",
+                  "text": "hygienic"
+                },
+                {
+                  "label": "D",
+                  "text": "presidential"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 12,
+              "type": "choice",
+              "question": "16 · You look very ill today. Ⅰ recommend that YO a doctor for medical assistance.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "seeing"
+                },
+                {
+                  "label": "B",
+                  "text": "have see"
+                },
+                {
+                  "label": "C",
+                  "text": "saw"
+                },
+                {
+                  "label": "D",
+                  "text": "see"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 13,
+              "type": "choice",
+              "question": "17 · If you wish to apply for this jOb, you need to send all the required documents to 0 company next Tuesday. lfwe dO not receive your documents before or 0 that day, we cannot accept your application.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "by"
+                },
+                {
+                  "label": "B",
+                  "text": "of"
+                },
+                {
+                  "label": "C",
+                  "text": "over"
+                },
+                {
+                  "label": "D",
+                  "text": "for"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 14,
+              "type": "choice",
+              "question": "18 · This course will familiarize students the psychology of children. After taking this course, students are expected to know a lOt about what children tend to dO certain circumstances.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "with"
+                },
+                {
+                  "label": "B",
+                  "text": "to"
+                },
+                {
+                  "label": "C",
+                  "text": "up"
+                },
+                {
+                  "label": "D",
+                  "text": "down"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 15,
+              "type": "choice",
+              "question": "(A) Looking after (B) To look after (C) Lo oked after 20 , Yo should not misinterpret your parents' silence. Your parents love yo dearly never say so openly.",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "if"
+                },
+                {
+                  "label": "B",
+                  "text": "even though"
+                },
+                {
+                  "label": "C",
+                  "text": "after"
+                },
+                {
+                  "label": "D",
+                  "text": "Look after"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 16,
+              "type": "choice",
+              "question": "(A) result 24 ·",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Only after"
+                },
+                {
+                  "label": "B",
+                  "text": "to re sult his wife le him did he realize how important she was to him. (B) Because"
+                },
+                {
+                  "label": "C",
+                  "text": "Never"
+                },
+                {
+                  "label": "D",
+                  "text": "welcome"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 17,
+              "type": "choice",
+              "question": "(C) exc ept III. Reading comprehension ( 20 % ) Choose the most appropnate answer and wrlte lts corresponding letter on the answer card. assa el AS a consumer, or buyer, you have been in a tremendous number of stores in your life. Have you ever given a thought to hOW those stores are arranged? CarefulIy considered choices are made about where to display each type of merchandise. Where should the basic items go? HOW can you be made to notice items that you may not be looking for, and hOW can you be persuaded to make an unplanned purchase? These are questions that a store planner must answer. Think about the stores that most people go into frequently: drug stores and supermarkets. Where are the basic items such as prescriptions, dairy produce, produce, and meat situated? They are ally toward the back, forcing you to pass by numerous 0ther products that may catch your eye. There is even a whole category of products that are displayed where yo are most likely to notice them: at the checkout counter. They are referred to as impulse items. The thmking is that when you spot one of these inexpensive items, you will decide YO want it. Some con n10 rmpulse items are magazmes, candy, ld batteries. In a technique called scrambled merchandising, stores sometimes Offer the same item in several places. For example, batteries might be placed in the hardware section as well as near the register. Seasons, t00 , affect the placement of merchandise. In summer, picnic supplies might stand in the busy front section of the store, while in November and December, holiday decorations occupy that space. so, when yo walk into a drug store next summer, remember that it is 0 accident that the sunglasses are right up in front. 26 · Where should vegetables go?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "In the hardware section"
+                },
+                {
+                  "label": "B",
+                  "text": "In the back section ofthe store"
+                },
+                {
+                  "label": "C",
+                  "text": "In the busy front section of the store"
+                },
+                {
+                  "label": "D",
+                  "text": "At the checkout counter"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 18,
+              "type": "choice",
+              "question": "27 · What may you d in a prescription section?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Mouthwash"
+                },
+                {
+                  "label": "B",
+                  "text": "Detergent"
+                },
+                {
+                  "label": "C",
+                  "text": "Toothbrush"
+                },
+                {
+                  "label": "D",
+                  "text": "Hardware"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 19,
+              "type": "choice",
+              "question": "28 · What is scrambled rnerchandising? Scrambled merchandising is the item that",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "most consumers need"
+                },
+                {
+                  "label": "B",
+                  "text": "are inexpensive"
+                },
+                {
+                  "label": "C",
+                  "text": "will be placed the differently by season"
+                },
+                {
+                  "label": "D",
+                  "text": "stores offer in several"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 20,
+              "type": "choice",
+              "question": "places 29 · What does the word 'impulse' in \"impulse items ” mean?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "attraction"
+                },
+                {
+                  "label": "B",
+                  "text": "common"
+                },
+                {
+                  "label": "C",
+                  "text": "incitement"
+                },
+                {
+                  "label": "D",
+                  "text": "cheap ·"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 21,
+              "type": "choice",
+              "question": "30 · Where will yo buy Christmas decorations after Thanksgiving?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "the hardware section"
+                },
+                {
+                  "label": "B",
+                  "text": "In the busy fr0 section of the store"
+                },
+                {
+                  "label": "C",
+                  "text": "In the back section of the store"
+                },
+                {
+                  "label": "D",
+                  "text": "At the checkout counter"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 22,
+              "type": "choice",
+              "question": "31. What may be the main purpose ofthis passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "To cut down on the number of unnecessary purchases"
+                },
+                {
+                  "label": "B",
+                  "text": "To buy the suitable items under a reasonable price"
+                },
+                {
+                  "label": "C",
+                  "text": "To learn how to be a good store planner"
+                },
+                {
+                  "label": "D",
+                  "text": "To know the placernent of items and find them easily."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 23,
+              "type": "choice",
+              "question": "assa e2 Archaeologists sald they have strong new evidence 丘 om campfire remains at a southern Virgima sand dune that humans inhabited the Western Hemisphere as early as 17 , 000 years ago, adding further fuel to the bitter debate over whO the first Amencans were and where they came 丘 om · Team leader Joseph M. McAvoy said that new lab tests of material 丘 om Cactus Hill, some 45 miles south of Richmond, confirmed human habitation at two levels. The more recent is 10 , 920 years 01d , while the oldest is at least 15 , 000 years 01d and may be as 01d as 17 , 000 years. The later level corresponds closely in tlme to the so-called Clovis culture, for decades regarded as America's first, created by immigrants wh0 crossed a land bridge from Asia 11 , 200 years ago and over the next 500 years to have peopled the entire land mass 丘 om the Arctic to the tip of South America. But the lower level is roughly comparable in time to a site in southwestern Pennsylvania called Meadowcroft Rockshelter. While archaeologists have scattered indications of far older American settlements, 第 頁 , 共 6 頁 考 試 時 問 2 月 18 日 ( 六 ) 第 二 節 Cactus Hill and Meadowcroft are the only ones presenting extensive evidence of a pre-Clovis ” culture. And of more importance, Cactus Hill has \"a very well documented Clovis level, and something under it that is not CIovis, ” McAvoy said, and can be used to suggest that someone · either 丘 om Asia or elsewhere ~ settled the Americas before Clovis. 32 · What is the main topic of the passage?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Archaeologists found the first Americans."
+                },
+                {
+                  "label": "B",
+                  "text": "people in Clovis were the first Americans."
+                },
+                {
+                  "label": "C",
+                  "text": "The first Amencans should be before Clovis."
+                },
+                {
+                  "label": "D",
+                  "text": "Southern"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 24,
+              "type": "choice",
+              "question": "Virginia was the hometown of the first Americans. 33 · What does the word 'dune' in \"Virginia sand dune ” mean?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "beach"
+                },
+                {
+                  "label": "B",
+                  "text": "hill"
+                },
+                {
+                  "label": "C",
+                  "text": "marsh"
+                },
+                {
+                  "label": "D",
+                  "text": "tent"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 25,
+              "type": "choice",
+              "question": "3 According to the passage, where did the first Americans come 丘 om ?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "Asia"
+                },
+                {
+                  "label": "B",
+                  "text": "Europe"
+                },
+                {
+                  "label": "C",
+                  "text": "Western Hemisphere"
+                },
+                {
+                  "label": "D",
+                  "text": "We don't ow"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 26,
+              "type": "choice",
+              "question": "35 · Which ofthe following can be considered most appropriate to explain the meaning ofthe word 'fuel' in \"adding further fuel ” ?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "campfire"
+                },
+                {
+                  "label": "B",
+                  "text": "campfire remains"
+                },
+                {
+                  "label": "C",
+                  "text": "evidence"
+                },
+                {
+                  "label": "D",
+                  "text": "inhabitation"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 27,
+              "type": "choice",
+              "question": "36. When did America's habitants create Clovis culture? About",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "1 7 , 000 years ago"
+                },
+                {
+                  "label": "B",
+                  "text": "15 , 000 years ago"
+                },
+                {
+                  "label": "C",
+                  "text": "1 1 , 200 years ago"
+                },
+                {
+                  "label": "D",
+                  "text": "10 , 700 years ago"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 28,
+              "type": "choice",
+              "question": "37 · According to the passage, the inhabitants in pre-Clovis lived",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "in cactus HiIl and Meadowcroft"
+                },
+                {
+                  "label": "B",
+                  "text": "Southern Virginia"
+                },
+                {
+                  "label": "C",
+                  "text": "South America"
+                },
+                {
+                  "label": "D",
+                  "text": "丘 om the Arctic to the tip of South Amenca"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 29,
+              "type": "choice",
+              "question": "3 8 · The author of this passage creates a tonc that can be best described as",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "indignant"
+                },
+                {
+                  "label": "B",
+                  "text": "frustrated"
+                },
+                {
+                  "label": "C",
+                  "text": "nonaligned"
+                },
+                {
+                  "label": "D",
+                  "text": "obsequious"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 30,
+              "type": "choice",
+              "question": "assa e3 Criticism of research lays a significant foundation for future investigative work, but when students begin their own projects, they are likely to find that the standards of validity in field work are considerably more rizorous than the standards for most library research. When students are faced with the concrete problem of proof by field demonstration, they usually discover that many of the \"important relationships ” they may have cnticized 0ther researchers for failing to demonstrate are very elusive indeed. They will find, if they submit an outline or questionnaire to their classmates for crltlclsm, that other students make comments similar to some they themselves may have made in discussing previously published research. For example, student researchers are likely to begin with a general question but find themselves forced to narrow its c · They may learn that questions whose meanings seem perfectly obvious to them are ot clearly understood by others, or that questions which seemed entirely obJective to them appear to be highly biased to someone else. They usually find that the formulation of good research questions is a much more subtle and frustrating task than is generally believed by those who have not actually attempted it. 39 · What may the author think when students criticize other people's research?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "It is helpful for future research."
+                },
+                {
+                  "label": "B",
+                  "text": "It may help the researchers avoid making the same mistakes."
+                },
+                {
+                  "label": "C",
+                  "text": "It is a necessary step for a student to become a researcher."
+                },
+                {
+                  "label": "D",
+                  "text": "It is immoral to criticize other people's"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 31,
+              "type": "choice",
+              "question": "research. 第 頁 , 共 6 頁 考 試 科 目 英 文 考 試 時 問 2 月 18 日 ( 六 ) 第 二 節 40 n line 3 , the word \"rigorous ” means",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "ambiguous"
+                },
+                {
+                  "label": "B",
+                  "text": "obvious"
+                },
+                {
+                  "label": "C",
+                  "text": "strict"
+                },
+                {
+                  "label": "D",
+                  "text": "broad"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 32,
+              "type": "choice",
+              "question": "41. According to the passage, what may be one of the major weaknesses when students cnticize published research?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "The researcher 0 e wrote their research in a boring way."
+                },
+                {
+                  "label": "B",
+                  "text": "The research has been done in the similar formula."
+                },
+                {
+                  "label": "C",
+                  "text": "The research was not practical."
+                },
+                {
+                  "label": "D",
+                  "text": "The researchers failed"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 33,
+              "type": "choice",
+              "question": "to establish the relationships involved. 42 , According to the passage, how d0 students in class 0ften react to another student's research?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "They often 0 r good suggestions."
+                },
+                {
+                  "label": "B",
+                  "text": "They react the way they d0 to any other research."
+                },
+                {
+                  "label": "C",
+                  "text": "They often il to offer appropriate comment."
+                },
+                {
+                  "label": "D",
+                  "text": "They criticize the quality of their classmates' research."
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 34,
+              "type": "choice",
+              "question": "43 · A novice researcher may find formulating good research questions very subtle. Which of the following can be considered most appropriate to explain the meaning of the word 'subtle'?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "enlightemng"
+                },
+                {
+                  "label": "B",
+                  "text": "equivo cal"
+                },
+                {
+                  "label": "C",
+                  "text": "c onducive"
+                },
+                {
+                  "label": "D",
+                  "text": "constructive"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 35,
+              "type": "choice",
+              "question": "44. Why may student researchers have to change their research projects? Because",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "their projects may take t00 much money"
+                },
+                {
+                  "label": "B",
+                  "text": "they d0 not have enough time"
+                },
+                {
+                  "label": "C",
+                  "text": "their projects are highly biased"
+                },
+                {
+                  "label": "D",
+                  "text": "their"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
+            },
+            {
+              "number": 36,
+              "type": "choice",
+              "question": "original questions are t00 broad. 45 · What is the author's conclusion about preparing suitable questions for a research project?",
+              "options": [
+                {
+                  "label": "A",
+                  "text": "It is harder than student researchers may realize."
+                },
+                {
+                  "label": "B",
+                  "text": "It is not too difficult for student researchers to leam."
+                },
+                {
+                  "label": "C",
+                  "text": "Student researcher should Ⅱ ow formulas closely."
+                },
+                {
+                  "label": "D",
+                  "text": "Student researchers"
+                }
+              ],
+              "answer": "",
+              "explanation": ""
             }
           ]
         }
