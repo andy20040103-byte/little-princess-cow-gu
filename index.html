@@ -24,6 +24,8 @@
       <a href="#stats" class="nav-link">統計</a>
       <a href="#practice" class="nav-link">練習題庫</a>
       <a href="#mock" class="nav-link">模擬考試</a>
+      <a href="#vocab-list" class="nav-link">常見單字表</a>
+      <a href="#vocab-practice" class="nav-link">單字練習區</a>
       <a href="#bookmarks" class="nav-link">收藏</a>
     </div>
   </div>
@@ -46,6 +48,7 @@
     <div class="hero-actions">
       <a href="#practice" class="btn btn-primary">開始練習</a>
       <a href="#mock" class="btn btn-outline">模擬考試</a>
+      <a href="#vocab-list" class="btn btn-outline">英文單字 &amp; 練習</a>
     </div>
   </div>
   <div class="hero-visual">
@@ -260,6 +263,85 @@
   </div>
 </section>
 
+<!-- ══════════════════ VOCABULARY LIST ══════════════════ -->
+<section class="vocab-section" id="vocab-list">
+  <div class="container">
+    <h2 class="section-title">各校英文常見單字表</h2>
+    <p class="section-subtitle">統計台大、清大、中正歷屆英文考古題（共 23 份考卷），依跨年度出現份數與選項考點頻率標註出現機率（高／中／低）<span class="vocab-note-inline">｜政大、成大、中山目前題庫無英文考科</span></p>
+
+    <div class="vocab-controls">
+      <div class="vocab-school-tabs" id="vocab-school-tabs">
+        <button class="chip active" data-school="all" onclick="setVocabSchool('all', this)">全部考題</button>
+        <button class="chip ntu-chip" data-school="ntu" onclick="setVocabSchool('ntu', this)">台大商研所</button>
+        <button class="chip nthu-chip" data-school="nthu" onclick="setVocabSchool('nthu', this)">清大科管所</button>
+        <button class="chip nchu-chip" data-school="nchu" onclick="setVocabSchool('nchu', this)">中正企研所</button>
+      </div>
+
+      <div class="vocab-subcontrols">
+        <div class="vocab-prob-filters" id="vocab-prob-filters">
+          <button class="chip active" data-prob="all" onclick="setVocabProb('all', this)">全部機率</button>
+          <button class="chip prob-chip-high" data-prob="high" onclick="setVocabProb('high', this)">高機率</button>
+          <button class="chip prob-chip-medium" data-prob="medium" onclick="setVocabProb('medium', this)">中機率</button>
+          <button class="chip prob-chip-low" data-prob="low" onclick="setVocabProb('low', this)">低機率</button>
+          <button class="chip" data-prob="unmastered" onclick="setVocabProb('unmastered', this)">僅看未熟練</button>
+        </div>
+
+        <div class="vocab-search-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="vocab-search-input" placeholder="搜尋英文單字或中文釋義…" autocomplete="off" />
+        </div>
+      </div>
+
+      <div class="vocab-summary-bar" id="vocab-summary-bar">
+        <!-- populated by vocab.js -->
+      </div>
+    </div>
+
+    <div class="vocab-grid" id="vocab-grid">
+      <!-- populated by vocab.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ VOCABULARY PRACTICE ══════════════════ -->
+<section class="vocab-practice-section" id="vocab-practice">
+  <div class="container">
+    <h2 class="section-title">高頻單字練習區</h2>
+    <p class="section-subtitle">針對上述各校常見單字進行互動測驗，支援「英選中測驗」、「翻卡背單字」與「考題語境填空」</p>
+
+    <div class="vp-setup-bar">
+      <div class="vp-select-group">
+        <label for="vp-school-select">出題範圍</label>
+        <select id="vp-school-select" onchange="initVocabPractice()">
+          <option value="all">全部英文考題 (185字)</option>
+          <option value="ntu">台大商研所 (110字)</option>
+          <option value="nthu">清大科管所 (95字)</option>
+          <option value="nchu">中正企研所 (73字)</option>
+        </select>
+      </div>
+      <div class="vp-select-group">
+        <label for="vp-prob-select">出現機率</label>
+        <select id="vp-prob-select" onchange="initVocabPractice()">
+          <option value="all">全部機率</option>
+          <option value="high">僅練「高」機率</option>
+          <option value="medium">僅練「中」機率</option>
+          <option value="low">僅練「低」機率</option>
+          <option value="unmastered">僅練尚未熟練單字</option>
+        </select>
+      </div>
+      <div class="vp-mode-tabs" id="vp-mode-tabs">
+        <button class="vp-mode-btn active" data-mode="quiz" onclick="setVocabPracticeMode('quiz', this)">📝 英選中測驗</button>
+        <button class="vp-mode-btn" data-mode="flashcard" onclick="setVocabPracticeMode('flashcard', this)">🃏 翻卡背單字</button>
+        <button class="vp-mode-btn" data-mode="cloze" onclick="setVocabPracticeMode('cloze', this)">✍️ 考題語境填空</button>
+      </div>
+    </div>
+
+    <div class="vp-stage" id="vp-stage">
+      <!-- populated by vocab.js -->
+    </div>
+  </div>
+</section>
+
 <!-- ══════════════════ BOOKMARKS ══════════════════ -->
 <section class="bookmarks-section" id="bookmarks">
   <div class="container">
@@ -296,6 +378,8 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
 <!-- Scripts -->
 <script src="data.js"></script>
+<script src="vocab_data.js"></script>
 <script src="app.js"></script>
+<script src="vocab.js"></script>
 </body>
 </html>
