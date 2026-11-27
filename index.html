@@ -26,6 +26,7 @@
       <a href="#mock" class="nav-link">模擬考試</a>
       <a href="#vocab-list" class="nav-link">常見單字表</a>
       <a href="#vocab-practice" class="nav-link">單字練習區</a>
+      <a href="#history" class="nav-link">歷史紀錄</a>
       <a href="#bookmarks" class="nav-link">收藏</a>
     </div>
   </div>
@@ -156,7 +157,7 @@
             <option value="school">依學校</option>
             <option value="subject">依科目</option>
           </select>
-          <button class="btn btn-outline btn-sm" onclick="resetAllAnswers()" title="清除所有作答紀錄">🔄 重置紀錄</button>
+          <button class="btn btn-outline btn-sm" onclick="openResetModal()" title="依學校、考科、年份重置作答紀錄">🔄 重置紀錄</button>
         </div>
       </div>
     </div>
@@ -344,6 +345,49 @@
   </div>
 </section>
 
+<!-- ══════════════════ ANSWER HISTORY ══════════════════ -->
+<section class="history-section" id="history">
+  <div class="container">
+    <h2 class="section-title">歷史答題記錄</h2>
+    <p class="section-subtitle">保留每次作答與重做軌跡，方便檢視曾經寫錯的題目與訂正後的掌握狀況</p>
+
+    <div class="history-stats-row" id="history-stats-row">
+      <!-- populated by app.js -->
+    </div>
+
+    <div class="history-controls">
+      <div class="history-status-tabs" id="history-status-tabs">
+        <button class="chip active" data-status="all" onclick="setHistoryFilter('status', 'all', this)">全部紀錄</button>
+        <button class="chip" data-status="ever-wrong" onclick="setHistoryFilter('status', 'ever-wrong', this)">曾經答錯</button>
+        <button class="chip" data-status="still-wrong" onclick="setHistoryFilter('status', 'still-wrong', this)">重做後仍錯</button>
+        <button class="chip" data-status="fixed" onclick="setHistoryFilter('status', 'fixed', this)">已訂正 (錯→對)</button>
+      </div>
+      <div class="history-selects">
+        <select id="history-school-filter" onchange="setHistoryFilter('school', this.value)">
+          <option value="all">全部學校</option>
+          <option value="ntu">台大</option>
+          <option value="nccu">政大</option>
+          <option value="ncku">成大</option>
+          <option value="nthu">清大</option>
+          <option value="nchu">中正</option>
+          <option value="nsysu">中山</option>
+        </select>
+        <select id="history-subject-filter" onchange="setHistoryFilter('subject', this.value)">
+          <option value="all">全部科目</option>
+          <option value="經濟學">經濟學</option>
+          <option value="英文">英文</option>
+          <option value="微積分">微積分</option>
+        </select>
+        <button class="btn btn-outline btn-sm" onclick="clearAttemptHistory()">🗑️ 清除歷史軌跡</button>
+      </div>
+    </div>
+
+    <div class="history-list" id="history-list">
+      <!-- populated by app.js -->
+    </div>
+  </div>
+</section>
+
 <!-- ══════════════════ BOOKMARKS ══════════════════ -->
 <section class="bookmarks-section" id="bookmarks">
   <div class="container">
@@ -374,6 +418,51 @@
     </div>
   </div>
 </footer>
+
+<!-- Reset Answers Modal -->
+<div class="reset-modal-backdrop hidden" id="reset-modal" onclick="closeResetModal(event)">
+  <div class="reset-modal-card" onclick="event.stopPropagation()">
+    <div class="reset-modal-header">
+      <h3>🔄 重置作答紀錄</h3>
+      <button class="wlp-close" onclick="closeResetModal()">✕</button>
+    </div>
+    <p class="reset-modal-desc">可選擇只重置特定學校、考科與年度的目前作答狀態以便重寫（歷史答題軌跡仍會保留）。</p>
+    <div class="reset-modal-grid">
+      <div class="vp-select-group">
+        <label for="reset-school">學校</label>
+        <select id="reset-school" onchange="updateResetPreview()">
+          <option value="all">全部學校</option>
+          <option value="ntu">台大商研所</option>
+          <option value="nccu">政大企管所</option>
+          <option value="ncku">成大企管所</option>
+          <option value="nthu">清大科管所</option>
+          <option value="nchu">中正企研所</option>
+          <option value="nsysu">中山企管所</option>
+        </select>
+      </div>
+      <div class="vp-select-group">
+        <label for="reset-subject">考科</label>
+        <select id="reset-subject" onchange="updateResetPreview()">
+          <option value="all">全部科目</option>
+          <option value="經濟學">經濟學</option>
+          <option value="英文">英文</option>
+          <option value="微積分">微積分</option>
+        </select>
+      </div>
+      <div class="vp-select-group">
+        <label for="reset-year">年度</label>
+        <select id="reset-year" onchange="updateResetPreview()">
+          <option value="all">全部年份</option>
+        </select>
+      </div>
+    </div>
+    <div class="reset-preview-box" id="reset-preview-box">將重置 0 題作答紀錄</div>
+    <div class="reset-modal-actions">
+      <button class="btn btn-outline btn-sm" onclick="closeResetModal()">取消</button>
+      <button class="btn btn-primary btn-sm" id="confirm-reset-btn" onclick="confirmScopedReset()">確認重置</button>
+    </div>
+  </div>
+</div>
 
 <!-- KaTeX Math Rendering -->
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>

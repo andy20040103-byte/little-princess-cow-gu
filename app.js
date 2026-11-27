@@ -13,6 +13,8 @@ let searchKeyword = '';
 let activeTab = 'practice';
 let bookmarkedQuestions = JSON.parse(localStorage.getItem('bookmarked_questions') || '[]');
 let userAnswerHistory = JSON.parse(localStorage.getItem('user_answer_history') || '{}');
+let answerAttemptHistory = JSON.parse(localStorage.getItem('answer_attempt_history') || '{}');
+let historyFilters = { status: 'all', school: 'all', subject: 'all' };
 
 // 模擬考試狀態
 let mockExamState = {
@@ -37,6 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initNavbar();
   initDatabase();
   initBookmarks();
+  renderHistory();
 
   window.addEventListener('scroll', () => {
     const nav = document.getElementById('navbar');
@@ -149,6 +152,13 @@ function initDatabase() {
     mockYearSelect.innerHTML = '<option value="all">全部年份</option>';
     years.forEach(yr => {
       mockYearSelect.innerHTML += `<option value="${yr}">${yr} 學年度</option>`;
+    });
+  }
+  const resetYearSelect = document.getElementById('reset-year');
+  if (resetYearSelect) {
+    resetYearSelect.innerHTML = '<option value="all">全部年份</option>';
+    years.forEach(yr => {
+      resetYearSelect.innerHTML += `<option value="${yr}">${yr} 學年度</option>`;
     });
   }
 
@@ -499,6 +509,7 @@ function submitAnswer(uid) {
   // 儲存作答紀錄
   userAnswerHistory[uid] = selectedLabel;
   localStorage.setItem('user_answer_history', JSON.stringify(userAnswerHistory));
+  recordAttempt(q, selectedLabel, '練習');
 
   // 禁用所有選項（英文題保留子元素點字查義）
   container.querySelectorAll('.q-option').forEach(opt => {
@@ -645,13 +656,223 @@ function initNavbar() {
   });
 }
 
-// ── 重置作答紀錄 ──
-function resetAllAnswers() {
-  if (confirm('確定要清除所有作答紀錄嗎？這個操作無法復原。')) {
-    userAnswerHistory = {};
-    localStorage.setItem('user_answer_history', JSON.stringify(userAnswerHistory));
-    renderQuestionsList();
-    initBookmarks();
+// ── 彈性重置作答紀錄（支援單校/單科/單年度） ──
+function openResetModal() {
+  const modal = document.getElementById('reset-modal');
+  if (!modal) return;
+  const sEl = document.getElementById('reset-school');
+  const subEl = document.getElementById('reset-subject');
+  const yEl = document.getElementById('reset-year');
+  if (sEl) sEl.value = currentFilters.school || 'all';
+  if (subEl) subEl.value = currentFilters.subject || 'all';
+  if (yEl) yEl.value = currentFilters.year !== undefined ? String(currentFilters.year) : 'all';
+  updateResetPreview();
+  modal.classList.remove('hidden');
+}
+
+function closeResetModal(event) {
+  if (event && event.target && event.target.id !== 'reset-modal') return;
+  const modal = document.getElementById('reset-modal');
+  if (modal) modal.classList.add('hidden');
+}
+
+function getScopedResetUids() {
+  const school = document.getElementById('reset-school')?.value || 'all';
+  const subject = document.getElementById('reset-subject')?.value || 'all';
+  const year = document.getElementById('reset-year')?.value || 'all';
+
+  return Object.keys(userAnswerHistory).filter(uid => {
+    const q = allQuestionsList.find(x => x.uid === uid);
+    if (!q) return school === 'all' && subject === 'all' && year === 'all';
+    if (school !== 'all' && q.schoolId !== school) return false;
+    if (subject !== 'all' && q.subject !== subject) return false;
+    if (year !== 'all' && String(q.year) !== String(year)) return false;
+    return true;
+  });
+}
+
+function updateResetPreview() {
+  const box = document.getElementById('reset-preview-box');
+  const btn = document.getElementById('confirm-reset-btn');
+  const matched = getScopedResetUids();
+  if (box) {
+    box.textContent = matched.length > 0
+      ? `將重置 ${matched.length} 題的目前作答狀態（歷史答題軌跡仍會保留）`
+      : '此範圍目前沒有任何作答紀錄';
+  }
+  if (btn) btn.disabled = matched.length === 0;
+}
+
+function confirmScopedReset() {
+  const matched = getScopedResetUids();
+  if (matched.length === 0) return;
+  matched.forEach(uid => {
+    delete userAnswerHistory[uid];
+  });
+  localStorage.setItem('user_answer_history', JSON.stringify(userAnswerHistory));
+  closeResetModal();
+  renderQuestionsList();
+  initBookmarks();
+}
+
+// ── 歷史答題記錄 ──
+function recordAttempt(q, chosenLabel, mode) {
+  if (!q || !q.uid) return;
+  const hasAnswer = Boolean(q.answer && q.answer.trim() !== '');
+  const isCorrect = hasAnswer ? (chosenLabel === q.answer) : null;
+  if (!answerAttemptHistory[q.uid]) {
+    answerAttemptHistory[q.uid] = [];
+  }
+  answerAttemptHistory[q.uid].push({
+    chosen: chosenLabel,
+    isCorrect,
+    mode: mode || '練習',
+    time: Date.now()
+  });
+  localStorage.setItem('answer_attempt_history', JSON.stringify(answerAttemptHistory));
+  renderHistory();
+}
+
+function setHistoryFilter(type, value, btn) {
+  historyFilters[type] = value;
+  if (type === 'status' && btn) {
+    document.querySelectorAll('#history-status-tabs .chip').forEach(c => c.classList.remove('active'));
+    btn.classList.add('active');
+  }
+  renderHistory();
+}
+
+function formatAttemptTime(ts) {
+  const d = new Date(ts);
+  const mm = String(d.getMonth() + 1).padStart(2, '0');
+  const dd = String(d.getDate()).padStart(2, '0');
+  const hh = String(d.getHours()).padStart(2, '0');
+  const mi = String(d.getMinutes()).padStart(2, '0');
+  return `${mm}/${dd} ${hh}:${mi}`;
+}
+
+function renderHistory() {
+  const listEl = document.getElementById('history-list');
+  const statsEl = document.getElementById('history-stats-row');
+  if (!listEl || !statsEl) return;
+
+  const entries = Object.keys(answerAttemptHistory)
+    .map(uid => {
+      const q = allQuestionsList.find(x => x.uid === uid);
+      const attempts = answerAttemptHistory[uid] || [];
+      if (!q || attempts.length === 0) return null;
+      const everWrong = attempts.some(a => a.isCorrect === false);
+      const latest = attempts[attempts.length - 1];
+      const stillWrong = latest.isCorrect === false;
+      const fixed = everWrong && latest.isCorrect === true;
+      return { uid, q, attempts, everWrong, stillWrong, fixed, latest };
+    })
+    .filter(Boolean)
+    .sort((a, b) => b.latest.time - a.latest.time);
+
+  const totalTried = entries.length;
+  const everWrongCount = entries.filter(e => e.everWrong).length;
+  const stillWrongCount = entries.filter(e => e.stillWrong).length;
+  const fixedCount = entries.filter(e => e.fixed).length;
+
+  statsEl.innerHTML = `
+    <div class="history-stat-card"><span>累計作答題數</span><strong>${totalTried}</strong></div>
+    <div class="history-stat-card is-warn"><span>曾經答錯</span><strong>${everWrongCount}</strong></div>
+    <div class="history-stat-card is-err"><span>重做後仍錯</span><strong>${stillWrongCount}</strong></div>
+    <div class="history-stat-card is-ok"><span>已訂正（錯→對）</span><strong>${fixedCount}</strong></div>
+  `;
+
+  const filtered = entries.filter(e => {
+    if (historyFilters.school !== 'all' && e.q.schoolId !== historyFilters.school) return false;
+    if (historyFilters.subject !== 'all' && e.q.subject !== historyFilters.subject) return false;
+    if (historyFilters.status === 'ever-wrong' && !e.everWrong) return false;
+    if (historyFilters.status === 'still-wrong' && !e.stillWrong) return false;
+    if (historyFilters.status === 'fixed' && !e.fixed) return false;
+    return true;
+  });
+
+  if (filtered.length === 0) {
+    listEl.innerHTML = `
+      <div class="empty-state">
+        <span class="empty-icon">📜</span>
+        <p>${totalTried === 0 ? '目前還沒有歷史答題紀錄' : '目前篩選條件沒有符合的歷史紀錄'}</p>
+        <p class="empty-hint">開始練習或模擬考後，每次作答與重做對錯都會自動記錄在這裡</p>
+      </div>
+    `;
+    return;
+  }
+
+  listEl.innerHTML = filtered.slice(0, 60).map(item => {
+    const { uid, q, attempts, fixed, stillWrong } = item;
+    let statusBadge = '<span class="hist-badge hist-ok">答對</span>';
+    if (fixed) statusBadge = '<span class="hist-badge hist-fixed">已訂正 ✓</span>';
+    else if (stillWrong) statusBadge = '<span class="hist-badge hist-err">仍需加強 ✗</span>';
+    else if (item.latest.isCorrect === null) statusBadge = '<span class="hist-badge hist-neutral">已作答（無標準答案）</span>';
+
+    const timelineHTML = attempts.map((a, idx) => {
+      const icon = a.isCorrect === true ? '✓' : a.isCorrect === false ? '✗' : '•';
+      const cls = a.isCorrect === true ? 'att-ok' : a.isCorrect === false ? 'att-err' : 'att-neutral';
+      return `<span class="hist-attempt ${cls}">第${idx + 1}次 ${icon} 選 ${a.chosen} <small>(${a.mode} ${formatAttemptTime(a.time)})</small></span>`;
+    }).join('<span class="hist-arrow">→</span>');
+
+    const preview = (q.question || '').replace(/\s+/g, ' ').slice(0, 130);
+    return `
+      <div class="history-card">
+        <div class="history-card-top">
+          <div class="q-card-tags">
+            <span class="tag tag-school" style="background:${q.schoolColor}">${q.schoolShort}</span>
+            <span class="tag tag-subject">${q.subject}</span>
+            <span class="tag tag-year">${q.year}年 第${q.qNumber}題</span>
+            ${statusBadge}
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="redoQuestionFromHistory('${uid}')">🔄 重做此題</button>
+        </div>
+        <div class="history-q-preview">${preview}${q.question && q.question.length > 130 ? '…' : ''}</div>
+        <div class="history-meta-ans">
+          標準答案：<strong>${q.answer || '無提供'}</strong>
+        </div>
+        <div class="history-timeline">${timelineHTML}</div>
+      </div>
+    `;
+  }).join('');
+}
+
+function redoQuestionFromHistory(uid) {
+  const q = allQuestionsList.find(x => x.uid === uid);
+  if (!q) return;
+
+  // 清除該題目前作答狀態以便重新作答，但保留歷史軌跡
+  delete userAnswerHistory[uid];
+  localStorage.setItem('user_answer_history', JSON.stringify(userAnswerHistory));
+
+  // 重設篩選為全部並跳轉到該題所在分頁
+  currentFilters = { school: 'all', subject: 'all', year: 'all' };
+  searchKeyword = '';
+  const searchInput = document.getElementById('search-input');
+  if (searchInput) searchInput.value = '';
+  document.querySelectorAll('#filter-school .chip, #filter-subject .chip, #filter-year .chip').forEach(c => {
+    c.classList.toggle('active', c.dataset.value === 'all');
+  });
+
+  const idx = allQuestionsList.findIndex(x => x.uid === uid);
+  currentPage = idx >= 0 ? Math.floor(idx / ITEMS_PER_PAGE) + 1 : 1;
+  renderQuestionsList();
+
+  setTimeout(() => {
+    const card = document.getElementById(`qcard-${uid}`);
+    if (card) {
+      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      card.classList.add('highlight-flash');
+      setTimeout(() => card.classList.remove('highlight-flash'), 1800);
+    }
+  }, 80);
+}
+
+function clearAttemptHistory() {
+  if (confirm('確定要清除所有「歷史答題記錄」嗎？這不會影響你目前的題庫作答狀態。')) {
+    answerAttemptHistory = {};
+    localStorage.setItem('answer_attempt_history', JSON.stringify(answerAttemptHistory));
+    renderHistory();
   }
 }
 
@@ -856,9 +1077,12 @@ function submitMockExam() {
   let total = questions.length;
   let answeredCount = Object.keys(answers).length;
 
-  // 計算分數
+  // 計算分數並記錄歷史軌跡
   questions.forEach((q, idx) => {
-    if (answers[idx] && answers[idx] === q.answer) correct++;
+    if (answers[idx]) {
+      if (answers[idx] === q.answer) correct++;
+      recordAttempt(q, answers[idx], '模擬考');
+    }
   });
 
   const score = total > 0 ? Math.round((correct / total) * 100) : 0;
