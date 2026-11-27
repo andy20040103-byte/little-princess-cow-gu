@@ -355,8 +355,8 @@ function createQuestionCard(q, mode) {
       }
 
       return `
-        <button class="${optionClass}" data-label="${opt.label}" data-uid="${q.uid}"
-                onclick="selectOption(this, '${q.uid}')" ${wasAnswered ? 'disabled' : ''}>
+        <button class="${optionClass}${wasAnswered && q.subject === '英文' ? ' is-locked' : ''}" data-label="${opt.label}" data-uid="${q.uid}"
+                onclick="selectOption(this, '${q.uid}')" ${wasAnswered && q.subject !== '英文' ? 'disabled' : ''}>
           <span class="option-label">${opt.label}</span>
           <span class="option-text">${formatQuestionText(opt.text)}</span>
           ${statusIcon}
@@ -405,6 +405,9 @@ function createQuestionCard(q, mode) {
   }
 
   card.innerHTML = headerHTML + bodyHTML;
+  if (wasAnswered && q.subject === '英文' && typeof enableWordLookup === 'function') {
+    enableWordLookup(card);
+  }
   return card;
 }
 
@@ -473,6 +476,7 @@ function formatExplanation(text) {
 
 // ── 選項互動 ──
 function selectOption(btn, uid) {
+  if (userAnswerHistory[uid] !== undefined) return;
   // 反白選取的選項
   const container = document.getElementById(`opts-${uid}`);
   container.querySelectorAll('.q-option').forEach(o => o.classList.remove('selected'));
@@ -496,9 +500,13 @@ function submitAnswer(uid) {
   userAnswerHistory[uid] = selectedLabel;
   localStorage.setItem('user_answer_history', JSON.stringify(userAnswerHistory));
 
-  // 禁用所有選項
+  // 禁用所有選項（英文題保留子元素點字查義）
   container.querySelectorAll('.q-option').forEach(opt => {
-    opt.disabled = true;
+    if (q.subject === '英文') {
+      opt.classList.add('is-locked');
+    } else {
+      opt.disabled = true;
+    }
     if (opt.dataset.label === q.answer) {
       opt.classList.add('correct');
       opt.innerHTML += '<span class="option-status">✓</span>';
@@ -517,6 +525,9 @@ function submitAnswer(uid) {
   const explHTML = buildExplanationHTML(q, selectedLabel);
   card.querySelector('.q-card-body').insertAdjacentHTML('beforeend', explHTML);
   triggerMathRender(card);
+  if (q.subject === '英文' && typeof enableWordLookup === 'function') {
+    enableWordLookup(card);
+  }
 
   // 動畫顯示
   const explEl = document.getElementById(`expl-${uid}`);

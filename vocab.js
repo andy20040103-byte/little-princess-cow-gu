@@ -509,3 +509,580 @@ function nextVocabQuestion() {
   prepareCurrentQuestionOptions();
   renderVocabPractice();
 }
+
+
+/* ═══════════ 題目點字查義 Popover ═══════════ */
+
+const wordLookupCache = {};
+let vocabLookupMap = null;
+
+function getVocabLookupMap() {
+  if (vocabLookupMap) return vocabLookupMap;
+  vocabLookupMap = new Map();
+  if (typeof VOCAB_DATABASE !== 'undefined' && VOCAB_DATABASE.all) {
+    VOCAB_DATABASE.all.words.forEach(item => {
+      vocabLookupMap.set(item.word.toLowerCase(), item);
+    });
+  }
+  return vocabLookupMap;
+}
+
+function findVocabEntry(rawWord) {
+  const map = getVocabLookupMap();
+  const w = rawWord.toLowerCase();
+  if (map.has(w)) return map.get(w);
+  // Simple inflection fallback (s, es, ed, ing, ly)
+  const candidates = [
+    w.replace(/s$/, ''),
+    w.replace(/es$/, ''),
+    w.replace(/ies$/, 'y'),
+    w.replace(/ed$/, ''),
+    w.replace(/ed$/, 'e'),
+    w.replace(/ing$/, ''),
+    w.replace(/ing$/, 'e'),
+    w.replace(/ly$/, '')
+  ];
+  for (const c of candidates) {
+    if (c.length >= 4 && map.has(c)) return map.get(c);
+  }
+  return null;
+}
+
+function getWordTokenRegex() {
+  const phraseKeys = Object.keys(PHRASE_DICT).sort((a, b) => b.length - a.length);
+  const phrasePattern = phraseKeys.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+')).join('|');
+  return new RegExp(`(\\b(?:${phrasePattern})\\b|[a-zA-Z]{2,}(?:-[a-zA-Z]{2,})+|[a-zA-Z]{2,})`, 'gi');
+}
+
+function enableWordLookup(cardEl) {
+  if (!cardEl || cardEl.dataset.wordLookupEnabled === '1') return;
+  cardEl.dataset.wordLookupEnabled = '1';
+
+  const tokenRegex = getWordTokenRegex();
+  const targets = cardEl.querySelectorAll('.q-text, .option-text');
+  targets.forEach(target => {
+    const walker = document.createTreeWalker(target, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue || !/[a-zA-Z]{2,}/.test(node.nodeValue)) {
+          return NodeFilter.FILTER_REJECT;
+        }
+        const parent = node.parentElement;
+        if (!parent || parent.closest('.clickable-word, .katex, script, style')) {
+          return NodeFilter.FILTER_REJECT;
+        }
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+
+    const textNodes = [];
+    while (walker.nextNode()) {
+      textNodes.push(walker.currentNode);
+    }
+
+    textNodes.forEach(node => {
+      const frag = document.createDocumentFragment();
+      const parts = node.nodeValue.split(tokenRegex);
+      parts.forEach(part => {
+        if (!part) return;
+        const norm = part.replace(/\s+/g, ' ').toLowerCase();
+        const isPhrase = PHRASE_DICT[norm] !== undefined;
+        const isWordOrCompound = /^[a-zA-Z]{2,}(?:-[a-zA-Z]{2,})*$/.test(part);
+        if (isPhrase || isWordOrCompound) {
+          const span = document.createElement('span');
+          span.className = isPhrase ? 'clickable-word clickable-phrase' : 'clickable-word';
+          span.textContent = part;
+          span.addEventListener('click', (e) => {
+            e.stopPropagation();
+            e.preventDefault();
+            showWordPopover(part.replace(/\s+/g, ' '), span);
+          });
+          frag.appendChild(span);
+        } else {
+          frag.appendChild(document.createTextNode(part));
+        }
+      });
+      node.parentNode.replaceChild(frag, node);
+    });
+  });
+
+  // Add subtle hint badge inside card body if not already present
+  const body = cardEl.querySelector('.q-card-body');
+  if (body && !body.querySelector('.word-lookup-hint')) {
+    const hint = document.createElement('div');
+    hint.className = 'word-lookup-hint';
+    hint.innerHTML = '💡 <strong>點字查義已啟用</strong>：點擊題目或選項中的任意英文單字即可查看解釋';
+    body.appendChild(hint);
+  }
+}
+
+function ensureWordPopover() {
+  let pop = document.getElementById('word-lookup-popover');
+  if (pop) return pop;
+  pop = document.createElement('div');
+  pop.id = 'word-lookup-popover';
+  pop.className = 'word-lookup-popover hidden';
+  pop.addEventListener('click', (e) => e.stopPropagation());
+  document.body.appendChild(pop);
+
+  document.addEventListener('click', () => {
+    closeWordPopover();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeWordPopover();
+  });
+  return pop;
+}
+
+function closeWordPopover() {
+  const pop = document.getElementById('word-lookup-popover');
+  if (pop) pop.classList.add('hidden');
+}
+
+function positionPopover(pop, anchorEl) {
+  const rect = anchorEl.getBoundingClientRect();
+  const popW = Math.min(340, window.innerWidth - 24);
+  pop.style.width = popW + 'px';
+  pop.classList.remove('hidden');
+
+  const popH = pop.offsetHeight || 180;
+  let left = rect.left + window.scrollX;
+  if (left + popW > window.scrollX + window.innerWidth - 12) {
+    left = window.scrollX + window.innerWidth - popW - 12;
+  }
+  if (left < window.scrollX + 12) left = window.scrollX + 12;
+
+  let top = rect.bottom + window.scrollY + 8;
+  if (rect.bottom + popH + 16 > window.innerHeight && rect.top > popH + 16) {
+    top = rect.top + window.scrollY - popH - 8;
+  }
+
+  pop.style.left = left + 'px';
+  pop.style.top = top + 'px';
+}
+
+const PHRASE_DICT = {
+  'on the other hand': 'phr. 另一方面；相對而言',
+  'on the contrary': 'phr. 恰恰相反',
+  'as a result of': 'phr. 由於；作為…的結果',
+  'as a result': 'phr. 因此；結果',
+  'in addition to': 'phr. 除…之外（還）',
+  'in addition': 'phr. 此外；另外',
+  'in spite of': 'phr. 儘管；不管',
+  'in terms of': 'phr. 就…而言；在…方面',
+  'in order to': 'phr. 為了…',
+  'so as to': 'phr. 以便；為了',
+  'in light of': 'phr. 鑑於；考慮到',
+  'in contrast to': 'phr. 與…形成對比',
+  'in contrast': 'phr. 相比之下；與此相反',
+  'in particular': 'phr. 尤其；特別是',
+  'in general': 'phr. 一般而言；大體上',
+  'in fact': 'phr. 事實上；其實',
+  'for instance': 'phr. 例如',
+  'for example': 'phr. 例如',
+  'according to': 'phr. 根據；依照',
+  'due to': 'phr. 由於；歸因於',
+  'owing to': 'phr. 由於；因為',
+  'prior to': 'phr. 在…之前',
+  'regardless of': 'phr. 不管；不顧',
+  'instead of': 'phr. 而不是；代替',
+  'apart from': 'phr. 除了…之外',
+  'aside from': 'phr. 除了…之外',
+  'contrary to': 'phr. 與…相反',
+  'with regard to': 'phr. 關於；至於',
+  'with respect to': 'phr. 關於；就…而言',
+  'on behalf of': 'phr. 代表…',
+  'by means of': 'phr. 藉由；透過…方式',
+  'for the sake of': 'phr. 為了…的緣故',
+  'as well as': 'phr. 以及；和…一樣',
+  'rather than': 'phr. 而不是；寧願…而不',
+  'even though': 'conj. 即使；雖然',
+  'even if': 'conj. 即使；縱然',
+  'as long as': 'conj. 只要',
+  'provided that': 'conj. 倘若；只要',
+  'take into account': 'phr. 將…納入考量',
+  'take advantage of': 'phr. 利用；佔…的便宜',
+  'pay attention to': 'phr. 注意；關注',
+  'make use of': 'phr. 利用；使用',
+  'keep in mind': 'phr. 牢記在心',
+  'get rid of': 'phr. 擺脫；消除',
+  'come up with': 'phr. 想出（點子/計畫）',
+  'put up with': 'phr. 忍受；容忍',
+  'run out of': 'phr. 用完；耗盡',
+  'look forward to': 'phr. 期待；盼望',
+  'play a role': 'phr. 扮演角色；發揮作用',
+  'take place': 'phr. 發生；舉行',
+  'carry out': 'phr. 執行；實施',
+  'bring about': 'phr. 引起；導致',
+  'point out': 'phr. 指出；點出',
+  'figure out': 'phr. 弄清楚；想出',
+  'turn out': 'phr. 結果是；證明是',
+  'end up': 'phr. 最終成為；結果落得',
+  'lead to': 'phr. 導致；通往',
+  'result in': 'phr. 導致；造成（結果）',
+  'result from': 'phr. 起因於；由…引起',
+  'contribute to': 'phr. 促成；有助於；貢獻',
+  'object to': 'phr. 反對（+ V-ing / 名詞）',
+  'refer to': 'phr. 指的是；提及；參考',
+  'devote to': 'phr. 奉獻；致力於',
+  'subject to': 'phr. 受…支配；易受…影響的',
+  'prone to': 'phr. 容易…的；有…傾向的',
+  'bound to': 'phr. 必然會；一定會',
+  'depend on': 'phr. 依賴；取決於',
+  'rely on': 'phr. 依賴；信賴',
+  'focus on': 'phr. 專注於；聚焦於',
+  'deal with': 'phr. 處理；應對',
+  'cope with': 'phr. 應付；妥善處理',
+  'account for': 'phr. 解釋；佔（比例）',
+  'stem from': 'phr. 源自於；由…造成',
+  'suffer from': 'phr. 遭受；患有',
+  'refrain from': 'phr. 克制；戒除；避免',
+  'prevent from': 'phr. 阻止…做某事',
+  'consist of': 'phr. 由…組成',
+  'dispose of': 'phr. 處理掉；丟棄',
+  'give up': 'phr. 放棄',
+  'make up': 'phr. 組成；編造；彌補',
+  'set up': 'phr. 建立；設立',
+  'cut down': 'phr. 削減；減少',
+  'break down': 'phr. 故障；崩潰；分解',
+  'slow down': 'phr. 放慢；減速',
+  'speed up': 'phr. 加速',
+  'stand out': 'phr. 脫穎而出；顯眼',
+  'at least': 'phr. 至少',
+  'at most': 'phr. 至多；頂多',
+  'so far': 'phr. 到目前為止',
+  'by far': 'phr. 到目前為止（最…）'
+};
+
+const BASIC_FUNCTION_WORDS = {
+  'on': 'prep. 在…之上；關於',
+  'the': 'art. 這；那（定冠詞）',
+  'a': 'art. 一（不定冠詞）',
+  'an': 'art. 一（不定冠詞）',
+  'in': 'prep. 在…裡面；在…方面',
+  'of': 'prep. …的；屬於',
+  'to': 'prep./inf. 向；對；為了',
+  'for': 'prep. 為了；對於；因為',
+  'with': 'prep. 與…一起；用',
+  'from': 'prep. 從…；來自',
+  'by': 'prep. 藉由；透過；被',
+  'as': 'prep./conj. 作為；如同；因為',
+  'at': 'prep. 在（時間/地點）',
+  'up': 'adv./prep. 向上；完全地',
+  'out': 'adv. 向外；出來',
+  'off': 'adv./prep. 離開；關閉',
+  'over': 'prep./adv. 越過；超過',
+  'into': 'prep. 進入；成為',
+  'other': 'adj./pron. 其他的；另一個',
+  'hand': 'n. 手；【片語】方面／協助',
+  'long': 'adj./adv. 長的；長久地',
+  'term': 'n. 期間；期限；術語',
+  'short': 'adj. 短的；短缺的',
+  'well': 'adv./adj. 很好地；健康的',
+  'known': 'adj. 已知的；知名的',
+  'result': 'n./v. 結果；導致',
+  'spite': 'n. 惡意（in spite of = 儘管）',
+  'order': 'n./v. 順序；命令；點餐',
+  'light': 'n./adj. 光；觀點／輕的',
+  'least': 'adj./adv. 最少；最小',
+  'most': 'adj./adv. 最多；大部分',
+  'far': 'adv./adj. 遠；程度大地',
+  'fact': 'n. 事實',
+  'take': 'v. 拿；採取；花費',
+  'make': 'v. 製造；使；做出',
+  'put': 'v. 放；表達',
+  'get': 'v. 取得；變得',
+  'come': 'v. 來；成為',
+  'look': 'v./n. 看；看起來',
+  'run': 'v. 跑；經營；耗盡',
+  'play': 'v./n. 玩；扮演；發揮',
+  'role': 'n. 角色；作用',
+  'place': 'n./v. 地方；發生（take place）',
+  'keep': 'v. 保持；維持',
+  'mind': 'n./v. 心智；介意',
+  'rid': 'v./adj. 擺脫；去除',
+  'even': 'adv. 甚至；即使',
+  'though': 'conj. 雖然；儘管',
+  'rather': 'adv. 寧願；相當',
+  'than': 'conj./prep. 比',
+  'such': 'adj./pron. 這樣的'
+};
+
+const COMPOUND_DICT = {
+  'long-term': 'adj./n. 長期的；長遠的',
+  'short-term': 'adj./n. 短期的；眼前的',
+  'medium-term': 'adj. 中期的',
+  'decision-making': 'n./adj. 決策（的）',
+  'problem-solving': 'n./adj. 解決問題（的）',
+  'cost-effective': 'adj. 具成本效益的；划算的',
+  'time-consuming': 'adj. 耗時的；費時的',
+  'well-known': 'adj. 眾所周知的；著名的',
+  'real-time': 'adj./n. 即時的；實時的',
+  'up-to-date': 'adj. 最新的；現代化的',
+  'state-of-the-art': 'adj. 最先進的；頂尖水準的',
+  'large-scale': 'adj. 大規模的',
+  'small-scale': 'adj. 小規模的',
+  'high-profile': 'adj. 高調的；備受矚目的',
+  'low-income': 'adj. 低收入的',
+  'high-income': 'adj. 高收入的',
+  'evidence-based': 'adj. 基於實證的',
+  'data-driven': 'adj. 數據驅動的',
+  'self-esteem': 'n. 自尊；自信',
+  'non-profit': 'adj./n. 非營利的',
+  'for-profit': 'adj. 營利性的',
+  'socio-economic': 'adj. 社會經濟的',
+  'cross-cultural': 'adj. 跨文化的',
+  'first-year': 'adj. 一年級的；第一年的',
+  'full-time': 'adj./adv. 全職的；專職地',
+  'part-time': 'adj./adv. 兼職的',
+  'hand-in-hand': 'adv. 攜手並進地；密切相關地',
+  'face-to-face': 'adj./adv. 面對面的',
+  'on-site': 'adj./adv. 現場的；實地的',
+  'in-depth': 'adj. 深入的；徹底的',
+  'far-reaching': 'adj. 影響深遠的',
+  'ground-breaking': 'adj. 開創性的；突破性的',
+  'thought-provoking': 'adj. 發人深省的',
+  'double-edged': 'adj. 雙面刃的',
+  'eco-friendly': 'adj. 環保的；對生態友善的',
+  'human-made': 'adj. 人造的；人為的',
+  'man-made': 'adj. 人造的'
+};
+
+async function lookupSingleToken(rawToken) {
+  const w = rawToken.toLowerCase();
+  const localEntry = findVocabEntry(w);
+  if (localEntry) {
+    return {
+      token: rawToken,
+      local: localEntry,
+      zh: localEntry.zh,
+      pos: localEntry.pos,
+      phonetic: '',
+      defs: []
+    };
+  }
+  if (COMPOUND_DICT[w]) {
+    return {
+      token: rawToken,
+      local: null,
+      zh: COMPOUND_DICT[w],
+      pos: '',
+      phonetic: '',
+      defs: []
+    };
+  }
+  if (PHRASE_DICT[w]) {
+    return {
+      token: rawToken,
+      local: null,
+      zh: PHRASE_DICT[w],
+      pos: '',
+      phonetic: '',
+      defs: []
+    };
+  }
+  if (BASIC_FUNCTION_WORDS[w]) {
+    return {
+      token: rawToken,
+      local: null,
+      zh: BASIC_FUNCTION_WORDS[w],
+      pos: '',
+      phonetic: '',
+      defs: []
+    };
+  }
+  if (wordLookupCache[w]) {
+    return { token: rawToken, local: null, ...wordLookupCache[w] };
+  }
+  const queryText = w.includes('-') ? w.replace(/-/g, ' ') : w;
+  const [zhRes, enRes] = await Promise.allSettled([
+    fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(queryText)}&langpair=en|zh-TW`).then(r => r.json()),
+    fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(w)}`).then(r => r.ok ? r.json() : null)
+  ]);
+
+  let zhText = '';
+  if (zhRes.status === 'fulfilled' && zhRes.value && zhRes.value.responseData) {
+    zhText = zhRes.value.responseData.translatedText || '';
+  }
+  let phonetic = '';
+  let defs = [];
+  if (enRes.status === 'fulfilled' && Array.isArray(enRes.value) && enRes.value[0]) {
+    const entry = enRes.value[0];
+    phonetic = entry.phonetic || (entry.phonetics && entry.phonetics.find(p => p.text)?.text) || '';
+    if (Array.isArray(entry.meanings)) {
+      entry.meanings.slice(0, 2).forEach(m => {
+        const d = m.definitions && m.definitions[0] ? m.definitions[0].definition : '';
+        if (d) defs.push({ pos: m.partOfSpeech, def: d });
+      });
+    }
+  }
+  const result = { zh: zhText, phonetic, defs };
+  wordLookupCache[w] = result;
+  return { token: rawToken, local: null, ...result };
+}
+
+async function showWordPopover(rawWord, anchorEl) {
+  const pop = ensureWordPopover();
+  const word = rawWord.toLowerCase();
+
+  // 連字號複合詞或片語（如 long-term、on the other hand）：先給整體意思，再拆解各單字
+  if (word.includes('-') || word.includes(' ') || PHRASE_DICT[word]) {
+    const subParts = rawWord.split(/[-\s]+/).filter(Boolean);
+    const speakText = rawWord.replace(/-/g, ' ');
+    const kindLabel = word.includes('-') ? '複合詞／片語' : '片語／固定用法';
+    pop.innerHTML = `
+      <div class="wlp-header">
+        <div class="wlp-title">
+          <span class="wlp-word">${escapeHtml(rawWord)}</span>
+          <span class="wlp-pos">${kindLabel}</span>
+          <button class="vocab-speak-btn" onclick="speakWord('${escapeHtml(speakText)}', event)" title="發音">🔊</button>
+        </div>
+        <button class="wlp-close" onclick="closeWordPopover()">✕</button>
+      </div>
+      <div class="wlp-loading">查詢片語與拆解單字釋義中…</div>
+    `;
+    positionPopover(pop, anchorEl);
+
+    try {
+      const [wholeData, ...partsData] = await Promise.all([
+        lookupSingleToken(rawWord),
+        ...subParts.map(p => lookupSingleToken(p))
+      ]);
+
+      const partsHTML = partsData.map(p => `
+        <div class="wlp-sub-item">
+          <div class="wlp-sub-head">
+            <strong>${escapeHtml(p.token)}</strong>
+            ${p.pos ? `<span class="wlp-pos">${escapeHtml(p.pos)}</span>` : ''}
+            ${p.local ? `<span class="prob-badge prob-${p.local.prob}">機率:${PROB_LABELS[p.local.prob]}</span>` : ''}
+            <button class="vocab-speak-btn" onclick="speakWord('${escapeHtml(p.token)}', event)" title="發音">🔊</button>
+          </div>
+          <div class="wlp-sub-zh">${p.zh ? escapeHtml(p.zh) : '（未取得中文翻譯）'}</div>
+        </div>
+      `).join('');
+
+      pop.innerHTML = `
+        <div class="wlp-header">
+          <div class="wlp-title">
+            <span class="wlp-word">${escapeHtml(rawWord)}</span>
+            <span class="wlp-pos">${kindLabel}</span>
+            <button class="vocab-speak-btn" onclick="speakWord('${escapeHtml(speakText)}', event)" title="發音">🔊</button>
+          </div>
+          <button class="wlp-close" onclick="closeWordPopover()">✕</button>
+        </div>
+        <div class="wlp-zh">${wholeData.zh ? escapeHtml(wholeData.zh) : '（未取得整體翻譯）'}</div>
+        <div class="wlp-sub-section">
+          <div class="wlp-sub-title">單字拆解</div>
+          ${partsHTML}
+        </div>
+      `;
+      positionPopover(pop, anchorEl);
+    } catch (err) {
+      pop.querySelector('.wlp-loading').textContent = '暫時無法連線查詢，請確認網路連線。';
+    }
+    return;
+  }
+
+  const localEntry = findVocabEntry(word);
+
+  if (localEntry) {
+    const isM = vocabState.mastered.has(localEntry.word);
+    pop.innerHTML = `
+      <div class="wlp-header">
+        <div class="wlp-title">
+          <span class="wlp-word">${escapeHtml(rawWord)}</span>
+          ${localEntry.word !== word ? `<span class="wlp-base">(${escapeHtml(localEntry.word)})</span>` : ''}
+          <span class="wlp-pos">${escapeHtml(localEntry.pos)}</span>
+          <button class="vocab-speak-btn" onclick="speakWord('${escapeHtml(rawWord)}', event)" title="發音">🔊</button>
+        </div>
+        <button class="wlp-close" onclick="closeWordPopover()">✕</button>
+      </div>
+      <div class="wlp-badges">
+        <span class="prob-badge prob-${localEntry.prob}">考點機率:${PROB_LABELS[localEntry.prob]}</span>
+        <span class="wlp-freq">歷屆出現 ${localEntry.examCount}/${localEntry.totalExams} 份</span>
+      </div>
+      <div class="wlp-zh">${escapeHtml(localEntry.zh)}</div>
+      <div class="wlp-actions">
+        <button class="vp-master-btn ${isM ? 'is-mastered' : ''}" onclick="toggleMasteredFromPopover('${escapeHtml(localEntry.word)}', this)">
+          ${isM ? '✓ 已熟練' : '☆ 標記熟練'}
+        </button>
+      </div>
+    `;
+    positionPopover(pop, anchorEl);
+    return;
+  }
+
+  // Check cache or fetch online
+  if (wordLookupCache[word]) {
+    renderOnlinePopover(pop, rawWord, wordLookupCache[word], anchorEl);
+    return;
+  }
+
+  pop.innerHTML = `
+    <div class="wlp-header">
+      <div class="wlp-title">
+        <span class="wlp-word">${escapeHtml(rawWord)}</span>
+        <button class="vocab-speak-btn" onclick="speakWord('${escapeHtml(rawWord)}', event)" title="發音">🔊</button>
+      </div>
+      <button class="wlp-close" onclick="closeWordPopover()">✕</button>
+    </div>
+    <div class="wlp-loading">查詢釋義中…</div>
+  `;
+  positionPopover(pop, anchorEl);
+
+  try {
+    const [zhRes, enRes] = await Promise.allSettled([
+      fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(word)}&langpair=en|zh-TW`).then(r => r.json()),
+      fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`).then(r => r.ok ? r.json() : null)
+    ]);
+
+    let zhText = '';
+    if (zhRes.status === 'fulfilled' && zhRes.value && zhRes.value.responseData) {
+      zhText = zhRes.value.responseData.translatedText || '';
+    }
+
+    let phonetic = '';
+    let defs = [];
+    if (enRes.status === 'fulfilled' && Array.isArray(enRes.value) && enRes.value[0]) {
+      const entry = enRes.value[0];
+      phonetic = entry.phonetic || (entry.phonetics && entry.phonetics.find(p => p.text)?.text) || '';
+      if (Array.isArray(entry.meanings)) {
+        entry.meanings.slice(0, 2).forEach(m => {
+          const d = m.definitions && m.definitions[0] ? m.definitions[0].definition : '';
+          if (d) defs.push({ pos: m.partOfSpeech, def: d });
+        });
+      }
+    }
+
+    const result = { zh: zhText, phonetic, defs };
+    wordLookupCache[word] = result;
+    renderOnlinePopover(pop, rawWord, result, anchorEl);
+  } catch (err) {
+    pop.querySelector('.wlp-loading').textContent = '暫時無法連線查詢，請確認網路連線。';
+  }
+}
+
+function renderOnlinePopover(pop, rawWord, data, anchorEl) {
+  const defsHTML = data.defs && data.defs.length
+    ? `<div class="wlp-defs">${data.defs.map(d => `<div><em>${escapeHtml(d.pos)}</em> ${escapeHtml(d.def)}</div>`).join('')}</div>`
+    : '';
+  pop.innerHTML = `
+    <div class="wlp-header">
+      <div class="wlp-title">
+        <span class="wlp-word">${escapeHtml(rawWord)}</span>
+        ${data.phonetic ? `<span class="wlp-pos">${escapeHtml(data.phonetic)}</span>` : ''}
+        <button class="vocab-speak-btn" onclick="speakWord('${escapeHtml(rawWord)}', event)" title="發音">🔊</button>
+      </div>
+      <button class="wlp-close" onclick="closeWordPopover()">✕</button>
+    </div>
+    <div class="wlp-zh">${data.zh ? escapeHtml(data.zh) : '（未取得中文翻譯）'}</div>
+    ${defsHTML}
+  `;
+  positionPopover(pop, anchorEl);
+}
+
+function toggleMasteredFromPopover(word, btn) {
+  toggleMastered(word);
+  const isM = vocabState.mastered.has(word);
+  btn.classList.toggle('is-mastered', isM);
+  btn.textContent = isM ? '✓ 已熟練' : '☆ 標記熟練';
+}
