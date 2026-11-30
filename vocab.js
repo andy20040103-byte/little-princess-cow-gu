@@ -930,6 +930,17 @@ async function lookupSingleToken(rawToken) {
       defs: []
     };
   }
+  if (typeof ANTONYM_DICT !== 'undefined' && ANTONYM_DICT[w]) {
+    const antEntry = ANTONYM_DICT[w];
+    return {
+      token: rawToken,
+      local: null,
+      zh: antEntry.zh,
+      pos: antEntry.pos,
+      phonetic: '',
+      defs: antEntry.def ? [{ pos: antEntry.pos, def: antEntry.def }] : []
+    };
+  }
   if (COMPOUND_DICT[w]) {
     return {
       token: rawToken,
@@ -1088,6 +1099,31 @@ async function showWordPopover(rawWord, anchorEl) {
           ${isM ? '✓ 已熟練' : '☆ 標記熟練'}
         </button>
       </div>
+    `;
+    positionPopover(pop, anchorEl);
+    return;
+  }
+
+  // Check local ANTONYM_DICT (instant offline lookup for antonyms not in VOCAB_DATABASE)
+  if (typeof ANTONYM_DICT !== 'undefined' && ANTONYM_DICT[word]) {
+    const antEntry = ANTONYM_DICT[word];
+    pop.innerHTML = `
+      <div class="wlp-header">
+        <div class="wlp-title">
+          <span class="wlp-word">${escapeHtml(rawWord)}</span>
+          ${antEntry.pos ? `<span class="wlp-pos">${escapeHtml(antEntry.pos)}</span>` : ''}
+          <button class="vocab-speak-btn" onclick="speakWord('${escapeHtml(rawWord)}', event)" title="發音">🔊</button>
+        </div>
+        <button class="wlp-close" onclick="closeWordPopover()">✕</button>
+      </div>
+      <div class="wlp-zh">${escapeHtml(antEntry.zh)}</div>
+      ${antEntry.def ? `<div class="wlp-defs"><div><em>${escapeHtml(antEntry.pos || '')}</em> ${escapeHtml(antEntry.def)}</div></div>` : ''}
+      ${antEntry.ex ? `
+        <div class="wlp-example" style="margin-top:8px;">
+          <div class="wlp-ex-label">例句</div>
+          <p>${highlightWordInSentence(antEntry.ex, rawWord)}</p>
+        </div>
+      ` : ''}
     `;
     positionPopover(pop, anchorEl);
     return;
