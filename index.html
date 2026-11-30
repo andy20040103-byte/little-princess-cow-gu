@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css" />
-  <link rel="stylesheet" href="style.css?v=20261130d" />
+  <link rel="stylesheet" href="style.css?v=20261201" />
 </head>
 <body>
 
@@ -25,6 +25,7 @@
       <a href="#practice" class="nav-link">練習題庫</a>
       <a href="#mock" class="nav-link">模擬考試</a>
       <a href="#vocab-list" class="nav-link">常見單字表</a>
+      <a href="#vocab-unfamiliar" class="nav-link">不熟單字本 <span id="nav-unfamiliar-count" class="nav-badge hidden">0</span></a>
       <a href="#vocab-practice" class="nav-link">單字練習區</a>
       <a href="#history" class="nav-link">歷史紀錄</a>
       <a href="#bookmarks" class="nav-link">收藏</a>
@@ -305,6 +306,22 @@
   </div>
 </section>
 
+<!-- ══════════════════ UNFAMILIAR VOCABULARY ══════════════════ -->
+<section class="vocab-unfamiliar-section" id="vocab-unfamiliar">
+  <div class="container">
+    <h2 class="section-title">📌 我的不熟單字本</h2>
+    <p class="section-subtitle">在題目、例句或反義詞中點擊任何不會的單字，按下「➕ 加入不熟單字」即可自動收集至此複習與測驗</p>
+
+    <div class="unfamiliar-toolbar" id="unfamiliar-toolbar">
+      <!-- populated by vocab.js -->
+    </div>
+
+    <div class="vocab-grid" id="unfamiliar-grid">
+      <!-- populated by vocab.js -->
+    </div>
+  </div>
+</section>
+
 <!-- ══════════════════ VOCABULARY PRACTICE ══════════════════ -->
 <section class="vocab-practice-section" id="vocab-practice">
   <div class="container">
@@ -320,6 +337,7 @@
           <option value="nccu">政大企管所 (368字)</option>
           <option value="nthu">清大科管所 (434字)</option>
           <option value="nchu">中正企研所 (389字)</option>
+          <option value="unfamiliar">📌 我的不熟單字本 (0字)</option>
         </select>
       </div>
       <div class="vp-select-group">
@@ -469,8 +487,8 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
 <!-- Scripts -->
 <script src="data.js"></script>
-<script src="vocab_data.js?v=20261130d"></script>
+<script src="vocab_data.js?v=20261201"></script>
 <script src="app.js"></script>
-<script src="vocab.js?v=20261130d"></script>
+<script src="vocab.js?v=20261201"></script>
 </body>
 </html>

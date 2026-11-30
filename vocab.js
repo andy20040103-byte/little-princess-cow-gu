@@ -3,14 +3,20 @@
    ════════════════════════════════════════ */
 
 const VOCAB_MASTERED_KEY = 'vocab_mastered_words';
+const VOCAB_UNFAMILIAR_KEY = 'vocab_unfamiliar_words';
 
 let vocabState = {
   school: 'all',
   prob: 'all',
   search: '',
   visibleLimit: 120,
-  mastered: new Set(JSON.parse(localStorage.getItem(VOCAB_MASTERED_KEY) || '[]'))
+  mastered: new Set(JSON.parse(localStorage.getItem(VOCAB_MASTERED_KEY) || '[]')),
+  unfamiliar: new Map(
+    (JSON.parse(localStorage.getItem(VOCAB_UNFAMILIAR_KEY) || '[]')).map(item => [item.word.toLowerCase(), item])
+  )
 };
+
+let currentPopoverWordData = null;
 
 let vpState = {
   mode: 'quiz', // 'quiz' | 'flashcard' | 'cloze'
@@ -59,8 +65,167 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   renderVocabList();
+  renderUnfamiliarSection();
   initVocabPractice();
 });
+
+function saveUnfamiliar() {
+  localStorage.setItem(VOCAB_UNFAMILIAR_KEY, JSON.stringify([...vocabState.unfamiliar.values()]));
+}
+
+function isUnfamiliarWord(word) {
+  if (!word) return false;
+  return vocabState.unfamiliar.has(word.toLowerCase());
+}
+
+function buildUnfamiliarPayload(word, pos, zh, antonyms, example, exampleSource, exampleIsOriginal) {
+  return {
+    word: String(word).trim(),
+    pos: pos || '',
+    zh: zh || '',
+    antonyms: Array.isArray(antonyms) ? antonyms : [],
+    example: example || '',
+    exampleSource: exampleSource || '',
+    exampleIsOriginal: Boolean(exampleIsOriginal),
+    examCount: 1,
+    totalExams: VOCAB_DATABASE?.all?.totalExams || 33,
+    totalCount: 1,
+    years: [],
+    prob: 'high'
+  };
+}
+
+function toggleUnfamiliarFromPopover(btn) {
+  if (!currentPopoverWordData) return;
+  const key = currentPopoverWordData.word.toLowerCase();
+  if (vocabState.unfamiliar.has(key)) {
+    vocabState.unfamiliar.delete(key);
+  } else {
+    vocabState.unfamiliar.set(key, currentPopoverWordData);
+  }
+  saveUnfamiliar();
+  renderUnfamiliarSection();
+  if (btn) {
+    const isU = vocabState.unfamiliar.has(key);
+    btn.classList.toggle('is-unfamiliar', isU);
+    btn.textContent = isU ? '📌 已加入不熟單字' : '➕ 加入不熟單字';
+  }
+}
+
+function removeUnfamiliarWord(word, event) {
+  if (event) event.stopPropagation();
+  vocabState.unfamiliar.delete(word.toLowerCase());
+  saveUnfamiliar();
+  renderUnfamiliarSection();
+  if (vpState.schoolKey === 'unfamiliar') {
+    initVocabPractice();
+  }
+}
+
+function clearUnfamiliarWords() {
+  if (vocabState.unfamiliar.size === 0) return;
+  vocabState.unfamiliar.clear();
+  saveUnfamiliar();
+  renderUnfamiliarSection();
+  if (vpState.schoolKey === 'unfamiliar') {
+    initVocabPractice();
+  }
+}
+
+function practiceUnfamiliarWords() {
+  const schoolSel = document.getElementById('vp-school-select');
+  if (schoolSel) {
+    schoolSel.value = 'unfamiliar';
+  }
+  initVocabPractice();
+  const sec = document.getElementById('vocab-practice');
+  if (sec) sec.scrollIntoView({ behavior: 'smooth' });
+}
+
+function renderUnfamiliarSection() {
+  const list = [...vocabState.unfamiliar.values()].reverse();
+  const count = list.length;
+
+  const navBadge = document.getElementById('nav-unfamiliar-count');
+  if (navBadge) {
+    navBadge.textContent = count;
+    navBadge.classList.toggle('hidden', count === 0);
+  }
+
+  const schoolSel = document.getElementById('vp-school-select');
+  if (schoolSel) {
+    const unfOpt = Array.from(schoolSel.options).find(o => o.value === 'unfamiliar');
+    if (unfOpt) {
+      unfOpt.textContent = `📌 我的不熟單字本 (${count}字)`;
+    }
+  }
+
+  const toolbar = document.getElementById('unfamiliar-toolbar');
+  if (toolbar) {
+    toolbar.innerHTML = `
+      <div class="unfamiliar-toolbar-left">
+        已收集 <strong>${count}</strong> 個不熟單字／片語
+      </div>
+      <div class="unfamiliar-toolbar-actions">
+        <button class="btn btn-primary" onclick="practiceUnfamiliarWords()" ${count === 0 ? 'disabled' : ''}>🎯 專攻不熟單字測驗</button>
+        <button class="btn btn-outline" onclick="clearUnfamiliarWords()" ${count === 0 ? 'disabled' : ''}>🗑️ 清空全部</button>
+      </div>
+    `;
+  }
+
+  const grid = document.getElementById('unfamiliar-grid');
+  if (!grid) return;
+
+  if (count === 0) {
+    grid.innerHTML = `
+      <div class="unfamiliar-empty">
+        目前還沒有儲存任何不熟單字。閱讀考題、例句或反義詞時，點擊任一英文單字並按下「➕ 加入不熟單字」，就會自動收錄到這裡！
+      </div>
+    `;
+    return;
+  }
+
+  grid.innerHTML = list.map(item => {
+    const ants = Array.isArray(item.antonyms) ? item.antonyms : [];
+    const exSummary = item.exampleSource && !item.exampleIsOriginal
+      ? `查看考題例句（${escapeHtml(item.exampleSource)}）`
+      : '查看例句';
+    return `
+      <div class="vocab-card is-unfamiliar">
+        <div class="vocab-card-top">
+          <div class="vocab-word-row">
+            <span class="vocab-word">${escapeHtml(item.word)}</span>
+            ${item.pos ? `<span class="vocab-pos">${escapeHtml(item.pos)}</span>` : ''}
+            <button class="vocab-speak-btn" onclick="speakWord('${escapeHtml(item.word)}', event)" title="聆聽發音">🔊</button>
+          </div>
+          <div class="vocab-badges">
+            <button class="vocab-master-toggle active" onclick="removeUnfamiliarWord('${escapeHtml(item.word)}', event)" title="已學會，從不熟單字本移除">
+              ✓
+            </button>
+          </div>
+        </div>
+
+        <div class="vocab-zh">${item.zh ? escapeHtml(item.zh) : '（未取得中文釋義）'}</div>
+
+        ${ants.length ? `
+          <div class="vocab-antonyms">
+            <span class="vocab-ant-label">反義詞：</span>
+            ${renderAntonymChips(ants)}
+          </div>
+        ` : ''}
+
+        ${item.example ? `
+          <details class="vocab-example-box" open>
+            <summary>${exSummary}</summary>
+            <p class="vocab-example-text">${highlightWordInSentence(item.example, item.word)}</p>
+          </details>
+        ` : ''}
+      </div>
+    `;
+  }).join('');
+
+  enableWordLookupOnTargets(grid, '.vocab-example-text');
+}
 
 function saveMastered() {
   localStorage.setItem(VOCAB_MASTERED_KEY, JSON.stringify([...vocabState.mastered]));
@@ -280,10 +445,13 @@ function initVocabPractice() {
   const school = schoolSel ? schoolSel.value : 'all';
   const prob = probSel ? probSel.value : 'all';
 
-  const bucket = VOCAB_DATABASE[school];
+  const bucket = school === 'unfamiliar'
+    ? { label: '我的不熟單字本', totalExams: VOCAB_DATABASE.all.totalExams, words: [...vocabState.unfamiliar.values()] }
+    : VOCAB_DATABASE[school];
   if (!bucket) return;
 
   let pool = bucket.words.filter(w => {
+    if (school === 'unfamiliar') return true;
     if (prob === 'unmastered') return !vocabState.mastered.has(w.word);
     if (prob !== 'all') return w.prob === prob;
     return true;
@@ -318,8 +486,9 @@ function prepareCurrentQuestionOptions() {
     return;
   }
   const target = vpState.pool[vpState.index];
-  const allWords = VOCAB_DATABASE[vpState.schoolKey || 'all'].words;
-  const distractors = shuffleArray(allWords.filter(w => w.word !== target.word)).slice(0, 3);
+  const srcBucket = vpState.schoolKey === 'unfamiliar' ? VOCAB_DATABASE.all : VOCAB_DATABASE[vpState.schoolKey || 'all'];
+  const allWords = srcBucket.words;
+  const distractors = shuffleArray(allWords.filter(w => w.word.toLowerCase() !== target.word.toLowerCase())).slice(0, 3);
   vpState.currentOptions = shuffleArray([target, ...distractors]);
 }
 
@@ -728,26 +897,50 @@ function closeWordPopover() {
   if (pop) pop.classList.add('hidden');
 }
 
-function positionPopover(pop, anchorEl) {
-  const rect = anchorEl.getBoundingClientRect();
+function positionPopover(pop, anchorRect) {
   const popW = Math.min(340, window.innerWidth - 24);
   pop.style.width = popW + 'px';
   pop.classList.remove('hidden');
 
   const popH = pop.offsetHeight || 180;
-  let left = rect.left + window.scrollX;
-  if (left + popW > window.scrollX + window.innerWidth - 12) {
-    left = window.scrollX + window.innerWidth - popW - 12;
-  }
-  if (left < window.scrollX + 12) left = window.scrollX + 12;
+  let left;
+  let top;
 
-  let top = rect.bottom + window.scrollY + 8;
-  if (rect.bottom + popH + 16 > window.innerHeight && rect.top > popH + 16) {
-    top = rect.top + window.scrollY - popH - 8;
+  if (!anchorRect) {
+    // Keep current position when navigating inside the popover, clamped to viewport
+    const curLeft = parseFloat(pop.style.left);
+    const curTop = parseFloat(pop.style.top);
+    left = Number.isFinite(curLeft) ? curLeft : 12;
+    top = Number.isFinite(curTop) ? curTop : 12;
+  } else {
+    left = anchorRect.left;
+    top = anchorRect.bottom + 8;
+    if (anchorRect.bottom + popH + 16 > window.innerHeight && anchorRect.top > popH + 16) {
+      top = anchorRect.top - popH - 8;
+    }
   }
+
+  if (left + popW > window.innerWidth - 12) {
+    left = window.innerWidth - popW - 12;
+  }
+  if (left < 12) left = 12;
+
+  if (top + popH > window.innerHeight - 12) {
+    top = window.innerHeight - popH - 12;
+  }
+  if (top < 12) top = 12;
 
   pop.style.left = left + 'px';
   pop.style.top = top + 'px';
+}
+
+function renderUnfamiliarBtn(word) {
+  const isU = isUnfamiliarWord(word);
+  return `
+    <button type="button" class="vp-unfamiliar-btn ${isU ? 'is-unfamiliar' : ''}" onclick="toggleUnfamiliarFromPopover(this)">
+      ${isU ? '📌 已加入不熟單字' : '➕ 加入不熟單字'}
+    </button>
+  `;
 }
 
 const PHRASE_DICT = {
@@ -1035,6 +1228,10 @@ async function lookupSingleToken(rawToken) {
 async function showWordPopover(rawWord, anchorEl) {
   const pop = ensureWordPopover();
   const word = rawWord.toLowerCase();
+  const isInsidePopover = anchorEl && pop.contains(anchorEl);
+  const anchorRect = (!isInsidePopover && anchorEl && typeof anchorEl.getBoundingClientRect === 'function')
+    ? anchorEl.getBoundingClientRect()
+    : null;
 
   // 連字號複合詞或片語（如 long-term、on the other hand）：先給整體意思，再拆解各單字
   if (word.includes('-') || word.includes(' ') || PHRASE_DICT[word]) {
@@ -1052,13 +1249,15 @@ async function showWordPopover(rawWord, anchorEl) {
       </div>
       <div class="wlp-loading">查詢片語與拆解單字釋義中…</div>
     `;
-    positionPopover(pop, anchorEl);
+    positionPopover(pop, anchorRect);
 
     try {
       const [wholeData, ...partsData] = await Promise.all([
         lookupSingleToken(rawWord),
         ...subParts.map(p => lookupSingleToken(p))
       ]);
+
+      currentPopoverWordData = buildUnfamiliarPayload(rawWord, kindLabel, wholeData.zh || '', [], '', '', true);
 
       const partsHTML = partsData.map(p => `
         <div class="wlp-sub-item">
@@ -1086,8 +1285,11 @@ async function showWordPopover(rawWord, anchorEl) {
           <div class="wlp-sub-title">單字拆解</div>
           ${partsHTML}
         </div>
+        <div class="wlp-actions">
+          ${renderUnfamiliarBtn(rawWord)}
+        </div>
       `;
-      positionPopover(pop, anchorEl);
+      positionPopover(pop, anchorRect);
     } catch (err) {
       pop.querySelector('.wlp-loading').textContent = '暫時無法連線查詢，請確認網路連線。';
     }
@@ -1098,6 +1300,15 @@ async function showWordPopover(rawWord, anchorEl) {
 
   if (localEntry) {
     const isM = vocabState.mastered.has(localEntry.word);
+    currentPopoverWordData = buildUnfamiliarPayload(
+      localEntry.word,
+      localEntry.pos,
+      localEntry.zh,
+      localEntry.antonyms,
+      localEntry.example,
+      localEntry.exampleSource,
+      localEntry.exampleIsOriginal
+    );
     pop.innerHTML = `
       <div class="wlp-header">
         <div class="wlp-title">
@@ -1126,19 +1337,21 @@ async function showWordPopover(rawWord, anchorEl) {
         </div>
       ` : ''}
       <div class="wlp-actions">
+        ${renderUnfamiliarBtn(localEntry.word)}
         <button class="vp-master-btn ${isM ? 'is-mastered' : ''}" onclick="toggleMasteredFromPopover('${escapeHtml(localEntry.word)}', this)">
           ${isM ? '✓ 已熟練' : '☆ 標記熟練'}
         </button>
       </div>
     `;
     enableWordLookupOnTargets(pop, '.wlp-example p');
-    positionPopover(pop, anchorEl);
+    positionPopover(pop, anchorRect);
     return;
   }
 
   // Check local ANTONYM_DICT (instant offline lookup for antonyms not in VOCAB_DATABASE)
   if (typeof ANTONYM_DICT !== 'undefined' && ANTONYM_DICT[word]) {
     const antEntry = ANTONYM_DICT[word];
+    currentPopoverWordData = buildUnfamiliarPayload(word, antEntry.pos, antEntry.zh, [], antEntry.ex || '', '自造例句', true);
     pop.innerHTML = `
       <div class="wlp-header">
         <div class="wlp-title">
@@ -1156,9 +1369,12 @@ async function showWordPopover(rawWord, anchorEl) {
           <p>${highlightWordInSentence(antEntry.ex, rawWord)}</p>
         </div>
       ` : ''}
+      <div class="wlp-actions">
+        ${renderUnfamiliarBtn(word)}
+      </div>
     `;
     enableWordLookupOnTargets(pop, '.wlp-example p');
-    positionPopover(pop, anchorEl);
+    positionPopover(pop, anchorRect);
     return;
   }
 
@@ -1167,6 +1383,7 @@ async function showWordPopover(rawWord, anchorEl) {
     ? LOCAL_WORD_DICT[word]
     : (BASIC_FUNCTION_WORDS[word] ? { zh: BASIC_FUNCTION_WORDS[word], pos: '' } : null);
   if (offlineEntry) {
+    currentPopoverWordData = buildUnfamiliarPayload(word, offlineEntry.pos || '', offlineEntry.zh, [], '', '', true);
     pop.innerHTML = `
       <div class="wlp-header">
         <div class="wlp-title">
@@ -1177,14 +1394,17 @@ async function showWordPopover(rawWord, anchorEl) {
         <button class="wlp-close" onclick="closeWordPopover()">✕</button>
       </div>
       <div class="wlp-zh">${escapeHtml(offlineEntry.zh)}</div>
+      <div class="wlp-actions">
+        ${renderUnfamiliarBtn(word)}
+      </div>
     `;
-    positionPopover(pop, anchorEl);
+    positionPopover(pop, anchorRect);
     return;
   }
 
   // Check cache or fetch online
   if (wordLookupCache[word]) {
-    renderOnlinePopover(pop, rawWord, wordLookupCache[word], anchorEl);
+    renderOnlinePopover(pop, rawWord, wordLookupCache[word], anchorRect);
     return;
   }
 
@@ -1198,7 +1418,7 @@ async function showWordPopover(rawWord, anchorEl) {
     </div>
     <div class="wlp-loading">查詢釋義中…</div>
   `;
-  positionPopover(pop, anchorEl);
+  positionPopover(pop, anchorRect);
 
   try {
     const [zhRes, enRes] = await Promise.allSettled([
@@ -1226,13 +1446,15 @@ async function showWordPopover(rawWord, anchorEl) {
 
     const result = { zh: zhText, phonetic, defs };
     wordLookupCache[word] = result;
-    renderOnlinePopover(pop, rawWord, result, anchorEl);
+    renderOnlinePopover(pop, rawWord, result, anchorRect);
   } catch (err) {
     pop.querySelector('.wlp-loading').textContent = '暫時無法連線查詢，請確認網路連線。';
   }
 }
 
-function renderOnlinePopover(pop, rawWord, data, anchorEl) {
+function renderOnlinePopover(pop, rawWord, data, anchorRect) {
+  const posText = data.defs && data.defs[0] ? data.defs[0].pos : '';
+  currentPopoverWordData = buildUnfamiliarPayload(rawWord, posText, data.zh || '', [], '', '', true);
   const defsHTML = data.defs && data.defs.length
     ? `<div class="wlp-defs">${data.defs.map(d => `<div><em>${escapeHtml(d.pos)}</em> ${escapeHtml(d.def)}</div>`).join('')}</div>`
     : '';
@@ -1247,8 +1469,11 @@ function renderOnlinePopover(pop, rawWord, data, anchorEl) {
     </div>
     <div class="wlp-zh">${data.zh ? escapeHtml(data.zh) : '（未取得中文翻譯）'}</div>
     ${defsHTML}
+    <div class="wlp-actions">
+      ${renderUnfamiliarBtn(rawWord)}
+    </div>
   `;
-  positionPopover(pop, anchorEl);
+  positionPopover(pop, anchorRect);
 }
 
 function toggleMasteredFromPopover(word, btn) {
