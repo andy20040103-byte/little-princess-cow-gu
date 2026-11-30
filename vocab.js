@@ -251,6 +251,8 @@ function renderVocabList() {
       <button class="btn btn-outline" onclick="loadMoreVocab()">顯示更多單字（剩餘 ${list.length - vocabState.visibleLimit} 個）</button>
     </div>
   ` : '');
+
+  enableWordLookupOnTargets(grid, '.vocab-example-text');
 }
 
 /* ═══════════ 單字練習區 ═══════════ */
@@ -417,6 +419,7 @@ function renderVocabPractice() {
         <button class="btn btn-primary vp-btn-know" onclick="markCardAndNext(true)">已熟練 ✓ 下一張</button>
       </div>
     `;
+    enableWordLookupOnTargets(stage, '.vp-fc-example p');
     return;
   }
 
@@ -476,6 +479,7 @@ function renderVocabPractice() {
         ` : ''}
       </div>
     `;
+    enableWordLookupOnTargets(stage, '.vp-fb-example');
     return;
   }
 
@@ -528,6 +532,7 @@ function renderVocabPractice() {
         ` : ''}
       </div>
     `;
+    enableWordLookupOnTargets(stage, '.vp-cloze-sentence');
   }
 }
 
@@ -618,18 +623,20 @@ function findVocabEntry(rawWord) {
   return null;
 }
 
+let cachedWordTokenRegex = null;
+
 function getWordTokenRegex() {
+  if (cachedWordTokenRegex) return cachedWordTokenRegex;
   const phraseKeys = Object.keys(PHRASE_DICT).sort((a, b) => b.length - a.length);
   const phrasePattern = phraseKeys.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+')).join('|');
-  return new RegExp(`(\\b(?:${phrasePattern})\\b|[a-zA-Z]{2,}(?:-[a-zA-Z]{2,})+|[a-zA-Z]{2,})`, 'gi');
+  cachedWordTokenRegex = new RegExp(`(\\b(?:${phrasePattern})\\b|[a-zA-Z]{2,}(?:-[a-zA-Z]{2,})+|[a-zA-Z]{2,})`, 'gi');
+  return cachedWordTokenRegex;
 }
 
-function enableWordLookup(cardEl) {
-  if (!cardEl || cardEl.dataset.wordLookupEnabled === '1') return;
-  cardEl.dataset.wordLookupEnabled = '1';
-
+function enableWordLookupOnTargets(rootEl, selector) {
+  if (!rootEl) return;
   const tokenRegex = getWordTokenRegex();
-  const targets = cardEl.querySelectorAll('.q-text, .option-text');
+  const targets = rootEl.querySelectorAll(selector);
   targets.forEach(target => {
     const walker = document.createTreeWalker(target, NodeFilter.SHOW_TEXT, {
       acceptNode(node) {
@@ -637,8 +644,14 @@ function enableWordLookup(cardEl) {
           return NodeFilter.FILTER_REJECT;
         }
         const parent = node.parentElement;
-        if (!parent || parent.closest('.clickable-word, .katex, script, style')) {
-          return NodeFilter.FILTER_REJECT;
+        if (!parent || parent.closest('.clickable-word, .katex, script, style, strong')) {
+          // Allow <mark class="vocab-mark"> inside examples, only skip strong labels like "考題原句："
+          if (parent && parent.tagName === 'STRONG' && /[\u4e00-\u9fff]/.test(parent.textContent)) {
+            return NodeFilter.FILTER_REJECT;
+          }
+          if (!parent || parent.closest('.clickable-word, .katex, script, style')) {
+            return NodeFilter.FILTER_REJECT;
+          }
         }
         return NodeFilter.FILTER_ACCEPT;
       }
@@ -674,6 +687,13 @@ function enableWordLookup(cardEl) {
       node.parentNode.replaceChild(frag, node);
     });
   });
+}
+
+function enableWordLookup(cardEl) {
+  if (!cardEl || cardEl.dataset.wordLookupEnabled === '1') return;
+  cardEl.dataset.wordLookupEnabled = '1';
+
+  enableWordLookupOnTargets(cardEl, '.q-text, .option-text');
 
   // Add subtle hint badge inside card body if not already present
   const body = cardEl.querySelector('.q-card-body');
@@ -1100,6 +1120,7 @@ async function showWordPopover(rawWord, anchorEl) {
         </button>
       </div>
     `;
+    enableWordLookupOnTargets(pop, '.wlp-example p');
     positionPopover(pop, anchorEl);
     return;
   }
@@ -1125,6 +1146,7 @@ async function showWordPopover(rawWord, anchorEl) {
         </div>
       ` : ''}
     `;
+    enableWordLookupOnTargets(pop, '.wlp-example p');
     positionPopover(pop, anchorEl);
     return;
   }
