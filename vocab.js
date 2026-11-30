@@ -8,6 +8,7 @@ let vocabState = {
   school: 'all',
   prob: 'all',
   search: '',
+  visibleLimit: 120,
   mastered: new Set(JSON.parse(localStorage.getItem(VOCAB_MASTERED_KEY) || '[]'))
 };
 
@@ -41,7 +42,19 @@ document.addEventListener('DOMContentLoaded', () => {
   if (searchEl) {
     searchEl.addEventListener('input', (e) => {
       vocabState.search = e.target.value.trim().toLowerCase();
+      vocabState.visibleLimit = 120;
       renderVocabList();
+    });
+  }
+
+  // Sync practice school selector word counts with VOCAB_DATABASE
+  const schoolSel = document.getElementById('vp-school-select');
+  if (schoolSel) {
+    Array.from(schoolSel.options).forEach(opt => {
+      const bucket = VOCAB_DATABASE[opt.value];
+      if (bucket) {
+        opt.textContent = `${bucket.label} (${bucket.words.length}字)`;
+      }
     });
   }
 
@@ -83,6 +96,7 @@ function speakWord(word, event) {
 
 function setVocabSchool(school, btn) {
   vocabState.school = school;
+  vocabState.visibleLimit = 120;
   document.querySelectorAll('#vocab-school-tabs .chip').forEach(c => c.classList.remove('active'));
   if (btn) btn.classList.add('active');
   renderVocabList();
@@ -90,8 +104,14 @@ function setVocabSchool(school, btn) {
 
 function setVocabProb(prob, btn) {
   vocabState.prob = prob;
+  vocabState.visibleLimit = 120;
   document.querySelectorAll('#vocab-prob-filters .chip').forEach(c => c.classList.remove('active'));
   if (btn) btn.classList.add('active');
+  renderVocabList();
+}
+
+function loadMoreVocab() {
+  vocabState.visibleLimit += 120;
   renderVocabList();
 }
 
@@ -106,7 +126,8 @@ function getFilteredVocab() {
     }
     if (vocabState.search) {
       const q = vocabState.search;
-      if (!item.word.toLowerCase().includes(q) && !item.zh.toLowerCase().includes(q)) {
+      const inAnt = item.antonyms && item.antonyms.some(a => a.toLowerCase().includes(q));
+      if (!item.word.toLowerCase().includes(q) && !item.zh.toLowerCase().includes(q) && !inAnt) {
         return false;
       }
     }
@@ -162,11 +183,16 @@ function renderVocabList() {
     return;
   }
 
-  grid.innerHTML = list.map(item => {
+  const visibleList = list.slice(0, vocabState.visibleLimit);
+  grid.innerHTML = visibleList.map(item => {
     const isMastered = vocabState.mastered.has(item.word);
     const yearsStr = item.years && item.years.length
       ? item.years.slice(0, 5).map(y => `${y}`).join('、') + (item.years.length > 5 ? '…' : '')
       : '';
+    const ants = Array.isArray(item.antonyms) ? item.antonyms : [];
+    const exSummary = item.exampleIsOriginal
+      ? '查看自造例句'
+      : `查看考題例句（${escapeHtml(item.exampleSource)}）`;
     return `
       <div class="vocab-card ${isMastered ? 'is-mastered' : ''}">
         <div class="vocab-card-top">
@@ -185,6 +211,13 @@ function renderVocabList() {
 
         <div class="vocab-zh">${escapeHtml(item.zh)}</div>
 
+        ${ants.length ? `
+          <div class="vocab-antonyms">
+            <span class="vocab-ant-label">反義詞：</span>
+            ${ants.map(a => `<span class="vocab-ant-chip">${escapeHtml(a)}</span>`).join('')}
+          </div>
+        ` : ''}
+
         <div class="vocab-meta-row">
           <span>出現 ${item.examCount}/${item.totalExams} 份考卷（共 ${item.totalCount} 次）</span>
           ${yearsStr ? `<span class="vocab-years">年份：${yearsStr}</span>` : ''}
@@ -192,13 +225,17 @@ function renderVocabList() {
 
         ${item.example ? `
           <details class="vocab-example-box">
-            <summary>查看考題例句（${escapeHtml(item.exampleSource)}）</summary>
+            <summary>${exSummary}</summary>
             <p class="vocab-example-text">${highlightWordInSentence(item.example, item.word)}</p>
           </details>
         ` : ''}
       </div>
     `;
-  }).join('');
+  }).join('') + (list.length > vocabState.visibleLimit ? `
+    <div class="vocab-load-more-wrap">
+      <button class="btn btn-outline" onclick="loadMoreVocab()">顯示更多單字（剩餘 ${list.length - vocabState.visibleLimit} 個）</button>
+    </div>
+  ` : '');
 }
 
 /* ═══════════ 單字練習區 ═══════════ */
@@ -345,9 +382,15 @@ function renderVocabPractice() {
         <div class="vp-fc-back">
           <div class="vp-fc-back-word">${escapeHtml(item.word)} <small>${escapeHtml(item.pos)}</small></div>
           <div class="vp-fc-zh">${escapeHtml(item.zh)}</div>
+          ${item.antonyms && item.antonyms.length ? `
+            <div class="vp-antonyms">
+              <span class="vocab-ant-label">反義詞：</span>
+              ${item.antonyms.map(a => `<span class="vocab-ant-chip">${escapeHtml(a)}</span>`).join('')}
+            </div>
+          ` : ''}
           ${item.example ? `
             <div class="vp-fc-example">
-              <div class="vp-fc-ex-label">考題例句（${escapeHtml(item.exampleSource)}）</div>
+              <div class="vp-fc-ex-label">${item.exampleIsOriginal ? '自造例句' : `考題例句（${escapeHtml(item.exampleSource)}）`}</div>
               <p>${highlightWordInSentence(item.example, item.word)}</p>
             </div>
           ` : ''}
@@ -401,9 +444,15 @@ function renderVocabPractice() {
             <div class="vp-fb-title">
               ${vpState.selectedOption === item.word ? '✅ 答對了！' : `❌ 答錯了，正確釋義為：${escapeHtml(item.zh)}`}
             </div>
+            ${item.antonyms && item.antonyms.length ? `
+              <div class="vp-fb-antonyms">
+                <span class="vocab-ant-label">反義詞：</span>
+                ${item.antonyms.map(a => `<span class="vocab-ant-chip">${escapeHtml(a)}</span>`).join('')}
+              </div>
+            ` : ''}
             ${item.example ? `
               <div class="vp-fb-example">
-                <strong>考題原句（${escapeHtml(item.exampleSource)}）：</strong>
+                <strong>${item.exampleIsOriginal ? '自造例句：' : `考題原句（${escapeHtml(item.exampleSource)}）：`}</strong>
                 ${highlightWordInSentence(item.example, item.word)}
               </div>
             ` : ''}
@@ -453,6 +502,12 @@ function renderVocabPractice() {
               ${vpState.selectedOption === item.word ? '✅ 答對了！' : `❌ 正確答案是：${escapeHtml(item.word)}`}
               — ${escapeHtml(item.pos)} ${escapeHtml(item.zh)}
             </div>
+            ${item.antonyms && item.antonyms.length ? `
+              <div class="vp-fb-antonyms">
+                <span class="vocab-ant-label">反義詞：</span>
+                ${item.antonyms.map(a => `<span class="vocab-ant-chip">${escapeHtml(a)}</span>`).join('')}
+              </div>
+            ` : ''}
             <button class="btn btn-primary vp-next-btn" onclick="nextVocabQuestion()">下一題 →</button>
           </div>
         ` : ''}
@@ -1001,6 +1056,12 @@ async function showWordPopover(rawWord, anchorEl) {
         <span class="wlp-freq">歷屆出現 ${localEntry.examCount}/${localEntry.totalExams} 份</span>
       </div>
       <div class="wlp-zh">${escapeHtml(localEntry.zh)}</div>
+      ${localEntry.antonyms && localEntry.antonyms.length ? `
+        <div class="wlp-antonyms">
+          <span class="vocab-ant-label">反義詞：</span>
+          ${localEntry.antonyms.map(a => `<span class="vocab-ant-chip">${escapeHtml(a)}</span>`).join('')}
+        </div>
+      ` : ''}
       <div class="wlp-actions">
         <button class="vp-master-btn ${isM ? 'is-mastered' : ''}" onclick="toggleMasteredFromPopover('${escapeHtml(localEntry.word)}', this)">
           ${isM ? '✓ 已熟練' : '☆ 標記熟練'}
