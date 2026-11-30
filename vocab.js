@@ -961,6 +961,17 @@ async function lookupSingleToken(rawToken) {
       defs: antEntry.def ? [{ pos: antEntry.pos, def: antEntry.def }] : []
     };
   }
+  if (typeof LOCAL_WORD_DICT !== 'undefined' && LOCAL_WORD_DICT[w]) {
+    const ld = LOCAL_WORD_DICT[w];
+    return {
+      token: rawToken,
+      local: null,
+      zh: ld.zh,
+      pos: ld.pos || '',
+      phonetic: '',
+      defs: []
+    };
+  }
   if (COMPOUND_DICT[w]) {
     return {
       token: rawToken,
@@ -1147,6 +1158,26 @@ async function showWordPopover(rawWord, anchorEl) {
       ` : ''}
     `;
     enableWordLookupOnTargets(pop, '.wlp-example p');
+    positionPopover(pop, anchorEl);
+    return;
+  }
+
+  // Check offline LOCAL_WORD_DICT and BASIC_FUNCTION_WORDS (instant, works offline on GitHub Pages)
+  const offlineEntry = (typeof LOCAL_WORD_DICT !== 'undefined' && LOCAL_WORD_DICT[word])
+    ? LOCAL_WORD_DICT[word]
+    : (BASIC_FUNCTION_WORDS[word] ? { zh: BASIC_FUNCTION_WORDS[word], pos: '' } : null);
+  if (offlineEntry) {
+    pop.innerHTML = `
+      <div class="wlp-header">
+        <div class="wlp-title">
+          <span class="wlp-word">${escapeHtml(rawWord)}</span>
+          ${offlineEntry.pos ? `<span class="wlp-pos">${escapeHtml(offlineEntry.pos)}</span>` : ''}
+          <button class="vocab-speak-btn" onclick="speakWord('${escapeHtml(rawWord)}', event)" title="發音">🔊</button>
+        </div>
+        <button class="wlp-close" onclick="closeWordPopover()">✕</button>
+      </div>
+      <div class="wlp-zh">${escapeHtml(offlineEntry.zh)}</div>
+    `;
     positionPopover(pop, anchorEl);
     return;
   }
