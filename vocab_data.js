@@ -1,4 +1,4 @@
-// Auto-generated from website/data.js English past exams (Level 4-6+ Vocab & Cloze Options + Antonyms + Exam/Original Examples)
+// Auto-generated from website/data.js English past exams (Level 4-6+ Vocab & Cloze Options + Strict Antonyms + Exam/Original Examples)
 const VOCAB_DATABASE = {
   "all": {
     "label": "全部英文考題",
@@ -10,8 +10,7 @@ const VOCAB_DATABASE = {
         "zh": "提升；增強",
         "antonyms": [
           "diminish",
-          "impair",
-          "worsen"
+          "impair"
         ],
         "examCount": 9,
         "totalExams": 33,
@@ -34,11 +33,7 @@ const VOCAB_DATABASE = {
         "word": "pandemic",
         "pos": "adj.",
         "zh": "大流行的；普遍的；全世界的",
-        "antonyms": [
-          "endemic",
-          "ecdemic",
-          "specific"
-        ],
+        "antonyms": [],
         "examCount": 8,
         "totalExams": 33,
         "optionCount": 2,
@@ -61,8 +56,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "永續的；可持續的",
         "antonyms": [
-          "unsustainable",
-          "destructive"
+          "unsustainable"
         ],
         "examCount": 8,
         "totalExams": 33,
@@ -106,9 +100,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "脆弱的；易受衝擊的",
         "antonyms": [
-          "invulnerable",
-          "unsusceptible",
-          "strong"
+          "invulnerable"
         ],
         "examCount": 7,
         "totalExams": 33,
@@ -131,9 +123,9 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "模稜兩可的；含糊不清的",
         "antonyms": [
-          "unequivocal",
           "unambiguous",
-          "structured"
+          "explicit",
+          "clear"
         ],
         "examCount": 7,
         "totalExams": 33,
@@ -175,7 +167,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "保存；保護（免於破壞）",
         "antonyms": [
-          "discontinue"
+          "destroy",
+          "neglect"
         ],
         "examCount": 6,
         "totalExams": 33,
@@ -198,8 +191,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "顯示；顯現；展覽品",
         "antonyms": [
-          "concealment",
-          "suppression"
+          "conceal",
+          "hide"
         ],
         "examCount": 6,
         "totalExams": 33,
@@ -240,9 +233,7 @@ const VOCAB_DATABASE = {
         "word": "regulations",
         "pos": "n.",
         "zh": "規章；法規條例",
-        "antonyms": [
-          "nonstandard"
-        ],
+        "antonyms": [],
         "examCount": 5,
         "totalExams": 33,
         "optionCount": 0,
@@ -264,7 +255,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "批評；嚴肅評論",
         "antonyms": [
-          "uncritical"
+          "praise",
+          "approval"
         ],
         "examCount": 5,
         "totalExams": 33,
@@ -310,7 +302,7 @@ const VOCAB_DATABASE = {
         "zh": "過度的；過分的",
         "antonyms": [
           "moderate",
-          "restrained"
+          "insufficient"
         ],
         "examCount": 5,
         "totalExams": 33,
@@ -331,9 +323,7 @@ const VOCAB_DATABASE = {
         "word": "consequences",
         "pos": "n.",
         "zh": "後果；連帶影響",
-        "antonyms": [
-          "inconsequence"
-        ],
+        "antonyms": [],
         "examCount": 5,
         "totalExams": 33,
         "optionCount": 0,
@@ -354,9 +344,7 @@ const VOCAB_DATABASE = {
         "word": "consumed",
         "pos": "adj.",
         "zh": "充滿的；對…著迷的",
-        "antonyms": [
-          "abstain"
-        ],
+        "antonyms": [],
         "examCount": 5,
         "totalExams": 33,
         "optionCount": 4,
@@ -378,7 +366,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "堅持；固執；持續",
         "antonyms": [
-          "caducous"
+          "cease",
+          "discontinue"
         ],
         "examCount": 5,
         "totalExams": 33,
@@ -400,9 +389,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可靠的；可信賴的；可靠的",
         "antonyms": [
-          "unreliable",
-          "undependable",
-          "untrustworthy"
+          "unreliable"
         ],
         "examCount": 5,
         "totalExams": 33,
@@ -425,7 +412,7 @@ const VOCAB_DATABASE = {
         "zh": "抱持懷疑態度的",
         "antonyms": [
           "credulous",
-          "trustful"
+          "convinced"
         ],
         "examCount": 5,
         "totalExams": 33,
@@ -448,7 +435,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有害的；傷害的",
         "antonyms": [
-          "harmless"
+          "harmless",
+          "beneficial"
         ],
         "examCount": 5,
         "totalExams": 33,
@@ -470,9 +458,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "中立的；不帶立場的",
         "antonyms": [
-          "subjective",
-          "reactive",
-          "aligned"
+          "biased",
+          "partial"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -495,8 +482,7 @@ const VOCAB_DATABASE = {
         "zh": "傳統的；習慣的；約定的",
         "antonyms": [
           "unconventional",
-          "unorthodox",
-          "nuclear"
+          "unorthodox"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -516,9 +502,7 @@ const VOCAB_DATABASE = {
         "word": "innovation",
         "pos": "n.",
         "zh": "改革；創新；創新",
-        "antonyms": [
-          "novation"
-        ],
+        "antonyms": [],
         "examCount": 4,
         "totalExams": 33,
         "optionCount": 1,
@@ -538,9 +522,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "微妙的；細微難察的",
         "antonyms": [
-          "palpable",
-          "unperceptive",
-          "harmless"
+          "obvious",
+          "blatant"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -563,8 +546,7 @@ const VOCAB_DATABASE = {
         "zh": "晦澀難懂的；默默無聞的；掩蓋",
         "antonyms": [
           "clear",
-          "comprehensible",
-          "unconcealed"
+          "obvious"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -585,7 +567,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "審慎的；精明深慮的",
         "antonyms": [
-          "imprudent"
+          "imprudent",
+          "reckless"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -607,8 +590,7 @@ const VOCAB_DATABASE = {
         "zh": "減輕；緩和（傷害/風險）",
         "antonyms": [
           "aggravate",
-          "exacerbate",
-          "intensify"
+          "exacerbate"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -629,8 +611,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "動態變化的；充滿活力的",
         "antonyms": [
-          "undynamic",
-          "stative"
+          "static"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -651,7 +632,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "加亮區；精彩場面；加亮",
         "antonyms": [
-          "background"
+          "downplay",
+          "overlook"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -672,9 +654,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "大量的；實質性的",
         "antonyms": [
-          "inconsiderable",
-          "inessential",
-          "insubstantial"
+          "insubstantial",
+          "negligible"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -696,7 +677,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "爭議；公開爭論",
         "antonyms": [
-          "uncontroversial"
+          "consensus",
+          "agreement"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -717,8 +699,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "道德的；倫理的",
         "antonyms": [
-          "unethical",
-          "wrong"
+          "unethical"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -740,7 +721,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "蜜餞；果醬；儲存",
         "antonyms": [
-          "waste"
+          "waste",
+          "squander"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -761,7 +743,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "豐富；充足；大量",
         "antonyms": [
-          "scarcity"
+          "scarcity",
+          "shortage"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -782,9 +765,7 @@ const VOCAB_DATABASE = {
         "word": "appliances",
         "pos": "n.",
         "zh": "電氣用具",
-        "antonyms": [
-          "inconvenient"
-        ],
+        "antonyms": [],
         "examCount": 4,
         "totalExams": 33,
         "optionCount": 3,
@@ -804,9 +785,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "被限制的；狹窄的；在分娩中的",
         "antonyms": [
-          "free",
-          "invasive",
-          "unconfined"
+          "invasive"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -828,9 +807,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "概述；總結；summarized",
         "antonyms": [
-          "elaborate",
-          "expand",
-          "detail"
+          "elaborate"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -852,8 +829,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "終止；結束（合約/計畫）",
         "antonyms": [
-          "begin",
-          "hire"
+          "initiate",
+          "commence"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -874,9 +851,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "透明公開的；顯而易見的",
         "antonyms": [
-          "opaque",
-          "thick",
-          "crooked"
+          "opaque"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -897,8 +872,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "活生生的；能活動的；活潑的",
         "antonyms": [
-          "deaden",
-          "unanimated",
           "still"
         ],
         "examCount": 4,
@@ -922,8 +895,7 @@ const VOCAB_DATABASE = {
         "zh": "佔優勢的；支配的；優性的",
         "antonyms": [
           "subordinate",
-          "recessive",
-          "infrequent"
+          "recessive"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -943,9 +915,7 @@ const VOCAB_DATABASE = {
         "word": "extinction",
         "pos": "n.",
         "zh": "滅絕；消亡",
-        "antonyms": [
-          "ignite"
-        ],
+        "antonyms": [],
         "examCount": 4,
         "totalExams": 33,
         "optionCount": 2,
@@ -965,9 +935,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "能生產的；有生產價值的；多產的",
         "antonyms": [
-          "unproductive",
-          "consumptive",
-          "unsuccessful"
+          "unproductive"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -988,8 +956,8 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "故意地",
         "antonyms": [
-          "unintentionally",
-          "accidentally"
+          "accidentally",
+          "unintentionally"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -1009,8 +977,6 @@ const VOCAB_DATABASE = {
         "pos": "adj./n.",
         "zh": "智力的；知識分子",
         "antonyms": [
-          "physical",
-          "nonintellectual",
           "emotional"
         ],
         "examCount": 4,
@@ -1034,8 +1000,7 @@ const VOCAB_DATABASE = {
         "zh": "詮釋；解讀；口譯",
         "antonyms": [
           "misinterpret",
-          "misunderstand",
-          "obscure"
+          "misunderstand"
         ],
         "examCount": 4,
         "totalExams": 33,
@@ -1055,9 +1020,7 @@ const VOCAB_DATABASE = {
         "word": "limitations",
         "pos": "n.",
         "zh": "侷限性；（限制）因素；邊界（limitation的複數形式）",
-        "antonyms": [
-          "derestrict"
-        ],
+        "antonyms": [],
         "examCount": 4,
         "totalExams": 33,
         "optionCount": 1,
@@ -1077,10 +1040,7 @@ const VOCAB_DATABASE = {
         "word": "biodiversity",
         "pos": "n.",
         "zh": "生物多樣性",
-        "antonyms": [
-          "monoculture",
-          "uniformity"
-        ],
+        "antonyms": [],
         "examCount": 4,
         "totalExams": 33,
         "optionCount": 0,
@@ -1099,11 +1059,7 @@ const VOCAB_DATABASE = {
         "word": "barriers",
         "pos": "n.",
         "zh": "障礙；貿易壁壘",
-        "antonyms": [
-          "facilitators",
-          "openings",
-          "gateways"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 0,
@@ -1123,9 +1079,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "易接近的；可進入的；可使用的",
         "antonyms": [
-          "inaccessible",
-          "incomprehensible",
-          "unavailable"
+          "inaccessible"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1146,8 +1100,7 @@ const VOCAB_DATABASE = {
         "zh": "共識；一致意見",
         "antonyms": [
           "disagreement",
-          "dissent",
-          "discord"
+          "dissent"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1187,9 +1140,7 @@ const VOCAB_DATABASE = {
         "word": "impulse",
         "pos": "n.",
         "zh": "衝動；驅使；刺激",
-        "antonyms": [
-          "pulse"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 1,
@@ -1209,9 +1160,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "長壽；持久性",
         "antonyms": [
-          "brevity",
-          "ephemerality",
-          "impermanence"
+          "brevity"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1250,7 +1199,8 @@ const VOCAB_DATABASE = {
         "pos": "v./n.",
         "zh": "嚴厲指責；公開譴責",
         "antonyms": [
-          "communicate"
+          "praise",
+          "commend"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1291,11 +1241,7 @@ const VOCAB_DATABASE = {
         "word": "competitors",
         "pos": "n.",
         "zh": "競爭者( competitor的複數形式 ); 對手; 參賽者; 競賽者",
-        "antonyms": [
-          "allies",
-          "partners",
-          "collaborators"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 1,
@@ -1313,11 +1259,7 @@ const VOCAB_DATABASE = {
         "word": "destinations",
         "pos": "n.",
         "zh": "目的地；終點( destination的複數形式 ); 目的；目標; [罕用語]預定",
-        "antonyms": [
-          "origins",
-          "departures",
-          "sources"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 1,
@@ -1336,10 +1278,7 @@ const VOCAB_DATABASE = {
         "word": "ecological",
         "pos": "adj.",
         "zh": "生態的；生態學的",
-        "antonyms": [
-          "unecological",
-          "anti-environmental"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 1,
@@ -1358,11 +1297,7 @@ const VOCAB_DATABASE = {
         "word": "exploration",
         "pos": "n.",
         "zh": "探險；踏勘；探測",
-        "antonyms": [
-          "avoidance",
-          "neglect",
-          "ignorance"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 1,
@@ -1403,9 +1338,7 @@ const VOCAB_DATABASE = {
         "pos": "v./n.",
         "zh": "提倡；擁護者",
         "antonyms": [
-          "oppose",
-          "criticize",
-          "opponent"
+          "oppose"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1426,7 +1359,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "無感情；無興趣；冷漠",
         "antonyms": [
-          "spirited"
+          "enthusiasm",
+          "concern"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1445,11 +1379,7 @@ const VOCAB_DATABASE = {
         "word": "complement",
         "pos": "v./n.",
         "zh": "互補；相輔相成",
-        "antonyms": [
-          "clash",
-          "contradict",
-          "detract"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 3,
@@ -1468,7 +1398,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "順從的；屈從的；適用於",
         "antonyms": [
-          "defiant"
+          "defiant",
+          "noncompliant"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1488,7 +1419,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "稱讚；恭維；敬意",
         "antonyms": [
-          "uncomplimentary"
+          "insult",
+          "criticism"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1509,8 +1441,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "濃縮；精簡（文章）",
         "antonyms": [
-          "dilution",
-          "expansion"
+          "expand"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1531,7 +1462,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "丟棄；拋棄；墊牌",
         "antonyms": [
-          "card"
+          "keep",
+          "retain"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1551,9 +1483,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "擾亂；顛覆（產業/秩序）",
         "antonyms": [
-          "stabilize",
-          "maintain",
-          "harmonize"
+          "stabilize"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1574,8 +1504,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "精力充沛的；積極的",
         "antonyms": [
-          "lethargic",
-          "unenterprising"
+          "lethargic"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1596,9 +1525,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "碎片；破片；片段",
         "antonyms": [
-          "whole",
-          "entirety",
-          "totality"
+          "whole"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1618,10 +1545,7 @@ const VOCAB_DATABASE = {
         "word": "ideology",
         "pos": "n.",
         "zh": "思想體系；意識形態；觀念學",
-        "antonyms": [
-          "pragmatism",
-          "empiricism"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 3,
@@ -1640,9 +1564,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "漠不關心的；冷淡的",
         "antonyms": [
-          "interested",
-          "concerned",
-          "heedful"
+          "enthusiastic",
+          "concerned"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1663,8 +1586,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "適度；節制",
         "antonyms": [
-          "immoderation",
-          "intemperance"
+          "excess"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1685,7 +1607,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "多餘的；冗贅的；被裁員的",
         "antonyms": [
-          "necessary",
+          "essential",
           "concise"
         ],
         "examCount": 3,
@@ -1706,7 +1628,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "管制；管理；規定（regulate的過去分詞）",
         "antonyms": [
-          "deregulate",
           "unregulated"
         ],
         "examCount": 3,
@@ -1728,7 +1649,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "減輕；救濟；解除",
         "antonyms": [
-          "enforce"
+          "aggravate",
+          "intensify"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1749,9 +1671,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不情願的；勉強的",
         "antonyms": [
-          "willing",
-          "inclined",
-          "eager"
+          "eager",
+          "willing"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1773,7 +1694,7 @@ const VOCAB_DATABASE = {
         "zh": "表面；外表；表面的",
         "antonyms": [
           "profound",
-          "significant"
+          "thorough"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1794,8 +1715,7 @@ const VOCAB_DATABASE = {
         "zh": "補充物；增補",
         "antonyms": [
           "deplete",
-          "reduce",
-          "deduction"
+          "reduce"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1836,9 +1756,7 @@ const VOCAB_DATABASE = {
         "word": "accommodate",
         "pos": "v.",
         "zh": "使適應；調和；通融",
-        "antonyms": [
-          "disoblige"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 2,
@@ -1859,8 +1777,7 @@ const VOCAB_DATABASE = {
         "zh": "積聚；堆積；accumulated",
         "antonyms": [
           "disperse",
-          "squander",
-          "deplete"
+          "squander"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1902,7 +1819,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "出席；出席的人數；照料",
         "antonyms": [
-          "nonattendance"
+          "absence"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1924,8 +1841,7 @@ const VOCAB_DATABASE = {
         "zh": "集合；聚合性；共同",
         "antonyms": [
           "individually",
-          "separately",
-          "alone"
+          "separately"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -1946,8 +1862,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "順從；合規（遵守法規）",
         "antonyms": [
-          "nonconformity",
-          "noncompliance"
+          "noncompliance",
+          "defiance"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -2052,9 +1968,7 @@ const VOCAB_DATABASE = {
         "word": "embellish",
         "pos": "v.",
         "zh": "修飾；裝飾；潤色",
-        "antonyms": [
-          "uglify"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 2,
@@ -2075,8 +1989,7 @@ const VOCAB_DATABASE = {
         "zh": "反覆無常的；不穩定的",
         "antonyms": [
           "unchangeable",
-          "settled",
-          "reliable"
+          "settled"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -2097,7 +2010,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "永恆的；永遠的；不滅的",
         "antonyms": [
-          "impermanent",
           "short"
         ],
         "examCount": 3,
@@ -2120,8 +2032,7 @@ const VOCAB_DATABASE = {
         "zh": "易曲的；靈活的；柔順的",
         "antonyms": [
           "inflexible",
-          "unadaptable",
-          "inelastic"
+          "uncompromising"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -2163,7 +2074,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不可避免的；必然發生的",
         "antonyms": [
-          "evitable",
           "unpredictable"
         ],
         "examCount": 3,
@@ -2205,7 +2115,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "適度的；穩健的；中等的",
         "antonyms": [
-          "immoderate",
           "intense",
           "intemperate"
         ],
@@ -2227,10 +2136,7 @@ const VOCAB_DATABASE = {
         "word": "nuances",
         "pos": "n.",
         "zh": "細微差別；語氣差異",
-        "antonyms": [
-          "generalities",
-          "simplifications"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 2,
@@ -2269,9 +2175,7 @@ const VOCAB_DATABASE = {
         "word": "precedent",
         "pos": "n.",
         "zh": "先例；慣例",
-        "antonyms": [
-          "succeeding"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 2,
@@ -2291,9 +2195,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "極深的；深厚的；深刻的",
         "antonyms": [
-          "superficial",
-          "mild",
-          "insignificant"
+          "superficial"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -2334,9 +2236,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "恢復；重新開始",
         "antonyms": [
-          "paused",
-          "suspended",
-          "ceased"
+          "suspended"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -2356,9 +2256,7 @@ const VOCAB_DATABASE = {
         "word": "solace",
         "pos": "n./v.",
         "zh": "安慰；慰藉",
-        "antonyms": [
-          "inconsolable"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 2,
@@ -2378,9 +2276,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "複雜的；久經世故的；尖端的",
         "antonyms": [
-          "naive",
-          "low-tech",
-          "nonintellectual"
+          "naive"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -2420,10 +2316,7 @@ const VOCAB_DATABASE = {
         "word": "uncovered",
         "pos": "adj.",
         "zh": "無遮蓋的；未戴帽子的；未保險的",
-        "antonyms": [
-          "cover",
-          "clothed"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 2,
@@ -2462,10 +2355,7 @@ const VOCAB_DATABASE = {
         "word": "authorities",
         "pos": "n.",
         "zh": "當局；官方（authority的複數）",
-        "antonyms": [
-          "diffident",
-          "unsure"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 1,
@@ -2486,8 +2376,7 @@ const VOCAB_DATABASE = {
         "zh": "有偏見的；邊緣的",
         "antonyms": [
           "impartial",
-          "parallel",
-          "perpendicular"
+          "parallel"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -2508,9 +2397,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "謹慎的；小心的",
         "antonyms": [
-          "brave",
-          "incautious",
-          "immoderate"
+          "brave"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -2592,7 +2479,6 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "專門地；排外地",
         "antonyms": [
-          "inclusively",
           "partially",
           "broadly"
         ],
@@ -2614,11 +2500,7 @@ const VOCAB_DATABASE = {
         "word": "haven",
         "pos": "n.",
         "zh": "港；避難所；安息所",
-        "antonyms": [
-          "hazard",
-          "trap",
-          "danger"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 1,
@@ -2639,8 +2521,7 @@ const VOCAB_DATABASE = {
         "zh": "圖示的",
         "antonyms": [
           "obscure",
-          "ordinary",
-          "unremarkable"
+          "ordinary"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -2660,11 +2541,7 @@ const VOCAB_DATABASE = {
         "word": "inference",
         "pos": "n.",
         "zh": "推論；推論；推理",
-        "antonyms": [
-          "fact",
-          "observation",
-          "proof"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 1,
@@ -2683,9 +2560,7 @@ const VOCAB_DATABASE = {
         "word": "misconceptions",
         "pos": "n.",
         "zh": "誤解; 錯覺; 誤解；錯誤想法；錯誤印象( misconception的複數形式 )",
-        "antonyms": [
-          "conception"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 1,
@@ -2725,9 +2600,7 @@ const VOCAB_DATABASE = {
         "word": "prescription",
         "pos": "n.",
         "zh": "處方；命令；指定",
-        "antonyms": [
-          "nonprescription"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 1,
@@ -2747,8 +2620,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "多產的；作品豐富的",
         "antonyms": [
-          "unproductive",
-          "unfruitful"
+          "unproductive"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -2789,9 +2661,7 @@ const VOCAB_DATABASE = {
         "word": "random",
         "pos": "n.",
         "zh": "隨意；隨機；任意的",
-        "antonyms": [
-          "nonrandom"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 1,
@@ -2812,8 +2682,7 @@ const VOCAB_DATABASE = {
         "zh": "迅速地；輕易地；樂意地",
         "antonyms": [
           "reluctantly",
-          "hesitantly",
-          "grudgingly"
+          "hesitantly"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -2833,11 +2702,7 @@ const VOCAB_DATABASE = {
         "word": "reconciliation",
         "pos": "n.",
         "zh": "和解；和好；復交",
-        "antonyms": [
-          "estrangement",
-          "alienation",
-          "hostility"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 1,
@@ -2921,8 +2786,7 @@ const VOCAB_DATABASE = {
         "zh": "深思；推測；投機",
         "antonyms": [
           "verify",
-          "prove",
-          "ascertain"
+          "prove"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -2944,8 +2808,7 @@ const VOCAB_DATABASE = {
         "zh": "長者；佔優勢的人；上級",
         "antonyms": [
           "inferior",
-          "subscript",
-          "subordinate"
+          "subscript"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -3007,8 +2870,7 @@ const VOCAB_DATABASE = {
         "zh": "有改革能力的；起改造作用的",
         "antonyms": [
           "stagnant",
-          "conservative",
-          "unchanging"
+          "conservative"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -3030,8 +2892,7 @@ const VOCAB_DATABASE = {
         "zh": "在下面；在...的下面",
         "antonyms": [
           "above",
-          "overhead",
-          "atop"
+          "overhead"
         ],
         "examCount": 3,
         "totalExams": 33,
@@ -3051,9 +2912,7 @@ const VOCAB_DATABASE = {
         "word": "controversial",
         "pos": "adj.",
         "zh": "具爭議性的",
-        "antonyms": [
-          "uncontroversial"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 33,
         "optionCount": 0,
@@ -3111,8 +2970,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "消極的；被動的；冷漠的",
         "antonyms": [
-          "active",
-          "violent"
+          "active"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -3149,9 +3007,7 @@ const VOCAB_DATABASE = {
         "word": "linguistic",
         "pos": "adj.",
         "zh": "語言的；語言學的",
-        "antonyms": [
-          "nonlinguistic"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 0,
@@ -3169,11 +3025,7 @@ const VOCAB_DATABASE = {
         "word": "scrutiny",
         "pos": "n.",
         "zh": "嚴密審查；仔細檢視",
-        "antonyms": [
-          "neglect",
-          "disregard",
-          "inattention"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 0,
@@ -3230,9 +3082,7 @@ const VOCAB_DATABASE = {
         "word": "ban",
         "pos": "n.",
         "zh": "禁令；禁止；取締",
-        "antonyms": [
-          "permit"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -3293,8 +3143,7 @@ const VOCAB_DATABASE = {
         "zh": "器官的；有機的；組織的",
         "antonyms": [
           "inorganic",
-          "functional",
-          "unwholesome"
+          "functional"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -3314,8 +3163,7 @@ const VOCAB_DATABASE = {
         "zh": "清晰易懂的；神智清醒的",
         "antonyms": [
           "unclear",
-          "insane",
-          "irrational"
+          "insane"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -3334,9 +3182,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "安定；穩定性；堅實",
         "antonyms": [
-          "instability",
-          "unstableness",
-          "inconstancy"
+          "instability"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -3395,9 +3241,7 @@ const VOCAB_DATABASE = {
         "word": "equivalent",
         "pos": "n.",
         "zh": "同等物；等價物；相等物",
-        "antonyms": [
-          "unequal"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -3417,8 +3261,7 @@ const VOCAB_DATABASE = {
         "zh": "忠誠的；忠實的；忠貞的",
         "antonyms": [
           "disloyal",
-          "unpatriotic",
-          "unfaithful"
+          "unpatriotic"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -3437,9 +3280,7 @@ const VOCAB_DATABASE = {
         "word": "prosperity",
         "pos": "n.",
         "zh": "繁榮；茂盛；成功",
-        "antonyms": [
-          "unsuccessful"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -3458,8 +3299,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "複製( replicate的過去式和過去分詞 ); 重複; 再造; 再生",
         "antonyms": [
-          "originated",
-          "diverged",
           "varied"
         ],
         "examCount": 2,
@@ -3478,11 +3317,7 @@ const VOCAB_DATABASE = {
         "word": "scorch",
         "pos": "n.",
         "zh": "燒焦；枯萎；燒焦",
-        "antonyms": [
-          "freeze",
-          "chill",
-          "cool"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -3500,9 +3335,7 @@ const VOCAB_DATABASE = {
         "word": "argumentative",
         "pos": "adj.",
         "zh": "好辯的；引起爭論的；論證式的",
-        "antonyms": [
-          "unargumentative"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -3540,9 +3373,7 @@ const VOCAB_DATABASE = {
         "word": "completion",
         "pos": "n.",
         "zh": "完成；完井；結束",
-        "antonyms": [
-          "open"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -3580,9 +3411,7 @@ const VOCAB_DATABASE = {
         "word": "curiosity",
         "pos": "n.",
         "zh": "好奇心；新奇的事物；珍品",
-        "antonyms": [
-          "incurious"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -3620,9 +3449,7 @@ const VOCAB_DATABASE = {
         "word": "fading",
         "pos": "n.",
         "zh": "衰落；褪色",
-        "antonyms": [
-          "unfading"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -3699,7 +3526,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "超載；過載；超過負荷",
         "antonyms": [
-          "underload",
           "relieve",
           "lighten"
         ],
@@ -3720,11 +3546,7 @@ const VOCAB_DATABASE = {
         "word": "prompt",
         "pos": "n.",
         "zh": "激勵；提示；提醒物",
-        "antonyms": [
-          "unpunctual",
-          "unready",
-          "slow"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -3742,9 +3564,7 @@ const VOCAB_DATABASE = {
         "word": "reflex",
         "pos": "n.",
         "zh": "反射；反射光；映像",
-        "antonyms": [
-          "voluntary"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -3782,9 +3602,7 @@ const VOCAB_DATABASE = {
         "word": "span",
         "pos": "n.",
         "zh": "指距；全長；跨距",
-        "antonyms": [
-          "inspan"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -3802,10 +3620,7 @@ const VOCAB_DATABASE = {
         "word": "susceptible",
         "pos": "adj.",
         "zh": "易受影響的；易感動的；容許...的",
-        "antonyms": [
-          "unsusceptible",
-          "unimpressionable"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -3823,9 +3638,7 @@ const VOCAB_DATABASE = {
         "word": "urgent",
         "pos": "adj.",
         "zh": "緊急的；急迫的；催逼的",
-        "antonyms": [
-          "beseeching"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -3843,11 +3656,7 @@ const VOCAB_DATABASE = {
         "word": "vibrant",
         "pos": "adj.",
         "zh": "振動的；戰慄的；響亮的",
-        "antonyms": [
-          "spiritless",
-          "unreverberant",
-          "colorless"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -3887,8 +3696,7 @@ const VOCAB_DATABASE = {
         "zh": "停留；遵守；居留",
         "antonyms": [
           "depart",
-          "violate",
-          "disobey"
+          "violate"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -3907,11 +3715,7 @@ const VOCAB_DATABASE = {
         "word": "adversity",
         "pos": "n.",
         "zh": "逆境；不幸；災禍",
-        "antonyms": [
-          "prosperity",
-          "fortune",
-          "success"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -3929,10 +3733,7 @@ const VOCAB_DATABASE = {
         "word": "animation",
         "pos": "n.",
         "zh": "活潑；生氣；激勵",
-        "antonyms": [
-          "spiritless",
-          "dull"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -3952,7 +3753,6 @@ const VOCAB_DATABASE = {
         "zh": "附加的；附屬的",
         "antonyms": [
           "detached",
-          "ceded",
           "separated"
         ],
         "examCount": 2,
@@ -3972,11 +3772,7 @@ const VOCAB_DATABASE = {
         "word": "anomaly",
         "pos": "n.",
         "zh": "不規則；反常事物；畸形",
-        "antonyms": [
-          "norm",
-          "standard",
-          "regularity"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -3994,11 +3790,7 @@ const VOCAB_DATABASE = {
         "word": "apprehension",
         "pos": "n.",
         "zh": "理解；憂懼；逮捕",
-        "antonyms": [
-          "confidence",
-          "calmness",
-          "assurance"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4015,9 +3807,7 @@ const VOCAB_DATABASE = {
         "word": "approbation",
         "pos": "n.",
         "zh": "認可；滿意；許可",
-        "antonyms": [
-          "disapprobation"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4035,9 +3825,7 @@ const VOCAB_DATABASE = {
         "word": "arcane",
         "pos": "adj.",
         "zh": "深奧晦澀的；鮮為人知的",
-        "antonyms": [
-          "exoteric"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4055,9 +3843,7 @@ const VOCAB_DATABASE = {
         "word": "arrogance",
         "pos": "n.",
         "zh": "傲慢態度；自大",
-        "antonyms": [
-          "servility"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4097,8 +3883,7 @@ const VOCAB_DATABASE = {
         "zh": "良性的；溫和無害的",
         "antonyms": [
           "malignant",
-          "malign",
-          "unkind"
+          "malign"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -4138,9 +3923,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "隱蔽的；隱匿的",
         "antonyms": [
-          "show",
-          "visible",
-          "unconcealed"
+          "visible"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -4161,7 +3944,6 @@ const VOCAB_DATABASE = {
         "zh": "想出( conceive的過去式和過去分詞 ); 構想; 設想; 懷孕",
         "antonyms": [
           "abandoned",
-          "dismissed",
           "discarded"
         ],
         "examCount": 2,
@@ -4200,11 +3982,7 @@ const VOCAB_DATABASE = {
         "word": "contradiction",
         "pos": "n.",
         "zh": "反駁；矛盾；矛盾",
-        "antonyms": [
-          "agreement",
-          "consistency",
-          "harmony"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4281,11 +4059,7 @@ const VOCAB_DATABASE = {
         "word": "dedication",
         "pos": "n.",
         "zh": "奉獻；獻身；獻辭",
-        "antonyms": [
-          "apathy",
-          "neglect",
-          "indifference"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4304,7 +4078,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "沮喪的；降低的；抑鬱的",
         "antonyms": [
-          "elate",
           "high",
           "thick"
         ],
@@ -4365,8 +4138,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "區別；區分；differentiated",
         "antonyms": [
-          "integrate",
-          "dedifferentiate"
+          "integrate"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -4429,7 +4201,6 @@ const VOCAB_DATABASE = {
         "zh": "持久的；耐用的",
         "antonyms": [
           "short",
-          "unserviceable",
           "perishable"
         ],
         "examCount": 2,
@@ -4449,11 +4220,7 @@ const VOCAB_DATABASE = {
         "word": "ecstasy",
         "pos": "n.",
         "zh": "狂喜；心醉神迷；忘形",
-        "antonyms": [
-          "misery",
-          "agony",
-          "despair"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4470,9 +4237,7 @@ const VOCAB_DATABASE = {
         "word": "emitted",
         "pos": "adj.",
         "zh": "射出的",
-        "antonyms": [
-          "absorb"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4490,9 +4255,7 @@ const VOCAB_DATABASE = {
         "word": "encompass",
         "pos": "v.",
         "zh": "涵蓋；包含；包圍",
-        "antonyms": [
-          "noncomprehensive"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4510,11 +4273,7 @@ const VOCAB_DATABASE = {
         "word": "endorsement",
         "pos": "n.",
         "zh": "支援；認可；背書",
-        "antonyms": [
-          "rejection",
-          "disapproval",
-          "condemnation"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4551,9 +4310,7 @@ const VOCAB_DATABASE = {
         "word": "erudite",
         "pos": "adj.",
         "zh": "博學的；博學者",
-        "antonyms": [
-          "unscholarly"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4592,9 +4349,7 @@ const VOCAB_DATABASE = {
         "word": "evolved",
         "pos": "n.",
         "zh": "進化了的",
-        "antonyms": [
-          "devolution"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4612,11 +4367,7 @@ const VOCAB_DATABASE = {
         "word": "exhausted",
         "pos": "adj.",
         "zh": "耗盡的；疲憊的",
-        "antonyms": [
-          "rested",
-          "unexhausted",
-          "undrained"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4655,8 +4406,7 @@ const VOCAB_DATABASE = {
         "zh": "促進；使便利",
         "antonyms": [
           "hinder",
-          "impede",
-          "obstruct"
+          "impede"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -4696,9 +4446,7 @@ const VOCAB_DATABASE = {
         "word": "forecast",
         "pos": "n.",
         "zh": "預想；預測；預報",
-        "antonyms": [
-          "incalculable"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4716,7 +4464,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "和睦的；調和的；和諧的",
         "antonyms": [
-          "inharmonious",
           "unbalanced",
           "incongruous"
         ],
@@ -4737,11 +4484,7 @@ const VOCAB_DATABASE = {
         "word": "hazard",
         "pos": "n.",
         "zh": "冒險；危險；機會",
-        "antonyms": [
-          "safety",
-          "security",
-          "protection"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4760,7 +4503,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "魁梧有力的",
         "antonyms": [
-          "subhuman",
           "easy"
         ],
         "examCount": 2,
@@ -4822,9 +4564,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "敵人的；懷敵意的；敵對的",
         "antonyms": [
-          "friendly",
           "amicable",
-          "reconcilable"
+          "friendly"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -4843,11 +4584,7 @@ const VOCAB_DATABASE = {
         "word": "identification",
         "pos": "n.",
         "zh": "識別；身份證明；認同",
-        "antonyms": [
-          "anonymity",
-          "estrangement",
-          "alienation"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -4886,8 +4623,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不充分的；不適當的；不充分的",
         "antonyms": [
-          "adequate",
-          "sufficient"
+          "adequate"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -4907,9 +4643,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "附帶的；偶然的；容易發生的",
         "antonyms": [
-          "basic",
-          "essential",
-          "antecedent"
+          "basic"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -4951,9 +4685,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "無能力的；無資格的；機能不全的",
         "antonyms": [
-          "competent",
-          "skilled",
-          "good"
+          "competent"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -4972,11 +4704,7 @@ const VOCAB_DATABASE = {
         "word": "indulgent",
         "pos": "adj.",
         "zh": "縱容的；任性的；寬容的",
-        "antonyms": [
-          "nonindulgent",
-          "unpermissive",
-          "unfavorable"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5015,9 +4743,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "無害的；無傷大雅的",
         "antonyms": [
-          "noxious",
-          "offensive",
-          "harmful"
+          "noxious"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5038,8 +4764,7 @@ const VOCAB_DATABASE = {
         "zh": "教唆；慫恿；煽動",
         "antonyms": [
           "deter",
-          "quell",
-          "pacify"
+          "quell"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5058,9 +4783,7 @@ const VOCAB_DATABASE = {
         "word": "insulated",
         "pos": "adj.",
         "zh": "隔熱的；絕緣的",
-        "antonyms": [
-          "conductor"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5078,9 +4801,7 @@ const VOCAB_DATABASE = {
         "word": "interfere",
         "pos": "v.",
         "zh": "妨礙；衝突；干涉",
-        "antonyms": [
-          "noninterference"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5120,8 +4841,7 @@ const VOCAB_DATABASE = {
         "zh": "恐嚇；威脅",
         "antonyms": [
           "reassure",
-          "encourage",
-          "comfort"
+          "encourage"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5162,8 +4882,7 @@ const VOCAB_DATABASE = {
         "zh": "使隔離；使孤立；使絕緣",
         "antonyms": [
           "integrate",
-          "unite",
-          "connect"
+          "unite"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5182,9 +4901,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "合法的；正當的；婚生的",
         "antonyms": [
-          "outlaw",
-          "criminalize",
-          "criminalise"
+          "illegitimate"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5225,8 +4942,7 @@ const VOCAB_DATABASE = {
         "zh": "蒼翠繁茂的；多青草的；豐富的",
         "antonyms": [
           "scarce",
-          "poor",
-          "juiceless"
+          "poor"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5245,11 +4961,7 @@ const VOCAB_DATABASE = {
         "word": "manipulation",
         "pos": "n.",
         "zh": "操作；處理；(用手)操作; 使用",
-        "antonyms": [
-          "candor",
-          "honesty",
-          "sincerity"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5267,9 +4979,7 @@ const VOCAB_DATABASE = {
         "word": "minerals",
         "pos": "n.",
         "zh": "礦物質；礦物；礦產",
-        "antonyms": [
-          "organic"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5308,8 +5018,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "義務的；強制性的",
         "antonyms": [
-          "optional",
-          "unnecessary"
+          "optional"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5329,8 +5038,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "諂媚的；奉承的；順從的",
         "antonyms": [
-          "sincere",
-          "unservile"
+          "sincere"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5349,11 +5057,7 @@ const VOCAB_DATABASE = {
         "word": "obstacle",
         "pos": "n.",
         "zh": "障礙；妨害物；阻礙",
-        "antonyms": [
-          "aid",
-          "advantage",
-          "facilitator"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5372,7 +5076,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "阻塞的；梗阻的；不通的",
         "antonyms": [
-          "free",
           "unobstructed"
         ],
         "examCount": 2,
@@ -5392,11 +5095,7 @@ const VOCAB_DATABASE = {
         "word": "oppression",
         "pos": "n.",
         "zh": "壓抑；沉悶；壓迫手段",
-        "antonyms": [
-          "freedom",
-          "liberation",
-          "justice"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5415,9 +5114,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "樂觀的",
         "antonyms": [
-          "pessimistic",
-          "negative",
-          "neutral"
+          "pessimistic"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5436,9 +5133,7 @@ const VOCAB_DATABASE = {
         "word": "passionate",
         "pos": "adj.",
         "zh": "熱情的；熱烈的；易怒的",
-        "antonyms": [
-          "passionless"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5458,8 +5153,7 @@ const VOCAB_DATABASE = {
         "zh": "固執的；堅持的；持續的",
         "antonyms": [
           "sporadic",
-          "forgettable",
-          "caducous"
+          "forgettable"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5478,9 +5172,7 @@ const VOCAB_DATABASE = {
         "word": "piety",
         "pos": "n.",
         "zh": "虔誠；孝敬；虔誠的行為",
-        "antonyms": [
-          "impiety"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5498,11 +5190,7 @@ const VOCAB_DATABASE = {
         "word": "plight",
         "pos": "n.",
         "zh": "困境；窘境；宣誓",
-        "antonyms": [
-          "blessing",
-          "prosperity",
-          "fortune"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5520,11 +5208,7 @@ const VOCAB_DATABASE = {
         "word": "prediction",
         "pos": "n.",
         "zh": "預言；預報；預測",
-        "antonyms": [
-          "hindsight",
-          "retrospection",
-          "fact"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5542,11 +5226,7 @@ const VOCAB_DATABASE = {
         "word": "preservation",
         "pos": "n.",
         "zh": "儲存；保藏；保護",
-        "antonyms": [
-          "destruction",
-          "neglect",
-          "ruin"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5565,9 +5245,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "自負的；自命不凡的；誇耀的",
         "antonyms": [
-          "unpretentious",
-          "unostentatious",
-          "tasteful"
+          "unpretentious"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5587,9 +5265,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有特權的；有特別恩典的；特許的",
         "antonyms": [
-          "underprivileged",
-          "nonexempt",
-          "inclusive"
+          "underprivileged"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5630,8 +5306,7 @@ const VOCAB_DATABASE = {
         "zh": "龐大的；驚人的；異常的",
         "antonyms": [
           "small",
-          "little",
-          "insignificant"
+          "little"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5652,8 +5327,7 @@ const VOCAB_DATABASE = {
         "zh": "禁止；被禁止的（prohibite的過去分詞形式）",
         "antonyms": [
           "permit",
-          "allow",
-          "permissible"
+          "allow"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5672,9 +5346,7 @@ const VOCAB_DATABASE = {
         "word": "reconciled",
         "pos": "v.",
         "zh": "使和好( reconcile的過去式和過去分詞 ); 和解; 使一致; 使和諧",
-        "antonyms": [
-          "inconsistent"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5693,7 +5365,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "精煉；淨化；使優雅",
         "antonyms": [
-          "coarsen",
           "corrupt",
           "degrade"
         ],
@@ -5716,8 +5387,7 @@ const VOCAB_DATABASE = {
         "zh": "遷移；重新安置",
         "antonyms": [
           "remain",
-          "stay",
-          "settle"
+          "stay"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5738,8 +5408,7 @@ const VOCAB_DATABASE = {
         "zh": "公開放棄；斷絕關係",
         "antonyms": [
           "embrace",
-          "claim",
-          "affirm"
+          "claim"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5760,8 +5429,7 @@ const VOCAB_DATABASE = {
         "zh": "有抵抗力的；抗拒的",
         "antonyms": [
           "susceptible",
-          "intolerable",
-          "pervious"
+          "intolerable"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5801,8 +5469,7 @@ const VOCAB_DATABASE = {
         "zh": "沉默寡言的；有所保留的",
         "antonyms": [
           "voluble",
-          "demonstrative",
-          "assertive"
+          "demonstrative"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5841,9 +5508,7 @@ const VOCAB_DATABASE = {
         "word": "sanction",
         "pos": "n.",
         "zh": "核准；制裁；處罰",
-        "antonyms": [
-          "disapprove"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5861,9 +5526,7 @@ const VOCAB_DATABASE = {
         "word": "sarcastic",
         "pos": "adj.",
         "zh": "諷刺的；譏諷的",
-        "antonyms": [
-          "unsarcastic"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5883,8 +5546,7 @@ const VOCAB_DATABASE = {
         "zh": "簡直不；一定不；僅僅",
         "antonyms": [
           "frequently",
-          "abundantly",
-          "readily"
+          "abundantly"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -5903,11 +5565,7 @@ const VOCAB_DATABASE = {
         "word": "speculation",
         "pos": "n.",
         "zh": "沉思；推測；投機",
-        "antonyms": [
-          "fact",
-          "certainty",
-          "verification"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -5926,7 +5584,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "標準化的；標準的；定型的",
         "antonyms": [
-          "nonstandard",
           "irreplaceable"
         ],
         "examCount": 2,
@@ -5947,8 +5604,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "服從的；順從的",
         "antonyms": [
-          "domineering",
-          "unservile"
+          "domineering"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6008,9 +5664,7 @@ const VOCAB_DATABASE = {
         "word": "tranquility",
         "pos": "n.",
         "zh": "寧靜；平靜",
-        "antonyms": [
-          "unquiet"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -6028,10 +5682,7 @@ const VOCAB_DATABASE = {
         "word": "transmit",
         "pos": "v.",
         "zh": "傳播；傳染；傳輸",
-        "antonyms": [
-          "nonconductive",
-          "insulator"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -6051,8 +5702,7 @@ const VOCAB_DATABASE = {
         "zh": "瑣碎的；不重要的；輕微的",
         "antonyms": [
           "important",
-          "significant",
-          "serious"
+          "significant"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6071,11 +5721,7 @@ const VOCAB_DATABASE = {
         "word": "turmoil",
         "pos": "n.",
         "zh": "騷動；混亂",
-        "antonyms": [
-          "calm",
-          "peace",
-          "tranquility"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -6135,8 +5781,7 @@ const VOCAB_DATABASE = {
         "zh": "哄騙；用甜言蜜語勸誘",
         "antonyms": [
           "coerce",
-          "demand",
-          "browbeat"
+          "demand"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6155,9 +5800,7 @@ const VOCAB_DATABASE = {
         "word": "withdrawal",
         "pos": "n.",
         "zh": "提款；撤退；退回",
-        "antonyms": [
-          "deposit"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 2,
@@ -6197,8 +5840,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "反常的；不規則的；變態的",
         "antonyms": [
-          "normal",
-          "moderate"
+          "normal"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6219,8 +5861,7 @@ const VOCAB_DATABASE = {
         "zh": "易接近；可進入；可及性; 可達性; 可接近性; 吸溼性",
         "antonyms": [
           "inaccessibility",
-          "unavailability",
-          "unapproachability"
+          "unavailability"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6239,11 +5880,7 @@ const VOCAB_DATABASE = {
         "word": "adapt",
         "pos": "v.",
         "zh": "使適應；改編；適應",
-        "antonyms": [
-          "unadaptable",
-          "nonconformist",
-          "maladaptive"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -6261,9 +5898,7 @@ const VOCAB_DATABASE = {
         "word": "adverse",
         "pos": "adj.",
         "zh": "不利的；逆境的；有害的",
-        "antonyms": [
-          "favorable"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -6283,7 +5918,6 @@ const VOCAB_DATABASE = {
         "zh": "依其申述",
         "antonyms": [
           "undeniably",
-          "provably",
           "certainly"
         ],
         "examCount": 2,
@@ -6303,9 +5937,7 @@ const VOCAB_DATABASE = {
         "word": "ambition",
         "pos": "n.",
         "zh": "野心；志向",
-        "antonyms": [
-          "unambitious"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -6342,11 +5974,7 @@ const VOCAB_DATABASE = {
         "word": "announcement",
         "pos": "n.",
         "zh": "公告；發表；告知",
-        "antonyms": [
-          "concealment",
-          "secrecy",
-          "suppression"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -6365,9 +5993,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "對抗的；敵對的；拮抗藥",
         "antonyms": [
-          "neutral",
-          "positive",
-          "amicable"
+          "conciliatory",
+          "synergistic"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6406,11 +6033,7 @@ const VOCAB_DATABASE = {
         "word": "autonomy",
         "pos": "n.",
         "zh": "自治；自治權；自主性",
-        "antonyms": [
-          "dependence",
-          "subjugation",
-          "subordination"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -6430,8 +6053,7 @@ const VOCAB_DATABASE = {
         "zh": "禿頭的；光禿的；單調的",
         "antonyms": [
           "covert",
-          "hairy",
-          "covered"
+          "hairy"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6452,8 +6074,7 @@ const VOCAB_DATABASE = {
         "zh": "偶然的；不經意的；便裝的",
         "antonyms": [
           "concerned",
-          "planned",
-          "formal"
+          "planned"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6472,9 +6093,7 @@ const VOCAB_DATABASE = {
         "word": "chase",
         "pos": "n.",
         "zh": "追求；狩獵；追逐",
-        "antonyms": [
-          "precede"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -6493,8 +6112,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "快活的；高興的；興高采烈的",
         "antonyms": [
-          "depressing",
-          "pessimistic"
+          "depressing"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6551,9 +6169,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "連貫的；邏輯一致的",
         "antonyms": [
-          "incoherent",
-          "irrational",
-          "nonadhesive"
+          "incoherent"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6571,11 +6187,7 @@ const VOCAB_DATABASE = {
         "word": "colonialism",
         "pos": "n.",
         "zh": "殖民主義",
-        "antonyms": [
-          "independence",
-          "sovereignty",
-          "self-determination"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -6592,9 +6204,7 @@ const VOCAB_DATABASE = {
         "word": "compose",
         "pos": "v.",
         "zh": "組成；寫作；作曲",
-        "antonyms": [
-          "discompose"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -6612,9 +6222,7 @@ const VOCAB_DATABASE = {
         "word": "composing",
         "pos": "n.",
         "zh": "排字",
-        "antonyms": [
-          "discomposing"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -6632,11 +6240,7 @@ const VOCAB_DATABASE = {
         "word": "comprehend",
         "pos": "v.",
         "zh": "理解；包括；comprehended",
-        "antonyms": [
-          "incomprehensible",
-          "incomprehension",
-          "noncomprehensive"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -6655,7 +6259,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "困惑的；混亂的",
         "antonyms": [
-          "unperplexed",
           "coherent",
           "oriented"
         ],
@@ -6677,8 +6280,7 @@ const VOCAB_DATABASE = {
         "zh": "克服；征服；戰勝",
         "antonyms": [
           "surrender",
-          "yield",
-          "succumb"
+          "yield"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6697,8 +6299,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有責任心的；負責的；本著良心的",
         "antonyms": [
-          "careless",
-          "unconscientious"
+          "careless"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6718,8 +6319,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "意識；知覺；自覺",
         "antonyms": [
-          "unconsciousness",
-          "incognizance"
+          "unconsciousness"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6738,11 +6338,7 @@ const VOCAB_DATABASE = {
         "word": "conservation",
         "pos": "n.",
         "zh": "保護；儲存；儲存",
-        "antonyms": [
-          "waste",
-          "destruction",
-          "depletion"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -6780,8 +6376,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "受汙染的；弄髒的",
         "antonyms": [
-          "decontaminate",
-          "uncontaminated",
           "pure"
         ],
         "examCount": 2,
@@ -6822,9 +6416,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "合作的；合作社的",
         "antonyms": [
-          "separate",
-          "uncooperative",
-          "competitive"
+          "uncooperative"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6881,8 +6473,7 @@ const VOCAB_DATABASE = {
         "zh": "培養；耕作；cultivated",
         "antonyms": [
           "neglect",
-          "abandon",
-          "suppress"
+          "abandon"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6901,11 +6492,7 @@ const VOCAB_DATABASE = {
         "word": "decay",
         "pos": "n.",
         "zh": "衰退；腐敗；(使)衰退",
-        "antonyms": [
-          "growth",
-          "flourishing",
-          "renewal"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -6923,9 +6510,7 @@ const VOCAB_DATABASE = {
         "word": "deceive",
         "pos": "v.",
         "zh": "欺騙；行騙；deceived",
-        "antonyms": [
-          "undeceive"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -6944,9 +6529,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "決定性的；堅定的；果斷的",
         "antonyms": [
-          "indecisive",
-          "indefinite",
-          "noncrucial"
+          "indecisive"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -6965,9 +6548,7 @@ const VOCAB_DATABASE = {
         "word": "delightful",
         "pos": "adj.",
         "zh": "令人愉快的；可愛的",
-        "antonyms": [
-          "displeasing"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7026,9 +6607,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "不喜歡；厭惡( dislike的過去式和過去分詞 )",
         "antonyms": [
-          "like",
-          "liked",
-          "liking"
+          "like"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -7048,8 +6627,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "喜歡家庭生活的; （指動物）被馴養了的；馴化( domesticate的過去式和過去分詞 )",
         "antonyms": [
-          "wild",
-          "undomestic"
+          "wild"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -7068,9 +6646,7 @@ const VOCAB_DATABASE = {
         "word": "embarrassment",
         "pos": "n.",
         "zh": "困難；阻礙；困窘",
-        "antonyms": [
-          "disembarrassment"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7104,11 +6680,7 @@ const VOCAB_DATABASE = {
         "word": "empathy",
         "pos": "n.",
         "zh": "移情作用；共鳴；移情",
-        "antonyms": [
-          "apathy",
-          "indifference",
-          "callousness"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7126,9 +6698,7 @@ const VOCAB_DATABASE = {
         "word": "enlisted",
         "pos": "adj.",
         "zh": "應募入伍的",
-        "antonyms": [
-          "discharge"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7146,11 +6716,7 @@ const VOCAB_DATABASE = {
         "word": "epitome",
         "pos": "n.",
         "zh": "概要；縮影；象徵",
-        "antonyms": [
-          "antithesis",
-          "opposite",
-          "anomaly"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7188,9 +6754,7 @@ const VOCAB_DATABASE = {
         "word": "excess",
         "pos": "n.",
         "zh": "過度；剩於；超過",
-        "antonyms": [
-          "necessary"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7209,9 +6773,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "獨家的；排他的",
         "antonyms": [
-          "shared",
-          "inclusive",
-          "distributed"
+          "inclusive"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -7231,7 +6793,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "致命的；重大的；命運註定的",
         "antonyms": [
-          "nonfatal",
           "indecisive",
           "fortunate"
         ],
@@ -7252,9 +6813,7 @@ const VOCAB_DATABASE = {
         "word": "feasibility",
         "pos": "n.",
         "zh": "可行性；可能性；可行性",
-        "antonyms": [
-          "infeasibility"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7293,8 +6852,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "彈性；適應性；靈活性; 適應性",
         "antonyms": [
-          "inflexibility",
-          "intractability"
+          "inflexibility"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -7315,8 +6873,7 @@ const VOCAB_DATABASE = {
         "zh": "群集；成群結隊而行( flock的過去式和過去分詞 )",
         "antonyms": [
           "dispersed",
-          "scattered",
-          "separated"
+          "scattered"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -7375,10 +6932,7 @@ const VOCAB_DATABASE = {
         "word": "flush",
         "pos": "n.",
         "zh": "流溢；面紅；旺盛",
-        "antonyms": [
-          "uneven",
-          "poor"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7396,7 +6950,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "狂亂的；瘋狂的",
         "antonyms": [
-          "unagitated",
           "tame"
         ],
         "examCount": 2,
@@ -7434,9 +6987,7 @@ const VOCAB_DATABASE = {
         "word": "glorification",
         "pos": "n.",
         "zh": "美化了的東西",
-        "antonyms": [
-          "inglorious"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7474,11 +7025,7 @@ const VOCAB_DATABASE = {
         "word": "harvest",
         "pos": "n.",
         "zh": "收穫；成果；收穫物",
-        "antonyms": [
-          "sowing",
-          "planting",
-          "dearth"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7496,11 +7043,7 @@ const VOCAB_DATABASE = {
         "word": "hazards",
         "pos": "n.",
         "zh": "危險( hazard的名詞複數 ); 冒險的事; 危害物; 危險的根源；冒險做（無把握之事）( hazard的第三人稱單數 ); 冒險做出; 嘗試著做[提出]; 冒…的風險",
-        "antonyms": [
-          "safeties",
-          "protections",
-          "securities"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7536,9 +7079,7 @@ const VOCAB_DATABASE = {
         "word": "highlighted",
         "pos": "adj.",
         "zh": "突出的；突出的",
-        "antonyms": [
-          "background"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7556,10 +7097,7 @@ const VOCAB_DATABASE = {
         "word": "illustrative",
         "pos": "adj.",
         "zh": "說明的；解說的；作例證的",
-        "antonyms": [
-          "uninformative",
-          "uninstructive"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7578,7 +7116,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "受損的",
         "antonyms": [
-          "unimpaired",
           "fit"
         ],
         "examCount": 2,
@@ -7599,8 +7136,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不完美的；不完整的；減弱的",
         "antonyms": [
-          "perfect",
-          "nonhuman"
+          "perfect"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -7619,11 +7155,7 @@ const VOCAB_DATABASE = {
         "word": "inception",
         "pos": "n.",
         "zh": "起初；獲得學位",
-        "antonyms": [
-          "conclusion",
-          "termination",
-          "end"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7662,9 +7194,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "間接的；非直截了當的；不坦率的",
         "antonyms": [
-          "immediate",
-          "direct",
-          "lineal"
+          "direct"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -7683,9 +7213,7 @@ const VOCAB_DATABASE = {
         "word": "infer",
         "pos": "v.",
         "zh": "推論出；推斷；作推論",
-        "antonyms": [
-          "inductive"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7704,7 +7232,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "聰明的；智慧的；瞭解的",
         "antonyms": [
-          "unintelligent",
           "naive",
           "unreasonable"
         ],
@@ -7727,8 +7254,7 @@ const VOCAB_DATABASE = {
         "zh": "孤立的；孤零零的；隔離的",
         "antonyms": [
           "continual",
-          "joint",
-          "accompanied"
+          "joint"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -7746,11 +7272,7 @@ const VOCAB_DATABASE = {
         "word": "isolation",
         "pos": "n.",
         "zh": "孤立；隔離",
-        "antonyms": [
-          "integration",
-          "inclusion",
-          "companionship"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7790,8 +7312,7 @@ const VOCAB_DATABASE = {
         "zh": "不好不壞的；通常；平凡的",
         "antonyms": [
           "superior",
-          "extraordinary",
-          "good"
+          "extraordinary"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -7811,8 +7332,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "一絲不苟的；極度謹慎的",
         "antonyms": [
-          "imprecise",
-          "unfastidious"
+          "imprecise"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -7831,9 +7351,7 @@ const VOCAB_DATABASE = {
         "word": "modernity",
         "pos": "n.",
         "zh": "現代性；現代狀態；現代東西",
-        "antonyms": [
-          "nonmodern"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7853,8 +7371,7 @@ const VOCAB_DATABASE = {
         "zh": "變化；產生變異；變化母音",
         "antonyms": [
           "stabilize",
-          "preserve",
-          "maintain"
+          "preserve"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -7872,11 +7389,7 @@ const VOCAB_DATABASE = {
         "word": "niceties",
         "pos": "n.",
         "zh": "微妙( nicety的名詞複數 ); 細微; 細微之處; 細節",
-        "antonyms": [
-          "crudities",
-          "coarsenesses",
-          "essentials"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7894,10 +7407,7 @@ const VOCAB_DATABASE = {
         "word": "notable",
         "pos": "n.",
         "zh": "著名人士；值得注意之事物；值得注意的",
-        "antonyms": [
-          "unworthy",
-          "unknown"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7917,8 +7427,7 @@ const VOCAB_DATABASE = {
         "zh": "遮蔽的；湮沒的",
         "antonyms": [
           "clear",
-          "comprehensible",
-          "unconcealed"
+          "comprehensible"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -7937,9 +7446,7 @@ const VOCAB_DATABASE = {
         "word": "obsessive",
         "pos": "adj.",
         "zh": "著迷的",
-        "antonyms": [
-          "unneurotic"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7957,10 +7464,7 @@ const VOCAB_DATABASE = {
         "word": "offspring",
         "pos": "n.",
         "zh": "子孫；後代；產物",
-        "antonyms": [
-          "dematerialize",
-          "dematerialise"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -7978,10 +7482,7 @@ const VOCAB_DATABASE = {
         "word": "organisms",
         "pos": "n.",
         "zh": "有機物( organism的複數形式 ); 有機體; 生物; 有機體系",
-        "antonyms": [
-          "inorganic",
-          "functional"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8020,9 +7521,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "痛苦的；困難的；令人煩惱的",
         "antonyms": [
-          "painless",
-          "pleasant",
-          "good"
+          "painless"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -8040,11 +7539,7 @@ const VOCAB_DATABASE = {
         "word": "pastime",
         "pos": "n.",
         "zh": "消遣；娛樂；遊戲",
-        "antonyms": [
-          "work",
-          "chore",
-          "drudgery"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8063,7 +7558,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "永久的；不斷的；無期限的",
         "antonyms": [
-          "impermanent",
           "discontinuous"
         ],
         "examCount": 2,
@@ -8085,8 +7579,7 @@ const VOCAB_DATABASE = {
         "zh": "有細毛的",
         "antonyms": [
           "smooth",
-          "bald",
-          "flat"
+          "bald"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -8105,9 +7598,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有毒的；惡毒的；討厭的",
         "antonyms": [
-          "nontoxic",
-          "edible",
-          "unmalicious"
+          "edible"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -8126,9 +7617,7 @@ const VOCAB_DATABASE = {
         "word": "posture",
         "pos": "n.",
         "zh": "姿勢；態度；情形",
-        "antonyms": [
-          "imposture"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8168,8 +7657,7 @@ const VOCAB_DATABASE = {
         "zh": "規定的",
         "antonyms": [
           "arbitrary",
-          "unsettled",
-          "irregular"
+          "unsettled"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -8188,9 +7676,7 @@ const VOCAB_DATABASE = {
         "word": "prioritizes",
         "pos": "v.",
         "zh": "按重要性排列；劃分優先順序( prioritize的第三人稱單數 ); 優先處理",
-        "antonyms": [
-          "posteriority"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8229,9 +7715,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "改革論者；進步論者；前進的",
         "antonyms": [
-          "conservative",
-          "regressive",
-          "decreasing"
+          "conservative"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -8250,11 +7734,7 @@ const VOCAB_DATABASE = {
         "word": "rebuilding",
         "pos": "n.",
         "zh": "重建",
-        "antonyms": [
-          "demolition",
-          "destruction",
-          "dismantling"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8272,10 +7752,7 @@ const VOCAB_DATABASE = {
         "word": "refrain",
         "pos": "n.",
         "zh": "重複的話；疊句；副歌",
-        "antonyms": [
-          "act",
-          "consume"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8335,8 +7812,7 @@ const VOCAB_DATABASE = {
         "zh": "勉強地；不甘願地",
         "antonyms": [
           "eagerly",
-          "willingly",
-          "enthusiastically"
+          "willingly"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -8355,9 +7831,7 @@ const VOCAB_DATABASE = {
         "word": "renewed",
         "pos": "adj.",
         "zh": "復興的；更新的；重建的",
-        "antonyms": [
-          "unrevived"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8397,8 +7871,7 @@ const VOCAB_DATABASE = {
         "zh": "反面的；相反的；反向的",
         "antonyms": [
           "unturned",
-          "forward",
-          "obverse"
+          "forward"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -8418,9 +7891,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "修訂( revise的現在分詞 ); 改變; 修正; [主英國英語]複習",
         "antonyms": [
-          "finalizing",
-          "preserving",
-          "maintaining"
+          "preserving"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -8460,11 +7931,7 @@ const VOCAB_DATABASE = {
         "word": "rivals",
         "pos": "n.",
         "zh": "競爭對手( rival的名詞複數 )",
-        "antonyms": [
-          "allies",
-          "partners",
-          "friends"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8483,9 +7950,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "健康的；強健的；要用力氣的",
         "antonyms": [
-          "frail",
-          "tasteless",
-          "weak"
+          "frail"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -8524,11 +7989,7 @@ const VOCAB_DATABASE = {
         "word": "sensitized",
         "pos": "adj.",
         "zh": "敏化的；啟用的",
-        "antonyms": [
-          "desensitize",
-          "desensitise",
-          "unsusceptible"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8566,11 +8027,7 @@ const VOCAB_DATABASE = {
         "word": "shelter",
         "pos": "n.",
         "zh": "庇護所；避難所；庇護",
-        "antonyms": [
-          "exposure",
-          "vulnerability",
-          "danger"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8588,9 +8045,7 @@ const VOCAB_DATABASE = {
         "word": "simulate",
         "pos": "v.",
         "zh": "模擬；假裝；模仿",
-        "antonyms": [
-          "dissimulate"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8608,9 +8063,7 @@ const VOCAB_DATABASE = {
         "word": "simulations",
         "pos": "n.",
         "zh": "模擬；模擬（simulation的複數）",
-        "antonyms": [
-          "dissimulations"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8671,8 +8124,7 @@ const VOCAB_DATABASE = {
         "zh": "冷淡的；有支架的；冷淡",
         "antonyms": [
           "warm",
-          "friendly",
-          "cordial"
+          "friendly"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -8711,10 +8163,7 @@ const VOCAB_DATABASE = {
         "word": "substitute",
         "pos": "n.",
         "zh": "代理；代理人；代用品",
-        "antonyms": [
-          "primary",
-          "natural"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8733,7 +8182,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可疑的；多疑的；懷疑的",
         "antonyms": [
-          "trustful",
           "unquestionable"
         ],
         "examCount": 2,
@@ -8753,9 +8201,7 @@ const VOCAB_DATABASE = {
         "word": "swayed",
         "pos": "v.",
         "zh": "（使）搖擺；（使）搖動( sway的過去式和過去分詞 ); 影響、改變…的觀點[行動]",
-        "antonyms": [
-          "unswayed"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8774,9 +8220,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "深思的；體貼的",
         "antonyms": [
-          "superficial",
           "thoughtless",
-          "frivolous"
+          "heedless"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -8795,9 +8240,7 @@ const VOCAB_DATABASE = {
         "word": "toxic",
         "pos": "adj.",
         "zh": "有毒的；有害的",
-        "antonyms": [
-          "nontoxic"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8875,8 +8318,7 @@ const VOCAB_DATABASE = {
         "zh": "暗中削弱；破壞（基礎）",
         "antonyms": [
           "strengthen",
-          "bolster",
-          "reinforce"
+          "bolster"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -8897,8 +8339,7 @@ const VOCAB_DATABASE = {
         "zh": "不幸的；不合適的；不吉利的",
         "antonyms": [
           "fortunate",
-          "auspicious",
-          "felicitous"
+          "auspicious"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -8917,11 +8358,7 @@ const VOCAB_DATABASE = {
         "word": "uniform",
         "pos": "n.",
         "zh": "制服；統一的；一律的",
-        "antonyms": [
-          "multiform",
-          "heterogeneous",
-          "differentiated"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8939,11 +8376,7 @@ const VOCAB_DATABASE = {
         "word": "urgency",
         "pos": "n.",
         "zh": "緊急；催促；緊急",
-        "antonyms": [
-          "calmness",
-          "leisure",
-          "indifference"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8961,10 +8394,7 @@ const VOCAB_DATABASE = {
         "word": "vaccination",
         "pos": "n.",
         "zh": "接種疫苗；種痘；接種; 種痘",
-        "antonyms": [
-          "infection",
-          "exposure"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -8982,9 +8412,7 @@ const VOCAB_DATABASE = {
         "word": "validation",
         "pos": "n.",
         "zh": "批准；確認；證實",
-        "antonyms": [
-          "invalidation"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 1,
@@ -9020,11 +8448,7 @@ const VOCAB_DATABASE = {
         "word": "hypothesis",
         "pos": "n.",
         "zh": "假說；假設",
-        "antonyms": [
-          "fact",
-          "certainty",
-          "proof"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 0,
@@ -9043,9 +8467,7 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "不可避免地",
         "antonyms": [
-          "avoidably",
-          "uncertainly",
-          "preventably"
+          "uncertainly"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -9064,9 +8486,7 @@ const VOCAB_DATABASE = {
         "word": "irony",
         "pos": "n.",
         "zh": "反諷；諷刺的是",
-        "antonyms": [
-          "unsarcastic"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 33,
         "optionCount": 0,
@@ -9085,9 +8505,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "【熟詞僻義】偏袒的；偏愛的（to）",
         "antonyms": [
-          "complete",
-          "impartial",
-          "disinclined"
+          "impartial"
         ],
         "examCount": 2,
         "totalExams": 33,
@@ -9123,11 +8541,7 @@ const VOCAB_DATABASE = {
         "word": "retrospection",
         "pos": "n.",
         "zh": "回顧；反思過往",
-        "antonyms": [
-          "anticipation",
-          "foresight",
-          "prospection"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 0,
@@ -9145,7 +8559,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "自主的；自治的",
         "antonyms": [
-          "unfree",
           "dependent"
         ],
         "examCount": 1,
@@ -9165,9 +8578,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "慢性的；長期積習難改的",
         "antonyms": [
-          "acute",
-          "short",
-          "unusual"
+          "acute"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -9185,11 +8596,7 @@ const VOCAB_DATABASE = {
         "word": "nostalgia",
         "pos": "n.",
         "zh": "懷舊；思鄉之情",
-        "antonyms": [
-          "anticipation",
-          "detachment",
-          "indifference"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 0,
@@ -9226,7 +8633,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "豐富的；富裕的；支流",
         "antonyms": [
-          "distributary",
           "poor"
         ],
         "examCount": 1,
@@ -9265,11 +8671,7 @@ const VOCAB_DATABASE = {
         "word": "allocation",
         "pos": "n.",
         "zh": "配置；分配；撥給",
-        "antonyms": [
-          "withholding",
-          "deprivation",
-          "retention"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 2,
@@ -9286,10 +8688,7 @@ const VOCAB_DATABASE = {
         "word": "anonymous",
         "pos": "adj.",
         "zh": "匿名的；不具名的",
-        "antonyms": [
-          "onymous",
-          "faced"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 2,
@@ -9307,9 +8706,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "流通的",
         "antonyms": [
-          "withheld",
-          "suppressed",
-          "hoarded"
+          "suppressed"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -9329,8 +8726,7 @@ const VOCAB_DATABASE = {
         "zh": "連續的；聯貫的；連續的; 連線的",
         "antonyms": [
           "preceding",
-          "disordered",
-          "discontinuous"
+          "disordered"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -9350,8 +8746,7 @@ const VOCAB_DATABASE = {
         "zh": "分散；傳播；散開",
         "antonyms": [
           "gather",
-          "assemble",
-          "congregate"
+          "assemble"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -9388,11 +8783,7 @@ const VOCAB_DATABASE = {
         "word": "enunciation",
         "pos": "n.",
         "zh": "說明；發音；宣佈",
-        "antonyms": [
-          "mumbling",
-          "slurring",
-          "silence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 2,
@@ -9429,9 +8820,7 @@ const VOCAB_DATABASE = {
         "word": "induce",
         "pos": "v.",
         "zh": "引誘；招致；歸納出",
-        "antonyms": [
-          "duce"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 2,
@@ -9450,8 +8839,7 @@ const VOCAB_DATABASE = {
         "zh": "微不足道的；可忽略的",
         "antonyms": [
           "maximal",
-          "maximum",
-          "valuable"
+          "maximum"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -9470,7 +8858,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "使失效( neutralize的過去式和過去分詞 ); 抵消; 中和; 使（一個國家）中立化",
         "antonyms": [
-          "positive",
           "negative"
         ],
         "examCount": 1,
@@ -9489,11 +8876,7 @@ const VOCAB_DATABASE = {
         "word": "ornamentation",
         "pos": "n.",
         "zh": "裝飾；裝飾術；裝飾品",
-        "antonyms": [
-          "simplicity",
-          "plainness",
-          "austerity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 2,
@@ -9531,7 +8914,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "& vi. 延期；緩辦；（使）延遲",
         "antonyms": [
-          "expedited",
           "accelerated",
           "advanced"
         ],
@@ -9553,8 +8935,7 @@ const VOCAB_DATABASE = {
         "zh": "懸；吊；使懸浮",
         "antonyms": [
           "continue",
-          "resume",
-          "reinstate"
+          "resume"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -9573,9 +8954,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有同情心的；合意的；贊成的",
         "antonyms": [
-          "unsympathetic",
-          "unkind",
-          "dissimilar"
+          "unsympathetic"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -9650,11 +9029,7 @@ const VOCAB_DATABASE = {
         "word": "correlation",
         "pos": "n.",
         "zh": "相關性；相互關聯",
-        "antonyms": [
-          "independence",
-          "disconnection",
-          "divergence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -9690,11 +9065,7 @@ const VOCAB_DATABASE = {
         "word": "dilemmas",
         "pos": "n.",
         "zh": "左右為難( dilemma的複數形式 ); 窘境；困境",
-        "antonyms": [
-          "solutions",
-          "certainties",
-          "resolutions"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -9713,8 +9084,7 @@ const VOCAB_DATABASE = {
         "zh": "制定法律；扮演；頒佈",
         "antonyms": [
           "repeal",
-          "abolish",
-          "rescind"
+          "abolish"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -9732,9 +9102,7 @@ const VOCAB_DATABASE = {
         "word": "habitation",
         "pos": "n.",
         "zh": "居住；住所",
-        "antonyms": [
-          "inhabitation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -9752,7 +9120,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "使邊緣化；忽略",
         "antonyms": [
-          "empowered",
           "included",
           "integrated"
         ],
@@ -9808,9 +9175,7 @@ const VOCAB_DATABASE = {
         "word": "rhetoric",
         "pos": "n.",
         "zh": "修辭；華而不實的言辭",
-        "antonyms": [
-          "unrhetorical"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -9827,10 +9192,7 @@ const VOCAB_DATABASE = {
         "word": "rigor",
         "pos": "n.",
         "zh": "嚴格；嚴厲；苛刻",
-        "antonyms": [
-          "invalid",
-          "clement"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -9901,11 +9263,7 @@ const VOCAB_DATABASE = {
         "word": "addiction",
         "pos": "n.",
         "zh": "成癮；沉溺",
-        "antonyms": [
-          "aversion",
-          "abstinence",
-          "detachment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 0,
@@ -9922,9 +9280,7 @@ const VOCAB_DATABASE = {
         "word": "encryption",
         "pos": "n.",
         "zh": "加密",
-        "antonyms": [
-          "decode"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 0,
@@ -9941,11 +9297,7 @@ const VOCAB_DATABASE = {
         "word": "paradox",
         "pos": "n.",
         "zh": "悖論；自相矛盾的現象",
-        "antonyms": [
-          "consistency",
-          "logic",
-          "truism"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 0,
@@ -9964,8 +9316,7 @@ const VOCAB_DATABASE = {
         "zh": "減少；減輕；減弱",
         "antonyms": [
           "accelerate",
-          "aggravate",
-          "amplify"
+          "aggravate"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -9983,11 +9334,7 @@ const VOCAB_DATABASE = {
         "word": "abdication",
         "pos": "n.",
         "zh": "遜位；棄權；辭職",
-        "antonyms": [
-          "coronation",
-          "accession",
-          "usurpation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10004,9 +9351,7 @@ const VOCAB_DATABASE = {
         "word": "abduction",
         "pos": "n.",
         "zh": "誘拐；綁架；外展",
-        "antonyms": [
-          "adduct"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10023,11 +9368,7 @@ const VOCAB_DATABASE = {
         "word": "abhorrence",
         "pos": "n.",
         "zh": "厭惡；痛恨",
-        "antonyms": [
-          "adoration",
-          "love",
-          "fondness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10044,9 +9385,7 @@ const VOCAB_DATABASE = {
         "word": "abiding",
         "pos": "adj.",
         "zh": "永久的；持久的；不變的",
-        "antonyms": [
-          "impermanent"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10065,8 +9404,7 @@ const VOCAB_DATABASE = {
         "zh": "絕望無助的；可憐的；糟透的",
         "antonyms": [
           "estimable",
-          "fortunate",
-          "hopeful"
+          "fortunate"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -10123,10 +9461,7 @@ const VOCAB_DATABASE = {
         "word": "abound",
         "pos": "v.",
         "zh": "大量存在；富於；充滿",
-        "antonyms": [
-          "scarce",
-          "scarcity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10164,8 +9499,7 @@ const VOCAB_DATABASE = {
         "zh": "心不在焉的；健忘的",
         "antonyms": [
           "attentive",
-          "alert",
-          "mindful"
+          "alert"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -10184,9 +9518,7 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "心不在焉",
         "antonyms": [
-          "attentively",
-          "alertly",
-          "mindfully"
+          "attentively"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -10224,7 +9556,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "全神貫注的；一心一意的；被吸收的",
         "antonyms": [
-          "emit",
           "inattentive",
           "reflected"
         ],
@@ -10244,10 +9575,7 @@ const VOCAB_DATABASE = {
         "word": "absorption",
         "pos": "n.",
         "zh": "吸收；專心；全神貫注",
-        "antonyms": [
-          "emit",
-          "dissimilate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10264,9 +9592,7 @@ const VOCAB_DATABASE = {
         "word": "absorptive",
         "pos": "adj.",
         "zh": "吸收性的；有吸收力的；吸收的",
-        "antonyms": [
-          "nonabsorbent"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10283,9 +9609,7 @@ const VOCAB_DATABASE = {
         "word": "abstraction",
         "pos": "n.",
         "zh": "抽象化；心不在焉；空想",
-        "antonyms": [
-          "concrete"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10395,11 +9719,7 @@ const VOCAB_DATABASE = {
         "word": "acclamation",
         "pos": "n.",
         "zh": "歡呼；稱讚；喝彩",
-        "antonyms": [
-          "criticism",
-          "condemnation",
-          "denunciation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10416,9 +9736,7 @@ const VOCAB_DATABASE = {
         "word": "accomplishments",
         "pos": "n.",
         "zh": "造詣",
-        "antonyms": [
-          "nonaccomplishments"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10454,9 +9772,7 @@ const VOCAB_DATABASE = {
         "word": "accusations",
         "pos": "n.",
         "zh": "指責( accusation的複數形式 ); 指控; 控告; （被告發、控告的）罪名",
-        "antonyms": [
-          "inquisitorial"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10473,9 +9789,7 @@ const VOCAB_DATABASE = {
         "word": "acquiescence",
         "pos": "n.",
         "zh": "默許；預設；默許",
-        "antonyms": [
-          "dissent"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10492,11 +9806,7 @@ const VOCAB_DATABASE = {
         "word": "acrimony",
         "pos": "n.",
         "zh": "嚴厲；尖刻；辛辣",
-        "antonyms": [
-          "goodwill",
-          "harmony",
-          "amicability"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10514,8 +9824,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "活化；啟用；活化; 活化作用; 啟用; 啟用作用",
         "antonyms": [
-          "inactivation",
-          "deactivation"
+          "inactivation"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -10534,8 +9843,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "新增的；附加的；加法的",
         "antonyms": [
-          "nonlinear",
-          "subtractive"
+          "nonlinear"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -10553,9 +9861,7 @@ const VOCAB_DATABASE = {
         "word": "admiration",
         "pos": "n.",
         "zh": "讚賞；欽佩；引人讚賞的物件",
-        "antonyms": [
-          "disesteem"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10573,8 +9879,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有利的；有益的",
         "antonyms": [
-          "disadvantageous",
-          "inexpedient"
+          "disadvantageous"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -10592,9 +9897,7 @@ const VOCAB_DATABASE = {
         "word": "adversary",
         "pos": "n.",
         "zh": "敵手；對手；敵手的",
-        "antonyms": [
-          "agonist"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10612,7 +9915,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "聚集的；聚集(作用)",
         "antonyms": [
-          "distributive",
           "single"
         ],
         "examCount": 1,
@@ -10633,8 +9935,7 @@ const VOCAB_DATABASE = {
         "zh": "受委屈的；權利受到不法侵害的",
         "antonyms": [
           "content",
-          "pleased",
-          "satisfied"
+          "pleased"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -10654,8 +9955,7 @@ const VOCAB_DATABASE = {
         "zh": "使極度痛苦；折磨；感到痛苦",
         "antonyms": [
           "comfort",
-          "soothe",
-          "rejoice"
+          "soothe"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -10673,9 +9973,7 @@ const VOCAB_DATABASE = {
         "word": "agony",
         "pos": "n.",
         "zh": "極大的痛苦；掙扎；瀕死苦悶; 劇痛",
-        "antonyms": [
-          "antagonist"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10692,11 +9990,7 @@ const VOCAB_DATABASE = {
         "word": "alarm",
         "pos": "n.",
         "zh": "驚恐；警報；警鐘",
-        "antonyms": [
-          "calm",
-          "reassurance",
-          "composure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10713,10 +10007,7 @@ const VOCAB_DATABASE = {
         "word": "alarms",
         "pos": "n.",
         "zh": "警鐘( alarm的名詞複數 )；警告( alarm的第三人稱單數 ); 使驚慌; 使驚恐; 給（門等）安裝警報器",
-        "antonyms": [
-          "calms",
-          "reassurances"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10750,11 +10041,7 @@ const VOCAB_DATABASE = {
         "word": "alerting",
         "pos": "n.",
         "zh": "報警",
-        "antonyms": [
-          "unalert",
-          "lethargic",
-          "unaware"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10792,7 +10079,6 @@ const VOCAB_DATABASE = {
         "zh": "對齊的；均衡的",
         "antonyms": [
           "skew",
-          "nonaligned",
           "crooked"
         ],
         "examCount": 1,
@@ -10811,9 +10097,7 @@ const VOCAB_DATABASE = {
         "word": "alignment",
         "pos": "n.",
         "zh": "佇列；結盟；校正",
-        "antonyms": [
-          "nonalignment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10847,9 +10131,7 @@ const VOCAB_DATABASE = {
         "word": "alleviated",
         "pos": "v.",
         "zh": "減輕（alleviate的過去分詞）；使…緩和",
-        "antonyms": [
-          "unmitigated"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10866,11 +10148,7 @@ const VOCAB_DATABASE = {
         "word": "allocated",
         "pos": "adj.",
         "zh": "分配的；指派的",
-        "antonyms": [
-          "unassigned",
-          "unallocated",
-          "withheld"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10887,10 +10165,7 @@ const VOCAB_DATABASE = {
         "word": "ambiguities",
         "pos": "n.",
         "zh": "歧義；模稜兩可",
-        "antonyms": [
-          "unambiguity",
-          "unequivocalness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -10908,7 +10183,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有野心的；抱負不凡的；雄心勃勃的",
         "antonyms": [
-          "unambitious",
           "easy"
         ],
         "examCount": 1,
@@ -10928,7 +10202,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "（馬）緩行；從容漫步；（馬的）緩行步態",
         "antonyms": [
-          "sprinting",
           "rushing",
           "dashing"
         ],
@@ -11001,11 +10274,7 @@ const VOCAB_DATABASE = {
         "word": "anarchists",
         "pos": "n.",
         "zh": "無政府主義者( anarchist的複數形式 )",
-        "antonyms": [
-          "authoritarians",
-          "statists",
-          "conformists"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11022,9 +10291,7 @@ const VOCAB_DATABASE = {
         "word": "anguish",
         "pos": "n.",
         "zh": "劇痛；痛苦；使極痛苦",
-        "antonyms": [
-          "pleasure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11041,11 +10308,7 @@ const VOCAB_DATABASE = {
         "word": "animus",
         "pos": "n.",
         "zh": "基本態度；敵意；意向",
-        "antonyms": [
-          "goodwill",
-          "amity",
-          "affection"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11100,9 +10363,7 @@ const VOCAB_DATABASE = {
         "word": "anonymity",
         "pos": "n.",
         "zh": "匿名；姓氏不明；匿名信件",
-        "antonyms": [
-          "onymous"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11119,10 +10380,7 @@ const VOCAB_DATABASE = {
         "word": "antagonist",
         "pos": "n.",
         "zh": "敵手；對手；對抗物; 拮抗物; 反協同劑; 反協同試劑",
-        "antonyms": [
-          "agonist",
-          "synergist"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11140,8 +10398,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "前情；先行詞；先前的",
         "antonyms": [
-          "descendant",
-          "subsequent"
+          "descendant"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -11159,11 +10416,7 @@ const VOCAB_DATABASE = {
         "word": "anticipation",
         "pos": "n.",
         "zh": "預期；預料；提前出現(如遺傳病)",
-        "antonyms": [
-          "surprise",
-          "dread",
-          "indifference"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11180,11 +10433,7 @@ const VOCAB_DATABASE = {
         "word": "antipathy",
         "pos": "n.",
         "zh": "厭惡；反感；反感",
-        "antonyms": [
-          "sympathy",
-          "affinity",
-          "affection"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11201,9 +10450,7 @@ const VOCAB_DATABASE = {
         "word": "apparel",
         "pos": "n.",
         "zh": "衣服；外表；使穿衣",
-        "antonyms": [
-          "undress"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11220,11 +10467,7 @@ const VOCAB_DATABASE = {
         "word": "appeasement",
         "pos": "n.",
         "zh": "撫慰；緩解；平息",
-        "antonyms": [
-          "provocation",
-          "agitation",
-          "escalation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11299,9 +10542,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "惴惴不安的；敏悟的；知曉的",
         "antonyms": [
-          "unperceptive",
-          "easy",
-          "unafraid"
+          "easy"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -11319,11 +10560,7 @@ const VOCAB_DATABASE = {
         "word": "appropriation",
         "pos": "n.",
         "zh": "撥用；挪用；撥款",
-        "antonyms": [
-          "restitution",
-          "return",
-          "relinquishment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11340,9 +10577,7 @@ const VOCAB_DATABASE = {
         "word": "arbitrary",
         "pos": "adj.",
         "zh": "任意的；武斷專斷的",
-        "antonyms": [
-          "nonarbitrary"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11398,8 +10633,7 @@ const VOCAB_DATABASE = {
         "zh": "把...存檔；檔案館；檔案檔案",
         "antonyms": [
           "discard",
-          "delete",
-          "purge"
+          "delete"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -11436,11 +10670,7 @@ const VOCAB_DATABASE = {
         "word": "articulation",
         "pos": "n.",
         "zh": "關節；接合；連貫",
-        "antonyms": [
-          "disconnection",
-          "mumbling",
-          "incoherence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11457,9 +10687,7 @@ const VOCAB_DATABASE = {
         "word": "aspiring",
         "pos": "adj.",
         "zh": "有抱負的；有志氣的",
-        "antonyms": [
-          "unambitious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11478,8 +10706,7 @@ const VOCAB_DATABASE = {
         "zh": "暗殺；行刺；暗殺",
         "antonyms": [
           "protect",
-          "save",
-          "guard"
+          "save"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -11497,9 +10724,7 @@ const VOCAB_DATABASE = {
         "word": "assault",
         "pos": "n.",
         "zh": "攻擊；襲擊；襲擊",
-        "antonyms": [
-          "honor"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11535,11 +10760,7 @@ const VOCAB_DATABASE = {
         "word": "assertion",
         "pos": "n.",
         "zh": "斷言；主張；宣稱",
-        "antonyms": [
-          "denial",
-          "retraction",
-          "doubt"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11558,8 +10779,7 @@ const VOCAB_DATABASE = {
         "zh": "平息；緩和；減輕",
         "antonyms": [
           "aggravate",
-          "intensify",
-          "provoke"
+          "intensify"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -11577,9 +10797,7 @@ const VOCAB_DATABASE = {
         "word": "atone",
         "pos": "v.",
         "zh": "補償；彌補；賠償",
-        "antonyms": [
-          "unrepentant"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11596,11 +10814,7 @@ const VOCAB_DATABASE = {
         "word": "atrocity",
         "pos": "n.",
         "zh": "殘暴；兇惡；暴行",
-        "antonyms": [
-          "kindness",
-          "mercy",
-          "benevolence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11617,10 +10831,7 @@ const VOCAB_DATABASE = {
         "word": "attachment",
         "pos": "n.",
         "zh": "連線；附屬物；連線物",
-        "antonyms": [
-          "detach",
-          "unfasten"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11637,9 +10848,7 @@ const VOCAB_DATABASE = {
         "word": "attain",
         "pos": "v.",
         "zh": "達到；獲得；達到",
-        "antonyms": [
-          "loser"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11656,9 +10865,7 @@ const VOCAB_DATABASE = {
         "word": "attained",
         "pos": "v.",
         "zh": "取得；得到；獲得（attain的過去式）",
-        "antonyms": [
-          "unearned"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11675,11 +10882,7 @@ const VOCAB_DATABASE = {
         "word": "attainment",
         "pos": "n.",
         "zh": "達到",
-        "antonyms": [
-          "failure",
-          "loss",
-          "defeat"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11698,8 +10901,7 @@ const VOCAB_DATABASE = {
         "zh": "增加；增長；增加; 增量; 新增",
         "antonyms": [
           "diminish",
-          "decrease",
-          "reduce"
+          "decrease"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -11719,8 +10921,7 @@ const VOCAB_DATABASE = {
         "zh": "嚴峻的；禁慾的；簡樸的",
         "antonyms": [
           "fancy",
-          "indulgent",
-          "gluttonous"
+          "indulgent"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -11738,11 +10939,7 @@ const VOCAB_DATABASE = {
         "word": "authorization",
         "pos": "n.",
         "zh": "授權；許可；授權",
-        "antonyms": [
-          "prohibition",
-          "denial",
-          "veto"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11760,9 +10957,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "授權",
         "antonyms": [
-          "prohibiting",
-          "forbidding",
-          "denying"
+          "forbidding"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -11780,10 +10975,7 @@ const VOCAB_DATABASE = {
         "word": "autocrat",
         "pos": "n.",
         "zh": "獨裁者",
-        "antonyms": [
-          "democrat",
-          "egalitarian"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11800,9 +10992,7 @@ const VOCAB_DATABASE = {
         "word": "automatizing",
         "pos": "v.",
         "zh": "使自動化( automatize的現在分詞 )",
-        "antonyms": [
-          "manual"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11819,11 +11009,7 @@ const VOCAB_DATABASE = {
         "word": "autonomies",
         "pos": "n.",
         "zh": "(autonomy 的複數) n. 自治；自治權；自主性",
-        "antonyms": [
-          "dependencies",
-          "subordinations",
-          "subjections"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11840,9 +11026,7 @@ const VOCAB_DATABASE = {
         "word": "avant-garde",
         "pos": "n.",
         "zh": "先鋒派；前衛派",
-        "antonyms": [
-          "unoriginal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11861,8 +11045,7 @@ const VOCAB_DATABASE = {
         "zh": "為...報復；報仇；avenged",
         "antonyms": [
           "forgive",
-          "pardon",
-          "excuse"
+          "pardon"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -11882,8 +11065,7 @@ const VOCAB_DATABASE = {
         "zh": "轉開；避免；防止",
         "antonyms": [
           "cause",
-          "provoke",
-          "attract"
+          "provoke"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -11903,8 +11085,7 @@ const VOCAB_DATABASE = {
         "zh": "喚醒；喚起；使意識到",
         "antonyms": [
           "lull",
-          "sedate",
-          "suppress"
+          "sedate"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -11924,7 +11105,6 @@ const VOCAB_DATABASE = {
         "zh": "-K；笨拙地；無技巧地",
         "antonyms": [
           "gracefully",
-          "skillfully",
           "effortlessly"
         ],
         "examCount": 1,
@@ -11945,8 +11125,7 @@ const VOCAB_DATABASE = {
         "zh": "連續猛打（尤其指婦女），猛擊；麵糊（食物），擊球員，打擊手",
         "antonyms": [
           "protect",
-          "shield",
-          "caress"
+          "shield"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -11964,11 +11143,7 @@ const VOCAB_DATABASE = {
         "word": "beatitude",
         "pos": "n.",
         "zh": "至福；祝福",
-        "antonyms": [
-          "misery",
-          "torment",
-          "wretchedness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -11985,9 +11160,7 @@ const VOCAB_DATABASE = {
         "word": "bellicose",
         "pos": "adj.",
         "zh": "好戰的；好鬥的；好戰的",
-        "antonyms": [
-          "unaggressive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12026,8 +11199,7 @@ const VOCAB_DATABASE = {
         "zh": "善意的；慈善的",
         "antonyms": [
           "unkind",
-          "stingy",
-          "uncharitable"
+          "stingy"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -12047,8 +11219,7 @@ const VOCAB_DATABASE = {
         "zh": "嚴責；berated；berating",
         "antonyms": [
           "praise",
-          "commend",
-          "compliment"
+          "commend"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -12085,11 +11256,7 @@ const VOCAB_DATABASE = {
         "word": "binge",
         "pos": "n.",
         "zh": "狂鬧；狂歡；binged",
-        "antonyms": [
-          "abstinence",
-          "moderation",
-          "fast"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12107,9 +11274,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "把（某人）列入黑名單( blacklist的過去式 )",
         "antonyms": [
-          "whitelisted",
-          "approved",
-          "endorsed"
+          "approved"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -12146,11 +11311,7 @@ const VOCAB_DATABASE = {
         "word": "blastoff",
         "pos": "n.",
         "zh": "升空；發射",
-        "antonyms": [
-          "landing",
-          "touchdown",
-          "splashdown"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12187,9 +11348,7 @@ const VOCAB_DATABASE = {
         "word": "blooming",
         "pos": "adj.",
         "zh": "盛開的；噴霜",
-        "antonyms": [
-          "mitigated"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12223,11 +11382,7 @@ const VOCAB_DATABASE = {
         "word": "boasting",
         "pos": "v.",
         "zh": "吹噓；誇耀（boast的ing形式）",
-        "antonyms": [
-          "downplaying",
-          "belittling",
-          "understating"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12264,8 +11419,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "抵制；拒絕參加( boycott的過去式和過去分詞 )",
         "antonyms": [
-          "patronize",
-          "patronise"
+          "patronize"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -12303,9 +11457,7 @@ const VOCAB_DATABASE = {
         "word": "breeding",
         "pos": "n.",
         "zh": "教養；生育；飼養",
-        "antonyms": [
-          "unfruitful"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12322,9 +11474,7 @@ const VOCAB_DATABASE = {
         "word": "brokering",
         "pos": "v.",
         "zh": "做掮客（或中人等）( broker的現在分詞 ); 作為權力經紀人進行談判; 以中間人等身份安排…",
-        "antonyms": [
-          "rich"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12341,11 +11491,7 @@ const VOCAB_DATABASE = {
         "word": "brutality",
         "pos": "n.",
         "zh": "殘忍；無慈悲；野蠻的行為",
-        "antonyms": [
-          "kindness",
-          "compassion",
-          "mercy"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12381,9 +11527,7 @@ const VOCAB_DATABASE = {
         "word": "bully",
         "pos": "n.",
         "zh": "欺凌弱小者；土霸；威脅",
-        "antonyms": [
-          "bad"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12402,8 +11546,7 @@ const VOCAB_DATABASE = {
         "zh": "結結巴巴地說；犯大錯；踉蹌",
         "antonyms": [
           "excel",
-          "succeed",
-          "glide"
+          "succeed"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -12421,11 +11564,7 @@ const VOCAB_DATABASE = {
         "word": "buoyancy",
         "pos": "n.",
         "zh": "浮力；彈性；快活",
-        "antonyms": [
-          "heaviness",
-          "gloom",
-          "despondency"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12442,10 +11581,7 @@ const VOCAB_DATABASE = {
         "word": "burgeon",
         "pos": "n.",
         "zh": "芽；嫩枝；萌芽",
-        "antonyms": [
-          "decline",
-          "withering"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12500,8 +11636,7 @@ const VOCAB_DATABASE = {
         "zh": "哄騙；軟語勸誘",
         "antonyms": [
           "coerce",
-          "bully",
-          "dissuade"
+          "bully"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -12519,11 +11654,7 @@ const VOCAB_DATABASE = {
         "word": "calamity",
         "pos": "n.",
         "zh": "災難；不幸事件",
-        "antonyms": [
-          "blessing",
-          "fortune",
-          "miracle"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12562,8 +11693,7 @@ const VOCAB_DATABASE = {
         "zh": "坦白的；率直的；公正的",
         "antonyms": [
           "indirect",
-          "studied",
-          "disingenuous"
+          "studied"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -12598,10 +11728,7 @@ const VOCAB_DATABASE = {
         "word": "capability",
         "pos": "n.",
         "zh": "能力；效能；約束力",
-        "antonyms": [
-          "incapability",
-          "incapableness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12637,8 +11764,7 @@ const VOCAB_DATABASE = {
         "zh": "(有條件)投降；投降；投降",
         "antonyms": [
           "resist",
-          "defy",
-          "persevere"
+          "defy"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -12658,8 +11784,7 @@ const VOCAB_DATABASE = {
         "zh": "懲罰；苛評；修訂",
         "antonyms": [
           "praise",
-          "commend",
-          "reward"
+          "commend"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -12678,7 +11803,6 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "慎重地",
         "antonyms": [
-          "incautiously",
           "carelessly"
         ],
         "examCount": 1,
@@ -12697,9 +11821,7 @@ const VOCAB_DATABASE = {
         "word": "cavalier",
         "pos": "n.",
         "zh": "騎士；騎手",
-        "antonyms": [
-          "submissive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12752,11 +11874,7 @@ const VOCAB_DATABASE = {
         "word": "chaos",
         "pos": "n.",
         "zh": "大混亂；混沌；混沌; 渾沌",
-        "antonyms": [
-          "order",
-          "harmony",
-          "organization"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12774,7 +11892,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "貞潔的；純潔的；樸素的",
         "antonyms": [
-          "unchaste",
           "fancy",
           "immoral"
         ],
@@ -12796,8 +11913,7 @@ const VOCAB_DATABASE = {
         "zh": "年代學的；按時間順序的；按照年月順序的",
         "antonyms": [
           "anachronistic",
-          "random",
-          "disordered"
+          "random"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -12815,9 +11931,7 @@ const VOCAB_DATABASE = {
         "word": "circulating",
         "pos": "adj.",
         "zh": "迴圈的；流通的；流動",
-        "antonyms": [
-          "noncurrent"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12836,8 +11950,7 @@ const VOCAB_DATABASE = {
         "zh": "市的；市民的；公民的",
         "antonyms": [
           "private",
-          "personal",
-          "individual"
+          "personal"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -12855,9 +11968,7 @@ const VOCAB_DATABASE = {
         "word": "clamor",
         "pos": "n.",
         "zh": "喧鬧；叫嚷；大聲的要求",
-        "antonyms": [
-          "euphonious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12914,9 +12025,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "笨拙的；不雅觀的；粗陋的",
         "antonyms": [
-          "graceful",
-          "felicitous",
-          "wieldy"
+          "graceful"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -12934,11 +12043,7 @@ const VOCAB_DATABASE = {
         "word": "cluster",
         "pos": "n.",
         "zh": "串；叢；群",
-        "antonyms": [
-          "dispersion",
-          "isolation",
-          "individual"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -12957,8 +12062,7 @@ const VOCAB_DATABASE = {
         "zh": "合併；聯合；合生",
         "antonyms": [
           "separate",
-          "divide",
-          "disperse"
+          "divide"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -12977,9 +12081,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "粗糙的；下等的；粗俗的",
         "antonyms": [
-          "fine",
-          "refined",
-          "superior"
+          "fine"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -12999,8 +12101,7 @@ const VOCAB_DATABASE = {
         "zh": "哄；誘騙；耐心地擺弄",
         "antonyms": [
           "force",
-          "coerce",
-          "deter"
+          "coerce"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -13020,8 +12121,7 @@ const VOCAB_DATABASE = {
         "zh": "強制；強迫；coerced",
         "antonyms": [
           "persuade",
-          "entice",
-          "allow"
+          "entice"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -13039,11 +12139,7 @@ const VOCAB_DATABASE = {
         "word": "coercion",
         "pos": "n.",
         "zh": "強迫；威壓；高壓統治",
-        "antonyms": [
-          "persuasion",
-          "consent",
-          "freedom"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13062,8 +12158,7 @@ const VOCAB_DATABASE = {
         "zh": "思考；考慮；cogitated",
         "antonyms": [
           "ignore",
-          "disregard",
-          "neglect"
+          "disregard"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -13100,11 +12195,7 @@ const VOCAB_DATABASE = {
         "word": "collaboration",
         "pos": "n.",
         "zh": "合作；勾結；通敵賣國者",
-        "antonyms": [
-          "opposition",
-          "rivalry",
-          "isolation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13121,9 +12212,7 @@ const VOCAB_DATABASE = {
         "word": "collapsed",
         "pos": "adj.",
         "zh": "倒塌的；暴跌的；收縮的",
-        "antonyms": [
-          "noncollapsible"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13140,10 +12229,7 @@ const VOCAB_DATABASE = {
         "word": "colonize",
         "pos": "v.",
         "zh": "開拓殖民地；殖民於；移植於",
-        "antonyms": [
-          "decolonize",
-          "decolonise"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13161,9 +12247,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "與…戰鬥( combat的現在分詞 ); 與…鬥爭; 防止; 減輕",
         "antonyms": [
-          "supporting",
-          "aiding",
-          "surrendering"
+          "supporting"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -13181,9 +12265,7 @@ const VOCAB_DATABASE = {
         "word": "comical",
         "pos": "adj.",
         "zh": "好笑的；滑稽的",
-        "antonyms": [
-          "humorless"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13202,7 +12284,6 @@ const VOCAB_DATABASE = {
         "zh": "紀念；慶祝( commemorate的過去式和過去分詞 )",
         "antonyms": [
           "forgotten",
-          "ignored",
           "neglected"
         ],
         "examCount": 1,
@@ -13257,9 +12338,7 @@ const VOCAB_DATABASE = {
         "word": "commute",
         "pos": "v.",
         "zh": "交換；折償；減輕",
-        "antonyms": [
-          "inconvertible"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13293,9 +12372,7 @@ const VOCAB_DATABASE = {
         "word": "compassionate",
         "pos": "adj.",
         "zh": "慈悲的；富於同情心的；照顧性的",
-        "antonyms": [
-          "uncompassionate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13313,8 +12390,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "能共處的；可並立的；適合的",
         "antonyms": [
-          "incompatible",
-          "immiscible"
+          "incompatible"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -13333,8 +12409,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "令人信服的；極具說服力的",
         "antonyms": [
-          "powerless",
-          "dissuasive"
+          "powerless"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -13353,8 +12428,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "能幹的；勝任的；有效的",
         "antonyms": [
-          "incompetent",
-          "inadequate"
+          "incompetent"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -13392,8 +12466,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "補充的；補足的；補足的",
         "antonyms": [
-          "synonymous",
-          "subtractive"
+          "synonymous"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -13428,9 +12501,7 @@ const VOCAB_DATABASE = {
         "word": "complication",
         "pos": "n.",
         "zh": "複雜化；複雜情況；併發症",
-        "antonyms": [
-          "simplify"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13447,9 +12518,7 @@ const VOCAB_DATABASE = {
         "word": "composure",
         "pos": "n.",
         "zh": "鎮靜；沉著",
-        "antonyms": [
-          "discomposure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13485,10 +12554,7 @@ const VOCAB_DATABASE = {
         "word": "compulsive",
         "pos": "adj.",
         "zh": "強制的；強迫的；強迫性的",
-        "antonyms": [
-          "unneurotic",
-          "unambitious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13523,7 +12589,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "承認( concede的過去式和過去分詞 ); 出讓；容許; 承認(比賽、選舉等失敗",
         "antonyms": [
-          "denied",
           "contested",
           "disputed"
         ],
@@ -13545,8 +12610,7 @@ const VOCAB_DATABASE = {
         "zh": "構思；認為；懷孕",
         "antonyms": [
           "destroy",
-          "forget",
-          "ignore"
+          "forget"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -13564,11 +12628,7 @@ const VOCAB_DATABASE = {
         "word": "concession",
         "pos": "n.",
         "zh": "特許；讓步；認可",
-        "antonyms": [
-          "refusal",
-          "denial",
-          "resistance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13585,9 +12645,7 @@ const VOCAB_DATABASE = {
         "word": "conciliate",
         "pos": "v.",
         "zh": "安撫；調解；平息",
-        "antonyms": [
-          "antagonistic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13605,8 +12663,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "將（尤指通常不相配合的）成分混合成某物( concoct的過去式和過去分詞 ); 調製; 編造; 捏造",
         "antonyms": [
-          "verified",
-          "dismantled",
           "separated"
         ],
         "examCount": 1,
@@ -13625,9 +12681,7 @@ const VOCAB_DATABASE = {
         "word": "concord",
         "pos": "n.",
         "zh": "一致；和睦；協定",
-        "antonyms": [
-          "disagree"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13644,11 +12698,7 @@ const VOCAB_DATABASE = {
         "word": "concordance",
         "pos": "n.",
         "zh": "調和；一致；用語索引",
-        "antonyms": [
-          "discord",
-          "disagreement",
-          "conflict"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13667,8 +12717,7 @@ const VOCAB_DATABASE = {
         "zh": "判刑；責備；譴責",
         "antonyms": [
           "praise",
-          "absolve",
-          "acquit"
+          "absolve"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -13686,11 +12735,7 @@ const VOCAB_DATABASE = {
         "word": "condemned",
         "pos": "adj.",
         "zh": "已被定罪的；定了罪的人用的",
-        "antonyms": [
-          "acquitted",
-          "exonerated",
-          "praised"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13707,9 +12752,7 @@ const VOCAB_DATABASE = {
         "word": "condemning",
         "pos": "v.",
         "zh": "廢品率",
-        "antonyms": [
-          "exculpatory"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13726,10 +12769,7 @@ const VOCAB_DATABASE = {
         "word": "condensed",
         "pos": "adj.",
         "zh": "濃縮的；扼要的",
-        "antonyms": [
-          "dilution",
-          "expansion"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13747,9 +12787,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "容忍；寬恕；原諒( condone的過去式和過去分詞 )",
         "antonyms": [
-          "condemned",
-          "censured",
-          "punished"
+          "condemned"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -13767,10 +12805,7 @@ const VOCAB_DATABASE = {
         "word": "conduit",
         "pos": "n.",
         "zh": "導管；水管；溝渠",
-        "antonyms": [
-          "barrier",
-          "obstruction"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13804,11 +12839,7 @@ const VOCAB_DATABASE = {
         "word": "configuration",
         "pos": "n.",
         "zh": "結構；表面配置；外形",
-        "antonyms": [
-          "disorder",
-          "disarray",
-          "chaos"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13825,9 +12856,7 @@ const VOCAB_DATABASE = {
         "word": "confiscated",
         "pos": "v.",
         "zh": "沒收；充公( confiscate的過去式和過去分詞 )",
-        "antonyms": [
-          "won"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13845,8 +12874,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "一致性的",
         "antonyms": [
-          "deviate",
-          "unorthodox"
+          "deviate"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -13866,8 +12894,7 @@ const VOCAB_DATABASE = {
         "zh": "遵照；適合；一致",
         "antonyms": [
           "nonconformity",
-          "noncompliance",
-          "nonconformism"
+          "noncompliance"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -13887,8 +12914,7 @@ const VOCAB_DATABASE = {
         "zh": "使混淆；使狼狽；挫敗",
         "antonyms": [
           "clarify",
-          "enlighten",
-          "aid"
+          "enlighten"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -13906,11 +12932,7 @@ const VOCAB_DATABASE = {
         "word": "conjecture",
         "pos": "n.",
         "zh": "推測；猜想；揣摩",
-        "antonyms": [
-          "fact",
-          "proof",
-          "certainty"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13927,11 +12949,7 @@ const VOCAB_DATABASE = {
         "word": "conjectured",
         "pos": "v.",
         "zh": "推測；猜測；猜想( conjecture的過去式和過去分詞 )",
-        "antonyms": [
-          "verified",
-          "proved",
-          "knew"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13948,11 +12966,7 @@ const VOCAB_DATABASE = {
         "word": "conjunction",
         "pos": "n.",
         "zh": "連線詞；聯合；結合",
-        "antonyms": [
-          "separation",
-          "disjunction",
-          "division"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13969,9 +12983,7 @@ const VOCAB_DATABASE = {
         "word": "connotations",
         "pos": "n.",
         "zh": "含義( connotation的複數形式 ); 隱含意義; 言外之意; 內含",
-        "antonyms": [
-          "denotations"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -13989,8 +13001,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "神聖的；被視為神聖的；把…奉為神聖",
         "antonyms": [
-          "desecrate",
-          "desecrated",
           "unholy"
         ],
         "examCount": 1,
@@ -14067,8 +13077,7 @@ const VOCAB_DATABASE = {
         "zh": "鞏固；使聯合；統一",
         "antonyms": [
           "divide",
-          "scatter",
-          "weaken"
+          "scatter"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -14086,11 +13095,7 @@ const VOCAB_DATABASE = {
         "word": "consternation",
         "pos": "n.",
         "zh": "驚愕；恐怖；驚惶失措",
-        "antonyms": [
-          "composure",
-          "serenity",
-          "assurance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14109,8 +13114,7 @@ const VOCAB_DATABASE = {
         "zh": "強迫；限制；關押",
         "antonyms": [
           "liberate",
-          "free",
-          "release"
+          "free"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -14128,9 +13132,7 @@ const VOCAB_DATABASE = {
         "word": "constraining",
         "pos": "v.",
         "zh": "強迫( constrain的現在分詞 ); 強使; 限制; 約束",
-        "antonyms": [
-          "unrestrictive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14147,9 +13149,7 @@ const VOCAB_DATABASE = {
         "word": "constriction",
         "pos": "n.",
         "zh": "壓縮；收縮；緊壓的感覺",
-        "antonyms": [
-          "loose"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14167,9 +13167,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "建設性的；構造上的；構成的",
         "antonyms": [
-          "destructive",
-          "negative",
-          "neutral"
+          "destructive"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -14187,10 +13185,7 @@ const VOCAB_DATABASE = {
         "word": "contestants",
         "pos": "n.",
         "zh": "競爭者；參賽者( contestant的複數形式 )",
-        "antonyms": [
-          "spectators",
-          "observers"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14207,9 +13202,7 @@ const VOCAB_DATABASE = {
         "word": "contested",
         "pos": "v.",
         "zh": "爭奪；競爭( contest的過去式和過去分詞 ); 爭辯；提出異議",
-        "antonyms": [
-          "uncontested"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14228,8 +13221,7 @@ const VOCAB_DATABASE = {
         "zh": "不斷地；連續地；連續地",
         "antonyms": [
           "intermittently",
-          "sporadically",
-          "occasionally"
+          "sporadically"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -14283,11 +13275,7 @@ const VOCAB_DATABASE = {
         "word": "contradictions",
         "pos": "n.",
         "zh": "矛盾( contradiction的名詞複數 ); 否認；反駁",
-        "antonyms": [
-          "agreements",
-          "consistencies",
-          "harmonies"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14304,9 +13292,7 @@ const VOCAB_DATABASE = {
         "word": "contraption",
         "pos": "n.",
         "zh": "奇妙的裝置；稀奇古怪的玩意兒；新發明的玩意兒",
-        "antonyms": [
-          "inconvenient"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14323,9 +13309,7 @@ const VOCAB_DATABASE = {
         "word": "converged",
         "pos": "adj.",
         "zh": "收斂的；聚合的",
-        "antonyms": [
-          "diverge"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14361,11 +13345,7 @@ const VOCAB_DATABASE = {
         "word": "convertible",
         "pos": "adj.",
         "zh": "可改變的；可交換的；有活動篷的汽車",
-        "antonyms": [
-          "inconvertible",
-          "unadaptable",
-          "incommutable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14382,11 +13362,7 @@ const VOCAB_DATABASE = {
         "word": "conveyed",
         "pos": "v.",
         "zh": "運輸( convey的過去式和過去分詞 ); 運送; 輸送; 表達",
-        "antonyms": [
-          "inexpressible",
-          "nonconductive",
-          "insulator"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14403,9 +13379,7 @@ const VOCAB_DATABASE = {
         "word": "convict",
         "pos": "n.",
         "zh": "囚犯；罪犯；宣告有罪",
-        "antonyms": [
-          "acquit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14458,10 +13432,7 @@ const VOCAB_DATABASE = {
         "word": "corporal",
         "pos": "n.",
         "zh": "下士；肉體的；身體的",
-        "antonyms": [
-          "mental",
-          "incorporeal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14478,9 +13449,7 @@ const VOCAB_DATABASE = {
         "word": "correspondent",
         "pos": "n.",
         "zh": "通訊記者；通訊者；客戶",
-        "antonyms": [
-          "dissimilar"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14497,9 +13466,7 @@ const VOCAB_DATABASE = {
         "word": "correspondents",
         "pos": "n.",
         "zh": "通訊員；記者( correspondent的複數形式 ); 通訊者",
-        "antonyms": [
-          "dissimilar"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14518,8 +13485,7 @@ const VOCAB_DATABASE = {
         "zh": "世界主義的；世界性的；全世界的",
         "antonyms": [
           "endemic",
-          "provincial",
-          "noncomprehensive"
+          "provincial"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -14537,11 +13503,7 @@ const VOCAB_DATABASE = {
         "word": "coterie",
         "pos": "n.",
         "zh": "同人；圈內人；小集團",
-        "antonyms": [
-          "outsiders",
-          "public",
-          "masses"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14558,10 +13520,7 @@ const VOCAB_DATABASE = {
         "word": "counterparts",
         "pos": "n.",
         "zh": "相對物；相對應的人；（契約）副本（counterpart的複數）",
-        "antonyms": [
-          "opposites",
-          "contrasts"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14616,11 +13575,7 @@ const VOCAB_DATABASE = {
         "word": "craving",
         "pos": "n.",
         "zh": "渴望；熱望；癮",
-        "antonyms": [
-          "aversion",
-          "loathing",
-          "indifference"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14637,9 +13592,7 @@ const VOCAB_DATABASE = {
         "word": "credential",
         "pos": "n.",
         "zh": "國書；憑據；證明書",
-        "antonyms": [
-          "decertify"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14656,9 +13609,7 @@ const VOCAB_DATABASE = {
         "word": "credentials",
         "pos": "n.",
         "zh": "-1；信任狀；國書",
-        "antonyms": [
-          "decertify"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14676,8 +13627,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "輕信的；易受騙的",
         "antonyms": [
-          "incredulous",
-          "sophisticated"
+          "incredulous"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -14695,11 +13645,7 @@ const VOCAB_DATABASE = {
         "word": "crumbles",
         "pos": "n.",
         "zh": "酥皮水果甜點( crumble的名詞複數 )；（把…）弄碎；（使）碎成細屑( crumble的第三人稱單數 ); 衰落; 坍塌; 損壞",
-        "antonyms": [
-          "solidifies",
-          "strengthens",
-          "endures"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14756,9 +13702,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "神秘的；含義模糊的；隱藏的",
         "antonyms": [
-          "explicable",
-          "exoteric",
-          "prolix"
+          "explicable"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -14776,11 +13720,7 @@ const VOCAB_DATABASE = {
         "word": "culminated",
         "pos": "v.",
         "zh": "達到極點( culminate的過去式和過去分詞 )",
-        "antonyms": [
-          "began",
-          "commenced",
-          "initiated"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14797,10 +13737,7 @@ const VOCAB_DATABASE = {
         "word": "culmination",
         "pos": "n.",
         "zh": "頂點；高潮；最高點",
-        "antonyms": [
-          "anticlimactic",
-          "open"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14819,8 +13756,7 @@ const VOCAB_DATABASE = {
         "zh": "控制論的；控制論的",
         "antonyms": [
           "organic",
-          "biological",
-          "natural"
+          "biological"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -14857,8 +13793,7 @@ const VOCAB_DATABASE = {
         "zh": "用水壩阻止（dam的過去式與過去分詞形式）",
         "antonyms": [
           "released",
-          "drained",
-          "unleashed"
+          "drained"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -14876,9 +13811,7 @@ const VOCAB_DATABASE = {
         "word": "damnation",
         "pos": "n.",
         "zh": "非難；被罰下地獄；詛咒",
-        "antonyms": [
-          "salvation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -14932,9 +13865,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可爭論的；成問題的；未決定的",
         "antonyms": [
-          "unquestionable",
-          "uncontroversial",
-          "incontestable"
+          "unquestionable"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -14988,9 +13919,7 @@ const VOCAB_DATABASE = {
         "word": "decasualize",
         "pos": "n.",
         "zh": "減少臨時工人；解僱臨時工人",
-        "antonyms": [
-          "casualize"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15026,11 +13955,7 @@ const VOCAB_DATABASE = {
         "word": "declaration",
         "pos": "n.",
         "zh": "宣告；說明；宣佈",
-        "antonyms": [
-          "denial",
-          "concealment",
-          "silence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15049,8 +13974,7 @@ const VOCAB_DATABASE = {
         "zh": "分解；(使)腐爛；decomposed",
         "antonyms": [
           "compose",
-          "combine",
-          "preserve"
+          "combine"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -15068,11 +13992,7 @@ const VOCAB_DATABASE = {
         "word": "decoration",
         "pos": "n.",
         "zh": "裝飾；裝飾品",
-        "antonyms": [
-          "plainness",
-          "simplicity",
-          "austerity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15090,9 +14010,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "（使）縮短；減小；減少( decrease的過去式和過去分詞 )",
         "antonyms": [
-          "increase",
-          "increased",
-          "increment"
+          "increase"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -15130,11 +14048,7 @@ const VOCAB_DATABASE = {
         "word": "decree",
         "pos": "n.",
         "zh": "法令；判決；天意",
-        "antonyms": [
-          "request",
-          "plea",
-          "petition"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15153,8 +14067,7 @@ const VOCAB_DATABASE = {
         "zh": "非刑事化；decriminalized；decriminalizing",
         "antonyms": [
           "outlaw",
-          "criminalize",
-          "criminalise"
+          "criminalize"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -15172,9 +14085,7 @@ const VOCAB_DATABASE = {
         "word": "deduce",
         "pos": "v.",
         "zh": "推論；演繹出；推斷",
-        "antonyms": [
-          "inductive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15191,9 +14102,7 @@ const VOCAB_DATABASE = {
         "word": "deduced",
         "pos": "v.",
         "zh": "推論；演繹( deduce的過去式和過去分詞 )",
-        "antonyms": [
-          "inductive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15231,8 +14140,7 @@ const VOCAB_DATABASE = {
         "zh": "無防備的",
         "antonyms": [
           "invulnerable",
-          "protected",
-          "armed"
+          "protected"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -15270,8 +14178,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "防衛的；防備用的；自衛的",
         "antonyms": [
-          "offensive",
-          "unapologetic"
+          "offensive"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -15310,8 +14217,7 @@ const VOCAB_DATABASE = {
         "zh": "偏離的；（使）偏斜；（使）偏離",
         "antonyms": [
           "direct",
-          "straight",
-          "unturned"
+          "straight"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -15331,8 +14237,7 @@ const VOCAB_DATABASE = {
         "zh": "沮喪地；灰心地",
         "antonyms": [
           "cheerfully",
-          "joyfully",
-          "optimistically"
+          "joyfully"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -15350,11 +14255,7 @@ const VOCAB_DATABASE = {
         "word": "delegate",
         "pos": "n.",
         "zh": "代表；委派...為代表",
-        "antonyms": [
-          "retain",
-          "centralize",
-          "monopolize"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15371,9 +14272,7 @@ const VOCAB_DATABASE = {
         "word": "delicacy",
         "pos": "n.",
         "zh": "細軟；精緻；精美的食品",
-        "antonyms": [
-          "indelicacy"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15447,11 +14346,7 @@ const VOCAB_DATABASE = {
         "word": "departure",
         "pos": "n.",
         "zh": "離開；出發；違背",
-        "antonyms": [
-          "stay",
-          "come",
-          "conform"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15470,8 +14365,7 @@ const VOCAB_DATABASE = {
         "zh": "可嘆的；悲慘的；悽慘的",
         "antonyms": [
           "good",
-          "superior",
-          "right"
+          "superior"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -15489,9 +14383,7 @@ const VOCAB_DATABASE = {
         "word": "deportation",
         "pos": "n.",
         "zh": "驅逐出境；放逐；遞解出境",
-        "antonyms": [
-          "repatriate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15508,9 +14400,7 @@ const VOCAB_DATABASE = {
         "word": "depress",
         "pos": "v.",
         "zh": "使沮喪；壓低；降低",
-        "antonyms": [
-          "elate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15529,7 +14419,6 @@ const VOCAB_DATABASE = {
         "zh": "壓抑的；壓下的；沉悶的",
         "antonyms": [
           "cheerful",
-          "uplifting",
           "elated"
         ],
         "examCount": 1,
@@ -15568,8 +14457,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "使麻木不仁；使不敏感；脫敏[感]",
         "antonyms": [
-          "sensitize",
-          "sensitise"
+          "sensitize"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -15589,8 +14477,7 @@ const VOCAB_DATABASE = {
         "zh": "去汙名化",
         "antonyms": [
           "stigmatize",
-          "shame",
-          "vilify"
+          "shame"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -15609,9 +14496,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "【熟詞僻義】超然客觀的；冷漠疏離的",
         "antonyms": [
-          "attach",
-          "concerned",
-          "joint"
+          "attached"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -15650,8 +14535,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可察覺的；易發現的；可檢測的",
         "antonyms": [
-          "imperceptible",
-          "unnoticeable"
+          "imperceptible"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -15669,11 +14553,7 @@ const VOCAB_DATABASE = {
         "word": "detection",
         "pos": "n.",
         "zh": "發現；察覺；探測",
-        "antonyms": [
-          "concealment",
-          "overlook",
-          "omission"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15690,9 +14570,7 @@ const VOCAB_DATABASE = {
         "word": "detergent",
         "pos": "n.",
         "zh": "清潔劑；洗滌劑",
-        "antonyms": [
-          "adulterating"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15709,10 +14587,7 @@ const VOCAB_DATABASE = {
         "word": "deterioration",
         "pos": "n.",
         "zh": "惡化；衰退；退化",
-        "antonyms": [
-          "recuperate",
-          "better"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15730,8 +14605,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "憎惡；嫌惡；痛恨( detest的過去式和過去分詞 )",
         "antonyms": [
-          "love",
-          "loved"
+          "love"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -15768,11 +14642,7 @@ const VOCAB_DATABASE = {
         "word": "devastation",
         "pos": "n.",
         "zh": "毀壞",
-        "antonyms": [
-          "restoration",
-          "preservation",
-          "construction"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15789,11 +14659,7 @@ const VOCAB_DATABASE = {
         "word": "devotion",
         "pos": "n.",
         "zh": "熱愛；投入",
-        "antonyms": [
-          "apathy",
-          "indifference",
-          "disloyalty"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15811,7 +14677,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "無自信的；謙虛謹慎的；羞怯的",
         "antonyms": [
-          "unreserved",
           "confident"
         ],
         "examCount": 1,
@@ -15830,11 +14695,7 @@ const VOCAB_DATABASE = {
         "word": "diffusion",
         "pos": "n.",
         "zh": "散播；傳播；蔓延",
-        "antonyms": [
-          "concentration",
-          "containment",
-          "centralization"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15851,9 +14712,7 @@ const VOCAB_DATABASE = {
         "word": "digested",
         "pos": "v.",
         "zh": "消化( digest的過去式和過去分詞 ); 透徹瞭解",
-        "antonyms": [
-          "undigested"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15889,10 +14748,7 @@ const VOCAB_DATABASE = {
         "word": "dignitaries",
         "pos": "n.",
         "zh": "顯要人物；權貴( dignitary的名詞複數 )",
-        "antonyms": [
-          "commoners",
-          "subordinates"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -15947,11 +14803,7 @@ const VOCAB_DATABASE = {
         "word": "diminished",
         "pos": "adj.",
         "zh": "減退了的；減弱的",
-        "antonyms": [
-          "increase",
-          "unimpaired",
-          "hypertrophied"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16099,9 +14951,7 @@ const VOCAB_DATABASE = {
         "word": "discloses",
         "pos": "v.",
         "zh": "說出( disclose的第三人稱單數 ); 揭露; 使顯露; 使暴露",
-        "antonyms": [
-          "closes"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16138,9 +14988,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "不滿；discontented；discontenting",
         "antonyms": [
-          "contentment",
-          "content",
-          "contented"
+          "contentment"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -16158,9 +15006,7 @@ const VOCAB_DATABASE = {
         "word": "discord",
         "pos": "n.",
         "zh": "不調和；不和；不一致",
-        "antonyms": [
-          "agree"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16197,9 +15043,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "小心的；慎重的",
         "antonyms": [
-          "indiscreet",
-          "tactless",
-          "imprudent"
+          "indiscreet"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -16218,9 +15062,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不符合的；有差異的；矛盾的",
         "antonyms": [
-          "consistent",
-          "congruous",
-          "accordant"
+          "consistent"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -16276,9 +15118,7 @@ const VOCAB_DATABASE = {
         "word": "disguised",
         "pos": "v.",
         "zh": "假扮( disguise的過去式和過去分詞 ); 化裝; 偽裝; 掩蓋",
-        "antonyms": [
-          "overt"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16296,7 +15136,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不名譽的；無恥的；恥辱的",
         "antonyms": [
-          "honorable",
           "honest"
         ],
         "examCount": 1,
@@ -16335,7 +15174,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不願意的；無意於...的",
         "antonyms": [
-          "dispose",
           "inclined"
         ],
         "examCount": 1,
@@ -16392,9 +15230,7 @@ const VOCAB_DATABASE = {
         "word": "dismay",
         "pos": "n.",
         "zh": "沮喪；使驚愕；使氣餒",
-        "antonyms": [
-          "elate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16412,8 +15248,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "輕視的",
         "antonyms": [
-          "interested",
-          "acceptive"
+          "interested"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -16432,9 +15267,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "（使）分散( disperse的現在分詞 ); 疏散; 驅散; 散佈",
         "antonyms": [
-          "gathering",
-          "assembling",
-          "congregating"
+          "gathering"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -16472,7 +15305,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "處理；排列；佈置",
         "antonyms": [
-          "indispose",
           "disqualify"
         ],
         "examCount": 1,
@@ -16510,9 +15342,7 @@ const VOCAB_DATABASE = {
         "word": "disrupted",
         "pos": "v.",
         "zh": "使混亂；擾亂( disrupt的過去式和過去分詞 )",
-        "antonyms": [
-          "continuous"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16531,7 +15361,6 @@ const VOCAB_DATABASE = {
         "zh": "使混亂；擾亂( disrupt的現在分詞 )",
         "antonyms": [
           "stabilizing",
-          "maintaining",
           "preserving"
         ],
         "examCount": 1,
@@ -16571,7 +15400,6 @@ const VOCAB_DATABASE = {
         "zh": "散佈；傳播( disseminate的過去式和過去分詞 )",
         "antonyms": [
           "concealed",
-          "withheld",
           "suppressed"
         ],
         "examCount": 1,
@@ -16590,11 +15418,7 @@ const VOCAB_DATABASE = {
         "word": "dissemination",
         "pos": "n.",
         "zh": "散播；傳播；普及",
-        "antonyms": [
-          "suppression",
-          "concealment",
-          "containment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16611,10 +15435,7 @@ const VOCAB_DATABASE = {
         "word": "dissent",
         "pos": "n.",
         "zh": "異議；持異議；不同意",
-        "antonyms": [
-          "assent",
-          "agree"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16631,9 +15452,7 @@ const VOCAB_DATABASE = {
         "word": "dissenter",
         "pos": "n.",
         "zh": "持異議者；不同意者；不順從國教者",
-        "antonyms": [
-          "senter"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16671,8 +15490,7 @@ const VOCAB_DATABASE = {
         "zh": "區別地；特殊地",
         "antonyms": [
           "ordinarily",
-          "commonly",
-          "similarly"
+          "commonly"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -16690,9 +15508,7 @@ const VOCAB_DATABASE = {
         "word": "distort",
         "pos": "v.",
         "zh": "扭曲；歪曲；歪區",
-        "antonyms": [
-          "untwist"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16709,9 +15525,7 @@ const VOCAB_DATABASE = {
         "word": "distract",
         "pos": "v.",
         "zh": "轉移；分心；使發狂",
-        "antonyms": [
-          "tract"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16748,7 +15562,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "痛苦的；哀傷的",
         "antonyms": [
-          "untroubled",
           "euphoric"
         ],
         "examCount": 1,
@@ -16767,11 +15580,7 @@ const VOCAB_DATABASE = {
         "word": "disturbance",
         "pos": "n.",
         "zh": "擾亂；不安；憂慮",
-        "antonyms": [
-          "calm",
-          "peace",
-          "tranquility"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16790,8 +15599,7 @@ const VOCAB_DATABASE = {
         "zh": "分為兩叉；叉開；分叉的",
         "antonyms": [
           "converge",
-          "merge",
-          "unite"
+          "merge"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -16828,9 +15636,7 @@ const VOCAB_DATABASE = {
         "word": "dogmatic",
         "pos": "adj.",
         "zh": "教條的；武斷的",
-        "antonyms": [
-          "broad-minded"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16849,8 +15655,7 @@ const VOCAB_DATABASE = {
         "zh": "家庭式地；國內地",
         "antonyms": [
           "internationally",
-          "abroad",
-          "foreignly"
+          "abroad"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -16869,7 +15674,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "（尤指向慈善機構）捐贈( donate的過去式和過去分詞 ); 獻（血）; 捐（血）; 捐獻（器官）",
         "antonyms": [
-          "kept",
           "retained",
           "received"
         ],
@@ -16890,7 +15694,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可怕的",
         "antonyms": [
-          "unalarming",
           "good",
           "pleasant"
         ],
@@ -16910,11 +15713,7 @@ const VOCAB_DATABASE = {
         "word": "dripping",
         "pos": "n.",
         "zh": "滴；滴下物；水滴",
-        "antonyms": [
-          "pouring",
-          "gushing",
-          "flooding"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16931,9 +15730,7 @@ const VOCAB_DATABASE = {
         "word": "droves",
         "pos": "n.",
         "zh": "人群",
-        "antonyms": [
-          "attract"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -16952,8 +15749,7 @@ const VOCAB_DATABASE = {
         "zh": "可疑的；半信半疑的",
         "antonyms": [
           "certain",
-          "sure",
-          "unquestionable"
+          "sure"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -16988,11 +15784,7 @@ const VOCAB_DATABASE = {
         "word": "duplicity",
         "pos": "n.",
         "zh": "口是心非；不誠實；表裡不一",
-        "antonyms": [
-          "honesty",
-          "sincerity",
-          "candor"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17028,11 +15820,7 @@ const VOCAB_DATABASE = {
         "word": "dynamism",
         "pos": "n.",
         "zh": "物力論；力本說；動力說",
-        "antonyms": [
-          "stagnation",
-          "inertia",
-          "lethargy"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17049,9 +15837,7 @@ const VOCAB_DATABASE = {
         "word": "ebullient",
         "pos": "adj.",
         "zh": "沸騰的；熱情的；熱情洋溢的",
-        "antonyms": [
-          "spiritless"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17069,7 +15855,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有效的；靈驗的",
         "antonyms": [
-          "inefficacious",
           "ineffective"
         ],
         "examCount": 1,
@@ -17108,7 +15893,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "容易的；不費力氣的",
         "antonyms": [
-          "effortful",
           "difficult"
         ],
         "examCount": 1,
@@ -17128,7 +15912,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "平等主義的；平等主義",
         "antonyms": [
-          "elitist",
           "undemocratic"
         ],
         "examCount": 1,
@@ -17148,8 +15931,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "電力驅動的",
         "antonyms": [
-          "manual",
-          "fuel-powered"
+          "manual"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -17168,8 +15950,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "優雅的；端莊的；高雅的",
         "antonyms": [
-          "inelegant",
-          "ungracious",
           "awkward"
         ],
         "examCount": 1,
@@ -17209,7 +15989,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "提高的",
         "antonyms": [
-          "demote",
           "lower",
           "lowered"
         ],
@@ -17229,11 +16008,7 @@ const VOCAB_DATABASE = {
         "word": "elimination",
         "pos": "n.",
         "zh": "除去；消除；消滅",
-        "antonyms": [
-          "inclusion",
-          "retention",
-          "creation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17308,11 +16083,7 @@ const VOCAB_DATABASE = {
         "word": "embeddedness",
         "pos": "n.",
         "zh": "嵌入性",
-        "antonyms": [
-          "detachment",
-          "isolation",
-          "alienation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17329,9 +16100,7 @@ const VOCAB_DATABASE = {
         "word": "embodiment",
         "pos": "n.",
         "zh": "具體化；化身",
-        "antonyms": [
-          "disincarnate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17407,11 +16176,7 @@ const VOCAB_DATABASE = {
         "word": "enactment",
         "pos": "n.",
         "zh": "制定；條例；法規",
-        "antonyms": [
-          "repeal",
-          "abolition",
-          "annulment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17428,11 +16193,7 @@ const VOCAB_DATABASE = {
         "word": "encloses",
         "pos": "v.",
         "zh": "（用牆、籬笆等）把…圍起來( enclose的第三人稱單數 ); 把…裝入信封; 附入; （尤指牆、籬笆等 ）圍住",
-        "antonyms": [
-          "opens",
-          "releases",
-          "exposes"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17449,9 +16210,7 @@ const VOCAB_DATABASE = {
         "word": "encumbrance",
         "pos": "n.",
         "zh": "阻礙；妨害物；累贅",
-        "antonyms": [
-          "permissive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17468,11 +16227,7 @@ const VOCAB_DATABASE = {
         "word": "endemic",
         "pos": "n.",
         "zh": "地方病；某地(或某些人中)流行的；地方的",
-        "antonyms": [
-          "epidemic",
-          "ecdemic",
-          "cosmopolitan"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17489,9 +16244,7 @@ const VOCAB_DATABASE = {
         "word": "endorse",
         "pos": "v.",
         "zh": "支援；贊同；背書於",
-        "antonyms": [
-          "unsupportive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17508,9 +16261,7 @@ const VOCAB_DATABASE = {
         "word": "endowed",
         "pos": "v.",
         "zh": "捐錢( endow的過去式和過去分詞 ); 捐贈; 資助; 使（某人）天生具有（好資質、能力等）",
-        "antonyms": [
-          "unendowed"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17546,11 +16297,7 @@ const VOCAB_DATABASE = {
         "word": "engagements",
         "pos": "n.",
         "zh": "訂婚( engagement的複數形式 ); 婚約; 約會; 約定",
-        "antonyms": [
-          "non-engagement",
-          "nonparticipation",
-          "non-involvement"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17568,9 +16315,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有知識的；進步的；文明的",
         "antonyms": [
-          "uninitiate",
-          "unenlightened",
-          "uninformed"
+          "unenlightened"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -17588,9 +16333,7 @@ const VOCAB_DATABASE = {
         "word": "enlightenment",
         "pos": "n.",
         "zh": "啟迪；教化",
-        "antonyms": [
-          "unenlightenment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17629,8 +16372,7 @@ const VOCAB_DATABASE = {
         "zh": "使成為奴隸( enslave的過去式和過去分詞 ); 奴役; <正>使受控制; 征服",
         "antonyms": [
           "freed",
-          "liberated",
-          "emancipated"
+          "liberated"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -17649,8 +16391,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "接著發生；因而產生( ensue的過去式和過去分詞 )",
         "antonyms": [
-          "preceded",
-          "ceased",
           "stopped"
         ],
         "examCount": 1,
@@ -17671,8 +16411,7 @@ const VOCAB_DATABASE = {
         "zh": "牽涉；必然伴隨；需要",
         "antonyms": [
           "exclude",
-          "preclude",
-          "omit"
+          "preclude"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -17692,7 +16431,6 @@ const VOCAB_DATABASE = {
         "zh": "使…成為必要( entail的過去式和過去分詞 ); 需要; 限定繼承; 使必需",
         "antonyms": [
           "excluded",
-          "precluded",
           "omitted"
         ],
         "examCount": 1,
@@ -17712,8 +16450,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "使有資格；使有權( entitle的現在分詞 ); 給…題名",
         "antonyms": [
-          "disqualifying",
-          "depriving",
           "barring"
         ],
         "examCount": 1,
@@ -17732,9 +16468,7 @@ const VOCAB_DATABASE = {
         "word": "entity",
         "pos": "n.",
         "zh": "實體；實存物；存在",
-        "antonyms": [
-          "nonentity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17751,10 +16485,7 @@ const VOCAB_DATABASE = {
         "word": "epidemic",
         "pos": "n.",
         "zh": "傳染病；流行病；流行的",
-        "antonyms": [
-          "endemic",
-          "ecdemic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17771,9 +16502,7 @@ const VOCAB_DATABASE = {
         "word": "epitomize",
         "pos": "v.",
         "zh": "摘要；概括；epitomized",
-        "antonyms": [
-          "antitype"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17790,9 +16519,7 @@ const VOCAB_DATABASE = {
         "word": "equanimity",
         "pos": "n.",
         "zh": "平靜；鎮定；沉著",
-        "antonyms": [
-          "discomposure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17811,8 +16538,7 @@ const VOCAB_DATABASE = {
         "zh": "說模稜兩可的話；支吾；equivocated",
         "antonyms": [
           "clarify",
-          "specify",
-          "explain"
+          "specify"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -17830,11 +16556,7 @@ const VOCAB_DATABASE = {
         "word": "eradication",
         "pos": "n.",
         "zh": "連根拔除；殲滅；消滅",
-        "antonyms": [
-          "preservation",
-          "restoration",
-          "proliferation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17870,8 +16592,7 @@ const VOCAB_DATABASE = {
         "zh": "腐蝕；侵蝕；受腐蝕",
         "antonyms": [
           "strengthen",
-          "fortify",
-          "accumulate"
+          "fortify"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -17909,9 +16630,7 @@ const VOCAB_DATABASE = {
         "word": "escalated",
         "pos": "v.",
         "zh": "（使）逐步升級( escalate的過去式和過去分詞 ); （使）逐步擴大; （使）更高; （使）更大",
-        "antonyms": [
-          "de-escalate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17930,8 +16649,7 @@ const VOCAB_DATABASE = {
         "zh": "避開；遠避；eschewed",
         "antonyms": [
           "embrace",
-          "pursue",
-          "seek"
+          "pursue"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -17949,9 +16667,7 @@ const VOCAB_DATABASE = {
         "word": "esoteric",
         "pos": "adj.",
         "zh": "秘教的；奧秘的；秘傳的",
-        "antonyms": [
-          "exoteric"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -17969,8 +16685,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "受人尊敬的",
         "antonyms": [
-          "disrespect",
-          "disesteem",
           "disreputable"
         ],
         "examCount": 1,
@@ -17991,8 +16705,7 @@ const VOCAB_DATABASE = {
         "zh": "使疏遠；離間；使離開",
         "antonyms": [
           "reconcile",
-          "unite",
-          "endear"
+          "unite"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18010,9 +16723,7 @@ const VOCAB_DATABASE = {
         "word": "ethics",
         "pos": "n.",
         "zh": "道德規範；倫理學",
-        "antonyms": [
-          "unethical"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18031,8 +16742,7 @@ const VOCAB_DATABASE = {
         "zh": "稱讚；頌揚；eulogized",
         "antonyms": [
           "criticize",
-          "condemn",
-          "vilify"
+          "condemn"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18052,8 +16762,7 @@ const VOCAB_DATABASE = {
         "zh": "疏散；撤出；排洩",
         "antonyms": [
           "occupy",
-          "enter",
-          "populate"
+          "enter"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18071,9 +16780,7 @@ const VOCAB_DATABASE = {
         "word": "evacuation",
         "pos": "n.",
         "zh": "撤退；疏散；抽空; 排空",
-        "antonyms": [
-          "fill"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18092,8 +16799,7 @@ const VOCAB_DATABASE = {
         "zh": "規避；逃避（問題/責任）",
         "antonyms": [
           "confront",
-          "face",
-          "address"
+          "face"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18132,8 +16838,7 @@ const VOCAB_DATABASE = {
         "zh": "蒸發；失去水分；消失",
         "antonyms": [
           "condense",
-          "materialize",
-          "solidify"
+          "materialize"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18153,8 +16858,7 @@ const VOCAB_DATABASE = {
         "zh": "（依法從房屋裡或土地上）驅逐；趕出( evict的現在分詞 )",
         "antonyms": [
           "admitting",
-          "housing",
-          "welcoming"
+          "housing"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18172,9 +16876,7 @@ const VOCAB_DATABASE = {
         "word": "evoke",
         "pos": "v.",
         "zh": "喚起；引起；召(魂)",
-        "antonyms": [
-          "unprovocative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18191,9 +16893,7 @@ const VOCAB_DATABASE = {
         "word": "evokes",
         "pos": "v.",
         "zh": "產生；引起；喚起( evoke的第三人稱單數 )",
-        "antonyms": [
-          "unprovocative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18210,9 +16910,7 @@ const VOCAB_DATABASE = {
         "word": "evolves",
         "pos": "v.",
         "zh": "演變；進化( evolve的第三人稱單數 ); （動植物等 ）進化；進化形成",
-        "antonyms": [
-          "devolution"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18229,9 +16927,7 @@ const VOCAB_DATABASE = {
         "word": "evolving",
         "pos": "adj.",
         "zh": "展開的；進化的",
-        "antonyms": [
-          "devolution"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18269,8 +16965,7 @@ const VOCAB_DATABASE = {
         "zh": "傑出的；異常罕見的",
         "antonyms": [
           "ordinary",
-          "common",
-          "normal"
+          "common"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18307,11 +17002,7 @@ const VOCAB_DATABASE = {
         "word": "exculpation",
         "pos": "n.",
         "zh": "使無罪；免罪；赦罪",
-        "antonyms": [
-          "conviction",
-          "condemnation",
-          "blame"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18328,9 +17019,7 @@ const VOCAB_DATABASE = {
         "word": "executed",
         "pos": "v.",
         "zh": "執行（法令）( execute的過去式和過去分詞 ); （按計劃或設計）作成; 履行; 演（戲）",
-        "antonyms": [
-          "alive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18347,10 +17036,7 @@ const VOCAB_DATABASE = {
         "word": "executing",
         "pos": "n.",
         "zh": "執行",
-        "antonyms": [
-          "cancellation",
-          "abandonment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18367,11 +17053,7 @@ const VOCAB_DATABASE = {
         "word": "exhaustion",
         "pos": "n.",
         "zh": "抽空；耗盡；疲憊",
-        "antonyms": [
-          "energy",
-          "vigor",
-          "vitality"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18388,11 +17070,7 @@ const VOCAB_DATABASE = {
         "word": "exhilarates",
         "pos": "v.",
         "zh": "使高興；使興奮( exhilarate的第三人稱單數 )",
-        "antonyms": [
-          "depresses",
-          "bores",
-          "exhausts"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18428,9 +17106,7 @@ const VOCAB_DATABASE = {
         "word": "expelling",
         "pos": "n.",
         "zh": "壓榨法",
-        "antonyms": [
-          "impel"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18448,8 +17124,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "明確直白的；毫不含糊的",
         "antonyms": [
-          "implicit",
-          "figurative"
+          "implicit"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18467,9 +17142,7 @@ const VOCAB_DATABASE = {
         "word": "exploratory",
         "pos": "adj.",
         "zh": "探究；探查；探察(傷處)",
-        "antonyms": [
-          "nonexploratory"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18488,8 +17161,7 @@ const VOCAB_DATABASE = {
         "zh": "擦掉( expunge的現在分詞 ); 除去; 刪去; 消除",
         "antonyms": [
           "preserving",
-          "retaining",
-          "recording"
+          "retaining"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18509,7 +17181,6 @@ const VOCAB_DATABASE = {
         "zh": "精緻的；細膩的；敏銳的",
         "antonyms": [
           "mild",
-          "inelegant",
           "rugged"
         ],
         "examCount": 1,
@@ -18528,9 +17199,7 @@ const VOCAB_DATABASE = {
         "word": "extinguishing",
         "pos": "n.",
         "zh": "熄滅",
-        "antonyms": [
-          "ignite"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18549,8 +17218,7 @@ const VOCAB_DATABASE = {
         "zh": "頌揚；稱讚；吹捧",
         "antonyms": [
           "criticize",
-          "condemn",
-          "denigrate"
+          "condemn"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18570,8 +17238,7 @@ const VOCAB_DATABASE = {
         "zh": "外來的；非必要的；無關的",
         "antonyms": [
           "relevant",
-          "intrinsic",
-          "purifying"
+          "intrinsic"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18589,11 +17256,7 @@ const VOCAB_DATABASE = {
         "word": "extravagancies",
         "pos": "n.",
         "zh": "(extravagancy 的複數) n. 浪費；揮霍",
-        "antonyms": [
-          "economies",
-          "frugality",
-          "restraints"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18612,8 +17275,7 @@ const VOCAB_DATABASE = {
         "zh": "捏造（謊言/數據）；製造",
         "antonyms": [
           "verify",
-          "authenticate",
-          "disprove"
+          "authenticate"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18631,11 +17293,7 @@ const VOCAB_DATABASE = {
         "word": "faction",
         "pos": "n.",
         "zh": "小派系；內訌；宗派",
-        "antonyms": [
-          "unity",
-          "harmony",
-          "whole"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18653,8 +17311,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "忠實的；詳確的；可靠的",
         "antonyms": [
-          "unfaithful",
-          "inaccurate"
+          "unfaithful"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18674,8 +17331,7 @@ const VOCAB_DATABASE = {
         "zh": "使人誤解的；謬誤的；不合理的",
         "antonyms": [
           "valid",
-          "honest",
-          "correct"
+          "honest"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18693,10 +17349,7 @@ const VOCAB_DATABASE = {
         "word": "fallow",
         "pos": "n.",
         "zh": "休耕地；休耕的；淡棕色的",
-        "antonyms": [
-          "plowed",
-          "exploited"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18714,8 +17367,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "（嗓音）顫抖( falter的過去式和過去分詞 ); 支吾其詞; 蹣跚; 搖晃",
         "antonyms": [
-          "persisted",
-          "steadied",
           "advanced"
         ],
         "examCount": 1,
@@ -18735,8 +17386,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "多產；豐饒；肥沃",
         "antonyms": [
-          "infertility",
-          "fruitlessness"
+          "infertility"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18755,9 +17405,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可繁殖的；肥沃的；生產多的",
         "antonyms": [
-          "sterile",
-          "unproductive",
-          "unfruitful"
+          "sterile"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18776,7 +17424,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "熱的；炎熱的；熱心的",
         "antonyms": [
-          "passionless",
           "cold"
         ],
         "examCount": 1,
@@ -18796,7 +17443,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "虛構的；編造的；小說式的",
         "antonyms": [
-          "nonfictional",
           "real"
         ],
         "examCount": 1,
@@ -18816,7 +17462,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "兇猛的；猛烈的；熱烈的",
         "antonyms": [
-          "nonviolent",
           "mild",
           "merciful"
         ],
@@ -18836,11 +17481,7 @@ const VOCAB_DATABASE = {
         "word": "firmness",
         "pos": "n.",
         "zh": "堅固；堅牢；堅定",
-        "antonyms": [
-          "unsoundness",
-          "irresoluteness",
-          "unsteadiness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18857,11 +17498,7 @@ const VOCAB_DATABASE = {
         "word": "fissure",
         "pos": "n.",
         "zh": "裂縫；裂溝；(使)裂開",
-        "antonyms": [
-          "closure",
-          "fusion",
-          "junction"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -18879,9 +17516,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "易壞的；脆弱的；淺薄的",
         "antonyms": [
-          "strong",
-          "convincing",
-          "significant"
+          "convincing"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18901,8 +17536,7 @@ const VOCAB_DATABASE = {
         "zh": "輕率地；沒禮貌地",
         "antonyms": [
           "seriously",
-          "earnestly",
-          "respectfully"
+          "earnestly"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18922,8 +17556,7 @@ const VOCAB_DATABASE = {
         "zh": "鞭打；鞭策；嚴厲的批評",
         "antonyms": [
           "praise",
-          "caress",
-          "pamper"
+          "caress"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18942,9 +17575,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可摺疊的；摺疊; 摺疊效應",
         "antonyms": [
-          "unfold",
-          "open",
-          "noncollapsible"
+          "open"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -18982,10 +17613,7 @@ const VOCAB_DATABASE = {
         "word": "forceful",
         "pos": "adj.",
         "zh": "有力的；強烈的；有說服力的",
-        "antonyms": [
-          "forceless",
-          "unassertive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19002,9 +17630,7 @@ const VOCAB_DATABASE = {
         "word": "forebear",
         "pos": "n.",
         "zh": "祖先；祖宗",
-        "antonyms": [
-          "afterbear"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19021,9 +17647,7 @@ const VOCAB_DATABASE = {
         "word": "forecasting",
         "pos": "n.",
         "zh": "預報；預測；預測",
-        "antonyms": [
-          "incalculable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19040,9 +17664,7 @@ const VOCAB_DATABASE = {
         "word": "forfeiture",
         "pos": "n.",
         "zh": "沒收物；罰金；喪失",
-        "antonyms": [
-          "claim"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19059,11 +17681,7 @@ const VOCAB_DATABASE = {
         "word": "forgetfulness",
         "pos": "n.",
         "zh": "忽視",
-        "antonyms": [
-          "mindfulness",
-          "memory",
-          "attentiveness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19081,7 +17699,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "forsake的過去式",
         "antonyms": [
-          "kept",
           "retained",
           "supported"
         ],
@@ -19138,11 +17755,7 @@ const VOCAB_DATABASE = {
         "word": "fortuity",
         "pos": "n.",
         "zh": "偶然事件；偶然性；偶然事故; 意外事故",
-        "antonyms": [
-          "design",
-          "intent",
-          "certainty"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19159,9 +17772,7 @@ const VOCAB_DATABASE = {
         "word": "fostered",
         "pos": "v.",
         "zh": "培養；促進( foster的過去式和過去分詞 ); 收養；養育",
-        "antonyms": [
-          "biological"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19178,9 +17789,7 @@ const VOCAB_DATABASE = {
         "word": "fractions",
         "pos": "n.",
         "zh": "<數>分數( fraction的名詞複數 ); 小部分; 分裂; [化學]（分）餾（部）分",
-        "antonyms": [
-          "multiply"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19199,8 +17808,7 @@ const VOCAB_DATABASE = {
         "zh": "斷裂的；挫傷的；折裂的",
         "antonyms": [
           "intact",
-          "whole",
-          "unbroken"
+          "whole"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -19237,9 +17845,7 @@ const VOCAB_DATABASE = {
         "word": "frankness",
         "pos": "n.",
         "zh": "率直；坦白",
-        "antonyms": [
-          "indirect"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19296,8 +17902,7 @@ const VOCAB_DATABASE = {
         "zh": "挫敗；擊敗；破壞",
         "antonyms": [
           "facilitate",
-          "assist",
-          "encourage"
+          "assist"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -19315,11 +17920,7 @@ const VOCAB_DATABASE = {
         "word": "fumble",
         "pos": "n.",
         "zh": "摸索；笨拙的行動；漏球",
-        "antonyms": [
-          "catch",
-          "mastery",
-          "success"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19336,9 +17937,7 @@ const VOCAB_DATABASE = {
         "word": "generosity",
         "pos": "n.",
         "zh": "慷慨；寬大",
-        "antonyms": [
-          "stinginess"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19356,9 +17955,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "慷慨的；有雅量的；大量的",
         "antonyms": [
-          "stingy",
-          "ungenerous",
-          "meager"
+          "stingy"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -19376,11 +17973,7 @@ const VOCAB_DATABASE = {
         "word": "gloominess",
         "pos": "n.",
         "zh": "黑暗；沮喪",
-        "antonyms": [
-          "brightness",
-          "cheerfulness",
-          "optimism"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19399,8 +17992,7 @@ const VOCAB_DATABASE = {
         "zh": "抑沉的；憂悶的；黑暗的",
         "antonyms": [
           "light",
-          "elated",
-          "cheerful"
+          "elated"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -19418,11 +18010,7 @@ const VOCAB_DATABASE = {
         "word": "gossiping",
         "pos": "n.",
         "zh": "流言蜚語；閒聊",
-        "antonyms": [
-          "discretion",
-          "confidentiality",
-          "silence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19440,7 +18028,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "親切的；慈善的",
         "antonyms": [
-          "ungracious",
           "unkind",
           "impolite"
         ],
@@ -19462,8 +18049,7 @@ const VOCAB_DATABASE = {
         "zh": "生動的；輪廓分明的；繪畫似的",
         "antonyms": [
           "spoken",
-          "implicit",
-          "unrealistic"
+          "implicit"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -19500,10 +18086,7 @@ const VOCAB_DATABASE = {
         "word": "gregarious",
         "pos": "adj.",
         "zh": "社交的；群居的",
-        "antonyms": [
-          "ungregarious",
-          "unsocial"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19537,11 +18120,7 @@ const VOCAB_DATABASE = {
         "word": "gyrated",
         "pos": "v.",
         "zh": "旋轉；迴旋( gyrate的過去式和過去分詞 )",
-        "antonyms": [
-          "stabilized",
-          "steadied",
-          "halted"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19577,10 +18156,7 @@ const VOCAB_DATABASE = {
         "word": "halt",
         "pos": "n.",
         "zh": "停止；立定；休息",
-        "antonyms": [
-          "start",
-          "fit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19599,8 +18175,7 @@ const VOCAB_DATABASE = {
         "zh": "偶然地；隨意地；雜亂地",
         "antonyms": [
           "methodically",
-          "systematically",
-          "carefully"
+          "systematically"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -19618,10 +18193,7 @@ const VOCAB_DATABASE = {
         "word": "happenings",
         "pos": "n.",
         "zh": "事件；意外發生的事（happening的複數形式）",
-        "antonyms": [
-          "dematerialize",
-          "dematerialise"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19638,9 +18210,7 @@ const VOCAB_DATABASE = {
         "word": "harass",
         "pos": "v.",
         "zh": "使困擾；使煩惱；折磨",
-        "antonyms": [
-          "unprovocative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19674,9 +18244,7 @@ const VOCAB_DATABASE = {
         "word": "hassles",
         "pos": "n.",
         "zh": "困難的事情( hassle的名詞複數 ); 麻煩的事情; 爭論；不斷煩擾( hassle的第三人稱單數 )",
-        "antonyms": [
-          "unprovocative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19694,8 +18262,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "憎恨的；可恨的；可惡的",
         "antonyms": [
-          "lovable",
-          "nice"
+          "lovable"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -19751,8 +18318,7 @@ const VOCAB_DATABASE = {
         "zh": "欺騙；哄騙；愚弄",
         "antonyms": [
           "verify",
-          "prove",
-          "authenticate"
+          "prove"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -19771,8 +18337,7 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "水平置中",
         "antonyms": [
-          "vertically",
-          "perpendicularly"
+          "vertically"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -19808,8 +18373,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "好客的；招待周到的",
         "antonyms": [
-          "inhospitable",
-          "unreceptive"
+          "inhospitable"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -19827,10 +18391,7 @@ const VOCAB_DATABASE = {
         "word": "hostility",
         "pos": "n.",
         "zh": "敵意；敵對；反對",
-        "antonyms": [
-          "agonist",
-          "amicable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19848,9 +18409,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "低下的；謙遜的；粗陋的",
         "antonyms": [
-          "superior",
-          "proud",
-          "skilled"
+          "proud"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -19888,11 +18447,7 @@ const VOCAB_DATABASE = {
         "word": "hygiene",
         "pos": "n.",
         "zh": "衛生保健；衛生學；保健法",
-        "antonyms": [
-          "filth",
-          "unsanitariness",
-          "contamination"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19909,10 +18464,7 @@ const VOCAB_DATABASE = {
         "word": "hysterical",
         "pos": "adj.",
         "zh": "歇斯底里的；異常興奮的；癔病的",
-        "antonyms": [
-          "unneurotic",
-          "unagitated"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19929,11 +18481,7 @@ const VOCAB_DATABASE = {
         "word": "idealization",
         "pos": "n.",
         "zh": "理想化；理想化事物；觀念化",
-        "antonyms": [
-          "realism",
-          "disillusionment",
-          "denigration"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19950,11 +18498,7 @@ const VOCAB_DATABASE = {
         "word": "idiosyncrasy",
         "pos": "n.",
         "zh": "氣質；特性；風格",
-        "antonyms": [
-          "conformity",
-          "normality",
-          "uniformity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19971,11 +18515,7 @@ const VOCAB_DATABASE = {
         "word": "idolater",
         "pos": "n.",
         "zh": "偶像崇拜者；崇拜者；皈依者",
-        "antonyms": [
-          "iconoclast",
-          "atheist",
-          "skeptic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -19992,9 +18532,7 @@ const VOCAB_DATABASE = {
         "word": "ignorance",
         "pos": "n.",
         "zh": "無知；愚味；無知",
-        "antonyms": [
-          "know"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -20012,7 +18550,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不法的；不正當的；禁止的",
         "antonyms": [
-          "licit",
           "legal"
         ],
         "examCount": 1,
@@ -20031,9 +18568,7 @@ const VOCAB_DATABASE = {
         "word": "illuminating",
         "pos": "adj.",
         "zh": "有啟發性的",
-        "antonyms": [
-          "unenlightening"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -20069,11 +18604,7 @@ const VOCAB_DATABASE = {
         "word": "imagination",
         "pos": "n.",
         "zh": "想像；聽覺；想像力",
-        "antonyms": [
-          "reality",
-          "literalness",
-          "fact"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -20091,8 +18622,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "沉浸；專心；陷入",
         "antonyms": [
-          "egress",
-          "emersion"
+          "egress"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -20111,8 +18641,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不動的；不變的；固定的",
         "antonyms": [
-          "mobile",
-          "unfixed"
+          "mobile"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -20131,8 +18660,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不道德的；邪惡的；放蕩的",
         "antonyms": [
-          "moral",
-          "right"
+          "moral"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -20170,9 +18698,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不可觸知的；不能感知的；難以理解的",
         "antonyms": [
-          "tangible",
-          "palpable",
-          "perceptible"
+          "tangible"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -20248,11 +18774,7 @@ const VOCAB_DATABASE = {
         "word": "impedance",
         "pos": "n.",
         "zh": "阻抗；阻抗；電抗",
-        "antonyms": [
-          "conductance",
-          "facilitation",
-          "assistance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -20289,7 +18811,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不能透過的；不可理喻的；費解的",
         "antonyms": [
-          "penetrable",
           "thin",
           "comprehensible"
         ],
@@ -20328,11 +18849,7 @@ const VOCAB_DATABASE = {
         "word": "imperturbability",
         "pos": "n.",
         "zh": "沉著；冷靜；泰然自若",
-        "antonyms": [
-          "agitation",
-          "anxiety",
-          "nervousness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -20351,8 +18868,7 @@ const VOCAB_DATABASE = {
         "zh": "激烈地；性急地; 率爾; 冒冒失失",
         "antonyms": [
           "cautiously",
-          "deliberately",
-          "prudently"
+          "deliberately"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -20390,8 +18906,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "隱含的；言外之意的",
         "antonyms": [
-          "explicit",
-          "relative"
+          "explicit"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -20467,9 +18982,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不大可能的；不象發生的；荒謬可笑的",
         "antonyms": [
-          "probable",
-          "plausible",
-          "credible"
+          "probable"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -20489,8 +19002,7 @@ const VOCAB_DATABASE = {
         "zh": "即席創作；臨時做；improvised",
         "antonyms": [
           "plan",
-          "rehearse",
-          "prepare"
+          "rehearse"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -20510,8 +19022,7 @@ const VOCAB_DATABASE = {
         "zh": "衝動的；受感情驅使的；任性的",
         "antonyms": [
           "induced",
-          "premeditated",
-          "undynamic"
+          "premeditated"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -20549,7 +19060,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不活動的；停止的；怠惰的",
         "antonyms": [
-          "reactive",
           "active",
           "operational"
         ],
@@ -20570,9 +19080,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "無能力的；不能的；不能行的",
         "antonyms": [
-          "capable",
-          "susceptible",
-          "adequate"
+          "capable"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -20590,9 +19098,7 @@ const VOCAB_DATABASE = {
         "word": "incognito",
         "pos": "adv.",
         "zh": "微行地；隱姓埋名地；微行者",
-        "antonyms": [
-          "unconcealed"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -20667,9 +19173,7 @@ const VOCAB_DATABASE = {
         "word": "indignant",
         "pos": "adj.",
         "zh": "憤怒的；憤慨的",
-        "antonyms": [
-          "unangry"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -20706,7 +19210,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "無差別的；任意的；雜亂的",
         "antonyms": [
-          "discriminating",
           "discriminate"
         ],
         "examCount": 1,
@@ -20726,7 +19229,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不能辨別的；不能區別的",
         "antonyms": [
-          "different",
           "distinguishable"
         ],
         "examCount": 1,
@@ -20745,10 +19247,7 @@ const VOCAB_DATABASE = {
         "word": "indoctrination",
         "pos": "n.",
         "zh": "教導；教化；教育",
-        "antonyms": [
-          "enlightenment",
-          "open-mindedness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -20765,9 +19264,7 @@ const VOCAB_DATABASE = {
         "word": "indomitable",
         "pos": "adj.",
         "zh": "不屈服的；不屈不撓的",
-        "antonyms": [
-          "conquerable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -20784,9 +19281,7 @@ const VOCAB_DATABASE = {
         "word": "indorse",
         "pos": "v.",
         "zh": "背書（限指收款人自己背書）；承認；贊成",
-        "antonyms": [
-          "unsupportive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -20822,9 +19317,7 @@ const VOCAB_DATABASE = {
         "word": "inebriety",
         "pos": "n.",
         "zh": "酒醉；陶醉；醉癖",
-        "antonyms": [
-          "soberness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -20861,8 +19354,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "無效率的；無能的；無效的",
         "antonyms": [
-          "efficient",
-          "competent"
+          "efficient"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -20881,7 +19373,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不適當的；不理智的；笨拙的",
         "antonyms": [
-          "felicitous",
           "competent",
           "adroit"
         ],
@@ -20902,8 +19393,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "用不完的；無窮盡的；不知疲倦的",
         "antonyms": [
-          "finite",
-          "exhaustible"
+          "finite"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -20922,7 +19412,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "被感染的；被感染的",
         "antonyms": [
-          "disinfect",
           "antiseptic"
         ],
         "examCount": 1,
@@ -20941,11 +19430,7 @@ const VOCAB_DATABASE = {
         "word": "infinite",
         "pos": "n.",
         "zh": "無限；神；無窮的",
-        "antonyms": [
-          "finite",
-          "calculable",
-          "relative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -20962,9 +19447,7 @@ const VOCAB_DATABASE = {
         "word": "inflection",
         "pos": "n.",
         "zh": "屈曲；變調；音調變化",
-        "antonyms": [
-          "flection"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21019,9 +19502,7 @@ const VOCAB_DATABASE = {
         "word": "ingenious",
         "pos": "adj.",
         "zh": "靈敏的；精巧的；聰明的",
-        "antonyms": [
-          "maladroit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21038,9 +19519,7 @@ const VOCAB_DATABASE = {
         "word": "ingrained",
         "pos": "adj.",
         "zh": "根深蒂固的",
-        "antonyms": [
-          "unestablished"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21077,9 +19556,7 @@ const VOCAB_DATABASE = {
         "word": "inherit",
         "pos": "v.",
         "zh": "繼承；遺傳；接受遺產",
-        "antonyms": [
-          "disinherit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21115,9 +19592,7 @@ const VOCAB_DATABASE = {
         "word": "inhibition",
         "pos": "n.",
         "zh": "禁止；抑制；壓抑",
-        "antonyms": [
-          "permit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21134,9 +19609,7 @@ const VOCAB_DATABASE = {
         "word": "initiating",
         "pos": "v.",
         "zh": "開始（initiate的ing形式）",
-        "antonyms": [
-          "uninitiate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21153,9 +19626,7 @@ const VOCAB_DATABASE = {
         "word": "innumerable",
         "pos": "adj.",
         "zh": "無數的；數不清的",
-        "antonyms": [
-          "calculable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21172,9 +19643,7 @@ const VOCAB_DATABASE = {
         "word": "innumerate",
         "pos": "adj.",
         "zh": "& n. 不懂數學和自然科學的（人）；數學[科學]盲（的）",
-        "antonyms": [
-          "numerate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21210,9 +19679,7 @@ const VOCAB_DATABASE = {
         "word": "inscribing",
         "pos": "n.",
         "zh": "登記；買或賣股票；註冊",
-        "antonyms": [
-          "scribing"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21230,8 +19697,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不安全的；不牢靠的；不堅固的",
         "antonyms": [
-          "secure",
-          "invulnerable"
+          "secure"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -21249,9 +19715,7 @@ const VOCAB_DATABASE = {
         "word": "insistence",
         "pos": "n.",
         "zh": "堅持；堅決主張",
-        "antonyms": [
-          "beseeching"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21268,9 +19732,7 @@ const VOCAB_DATABASE = {
         "word": "instructive",
         "pos": "adj.",
         "zh": "有益的；增進知識的",
-        "antonyms": [
-          "uninstructive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21288,7 +19750,6 @@ const VOCAB_DATABASE = {
         "pos": "",
         "zh": "工具化；化了；霸權國工具化",
         "antonyms": [
-          "humanized",
           "respected",
           "valued"
         ],
@@ -21346,10 +19807,7 @@ const VOCAB_DATABASE = {
         "word": "insurmountable",
         "pos": "adj.",
         "zh": "難以克服的；不能超越的",
-        "antonyms": [
-          "surmountable",
-          "conquerable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21366,11 +19824,7 @@ const VOCAB_DATABASE = {
         "word": "insurrectionists",
         "pos": "n.",
         "zh": "(insurrectionist 的複數) n. 起義者；造反者；支援暴動者",
-        "antonyms": [
-          "loyalists",
-          "pacifists",
-          "conformists"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21388,9 +19842,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "難以明瞭的；無形的；無形的",
         "antonyms": [
-          "tangible",
-          "identifiable",
-          "material"
+          "tangible"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -21430,7 +19882,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "加強的；內涵的；集中的",
         "antonyms": [
-          "mild",
           "extensive"
         ],
         "examCount": 1,
@@ -21449,11 +19900,7 @@ const VOCAB_DATABASE = {
         "word": "intercept",
         "pos": "n.",
         "zh": "擷取；妨礙；截距",
-        "antonyms": [
-          "release",
-          "forward",
-          "deliver"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21471,7 +19918,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不同文化間的",
         "antonyms": [
-          "monocultural",
           "insular"
         ],
         "examCount": 1,
@@ -21490,9 +19936,7 @@ const VOCAB_DATABASE = {
         "word": "interfering",
         "pos": "adj.",
         "zh": "干涉的；多管閒事的",
-        "antonyms": [
-          "unintrusive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21511,8 +19955,7 @@ const VOCAB_DATABASE = {
         "zh": "插嘴；突然插入；interjected",
         "antonyms": [
           "listen",
-          "withhold",
-          "refrain"
+          "withhold"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -21547,9 +19990,7 @@ const VOCAB_DATABASE = {
         "word": "interpose",
         "pos": "v.",
         "zh": "使插入；使介於二者間；使干涉",
-        "antonyms": [
-          "noninterference"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21566,11 +20007,7 @@ const VOCAB_DATABASE = {
         "word": "interruption",
         "pos": "n.",
         "zh": "打擾；中斷；障礙物",
-        "antonyms": [
-          "continuation",
-          "continuity",
-          "persistence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21608,8 +20045,7 @@ const VOCAB_DATABASE = {
         "pos": "",
         "zh": "互文的",
         "antonyms": [
-          "isolated",
-          "standalone"
+          "isolated"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -21627,10 +20063,7 @@ const VOCAB_DATABASE = {
         "word": "intervening",
         "pos": "v.",
         "zh": "-1；中間的；插入的",
-        "antonyms": [
-          "late",
-          "early"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21666,9 +20099,7 @@ const VOCAB_DATABASE = {
         "word": "introspective",
         "pos": "adj.",
         "zh": "內省的；內省的",
-        "antonyms": [
-          "extrospective"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21686,9 +20117,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "侵入的；侵略性的；攻擊性的",
         "antonyms": [
-          "noninvasive",
-          "confined",
-          "defensive"
+          "confined"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -21708,8 +20137,7 @@ const VOCAB_DATABASE = {
         "zh": "誘騙；誘使；inveigled",
         "antonyms": [
           "dissuade",
-          "deter",
-          "repel"
+          "deter"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -21728,7 +20156,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "裝甲的；鐵定的；打不破",
         "antonyms": [
-          "unsheathed",
           "flexible"
         ],
         "examCount": 1,
@@ -21786,7 +20213,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不可抵抗的；不能壓制的；不可抗力",
         "antonyms": [
-          "resistible",
           "unattractive"
         ],
         "examCount": 1,
@@ -21825,9 +20251,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不敬的；不遜的；無禮的",
         "antonyms": [
-          "reverent",
-          "spiritless",
-          "pious"
+          "reverent"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -21845,9 +20269,7 @@ const VOCAB_DATABASE = {
         "word": "irrevocable",
         "pos": "adj.",
         "zh": "不可撤回的；無法挽回的",
-        "antonyms": [
-          "revocable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21865,7 +20287,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "易怒的；急躁的；應激性的",
         "antonyms": [
-          "good-natured",
           "insensitive"
         ],
         "examCount": 1,
@@ -21884,9 +20305,7 @@ const VOCAB_DATABASE = {
         "word": "irritations",
         "pos": "n.",
         "zh": "激怒( irritation的複數形式 ); 惱怒; 生氣; 令人惱火的事",
-        "antonyms": [
-          "soothe"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21905,8 +20324,7 @@ const VOCAB_DATABASE = {
         "zh": "指極度令人驚訝的；給人深刻印象的；或駭人聽聞的",
         "antonyms": [
           "ordinary",
-          "mundane",
-          "unremarkable"
+          "mundane"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -21926,8 +20344,7 @@ const VOCAB_DATABASE = {
         "zh": "欺詐的；變戲法的；欺騙的",
         "antonyms": [
           "honest",
-          "straightforward",
-          "candid"
+          "straightforward"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -21945,9 +20362,7 @@ const VOCAB_DATABASE = {
         "word": "laconic",
         "pos": "adj.",
         "zh": "簡潔的；簡明的",
-        "antonyms": [
-          "prolix"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -21964,10 +20379,7 @@ const VOCAB_DATABASE = {
         "word": "landfall",
         "pos": "n.",
         "zh": "初見陸地；到達陸地；著陸",
-        "antonyms": [
-          "departure",
-          "embarkation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22018,11 +20430,7 @@ const VOCAB_DATABASE = {
         "word": "landowner",
         "pos": "n.",
         "zh": "地主；土地所有人；地主",
-        "antonyms": [
-          "tenant",
-          "renter",
-          "squatter"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22060,8 +20468,7 @@ const VOCAB_DATABASE = {
         "zh": "讚美；高度讚揚",
         "antonyms": [
           "criticize",
-          "condemn",
-          "denounce"
+          "condemn"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -22079,9 +20486,7 @@ const VOCAB_DATABASE = {
         "word": "laughter",
         "pos": "n.",
         "zh": "笑；笑聲；笑",
-        "antonyms": [
-          "cry"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22098,11 +20503,7 @@ const VOCAB_DATABASE = {
         "word": "layoff",
         "pos": "n.",
         "zh": "臨時解僱；操作停止；活動停止期間",
-        "antonyms": [
-          "hiring",
-          "recruitment",
-          "employment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22121,8 +20522,7 @@ const VOCAB_DATABASE = {
         "zh": "制定法律；用立法規定",
         "antonyms": [
           "repeal",
-          "abolish",
-          "deregulate"
+          "abolish"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -22142,8 +20542,7 @@ const VOCAB_DATABASE = {
         "zh": "使合法；給…以合法地位( legitimize的過去式和過去分詞 )",
         "antonyms": [
           "outlaw",
-          "criminalize",
-          "criminalise"
+          "criminalize"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -22201,8 +20600,7 @@ const VOCAB_DATABASE = {
         "zh": "有義務的；應負責的；有...傾向的",
         "antonyms": [
           "unlikely",
-          "exempt",
-          "unsusceptible"
+          "exempt"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -22239,11 +20637,7 @@ const VOCAB_DATABASE = {
         "word": "linkages",
         "pos": "n.",
         "zh": "連線( linkage的複數形式 ); 結合; 聯絡; 聯動裝置",
-        "antonyms": [
-          "separations",
-          "divisions",
-          "disconnections"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22261,8 +20655,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "倦怠的；無精打采的；交易清淡的",
         "antonyms": [
-          "energetic",
-          "spirited"
+          "energetic"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -22281,8 +20674,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "逐字的；字面上的；文字的",
         "antonyms": [
-          "false",
-          "inexact",
           "figurative"
         ],
         "examCount": 1,
@@ -22301,9 +20692,7 @@ const VOCAB_DATABASE = {
         "word": "looped",
         "pos": "adj.",
         "zh": "有圈的；成環的；成圈的",
-        "antonyms": [
-          "uncoil"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22339,9 +20728,7 @@ const VOCAB_DATABASE = {
         "word": "loquacious",
         "pos": "adj.",
         "zh": "多嘴的；好辯的；吵鬧的",
-        "antonyms": [
-          "taciturn"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22360,7 +20747,6 @@ const VOCAB_DATABASE = {
         "zh": "使潤滑；塗油；潤滑",
         "antonyms": [
           "clog",
-          "roughen",
           "impede"
         ],
         "examCount": 1,
@@ -22380,7 +20766,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可笑的；滑稽的；荒唐的",
         "antonyms": [
-          "humorless",
           "wise"
         ],
         "examCount": 1,
@@ -22418,10 +20803,7 @@ const VOCAB_DATABASE = {
         "word": "magnetism",
         "pos": "n.",
         "zh": "磁性；吸引力；磁學",
-        "antonyms": [
-          "repulsion",
-          "antipathy"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22459,8 +20841,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "失調的；不適應環境的",
         "antonyms": [
-          "adjusted",
-          "unneurotic"
+          "adjusted"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -22514,10 +20895,7 @@ const VOCAB_DATABASE = {
         "word": "manual",
         "pos": "n.",
         "zh": "手冊；指南；手的",
-        "antonyms": [
-          "automatic",
-          "white-collar"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22536,8 +20914,7 @@ const VOCAB_DATABASE = {
         "zh": "-1；記在頁邊；有旁註",
         "antonyms": [
           "significantly",
-          "substantially",
-          "centrally"
+          "substantially"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -22555,11 +20932,7 @@ const VOCAB_DATABASE = {
         "word": "margins",
         "pos": "n.",
         "zh": "邊緣；（期權）保證金；利潤",
-        "antonyms": [
-          "centers",
-          "cores",
-          "interiors"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22576,11 +20949,7 @@ const VOCAB_DATABASE = {
         "word": "marvel",
         "pos": "n.",
         "zh": "奇異事物；罕見例子；驚異於",
-        "antonyms": [
-          "banality",
-          "ordinariness",
-          "disappointment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22616,7 +20985,6 @@ const VOCAB_DATABASE = {
         "zh": "好支配人地; 專橫地; 能幹地; 技巧熟練地",
         "antonyms": [
           "clumsily",
-          "ineptly",
           "awkwardly"
         ],
         "examCount": 1,
@@ -22690,10 +21058,7 @@ const VOCAB_DATABASE = {
         "word": "melancholy",
         "pos": "n.",
         "zh": "憂鬱；悲哀；愁思",
-        "antonyms": [
-          "glad",
-          "cheerful"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22712,8 +21077,7 @@ const VOCAB_DATABASE = {
         "zh": "成熟的；醇的；熟練的",
         "antonyms": [
           "tense",
-          "green",
-          "immature"
+          "green"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -22731,9 +21095,7 @@ const VOCAB_DATABASE = {
         "word": "mentality",
         "pos": "n.",
         "zh": "精神力；智力；頭腦作用",
-        "antonyms": [
-          "physical"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22750,11 +21112,7 @@ const VOCAB_DATABASE = {
         "word": "mentors",
         "pos": "n.",
         "zh": "（無經驗之人的）有經驗可信賴的顧問( mentor的名詞複數 )；（無經驗之人的）有經驗可信賴的顧問( mentor的第三人稱單數 )",
-        "antonyms": [
-          "mentees",
-          "novices",
-          "apprentices"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22790,9 +21148,7 @@ const VOCAB_DATABASE = {
         "word": "merge",
         "pos": "v.",
         "zh": "使合併；使消失；吞沒",
-        "antonyms": [
-          "disunify"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22809,10 +21165,7 @@ const VOCAB_DATABASE = {
         "word": "metabolism",
         "pos": "n.",
         "zh": "新陳代謝；變態；新陳代謝; 代謝",
-        "antonyms": [
-          "nonmetamorphic",
-          "ametabolic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22829,11 +21182,7 @@ const VOCAB_DATABASE = {
         "word": "midst",
         "pos": "n.",
         "zh": "中間；在...中間",
-        "antonyms": [
-          "edge",
-          "periphery",
-          "outskirts"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22850,9 +21199,7 @@ const VOCAB_DATABASE = {
         "word": "migrations",
         "pos": "n.",
         "zh": "遷移；移居( migration的複數形式 )",
-        "antonyms": [
-          "immigrations"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22869,9 +21216,7 @@ const VOCAB_DATABASE = {
         "word": "mimic",
         "pos": "adj.",
         "zh": "模仿的；摹擬的；效顰者",
-        "antonyms": [
-          "nonimitative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22888,11 +21233,7 @@ const VOCAB_DATABASE = {
         "word": "minuscule",
         "pos": "n.",
         "zh": "小書寫體；小寫字；用小書寫體的",
-        "antonyms": [
-          "uppercase",
-          "majuscule",
-          "large"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22910,8 +21251,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "愉快的；高興的",
         "antonyms": [
-          "joyless",
-          "humorless"
+          "joyless"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -22929,9 +21269,7 @@ const VOCAB_DATABASE = {
         "word": "mitigated",
         "pos": "v.",
         "zh": "減輕；緩和( mitigate的過去式和過去分詞 )",
-        "antonyms": [
-          "unmitigated"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22948,11 +21286,7 @@ const VOCAB_DATABASE = {
         "word": "mollifying",
         "pos": "adj.",
         "zh": "撫慰的；使軟化的；使緩和的",
-        "antonyms": [
-          "aggravating",
-          "provoking",
-          "inflaming"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -22970,8 +21304,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "單調的；無變化的",
         "antonyms": [
-          "lively",
-          "modulated"
+          "lively"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -22991,8 +21324,7 @@ const VOCAB_DATABASE = {
         "zh": "巨大的；畸形的；怪異的",
         "antonyms": [
           "small",
-          "little",
-          "good"
+          "little"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -23030,9 +21362,7 @@ const VOCAB_DATABASE = {
         "word": "morose",
         "pos": "adj.",
         "zh": "鬱悶的；孤僻的",
-        "antonyms": [
-          "good-natured"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23066,11 +21396,7 @@ const VOCAB_DATABASE = {
         "word": "mumble",
         "pos": "n.",
         "zh": "喃喃而語；咕噥；喃喃而語",
-        "antonyms": [
-          "enunciate",
-          "articulate",
-          "shout"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23087,9 +21413,7 @@ const VOCAB_DATABASE = {
         "word": "myriad",
         "pos": "n.",
         "zh": "無數；無數的人(或物)；無數的",
-        "antonyms": [
-          "calculable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23106,9 +21430,7 @@ const VOCAB_DATABASE = {
         "word": "myriads",
         "pos": "n.",
         "zh": "無數；極大數量( myriad的複數形式 )",
-        "antonyms": [
-          "calculable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23125,10 +21447,7 @@ const VOCAB_DATABASE = {
         "word": "mystification",
         "pos": "n.",
         "zh": "神秘化；騙人的把戲；不可思議",
-        "antonyms": [
-          "clarify",
-          "demystify"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23165,9 +21484,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "天真的；純真的；幼稚的",
         "antonyms": [
-          "sophisticated",
-          "trained",
-          "conditioned"
+          "sophisticated"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -23224,10 +21541,7 @@ const VOCAB_DATABASE = {
         "word": "neglect",
         "pos": "n.",
         "zh": "疏忽；忽略；漏做",
-        "antonyms": [
-          "diligent",
-          "careful"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23244,10 +21558,7 @@ const VOCAB_DATABASE = {
         "word": "neglected",
         "pos": "adj.",
         "zh": "被忽視的；未被好好照管的；未被好好照管的",
-        "antonyms": [
-          "noticed",
-          "cared-for"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23264,11 +21575,7 @@ const VOCAB_DATABASE = {
         "word": "nihilists",
         "pos": "n.",
         "zh": "(nihilist 的複數) n. 虛無主義者",
-        "antonyms": [
-          "idealists",
-          "believers",
-          "optimists"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23285,9 +21592,7 @@ const VOCAB_DATABASE = {
         "word": "nonaligned",
         "pos": "adj.",
         "zh": "無黨派的；不結盟的；中立的",
-        "antonyms": [
-          "aligned"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23342,8 +21647,7 @@ const VOCAB_DATABASE = {
         "zh": "滋養；使健壯；懷有",
         "antonyms": [
           "starve",
-          "neglect",
-          "deprive"
+          "neglect"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -23361,11 +21665,7 @@ const VOCAB_DATABASE = {
         "word": "nourishment",
         "pos": "n.",
         "zh": "滋養品；養料；營養",
-        "antonyms": [
-          "starvation",
-          "deprivation",
-          "poison"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23382,9 +21682,7 @@ const VOCAB_DATABASE = {
         "word": "nurture",
         "pos": "n.",
         "zh": "養育；營養物；培育",
-        "antonyms": [
-          "child"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23401,9 +21699,7 @@ const VOCAB_DATABASE = {
         "word": "nutrients",
         "pos": "n.",
         "zh": "（食品或化學品）營養物；營養品( nutrient的複數形式 )",
-        "antonyms": [
-          "unwholesome"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23440,8 +21736,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "使客體化；使客觀化；使具體化( objectify的現在分詞 )",
         "antonyms": [
-          "personalize",
-          "personalise"
+          "personalize"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -23459,10 +21754,7 @@ const VOCAB_DATABASE = {
         "word": "obliged",
         "pos": "adj.",
         "zh": "感激的；有責任的；必須的",
-        "antonyms": [
-          "disoblige",
-          "unobligated"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23499,9 +21791,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "使…模糊不清；掩蓋( obscure的現在分詞 )",
         "antonyms": [
-          "clear",
-          "comprehensible",
-          "unconcealed"
+          "clear"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -23577,10 +21867,7 @@ const VOCAB_DATABASE = {
         "word": "offending",
         "pos": "adj.",
         "zh": "不愉快的；厭惡的",
-        "antonyms": [
-          "keep",
-          "unoffending"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23654,9 +21941,7 @@ const VOCAB_DATABASE = {
         "word": "opposable",
         "pos": "adj.",
         "zh": "可反對的；可對抗的；可對立的",
-        "antonyms": [
-          "unopposable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23673,9 +21958,7 @@ const VOCAB_DATABASE = {
         "word": "oppressed",
         "pos": "adj.",
         "zh": "受壓制的；受壓迫的",
-        "antonyms": [
-          "unburdened"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23730,9 +22013,7 @@ const VOCAB_DATABASE = {
         "word": "ornamental",
         "pos": "n.",
         "zh": "裝飾物；觀賞植物；裝飾性的",
-        "antonyms": [
-          "functional"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23750,8 +22031,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "滲透的；滲透性的；滲透的",
         "antonyms": [
-          "impermeable",
-          "nonporous"
+          "impermeable"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -23790,7 +22070,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "裝飾表面的；鋪張的；誇示的",
         "antonyms": [
-          "unostentatious",
           "tasteful"
         ],
         "examCount": 1,
@@ -23810,8 +22089,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "做得比…更好；勝過( outperform的過去式和過去分詞 )",
         "antonyms": [
-          "underperformed",
-          "trailed",
           "lost"
         ],
         "examCount": 1,
@@ -23831,7 +22108,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "overlay的過去式和過去分詞",
         "antonyms": [
-          "underlaid",
           "exposed",
           "uncovered"
         ],
@@ -23851,11 +22127,7 @@ const VOCAB_DATABASE = {
         "word": "overlay",
         "pos": "n.",
         "zh": "覆蓋；覆蓋圖；使負擔過重",
-        "antonyms": [
-          "underlay",
-          "base",
-          "foundation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23872,9 +22144,7 @@ const VOCAB_DATABASE = {
         "word": "oversee",
         "pos": "v.",
         "zh": "向下看；瞭望；監督",
-        "antonyms": [
-          "unmanageable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23891,9 +22161,7 @@ const VOCAB_DATABASE = {
         "word": "overwhelmed",
         "pos": "v.",
         "zh": "淹沒( overwhelm的過去式和過去分詞 ); 壓倒; 覆蓋; 壓垮",
-        "antonyms": [
-          "underwhelm"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23910,9 +22178,7 @@ const VOCAB_DATABASE = {
         "word": "pacifists",
         "pos": "n.",
         "zh": "和平主義者；反戰主義者( pacifist的複數形式 )",
-        "antonyms": [
-          "unpeaceful"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -23948,9 +22214,7 @@ const VOCAB_DATABASE = {
         "word": "painstaking",
         "pos": "n.",
         "zh": "辛苦；苦心；工夫",
-        "antonyms": [
-          "careless"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24005,8 +22269,7 @@ const VOCAB_DATABASE = {
         "zh": "減輕；緩和；掩飾(罪過等)",
         "antonyms": [
           "aggravate",
-          "exacerbate",
-          "worsen"
+          "exacerbate"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -24024,9 +22287,7 @@ const VOCAB_DATABASE = {
         "word": "panicked",
         "pos": "v.",
         "zh": "使恐慌（panic的過去式與過去分詞形式）",
-        "antonyms": [
-          "unafraid"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24043,11 +22304,7 @@ const VOCAB_DATABASE = {
         "word": "parallel",
         "pos": "n.",
         "zh": "平行；對比；相匹敵之物",
-        "antonyms": [
-          "perpendicular",
-          "oblique",
-          "asynchronous"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24083,9 +22340,7 @@ const VOCAB_DATABASE = {
         "word": "particulate",
         "pos": "n.",
         "zh": "微粒；微粒的",
-        "antonyms": [
-          "nonparticulate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24102,9 +22357,7 @@ const VOCAB_DATABASE = {
         "word": "partisan",
         "pos": "n.",
         "zh": "黨羽；虔誠信徒；同黨",
-        "antonyms": [
-          "nonpartisan"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24122,8 +22375,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可通行的；可渡過的；尚可的",
         "antonyms": [
-          "impassable",
-          "unsatisfactory"
+          "impassable"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -24233,8 +22485,7 @@ const VOCAB_DATABASE = {
         "zh": "明顯地；公然地",
         "antonyms": [
           "subtly",
-          "obscurely",
-          "dubiously"
+          "obscurely"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -24252,9 +22503,7 @@ const VOCAB_DATABASE = {
         "word": "patrons",
         "pos": "n.",
         "zh": "贊助人( patron的複數形式 ); 資助人; 老主顧; 名義贊助人（支援慈善組織等的名人；名字常用於有關的廣告宣傳中）",
-        "antonyms": [
-          "boycott"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24271,11 +22520,7 @@ const VOCAB_DATABASE = {
         "word": "payoff",
         "pos": "n.",
         "zh": "發工資；分贓；賄賂",
-        "antonyms": [
-          "loss",
-          "penalty",
-          "cost"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24294,8 +22539,7 @@ const VOCAB_DATABASE = {
         "zh": "-1；平靜地",
         "antonyms": [
           "violently",
-          "aggressively",
-          "chaotically"
+          "aggressively"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -24315,8 +22559,7 @@ const VOCAB_DATABASE = {
         "zh": "奇特的；罕見的；特殊的",
         "antonyms": [
           "familiar",
-          "general",
-          "nonspecific"
+          "general"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -24334,9 +22577,7 @@ const VOCAB_DATABASE = {
         "word": "perceptive",
         "pos": "adj.",
         "zh": "知覺的；有知覺力的；感知的",
-        "antonyms": [
-          "unperceptive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24353,9 +22594,7 @@ const VOCAB_DATABASE = {
         "word": "peril",
         "pos": "n.",
         "zh": "危險；冒...之險；險境",
-        "antonyms": [
-          "imperil"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24373,8 +22612,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "周邊的；周圍的；圓周的",
         "antonyms": [
-          "central",
-          "basic"
+          "central"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -24413,8 +22651,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "相關的；中肯的；切題的",
         "antonyms": [
-          "irrelevant",
-          "malapropos"
+          "irrelevant"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -24453,8 +22690,7 @@ const VOCAB_DATABASE = {
         "zh": "乖張的；故意作對的；有悖常情的",
         "antonyms": [
           "neutral",
-          "positive",
-          "obedient"
+          "positive"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -24491,11 +22727,7 @@ const VOCAB_DATABASE = {
         "word": "petition",
         "pos": "n.",
         "zh": "請願；訴狀；陳情書",
-        "antonyms": [
-          "command",
-          "decree",
-          "demand"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24512,9 +22744,7 @@ const VOCAB_DATABASE = {
         "word": "pious",
         "pos": "adj.",
         "zh": "虔誠的；敬神的；盡責的",
-        "antonyms": [
-          "impious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24531,9 +22761,7 @@ const VOCAB_DATABASE = {
         "word": "placating",
         "pos": "v.",
         "zh": "安撫；撫慰；使平靜( placate的現在分詞 )",
-        "antonyms": [
-          "antagonistic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24550,11 +22778,7 @@ const VOCAB_DATABASE = {
         "word": "plagiarism",
         "pos": "n.",
         "zh": "剽竊；抄襲；剽竊物",
-        "antonyms": [
-          "originality",
-          "authenticity",
-          "attribution"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24571,9 +22795,7 @@ const VOCAB_DATABASE = {
         "word": "plagued",
         "pos": "v.",
         "zh": "困擾（plague的過去分詞）",
-        "antonyms": [
-          "unprovocative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24609,9 +22831,7 @@ const VOCAB_DATABASE = {
         "word": "playful",
         "pos": "adj.",
         "zh": "愛打趣的；多趣的；開玩笑的",
-        "antonyms": [
-          "unplayful"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24628,11 +22848,7 @@ const VOCAB_DATABASE = {
         "word": "plea",
         "pos": "n.",
         "zh": "懇求；辯解；抗辯",
-        "antonyms": [
-          "demand",
-          "command",
-          "ultimatum"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24649,9 +22865,7 @@ const VOCAB_DATABASE = {
         "word": "plush",
         "pos": "n.",
         "zh": "長毛絨；長毛絨褲；長毛絨制的",
-        "antonyms": [
-          "poor"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24685,9 +22899,7 @@ const VOCAB_DATABASE = {
         "word": "poise",
         "pos": "n.",
         "zh": "平衡；均衡；姿勢",
-        "antonyms": [
-          "imbalance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24705,8 +22917,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "兩極的；極地的；正好相反的",
         "antonyms": [
-          "uncharged",
-          "same",
           "equatorial"
         ],
         "examCount": 1,
@@ -24727,8 +22937,7 @@ const VOCAB_DATABASE = {
         "zh": "自負地談論；執行教皇職務；pontificated",
         "antonyms": [
           "listen",
-          "inquire",
-          "defer"
+          "inquire"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -24763,10 +22972,7 @@ const VOCAB_DATABASE = {
         "word": "possessive",
         "pos": "n.",
         "zh": "所有格；所有的；佔有的",
-        "antonyms": [
-          "unacquisitive",
-          "subordinate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24785,8 +22991,7 @@ const VOCAB_DATABASE = {
         "zh": "延遲；使延期；緩辦",
         "antonyms": [
           "advance",
-          "expedite",
-          "accelerate"
+          "expedite"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -24804,11 +23009,7 @@ const VOCAB_DATABASE = {
         "word": "pragmatism",
         "pos": "n.",
         "zh": "實用主義；實用主義；干涉主義",
-        "antonyms": [
-          "idealism",
-          "dogmatism",
-          "impracticality"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24827,8 +23028,7 @@ const VOCAB_DATABASE = {
         "zh": "臨工",
         "antonyms": [
           "stability",
-          "security",
-          "certainty"
+          "security"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -24846,9 +23046,7 @@ const VOCAB_DATABASE = {
         "word": "precaution",
         "pos": "n.",
         "zh": "預防；留心；警戒",
-        "antonyms": [
-          "incautious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24884,9 +23082,7 @@ const VOCAB_DATABASE = {
         "word": "preclude",
         "pos": "v.",
         "zh": "排除；阻止…發生",
-        "antonyms": [
-          "permissive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24904,8 +23100,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "早熟的；像大人的；早熟的",
         "antonyms": [
-          "retarded",
-          "late"
+          "retarded"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -24942,11 +23137,7 @@ const VOCAB_DATABASE = {
         "word": "predilection",
         "pos": "n.",
         "zh": "偏愛；嗜好；偏好",
-        "antonyms": [
-          "aversion",
-          "dislike",
-          "antipathy"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24963,11 +23154,7 @@ const VOCAB_DATABASE = {
         "word": "prejudice",
         "pos": "n.",
         "zh": "偏見；成見；侵害",
-        "antonyms": [
-          "fairness",
-          "impartiality",
-          "tolerance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -24985,8 +23172,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "懷偏見的",
         "antonyms": [
-          "objective",
-          "unprejudiced"
+          "objective"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -25005,7 +23191,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "早產的；過早的；不成熟的",
         "antonyms": [
-          "full-term",
           "middle",
           "late"
         ],
@@ -25044,9 +23229,7 @@ const VOCAB_DATABASE = {
         "word": "prevention",
         "pos": "n.",
         "zh": "阻止；妨礙；預防",
-        "antonyms": [
-          "let"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25063,10 +23246,7 @@ const VOCAB_DATABASE = {
         "word": "prey",
         "pos": "n.",
         "zh": "被掠食者；犧牲者；捕食",
-        "antonyms": [
-          "predator",
-          "hunter"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25100,11 +23280,7 @@ const VOCAB_DATABASE = {
         "word": "privileging",
         "pos": "v.",
         "zh": "(藏卵器或半子囊中)某些核優先配子化作用",
-        "antonyms": [
-          "disadvantaging",
-          "marginalizing",
-          "penalizing"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25140,11 +23316,7 @@ const VOCAB_DATABASE = {
         "word": "probe",
         "pos": "n.",
         "zh": "探索；調查；探針",
-        "antonyms": [
-          "neglect",
-          "disregard",
-          "oversight"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25161,11 +23333,7 @@ const VOCAB_DATABASE = {
         "word": "probity",
         "pos": "n.",
         "zh": "誠實；正直",
-        "antonyms": [
-          "dishonesty",
-          "corruption",
-          "deceit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25182,9 +23350,7 @@ const VOCAB_DATABASE = {
         "word": "proclaimed",
         "pos": "v.",
         "zh": "正式宣佈( proclaim的過去式和過去分詞 ); 顯示",
-        "antonyms": [
-          "undeclared"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25220,11 +23386,7 @@ const VOCAB_DATABASE = {
         "word": "progenitor",
         "pos": "n.",
         "zh": "祖先；先輩；原本",
-        "antonyms": [
-          "descendant",
-          "offspring",
-          "successor"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25242,7 +23404,6 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "進步；先進；向前進",
         "antonyms": [
-          "regressively",
           "abruptly",
           "suddenly"
         ],
@@ -25262,10 +23423,7 @@ const VOCAB_DATABASE = {
         "word": "proliferating",
         "pos": "v.",
         "zh": "增生的",
-        "antonyms": [
-          "nonproliferation",
-          "non-proliferation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25284,8 +23442,7 @@ const VOCAB_DATABASE = {
         "zh": "敏捷地；迅速地",
         "antonyms": [
           "belatedly",
-          "slowly",
-          "tardily"
+          "slowly"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -25381,11 +23538,7 @@ const VOCAB_DATABASE = {
         "word": "proposition",
         "pos": "n.",
         "zh": "建議；命題；主張",
-        "antonyms": [
-          "rejection",
-          "denial",
-          "refusal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25404,8 +23557,7 @@ const VOCAB_DATABASE = {
         "zh": "繁榮的；興旺的",
         "antonyms": [
           "poor",
-          "unsuccessful",
-          "unhappy"
+          "unsuccessful"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -25442,10 +23594,7 @@ const VOCAB_DATABASE = {
         "word": "provocative",
         "pos": "adj.",
         "zh": "激發感情的；挑撥的；刺激的",
-        "antonyms": [
-          "unprovocative",
-          "unsexy"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25463,8 +23612,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "好鬥的；好爭辯的",
         "antonyms": [
-          "tender",
-          "unaggressive"
+          "tender"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -25482,11 +23630,7 @@ const VOCAB_DATABASE = {
         "word": "purgatory",
         "pos": "n.",
         "zh": "滌罪；煉獄；滌罪的",
-        "antonyms": [
-          "paradise",
-          "heaven",
-          "bliss"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25503,10 +23647,7 @@ const VOCAB_DATABASE = {
         "word": "purifying",
         "pos": "n.",
         "zh": "淨化；精製",
-        "antonyms": [
-          "adulterating",
-          "septic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25523,9 +23664,7 @@ const VOCAB_DATABASE = {
         "word": "quantifying",
         "pos": "n.",
         "zh": "定量法",
-        "antonyms": [
-          "immeasurable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25542,11 +23681,7 @@ const VOCAB_DATABASE = {
         "word": "quarantine",
         "pos": "n.",
         "zh": "隔離；封鎖交通；檢疫期",
-        "antonyms": [
-          "integration",
-          "release",
-          "freedom"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25582,10 +23717,7 @@ const VOCAB_DATABASE = {
         "word": "radiate",
         "pos": "v.",
         "zh": "放射；散發；輻射",
-        "antonyms": [
-          "asymmetrical",
-          "simple"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25642,7 +23774,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "反動的；反應的；反應的",
         "antonyms": [
-          "unreactive",
           "insensitive"
         ],
         "examCount": 1,
@@ -25661,11 +23792,7 @@ const VOCAB_DATABASE = {
         "word": "realignment",
         "pos": "n.",
         "zh": "重新排列；改組；重新組合",
-        "antonyms": [
-          "stagnation",
-          "disruption",
-          "misalignment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25683,8 +23810,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "現實的；逼真的；現實主義的",
         "antonyms": [
-          "unrealistic",
-          "nonrepresentational"
+          "unrealistic"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -25721,10 +23847,7 @@ const VOCAB_DATABASE = {
         "word": "reallocation",
         "pos": "n.",
         "zh": "再分配",
-        "antonyms": [
-          "retention",
-          "hoarding"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25743,8 +23866,7 @@ const VOCAB_DATABASE = {
         "zh": "再出現；reappeared；reappearing",
         "antonyms": [
           "vanish",
-          "disappear",
-          "fade"
+          "disappear"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -25781,11 +23903,7 @@ const VOCAB_DATABASE = {
         "word": "rebounding",
         "pos": "n.",
         "zh": "蹦跳運動；彈回( rebound的現在分詞 ); 反彈; 產生反作用; 未能奏效",
-        "antonyms": [
-          "collapsing",
-          "sinking",
-          "falling"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25802,11 +23920,7 @@ const VOCAB_DATABASE = {
         "word": "rebuttal",
         "pos": "n.",
         "zh": "辯駁；駁回；反駁",
-        "antonyms": [
-          "endorsement",
-          "confirmation",
-          "agreement"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25840,11 +23954,7 @@ const VOCAB_DATABASE = {
         "word": "reception",
         "pos": "n.",
         "zh": "接待；接受；招待會",
-        "antonyms": [
-          "rejection",
-          "exclusion",
-          "dismissal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25862,9 +23972,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "能接納的；接受的；感受的",
         "antonyms": [
-          "impervious",
-          "unreceptive",
-          "efferent"
+          "impervious"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -25884,8 +23992,7 @@ const VOCAB_DATABASE = {
         "zh": "充電( recharge的過去式和過去分詞 ); 給（槍）再裝彈藥; 養精蓄銳; 休整",
         "antonyms": [
           "depleted",
-          "drained",
-          "exhausted"
+          "drained"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -25905,8 +24012,7 @@ const VOCAB_DATABASE = {
         "zh": "回報；互換；交換",
         "antonyms": [
           "withhold",
-          "refuse",
-          "neglect"
+          "refuse"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -25943,9 +24049,7 @@ const VOCAB_DATABASE = {
         "word": "recollection",
         "pos": "n.",
         "zh": "記憶；回想；回憶",
-        "antonyms": [
-          "forget"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -25963,7 +24067,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "重新分配( redistribute的現在分詞 )",
         "antonyms": [
-          "concentrating",
           "hoarding",
           "withholding"
         ],
@@ -25983,11 +24086,7 @@ const VOCAB_DATABASE = {
         "word": "redistribution",
         "pos": "n.",
         "zh": "重新分配；再分發；重新分配",
-        "antonyms": [
-          "concentration",
-          "accumulation",
-          "monopolization"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26004,9 +24103,7 @@ const VOCAB_DATABASE = {
         "word": "reeling",
         "pos": "n.",
         "zh": "卷取；搖紗；矯直",
-        "antonyms": [
-          "unreeling"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26040,11 +24137,7 @@ const VOCAB_DATABASE = {
         "word": "reformation",
         "pos": "n.",
         "zh": "改革；改正；重新形成",
-        "antonyms": [
-          "corruption",
-          "degeneration",
-          "stagnation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26078,11 +24171,7 @@ const VOCAB_DATABASE = {
         "word": "refuge",
         "pos": "n.",
         "zh": "避難所；安全地帶；避難",
-        "antonyms": [
-          "peril",
-          "exposure",
-          "danger"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26099,9 +24188,7 @@ const VOCAB_DATABASE = {
         "word": "regal",
         "pos": "adj.",
         "zh": "帝王的；適於帝王的",
-        "antonyms": [
-          "lowborn"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26118,11 +24205,7 @@ const VOCAB_DATABASE = {
         "word": "regeneration",
         "pos": "n.",
         "zh": "再生；重建；再生作用",
-        "antonyms": [
-          "degeneration",
-          "decay",
-          "destruction"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26158,10 +24241,7 @@ const VOCAB_DATABASE = {
         "word": "reigns",
         "pos": "n.",
         "zh": "君主的統治( reign的名詞複數 ); 君主統治時期; 任期; 當政期",
-        "antonyms": [
-          "abdications",
-          "subjugations"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26178,11 +24258,7 @@ const VOCAB_DATABASE = {
         "word": "reimbursement",
         "pos": "n.",
         "zh": "付還；退還；償付",
-        "antonyms": [
-          "forfeiture",
-          "charge",
-          "penalty"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26200,8 +24276,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "加強的；加固的；加筋的",
         "antonyms": [
-          "weak",
-          "unimproved"
+          "weak"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -26221,8 +24296,7 @@ const VOCAB_DATABASE = {
         "zh": "使再結合；再加入；回答",
         "antonyms": [
           "separate",
-          "depart",
-          "leave"
+          "depart"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -26240,11 +24314,7 @@ const VOCAB_DATABASE = {
         "word": "relapsing",
         "pos": "n.",
         "zh": "復發的；迴歸的",
-        "antonyms": [
-          "recovery",
-          "remission",
-          "healing"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26280,11 +24350,7 @@ const VOCAB_DATABASE = {
         "word": "reliance",
         "pos": "n.",
         "zh": "信任；信賴；受信賴的人(或事)",
-        "antonyms": [
-          "independence",
-          "distrust",
-          "self-sufficiency"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26302,7 +24368,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "寬慰的；解除的；減輕的",
         "antonyms": [
-          "enforce",
           "unmitigated",
           "intrusive"
         ],
@@ -26322,9 +24387,7 @@ const VOCAB_DATABASE = {
         "word": "relieving",
         "pos": "adj.",
         "zh": "救助的；救援的",
-        "antonyms": [
-          "enforce"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26341,11 +24404,7 @@ const VOCAB_DATABASE = {
         "word": "remedy",
         "pos": "n.",
         "zh": "藥物；治療法；治療",
-        "antonyms": [
-          "harm",
-          "poison",
-          "disease"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26362,11 +24421,7 @@ const VOCAB_DATABASE = {
         "word": "remission",
         "pos": "n.",
         "zh": "寬恕；豁免；免罪",
-        "antonyms": [
-          "relapse",
-          "escalation",
-          "punishment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26385,8 +24440,7 @@ const VOCAB_DATABASE = {
         "zh": "寬恕；赦免；免除",
         "antonyms": [
           "enforce",
-          "impose",
-          "exact"
+          "impose"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -26406,8 +24460,7 @@ const VOCAB_DATABASE = {
         "zh": "翻新；修復；整修( renovate的過去式和過去分詞 )",
         "antonyms": [
           "neglected",
-          "dilapidated",
-          "ruined"
+          "dilapidated"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -26425,11 +24478,7 @@ const VOCAB_DATABASE = {
         "word": "renovation",
         "pos": "n.",
         "zh": "革新；重新整理；修理",
-        "antonyms": [
-          "deterioration",
-          "neglect",
-          "demolition"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26448,8 +24497,7 @@ const VOCAB_DATABASE = {
         "zh": "申斥；譴責；非難",
         "antonyms": [
           "praise",
-          "commend",
-          "approve"
+          "commend"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -26503,11 +24551,7 @@ const VOCAB_DATABASE = {
         "word": "repudiation",
         "pos": "n.",
         "zh": "拋棄；否認；拒付",
-        "antonyms": [
-          "acceptance",
-          "endorsement",
-          "ratification"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26524,9 +24568,7 @@ const VOCAB_DATABASE = {
         "word": "repulse",
         "pos": "n.",
         "zh": "擊退；拒絕；厭惡",
-        "antonyms": [
-          "attract"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26564,8 +24606,7 @@ const VOCAB_DATABASE = {
         "zh": "廢止；使無效；取消",
         "antonyms": [
           "enact",
-          "enforce",
-          "uphold"
+          "enforce"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -26583,11 +24624,7 @@ const VOCAB_DATABASE = {
         "word": "resentment",
         "pos": "n.",
         "zh": "怨恨；憤恨",
-        "antonyms": [
-          "goodwill",
-          "affection",
-          "forgiveness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26605,8 +24642,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "回答的；應答的；易感應的",
         "antonyms": [
-          "unresponsive",
-          "insensitive"
+          "unresponsive"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -26624,11 +24660,7 @@ const VOCAB_DATABASE = {
         "word": "restorations",
         "pos": "n.",
         "zh": "(restoration 的複數) n. 恢復；歸還；復位",
-        "antonyms": [
-          "destructions",
-          "demolitions",
-          "deteriorations"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26645,9 +24677,7 @@ const VOCAB_DATABASE = {
         "word": "restrain",
         "pos": "v.",
         "zh": "抑制；阻止；束縛",
-        "antonyms": [
-          "unrestrictive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26683,11 +24713,7 @@ const VOCAB_DATABASE = {
         "word": "resurgence",
         "pos": "n.",
         "zh": "再起；復活；再現",
-        "antonyms": [
-          "decline",
-          "disappearance",
-          "extinction"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26704,9 +24730,7 @@ const VOCAB_DATABASE = {
         "word": "retard",
         "pos": "n.",
         "zh": "阻止；延遲；妨礙",
-        "antonyms": [
-          "accelerate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26723,11 +24747,7 @@ const VOCAB_DATABASE = {
         "word": "retort",
         "pos": "n.",
         "zh": "反駁；頂嘴；蒸餾器",
-        "antonyms": [
-          "silence",
-          "agreement",
-          "acquiescence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26746,8 +24766,7 @@ const VOCAB_DATABASE = {
         "zh": "追溯；折回；繞回",
         "antonyms": [
           "advance",
-          "proceed",
-          "forge"
+          "proceed"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -26767,8 +24786,7 @@ const VOCAB_DATABASE = {
         "zh": "縮回；收回；取消",
         "antonyms": [
           "extend",
-          "affirm",
-          "reiterate"
+          "affirm"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -26786,11 +24804,7 @@ const VOCAB_DATABASE = {
         "word": "retraction",
         "pos": "n.",
         "zh": "縮排；撤回；退縮",
-        "antonyms": [
-          "affirmation",
-          "confirmation",
-          "reiteration"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26807,11 +24821,7 @@ const VOCAB_DATABASE = {
         "word": "retribution",
         "pos": "n.",
         "zh": "報應；懲罰；報酬",
-        "antonyms": [
-          "forgiveness",
-          "mercy",
-          "pardon"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26828,9 +24838,7 @@ const VOCAB_DATABASE = {
         "word": "revered",
         "pos": "v.",
         "zh": "崇敬；尊崇；敬畏（ revere的過去式和過去分詞 ）",
-        "antonyms": [
-          "dishonorable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26848,8 +24856,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "相反；背面；倒退",
         "antonyms": [
-          "obverse",
-          "forward"
+          "obverse"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -26868,9 +24875,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可逆的；可撤消的；雙面可用織物",
         "antonyms": [
-          "irreversible",
-          "nonreversible",
-          "irrevocable"
+          "irreversible"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -26888,11 +24893,7 @@ const VOCAB_DATABASE = {
         "word": "revolt",
         "pos": "n.",
         "zh": "叛亂；反抗；反感",
-        "antonyms": [
-          "obedience",
-          "submission",
-          "compliance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26928,9 +24929,7 @@ const VOCAB_DATABASE = {
         "word": "revolved",
         "pos": "v.",
         "zh": "（使）旋轉( revolve的過去式和過去分詞 ); 細想",
-        "antonyms": [
-          "unturned"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26949,8 +24948,7 @@ const VOCAB_DATABASE = {
         "zh": "迴轉的；旋轉的；旋轉式的",
         "antonyms": [
           "stationary",
-          "fixed",
-          "static"
+          "fixed"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -26968,11 +24966,7 @@ const VOCAB_DATABASE = {
         "word": "revving",
         "pos": "v.",
         "zh": "<口>（使）加速( rev的現在分詞 ); （數量、活動等）激增; （使發動機）快速旋轉; （使）活躍起來",
-        "antonyms": [
-          "idling",
-          "decelerating",
-          "stalling"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -26990,8 +24984,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "狂熱地說；寫作狂想詩文( rhapsodize的現在分詞 )",
         "antonyms": [
-          "criticizing",
-          "lamenting",
           "disparaging"
         ],
         "examCount": 1,
@@ -27012,8 +25004,7 @@ const VOCAB_DATABASE = {
         "zh": "反彈；跳飛( ricochet的現在分詞 )",
         "antonyms": [
           "sticking",
-          "absorbing",
-          "halting"
+          "absorbing"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -27032,9 +25023,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "成熟的；熟練的；成年的",
         "antonyms": [
-          "green",
-          "unready",
-          "inopportune"
+          "green"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -27052,10 +25041,7 @@ const VOCAB_DATABASE = {
         "word": "risk-taker",
         "pos": "n.",
         "zh": "冒險者；喜歡冒險的人",
-        "antonyms": [
-          "coward",
-          "conformist"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27130,8 +25116,7 @@ const VOCAB_DATABASE = {
         "zh": "基本的；起碼的；初步的",
         "antonyms": [
           "incidental",
-          "complete",
-          "developed"
+          "complete"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -27149,11 +25134,7 @@ const VOCAB_DATABASE = {
         "word": "ruffle",
         "pos": "n.",
         "zh": "皺褶；波紋；生氣",
-        "antonyms": [
-          "smoothness",
-          "calm",
-          "composure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27171,9 +25152,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "神聖的；獻給上帝的；莊嚴的",
         "antonyms": [
-          "profane",
-          "unworthy",
-          "unholy"
+          "profane"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -27191,11 +25170,7 @@ const VOCAB_DATABASE = {
         "word": "safeguard",
         "pos": "n.",
         "zh": "保衛；保護措施；防護設施",
-        "antonyms": [
-          "hazard",
-          "threat",
-          "endangerment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27212,11 +25187,7 @@ const VOCAB_DATABASE = {
         "word": "sagacity",
         "pos": "n.",
         "zh": "睿智；聰敏",
-        "antonyms": [
-          "foolishness",
-          "stupidity",
-          "folly"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27234,7 +25205,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "好色的；猥褻的；黃色的",
         "antonyms": [
-          "unsexy",
           "clean"
         ],
         "examCount": 1,
@@ -27255,8 +25225,7 @@ const VOCAB_DATABASE = {
         "zh": "行禮；致意；問候",
         "antonyms": [
           "ignore",
-          "insult",
-          "snub"
+          "insult"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -27274,11 +25243,7 @@ const VOCAB_DATABASE = {
         "word": "salvation",
         "pos": "n.",
         "zh": "拯救；救助；救世",
-        "antonyms": [
-          "damnation",
-          "destruction",
-          "ruin"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27295,9 +25260,7 @@ const VOCAB_DATABASE = {
         "word": "sanctimonious",
         "pos": "adj.",
         "zh": "假裝聖潔的；假裝虔誠的；假裝誠實的",
-        "antonyms": [
-          "impious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27315,8 +25278,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "實施懲罰( sanction的現在分詞 ); 實施制裁",
         "antonyms": [
-          "disapprove",
-          "disabling"
+          "disapprove"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -27334,11 +25296,7 @@ const VOCAB_DATABASE = {
         "word": "sanctuary",
         "pos": "n.",
         "zh": "聖所(指教堂、寺院等)；耶路撒冷的神殿；避難所",
-        "antonyms": [
-          "danger",
-          "peril",
-          "exposure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27357,8 +25315,7 @@ const VOCAB_DATABASE = {
         "zh": "未開化的；野蠻的；無禮的",
         "antonyms": [
           "humane",
-          "tame",
-          "civilized"
+          "tame"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -27376,11 +25333,7 @@ const VOCAB_DATABASE = {
         "word": "savor",
         "pos": "n.",
         "zh": "滋味；氣味；食慾",
-        "antonyms": [
-          "blandness",
-          "tastelessness",
-          "distaste"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27397,11 +25350,7 @@ const VOCAB_DATABASE = {
         "word": "scandal",
         "pos": "n.",
         "zh": "醜聞；中傷；恥辱",
-        "antonyms": [
-          "honor",
-          "integrity",
-          "rectitude"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27456,9 +25405,7 @@ const VOCAB_DATABASE = {
         "word": "scatter",
         "pos": "n.",
         "zh": "消散；分散；散播",
-        "antonyms": [
-          "gather"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27475,11 +25422,7 @@ const VOCAB_DATABASE = {
         "word": "scold",
         "pos": "n.",
         "zh": "好罵街的人；責罵；責罵",
-        "antonyms": [
-          "praise",
-          "compliment",
-          "commend"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27496,9 +25439,7 @@ const VOCAB_DATABASE = {
         "word": "scorn",
         "pos": "n.",
         "zh": "輕蔑；藐視；嘲笑",
-        "antonyms": [
-          "acceptive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27574,8 +25515,7 @@ const VOCAB_DATABASE = {
         "zh": "看來似乎；表面上看來",
         "antonyms": [
           "genuinely",
-          "truly",
-          "actually"
+          "truly"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -27593,11 +25533,7 @@ const VOCAB_DATABASE = {
         "word": "segment",
         "pos": "n.",
         "zh": "片段；部分；分節",
-        "antonyms": [
-          "whole",
-          "entirety",
-          "totality"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27614,9 +25550,7 @@ const VOCAB_DATABASE = {
         "word": "segregate",
         "pos": "adj.",
         "zh": "分離的；被隔離的；分離",
-        "antonyms": [
-          "desegregate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27633,9 +25567,7 @@ const VOCAB_DATABASE = {
         "word": "sensibility",
         "pos": "n.",
         "zh": "感性；感覺；情感",
-        "antonyms": [
-          "insensibility"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27653,9 +25585,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有感覺的；敏感的；明智的",
         "antonyms": [
-          "unreasonable",
-          "insensible",
-          "imperceptible"
+          "unreasonable"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -27674,9 +25604,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "使變成好色；使耽溺於肉慾( sensualize的過去式和過去分詞 )",
         "antonyms": [
-          "spiritualized",
-          "purified",
-          "asceticized"
+          "purified"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -27716,8 +25644,7 @@ const VOCAB_DATABASE = {
         "zh": "蔭涼的；成蔭的；陰暗的",
         "antonyms": [
           "trustworthy",
-          "reputable",
-          "unquestionable"
+          "reputable"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -27735,10 +25662,7 @@ const VOCAB_DATABASE = {
         "word": "shallow",
         "pos": "n.",
         "zh": "水淺的地方；淺灘；淺的",
-        "antonyms": [
-          "deep",
-          "profound"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27755,11 +25679,7 @@ const VOCAB_DATABASE = {
         "word": "shortchanged",
         "pos": "",
         "zh": "(shortchange 的過去分詞) vt. 少找零錢；欺騙",
-        "antonyms": [
-          "compensated",
-          "overpaid",
-          "rewarded"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27834,7 +25754,6 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "誠實；真實；誠心誠意",
         "antonyms": [
-          "insincerity",
           "frivolity"
         ],
         "examCount": 1,
@@ -27853,11 +25772,7 @@ const VOCAB_DATABASE = {
         "word": "skimped",
         "pos": "v.",
         "zh": "少用( skimp的過去式和過去分詞 ); 少給; 剋扣; 節省",
-        "antonyms": [
-          "lavished",
-          "splurged",
-          "squandered"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27875,9 +25790,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "跳躍的",
         "antonyms": [
-          "attended",
-          "included",
-          "lingered"
+          "included"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -27895,11 +25808,7 @@ const VOCAB_DATABASE = {
         "word": "slam",
         "pos": "n.",
         "zh": "砰然聲；猛然；猛烈的抨擊",
-        "antonyms": [
-          "praise",
-          "caress",
-          "whisper"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27917,8 +25826,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "砰地關上（門或窗）( slam的過去式和過去分詞 ); 用力一放; 使勁一推; 猛勁一摔",
         "antonyms": [
-          "praised",
-          "caressed",
           "whispered"
         ],
         "examCount": 1,
@@ -27939,8 +25846,7 @@ const VOCAB_DATABASE = {
         "zh": "不穩地滑動；使滑動",
         "antonyms": [
           "march",
-          "stride",
-          "stomp"
+          "stride"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -27958,11 +25864,7 @@ const VOCAB_DATABASE = {
         "word": "slithered",
         "pos": "v.",
         "zh": "（因地面陡峭或溼滑等）跌跌撞撞地溜行( slither的過去式和過去分詞 ); 滑行; 蛇行; 爬行",
-        "antonyms": [
-          "marched",
-          "strode",
-          "stomped"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27979,9 +25881,7 @@ const VOCAB_DATABASE = {
         "word": "slithering",
         "pos": "v.",
         "zh": "（因地面陡峭或溼滑等）跌跌撞撞地溜行( slither的現在分詞 ); 滑行; 蛇行; 爬行",
-        "antonyms": [
-          "nonslippery"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -27998,11 +25898,7 @@ const VOCAB_DATABASE = {
         "word": "slithers",
         "pos": "v.",
         "zh": "（因地面陡峭或溼滑等）跌跌撞撞地溜行( slither的第三人稱單數 ); 滑行; 蛇行; 爬行",
-        "antonyms": [
-          "marches",
-          "strides",
-          "stomps"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28058,8 +25954,7 @@ const VOCAB_DATABASE = {
         "zh": "未醉的；穩重的；節制的",
         "antonyms": [
           "intoxicated",
-          "frivolous",
-          "colorful"
+          "playful"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -28115,9 +26010,7 @@ const VOCAB_DATABASE = {
         "word": "soundness",
         "pos": "n.",
         "zh": "完全堅固；穩固；公正",
-        "antonyms": [
-          "unsoundness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28134,11 +26027,7 @@ const VOCAB_DATABASE = {
         "word": "speculated",
         "pos": "v.",
         "zh": "思索；猜測；推測( speculate的過去式和過去分詞 ); 投機",
-        "antonyms": [
-          "verified",
-          "proved",
-          "knew"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28157,8 +26046,7 @@ const VOCAB_DATABASE = {
         "zh": "思索性的；投機的；推測的",
         "antonyms": [
           "sound",
-          "empirical",
-          "incurious"
+          "empirical"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -28193,10 +26081,7 @@ const VOCAB_DATABASE = {
         "word": "spoil",
         "pos": "n.",
         "zh": "戰利品；贓物；獎品",
-        "antonyms": [
-          "preservation",
-          "protection"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28213,10 +26098,7 @@ const VOCAB_DATABASE = {
         "word": "spoiled",
         "pos": "v.",
         "zh": "spoil的過去式和過去分詞；損壞的",
-        "antonyms": [
-          "good-natured",
-          "fresh"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28234,8 +26116,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "穩定的；減搖的",
         "antonyms": [
-          "destabilize",
-          "destabilise",
           "unstable"
         ],
         "examCount": 1,
@@ -28274,9 +26154,7 @@ const VOCAB_DATABASE = {
         "word": "staunch",
         "pos": "v.",
         "zh": "止住；止血；堅固的",
-        "antonyms": [
-          "inconstant"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28295,8 +26173,7 @@ const VOCAB_DATABASE = {
         "zh": "險峻地",
         "antonyms": [
           "gradually",
-          "gently",
-          "flatly"
+          "gently"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -28314,11 +26191,7 @@ const VOCAB_DATABASE = {
         "word": "stigma",
         "pos": "n.",
         "zh": "恥辱；汙名；烙印",
-        "antonyms": [
-          "honor",
-          "pride",
-          "esteem"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28336,9 +26209,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "受激的",
         "antonyms": [
-          "stifle",
-          "sedate",
-          "de-energize"
+          "sedate"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -28356,9 +26227,7 @@ const VOCAB_DATABASE = {
         "word": "stimulation",
         "pos": "n.",
         "zh": "刺激；激勵；鼓舞",
-        "antonyms": [
-          "stifle"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28396,9 +26265,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "& vi. 規定; 約定；[法]合同規定的",
         "antonyms": [
-          "waived",
-          "omitted",
-          "left unspecified"
+          "omitted"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -28416,10 +26283,7 @@ const VOCAB_DATABASE = {
         "word": "stomp",
         "pos": "n.",
         "zh": "跺腳；跺；踐踏",
-        "antonyms": [
-          "tiptoe",
-          "glide"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28436,9 +26300,7 @@ const VOCAB_DATABASE = {
         "word": "stranded",
         "pos": "adj.",
         "zh": "處於困境的；進退兩難的",
-        "antonyms": [
-          "accompanied"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28455,11 +26317,7 @@ const VOCAB_DATABASE = {
         "word": "strangulation",
         "pos": "n.",
         "zh": "勒殺；絞死；壓縮",
-        "antonyms": [
-          "liberation",
-          "resuscitation",
-          "relief"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28476,11 +26334,7 @@ const VOCAB_DATABASE = {
         "word": "strife",
         "pos": "n.",
         "zh": "爭吵；競爭；衝突",
-        "antonyms": [
-          "harmony",
-          "peace",
-          "concord"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28498,8 +26352,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "散步（stroll的過去式形式）",
         "antonyms": [
-          "sprinted",
-          "rushed",
           "hurried"
         ],
         "examCount": 1,
@@ -28518,11 +26370,7 @@ const VOCAB_DATABASE = {
         "word": "stumble",
         "pos": "n.",
         "zh": "絆倒；蹣跚而行；失足",
-        "antonyms": [
-          "stride",
-          "steady",
-          "succeed"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28558,8 +26406,7 @@ const VOCAB_DATABASE = {
         "zh": "使麻醉；使失去知覺；使驚呆",
         "antonyms": [
           "enlighten",
-          "awaken",
-          "invigorate"
+          "awaken"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -28579,7 +26426,6 @@ const VOCAB_DATABASE = {
         "zh": "被侵襲的",
         "antonyms": [
           "assisted",
-          "facilitated",
           "advanced"
         ],
         "examCount": 1,
@@ -28600,8 +26446,7 @@ const VOCAB_DATABASE = {
         "zh": "屈服的；被抑制的；減弱的",
         "antonyms": [
           "loud",
-          "unrestrained",
-          "wild"
+          "unrestrained"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -28621,7 +26466,6 @@ const VOCAB_DATABASE = {
         "zh": "次要的；從屬的；下屬",
         "antonyms": [
           "dominant",
-          "insubordinate",
           "independent"
         ],
         "examCount": 1,
@@ -28640,10 +26484,7 @@ const VOCAB_DATABASE = {
         "word": "subscription",
         "pos": "n.",
         "zh": "捐獻；訂金；訂閱",
-        "antonyms": [
-          "cancellation",
-          "unsubscription"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28679,11 +26520,7 @@ const VOCAB_DATABASE = {
         "word": "superfluity",
         "pos": "n.",
         "zh": "多餘；過剩；多餘物",
-        "antonyms": [
-          "scarcity",
-          "shortage",
-          "lack"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28700,11 +26537,7 @@ const VOCAB_DATABASE = {
         "word": "supposition",
         "pos": "n.",
         "zh": "想像；推測；推想",
-        "antonyms": [
-          "certainty",
-          "fact",
-          "knowledge"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28721,11 +26554,7 @@ const VOCAB_DATABASE = {
         "word": "suppression",
         "pos": "n.",
         "zh": "抑壓；鎮壓；抑制",
-        "antonyms": [
-          "expression",
-          "liberation",
-          "encouragement"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28742,9 +26571,7 @@ const VOCAB_DATABASE = {
         "word": "surrendered",
         "pos": "n.",
         "zh": "電子放單; Telex released；投降( surrender的過去式和過去分詞 ); 放棄；拋棄",
-        "antonyms": [
-          "resist"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28780,9 +26607,7 @@ const VOCAB_DATABASE = {
         "word": "swaggered",
         "pos": "v.",
         "zh": "大搖大擺地走路；昂首闊步( swagger的過去式和過去分詞 )",
-        "antonyms": [
-          "unfashionable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28799,9 +26624,7 @@ const VOCAB_DATABASE = {
         "word": "swelling",
         "pos": "n.",
         "zh": "腫脹；腫大；隆起部",
-        "antonyms": [
-          "bad"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28818,11 +26641,7 @@ const VOCAB_DATABASE = {
         "word": "sycophant",
         "pos": "n.",
         "zh": "奉承者；諂媚者；追隨者",
-        "antonyms": [
-          "critic",
-          "detractor",
-          "rebel"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28875,9 +26694,7 @@ const VOCAB_DATABASE = {
         "word": "synonyms",
         "pos": "n.",
         "zh": "同義詞( synonym的名詞複數 )",
-        "antonyms": [
-          "antonym"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -28931,9 +26748,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "可觸知的東西；有形資產；可觸控的",
         "antonyms": [
-          "intangible",
-          "abstract",
-          "impalpable"
+          "intangible"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -28970,9 +26785,7 @@ const VOCAB_DATABASE = {
         "word": "tarnished",
         "pos": "v.",
         "zh": "使生鏽；沾汙",
-        "antonyms": [
-          "untarnished"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -29006,11 +26819,7 @@ const VOCAB_DATABASE = {
         "word": "temptation",
         "pos": "n.",
         "zh": "誘惑；誘惑物；誘惑",
-        "antonyms": [
-          "repulsion",
-          "aversion",
-          "deterrence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -29027,10 +26836,7 @@ const VOCAB_DATABASE = {
         "word": "tempting",
         "pos": "adj.",
         "zh": "誘惑人的；吸引人的",
-        "antonyms": [
-          "unseductive",
-          "uninviting"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -29081,11 +26887,7 @@ const VOCAB_DATABASE = {
         "word": "terminal",
         "pos": "n.",
         "zh": "終端機；終點；末端",
-        "antonyms": [
-          "intermediate",
-          "opening",
-          "nonfatal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -29102,11 +26904,7 @@ const VOCAB_DATABASE = {
         "word": "terminals",
         "pos": "n.",
         "zh": "終端；終端機；接線端子",
-        "antonyms": [
-          "intermediate",
-          "opening",
-          "nonfatal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -29142,11 +26940,7 @@ const VOCAB_DATABASE = {
         "word": "testimonial",
         "pos": "n.",
         "zh": "證明書；介紹信；獎品",
-        "antonyms": [
-          "criticism",
-          "condemnation",
-          "denunciation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -29201,10 +26995,7 @@ const VOCAB_DATABASE = {
         "word": "tolerate",
         "pos": "v.",
         "zh": "寬容；容許；有耐力",
-        "antonyms": [
-          "intolerant",
-          "unpermissive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -29241,9 +27032,7 @@ const VOCAB_DATABASE = {
         "word": "torture",
         "pos": "n.",
         "zh": "拷問；苦悶；拷問",
-        "antonyms": [
-          "antagonist"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -29279,9 +27068,7 @@ const VOCAB_DATABASE = {
         "word": "traditionalist",
         "pos": "n.",
         "zh": "-1；傳統主義者；因循守舊者",
-        "antonyms": [
-          "liberal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -29300,8 +27087,7 @@ const VOCAB_DATABASE = {
         "zh": "超越；勝過；transcended",
         "antonyms": [
           "lag",
-          "fall",
-          "submit"
+          "fall"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -29340,7 +27126,6 @@ const VOCAB_DATABASE = {
         "zh": "超出或超越（經驗、信念、描寫能力等）的範圍( transcend的現在分詞 ); 優於或勝過…",
         "antonyms": [
           "lagging",
-          "succumbing",
           "failing"
         ],
         "examCount": 1,
@@ -29378,9 +27163,7 @@ const VOCAB_DATABASE = {
         "word": "transmitted",
         "pos": "v.",
         "zh": "傳輸；傳送（transmit的過去分詞）",
-        "antonyms": [
-          "noninheritable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -29435,9 +27218,7 @@ const VOCAB_DATABASE = {
         "word": "triggered",
         "pos": "adj.",
         "zh": "觸發的；起動的；有扳機的",
-        "antonyms": [
-          "inactivation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -29474,8 +27255,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可信賴的；可信任的；可靠的",
         "antonyms": [
-          "untrustworthy",
-          "irresponsible"
+          "untrustworthy"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -29494,7 +27274,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "說真話的；誠實的；真實的",
         "antonyms": [
-          "untruthful",
           "false"
         ],
         "examCount": 1,
@@ -29548,9 +27327,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "無法接受的；不受歡迎的；不能接受的",
         "antonyms": [
-          "satisfactory",
-          "acceptable",
-          "tolerable"
+          "acceptable"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -29569,9 +27346,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不矯揉造作的；自然的；未受影響的",
         "antonyms": [
-          "affected",
-          "sensitive",
-          "moved"
+          "affected"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -29609,9 +27384,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不平衡的；錯亂的；不穩定的",
         "antonyms": [
-          "balance",
-          "balanced",
-          "sane"
+          "balanced"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -29706,9 +27479,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "未經耕作的；不文明的；無教養的",
         "antonyms": [
-          "cultivated",
-          "refined",
-          "intellectual"
+          "cultivated"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -29728,8 +27499,7 @@ const VOCAB_DATABASE = {
         "zh": "暗地裡破壞；挖…的下面（undermine的過去分詞）",
         "antonyms": [
           "strengthened",
-          "reinforced",
-          "supported"
+          "reinforced"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -29766,11 +27536,7 @@ const VOCAB_DATABASE = {
         "word": "undertones",
         "pos": "n.",
         "zh": "低調( undertone的複數形式 ); 低聲地; 淡色; 潛在的感情",
-        "antonyms": [
-          "overtones",
-          "declarations",
-          "exclamations"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -29789,7 +27555,6 @@ const VOCAB_DATABASE = {
         "zh": "無疑；必定；確實地",
         "antonyms": [
           "doubtfully",
-          "questionably",
           "uncertainly"
         ],
         "examCount": 1,
@@ -29827,9 +27592,7 @@ const VOCAB_DATABASE = {
         "word": "uniformity",
         "pos": "n.",
         "zh": "無差異；同樣；劃一",
-        "antonyms": [
-          "nonuniformity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -29846,9 +27609,7 @@ const VOCAB_DATABASE = {
         "word": "unnerving",
         "pos": "v.",
         "zh": "-1；除神經法",
-        "antonyms": [
-          "unalarming"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -29885,8 +27646,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不生產的；無出產的；不毛的",
         "antonyms": [
-          "productive",
-          "effective"
+          "productive"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -29980,10 +27740,7 @@ const VOCAB_DATABASE = {
         "word": "updating",
         "pos": "n.",
         "zh": "校正；更新；使現代化",
-        "antonyms": [
-          "stagnation",
-          "obsolescence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30000,11 +27757,7 @@ const VOCAB_DATABASE = {
         "word": "upgraded",
         "pos": "adj.",
         "zh": "更新的；提升的；加固的",
-        "antonyms": [
-          "downgrade",
-          "demote",
-          "descent"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30040,11 +27793,7 @@ const VOCAB_DATABASE = {
         "word": "uproar",
         "pos": "n.",
         "zh": "騷動；喧囂",
-        "antonyms": [
-          "calm",
-          "tranquility",
-          "silence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30061,9 +27810,7 @@ const VOCAB_DATABASE = {
         "word": "upstarts",
         "pos": "n.",
         "zh": "暴發戶；新貴( upstart的複數形式 ); 傲慢自負的人",
-        "antonyms": [
-          "unpretentious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30080,10 +27827,7 @@ const VOCAB_DATABASE = {
         "word": "urbanization",
         "pos": "n.",
         "zh": "都市化；都市化；人口城市集中",
-        "antonyms": [
-          "ruralization",
-          "depopulation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30102,8 +27846,7 @@ const VOCAB_DATABASE = {
         "zh": "急切地；迫切地；緊急地",
         "antonyms": [
           "leisurely",
-          "casually",
-          "unhurriedly"
+          "casually"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -30138,9 +27881,7 @@ const VOCAB_DATABASE = {
         "word": "utilizing",
         "pos": "v.",
         "zh": "利用；使用( utilize的現在分詞 )",
-        "antonyms": [
-          "inutility"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30159,8 +27900,7 @@ const VOCAB_DATABASE = {
         "zh": "含糊地；曖昧地",
         "antonyms": [
           "clearly",
-          "precisely",
-          "explicitly"
+          "precisely"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -30179,7 +27919,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "經過驗證的",
         "antonyms": [
-          "invalidate",
           "invalid"
         ],
         "examCount": 1,
@@ -30198,9 +27937,7 @@ const VOCAB_DATABASE = {
         "word": "vanishing",
         "pos": "adj.",
         "zh": "消沒的",
-        "antonyms": [
-          "appear"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30219,8 +27956,7 @@ const VOCAB_DATABASE = {
         "zh": "打敗；征服；克服",
         "antonyms": [
           "surrender",
-          "yield",
-          "lose"
+          "yield"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -30238,10 +27974,7 @@ const VOCAB_DATABASE = {
         "word": "variant",
         "pos": "n.",
         "zh": "變體；異體；不同的",
-        "antonyms": [
-          "same",
-          "invariable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30258,10 +27991,7 @@ const VOCAB_DATABASE = {
         "word": "variants",
         "pos": "n.",
         "zh": "變體( variant的複數形式 ); 變種; 變型; （詞等的）變體",
-        "antonyms": [
-          "same",
-          "invariable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30279,8 +28009,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "莊嚴的；值得尊敬的",
         "antonyms": [
-          "young",
-          "dishonorable"
+          "young"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -30298,10 +28027,7 @@ const VOCAB_DATABASE = {
         "word": "venerated",
         "pos": "v.",
         "zh": "敬重（某人或某事物）；崇敬( venerate的過去式和過去分詞 )",
-        "antonyms": [
-          "irreverence",
-          "irreverent"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30338,9 +28064,7 @@ const VOCAB_DATABASE = {
         "word": "vibrancy",
         "pos": "n.",
         "zh": "振動；振響；活力",
-        "antonyms": [
-          "unreverberant"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30359,8 +28083,7 @@ const VOCAB_DATABASE = {
         "zh": "邪惡的；墮落的；品性不端的",
         "antonyms": [
           "humane",
-          "virtuous",
-          "right"
+          "virtuous"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -30378,9 +28101,7 @@ const VOCAB_DATABASE = {
         "word": "vigilant",
         "pos": "adj.",
         "zh": "警覺的；警戒的；警惕的",
-        "antonyms": [
-          "unalert"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30414,9 +28135,7 @@ const VOCAB_DATABASE = {
         "word": "vindicated",
         "pos": "v.",
         "zh": "澄清（某人/某事物）受到的責難或嫌疑( vindicate的過去式和過去分詞 ); 表明或證明（所爭辯的事物）屬實、正當、有效等; 維護",
-        "antonyms": [
-          "guilty"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30433,10 +28152,7 @@ const VOCAB_DATABASE = {
         "word": "vitality",
         "pos": "n.",
         "zh": "活力；生命力；生機",
-        "antonyms": [
-          "lethargic",
-          "de-energize"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30470,10 +28186,7 @@ const VOCAB_DATABASE = {
         "word": "voracious",
         "pos": "adj.",
         "zh": "貪吃的；狼吞虎嚥的；貪婪的",
-        "antonyms": [
-          "unacquisitive",
-          "abstemious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30490,10 +28203,7 @@ const VOCAB_DATABASE = {
         "word": "vying",
         "pos": "adj.",
         "zh": "競爭的；vie的現在分詞",
-        "antonyms": [
-          "noncompetitive",
-          "cooperation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30530,9 +28240,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "浪費的；不經濟的",
         "antonyms": [
-          "efficient",
-          "thrifty",
-          "constructive"
+          "thrifty"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -30569,9 +28277,7 @@ const VOCAB_DATABASE = {
         "word": "weaving",
         "pos": "n.",
         "zh": "織動",
-        "antonyms": [
-          "unweave"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30589,7 +28295,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有益健康的；合乎衛生的；健全的",
         "antonyms": [
-          "unwholesome",
           "unhealthy"
         ],
         "examCount": 1,
@@ -30609,8 +28314,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "拓寬；拓展",
         "antonyms": [
-          "narrowing",
-          "narrow"
+          "narrowing"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -30629,9 +28333,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "（使快速上下或左右）扭動；擺動( wiggle的現在分詞 )",
         "antonyms": [
-          "stiffening",
-          "freezing",
-          "immobilizing"
+          "freezing"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -30649,9 +28351,7 @@ const VOCAB_DATABASE = {
         "word": "wilderness",
         "pos": "n.",
         "zh": "荒野；荒地；大量",
-        "antonyms": [
-          "tame"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30668,10 +28368,7 @@ const VOCAB_DATABASE = {
         "word": "withhold",
         "pos": "v.",
         "zh": "使停止；扣留；保留",
-        "antonyms": [
-          "granter",
-          "nondeductible"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30688,11 +28385,7 @@ const VOCAB_DATABASE = {
         "word": "woes",
         "pos": "n.",
         "zh": "困境( woe的複數形式 ); 悲傷; 我好苦哇; 某人就要倒黴",
-        "antonyms": [
-          "joys",
-          "blessings",
-          "triumphs"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30744,8 +28437,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "（使）變得更壞；（使）惡化( worsen的現在分詞 )",
         "antonyms": [
-          "better",
-          "bettering"
+          "better"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -30763,9 +28455,7 @@ const VOCAB_DATABASE = {
         "word": "zealot",
         "pos": "n.",
         "zh": "熱心者；狂熱者；猶太教狂熱信徒",
-        "antonyms": [
-          "nonpartisan"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 1,
@@ -30801,8 +28491,7 @@ const VOCAB_DATABASE = {
         "zh": "分配；撥出（資源/預算）",
         "antonyms": [
           "withhold",
-          "hoard",
-          "retain"
+          "hoard"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -30820,11 +28509,7 @@ const VOCAB_DATABASE = {
         "word": "ambivalence",
         "pos": "n.",
         "zh": "矛盾心理；既愛又恨的情感",
-        "antonyms": [
-          "certainty",
-          "conviction",
-          "decisiveness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 0,
@@ -30843,8 +28528,7 @@ const VOCAB_DATABASE = {
         "zh": "增強；支撐；提振（信心）",
         "antonyms": [
           "weaken",
-          "undermine",
-          "erode"
+          "undermine"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -30881,8 +28565,7 @@ const VOCAB_DATABASE = {
         "zh": "轉移（批評/注意力）；使偏斜",
         "antonyms": [
           "confront",
-          "attract",
-          "absorb"
+          "attract"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -30900,11 +28583,7 @@ const VOCAB_DATABASE = {
         "word": "discrimination",
         "pos": "n.",
         "zh": "歧視；【熟詞僻義】辨別力",
-        "antonyms": [
-          "equality",
-          "fairness",
-          "impartiality"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 0,
@@ -30923,8 +28602,7 @@ const VOCAB_DATABASE = {
         "zh": "劇烈地；大幅地",
         "antonyms": [
           "slightly",
-          "mildly",
-          "gradually"
+          "mildly"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -30942,8 +28620,7 @@ const VOCAB_DATABASE = {
         "zh": "【熟詞僻義】使相形見絀；掩蓋光芒",
         "antonyms": [
           "highlight",
-          "illuminate",
-          "reveal"
+          "illuminate"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -30994,9 +28671,7 @@ const VOCAB_DATABASE = {
         "word": "foster",
         "pos": "v.",
         "zh": "培養；助長；促進",
-        "antonyms": [
-          "biological"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 0,
@@ -31012,7 +28687,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "通用的；非品牌（學名）的",
         "antonyms": [
-          "varietal",
           "proprietary",
           "specific"
         ],
@@ -31033,8 +28707,7 @@ const VOCAB_DATABASE = {
         "pos": "adj./n.",
         "zh": "青少年的；幼稚的",
         "antonyms": [
-          "adult",
-          "mature"
+          "adult"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -31069,11 +28742,7 @@ const VOCAB_DATABASE = {
         "word": "oblivion",
         "pos": "n.",
         "zh": "遺忘；湮沒無聞",
-        "antonyms": [
-          "remembrance",
-          "awareness",
-          "fame"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 0,
@@ -31090,8 +28759,7 @@ const VOCAB_DATABASE = {
         "zh": "穿透；深入洞察；打入市場",
         "antonyms": [
           "withdraw",
-          "recede",
-          "skim"
+          "recede"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -31108,8 +28776,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "看似合理的；貌似真實的",
         "antonyms": [
-          "implausible",
-          "sincere"
+          "implausible"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -31127,9 +28794,7 @@ const VOCAB_DATABASE = {
         "word": "provoke",
         "pos": "v.",
         "zh": "激怒；挑起；引發",
-        "antonyms": [
-          "unprovocative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 0,
@@ -31148,8 +28813,7 @@ const VOCAB_DATABASE = {
         "zh": "引起共鳴；迴響",
         "antonyms": [
           "clash",
-          "alienate",
-          "discord"
+          "alienate"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -31207,8 +28871,7 @@ const VOCAB_DATABASE = {
         "zh": "同時地",
         "antonyms": [
           "separately",
-          "sequentially",
-          "consecutively"
+          "sequentially"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -31228,8 +28891,7 @@ const VOCAB_DATABASE = {
         "zh": "【熟詞僻義】遏止（趨勢）；源自（from）",
         "antonyms": [
           "encourage",
-          "provoke",
-          "foster"
+          "provoke"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -31266,9 +28928,7 @@ const VOCAB_DATABASE = {
         "word": "unprecedented",
         "pos": "adj.",
         "zh": "史無前例的；空前的",
-        "antonyms": [
-          "precedented"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 33,
         "optionCount": 0,
@@ -31286,7 +28946,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "毫無根據的；不當的",
         "antonyms": [
-          "excusable",
           "supported",
           "reasonable"
         ],
@@ -31305,7 +28964,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "動盪不穩的；易變的",
         "antonyms": [
-          "nonvolatile",
           "stable",
           "constant"
         ],
@@ -31327,8 +28985,7 @@ const VOCAB_DATABASE = {
         "zh": "揮舞；行使（權力/影響力）",
         "antonyms": [
           "relinquish",
-          "surrender",
-          "forfeit"
+          "surrender"
         ],
         "examCount": 1,
         "totalExams": 33,
@@ -31367,9 +29024,7 @@ const VOCAB_DATABASE = {
         "word": "regulations",
         "pos": "n.",
         "zh": "規章；法規條例",
-        "antonyms": [
-          "nonstandard"
-        ],
+        "antonyms": [],
         "examCount": 4,
         "totalExams": 9,
         "optionCount": 0,
@@ -31390,8 +29045,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "永續的；可持續的",
         "antonyms": [
-          "unsustainable",
-          "destructive"
+          "unsustainable"
         ],
         "examCount": 4,
         "totalExams": 9,
@@ -31413,9 +29067,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "脆弱的；易受衝擊的",
         "antonyms": [
-          "invulnerable",
-          "unsusceptible",
-          "strong"
+          "invulnerable"
         ],
         "examCount": 4,
         "totalExams": 9,
@@ -31455,11 +29107,7 @@ const VOCAB_DATABASE = {
         "word": "barriers",
         "pos": "n.",
         "zh": "障礙；貿易壁壘",
-        "antonyms": [
-          "facilitators",
-          "openings",
-          "gateways"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 9,
         "optionCount": 0,
@@ -31480,8 +29128,7 @@ const VOCAB_DATABASE = {
         "zh": "共識；一致意見",
         "antonyms": [
           "disagreement",
-          "dissent",
-          "discord"
+          "dissent"
         ],
         "examCount": 3,
         "totalExams": 9,
@@ -31542,8 +29189,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "道德的；倫理的",
         "antonyms": [
-          "unethical",
-          "wrong"
+          "unethical"
         ],
         "examCount": 3,
         "totalExams": 9,
@@ -31564,8 +29210,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "順從；合規（遵守法規）",
         "antonyms": [
-          "nonconformity",
-          "noncompliance"
+          "noncompliance",
+          "defiance"
         ],
         "examCount": 3,
         "totalExams": 9,
@@ -31585,10 +29231,7 @@ const VOCAB_DATABASE = {
         "word": "nuances",
         "pos": "n.",
         "zh": "細微差別；語氣差異",
-        "antonyms": [
-          "generalities",
-          "simplifications"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 9,
         "optionCount": 2,
@@ -31607,11 +29250,7 @@ const VOCAB_DATABASE = {
         "word": "pandemic",
         "pos": "adj.",
         "zh": "大流行的；普遍的；全世界的",
-        "antonyms": [
-          "endemic",
-          "ecdemic",
-          "specific"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 9,
         "optionCount": 2,
@@ -31631,9 +29270,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "透明公開的；顯而易見的",
         "antonyms": [
-          "opaque",
-          "thick",
-          "crooked"
+          "opaque"
         ],
         "examCount": 3,
         "totalExams": 9,
@@ -31653,11 +29290,7 @@ const VOCAB_DATABASE = {
         "word": "haven",
         "pos": "n.",
         "zh": "港；避難所；安息所",
-        "antonyms": [
-          "hazard",
-          "trap",
-          "danger"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 9,
         "optionCount": 1,
@@ -31677,8 +29310,6 @@ const VOCAB_DATABASE = {
         "pos": "adj./n.",
         "zh": "智力的；知識分子",
         "antonyms": [
-          "physical",
-          "nonintellectual",
           "emotional"
         ],
         "examCount": 3,
@@ -31701,8 +29332,7 @@ const VOCAB_DATABASE = {
         "zh": "詮釋；解讀；口譯",
         "antonyms": [
           "misinterpret",
-          "misunderstand",
-          "obscure"
+          "misunderstand"
         ],
         "examCount": 3,
         "totalExams": 9,
@@ -31744,7 +29374,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "批評；嚴肅評論",
         "antonyms": [
-          "uncritical"
+          "praise",
+          "approval"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -31763,9 +29394,7 @@ const VOCAB_DATABASE = {
         "word": "linguistic",
         "pos": "adj.",
         "zh": "語言的；語言學的",
-        "antonyms": [
-          "nonlinguistic"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 0,
@@ -31844,10 +29473,7 @@ const VOCAB_DATABASE = {
         "word": "ecological",
         "pos": "adj.",
         "zh": "生態的；生態學的",
-        "antonyms": [
-          "unecological",
-          "anti-environmental"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 1,
@@ -31886,7 +29512,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "超載；過載；超過負荷",
         "antonyms": [
-          "underload",
           "relieve",
           "lighten"
         ],
@@ -31908,7 +29533,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "爭議；公開爭論",
         "antonyms": [
-          "uncontroversial"
+          "consensus",
+          "agreement"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -31928,9 +29554,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "大量的；實質性的",
         "antonyms": [
-          "inconsiderable",
-          "inessential",
-          "insubstantial"
+          "insubstantial",
+          "negligible"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -31950,9 +29575,9 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "模稜兩可的；含糊不清的",
         "antonyms": [
-          "unequivocal",
           "unambiguous",
-          "structured"
+          "explicit",
+          "clear"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -31971,11 +29596,7 @@ const VOCAB_DATABASE = {
         "word": "anomaly",
         "pos": "n.",
         "zh": "不規則；反常事物；畸形",
-        "antonyms": [
-          "norm",
-          "standard",
-          "regularity"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 2,
@@ -31994,7 +29615,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "無感情；無興趣；冷漠",
         "antonyms": [
-          "spirited"
+          "enthusiasm",
+          "concern"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32013,9 +29635,7 @@ const VOCAB_DATABASE = {
         "word": "approbation",
         "pos": "n.",
         "zh": "認可；滿意；許可",
-        "antonyms": [
-          "disapprobation"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 2,
@@ -32114,9 +29734,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "附帶的；偶然的；容易發生的",
         "antonyms": [
-          "basic",
-          "essential",
-          "antecedent"
+          "basic"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32179,8 +29797,7 @@ const VOCAB_DATABASE = {
         "zh": "晦澀難懂的；默默無聞的；掩蓋",
         "antonyms": [
           "clear",
-          "comprehensible",
-          "unconcealed"
+          "obvious"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32199,11 +29816,7 @@ const VOCAB_DATABASE = {
         "word": "oppression",
         "pos": "n.",
         "zh": "壓抑；沉悶；壓迫手段",
-        "antonyms": [
-          "freedom",
-          "liberation",
-          "justice"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 2,
@@ -32222,9 +29835,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "樂觀的",
         "antonyms": [
-          "pessimistic",
-          "negative",
-          "neutral"
+          "pessimistic"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32244,7 +29855,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "堅持；固執；持續",
         "antonyms": [
-          "caducous"
+          "cease",
+          "discontinue"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32263,11 +29875,7 @@ const VOCAB_DATABASE = {
         "word": "plight",
         "pos": "n.",
         "zh": "困境；窘境；宣誓",
-        "antonyms": [
-          "blessing",
-          "prosperity",
-          "fortune"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 2,
@@ -32286,9 +29894,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "極深的；深厚的；深刻的",
         "antonyms": [
-          "superficial",
-          "mild",
-          "insignificant"
+          "superficial"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32307,9 +29913,7 @@ const VOCAB_DATABASE = {
         "word": "sarcastic",
         "pos": "adj.",
         "zh": "諷刺的；譏諷的",
-        "antonyms": [
-          "unsarcastic"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 2,
@@ -32328,7 +29932,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "標準化的；標準的；定型的",
         "antonyms": [
-          "nonstandard",
           "irreplaceable"
         ],
         "examCount": 2,
@@ -32350,7 +29953,7 @@ const VOCAB_DATABASE = {
         "zh": "表面；外表；表面的",
         "antonyms": [
           "profound",
-          "significant"
+          "thorough"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32411,7 +30014,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "豐富；充足；大量",
         "antonyms": [
-          "scarcity"
+          "scarcity",
+          "shortage"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32432,8 +30036,7 @@ const VOCAB_DATABASE = {
         "zh": "易接近；可進入；可及性; 可達性; 可接近性; 吸溼性",
         "antonyms": [
           "inaccessibility",
-          "unavailability",
-          "unapproachability"
+          "unavailability"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32452,9 +30055,7 @@ const VOCAB_DATABASE = {
         "word": "accommodate",
         "pos": "v.",
         "zh": "使適應；調和；通融",
-        "antonyms": [
-          "disoblige"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 1,
@@ -32494,8 +30095,7 @@ const VOCAB_DATABASE = {
         "zh": "有偏見的；邊緣的",
         "antonyms": [
           "impartial",
-          "parallel",
-          "perpendicular"
+          "parallel"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32516,8 +30116,7 @@ const VOCAB_DATABASE = {
         "zh": "傳統的；習慣的；約定的",
         "antonyms": [
           "unconventional",
-          "unorthodox",
-          "nuclear"
+          "unorthodox"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32537,9 +30136,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "決定性的；堅定的；果斷的",
         "antonyms": [
-          "indecisive",
-          "indefinite",
-          "noncrucial"
+          "indecisive"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32559,8 +30156,8 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "故意地",
         "antonyms": [
-          "unintentionally",
-          "accidentally"
+          "accidentally",
+          "unintentionally"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32580,8 +30177,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "喜歡家庭生活的; （指動物）被馴養了的；馴化( domesticate的過去式和過去分詞 )",
         "antonyms": [
-          "wild",
-          "undomestic"
+          "wild"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32602,8 +30198,7 @@ const VOCAB_DATABASE = {
         "zh": "佔優勢的；支配的；優性的",
         "antonyms": [
           "subordinate",
-          "recessive",
-          "infrequent"
+          "recessive"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32624,8 +30219,7 @@ const VOCAB_DATABASE = {
         "zh": "提升；增強",
         "antonyms": [
           "diminish",
-          "impair",
-          "worsen"
+          "impair"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32645,7 +30239,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "永恆的；永遠的；不滅的",
         "antonyms": [
-          "impermanent",
           "short"
         ],
         "examCount": 2,
@@ -32722,7 +30315,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不可避免的；必然發生的",
         "antonyms": [
-          "evitable",
           "unpredictable"
         ],
         "examCount": 2,
@@ -32742,9 +30334,7 @@ const VOCAB_DATABASE = {
         "word": "limitations",
         "pos": "n.",
         "zh": "侷限性；（限制）因素；邊界（limitation的複數形式）",
-        "antonyms": [
-          "derestrict"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 1,
@@ -32764,8 +30354,7 @@ const VOCAB_DATABASE = {
         "zh": "不好不壞的；通常；平凡的",
         "antonyms": [
           "superior",
-          "extraordinary",
-          "good"
+          "extraordinary"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32784,9 +30373,7 @@ const VOCAB_DATABASE = {
         "word": "modernity",
         "pos": "n.",
         "zh": "現代性；現代狀態；現代東西",
-        "antonyms": [
-          "nonmodern"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 1,
@@ -32804,11 +30391,7 @@ const VOCAB_DATABASE = {
         "word": "niceties",
         "pos": "n.",
         "zh": "微妙( nicety的名詞複數 ); 細微; 細微之處; 細節",
-        "antonyms": [
-          "crudities",
-          "coarsenesses",
-          "essentials"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 1,
@@ -32866,9 +30449,7 @@ const VOCAB_DATABASE = {
         "word": "precedent",
         "pos": "n.",
         "zh": "先例；慣例",
-        "antonyms": [
-          "succeeding"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 1,
@@ -32886,9 +30467,7 @@ const VOCAB_DATABASE = {
         "word": "prioritizes",
         "pos": "v.",
         "zh": "按重要性排列；劃分優先順序( prioritize的第三人稱單數 ); 優先處理",
-        "antonyms": [
-          "posteriority"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 1,
@@ -32908,8 +30487,7 @@ const VOCAB_DATABASE = {
         "zh": "迅速地；輕易地；樂意地",
         "antonyms": [
           "reluctantly",
-          "hesitantly",
-          "grudgingly"
+          "hesitantly"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32928,10 +30506,7 @@ const VOCAB_DATABASE = {
         "word": "refrain",
         "pos": "n.",
         "zh": "重複的話；疊句；副歌",
-        "antonyms": [
-          "act",
-          "consume"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 1,
@@ -32950,9 +30525,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "健康的；強健的；要用力氣的",
         "antonyms": [
-          "frail",
-          "tasteless",
-          "weak"
+          "frail"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -32993,7 +30566,7 @@ const VOCAB_DATABASE = {
         "zh": "抱持懷疑態度的",
         "antonyms": [
           "credulous",
-          "trustful"
+          "convinced"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -33014,8 +30587,7 @@ const VOCAB_DATABASE = {
         "zh": "深思；推測；投機",
         "antonyms": [
           "verify",
-          "prove",
-          "ascertain"
+          "prove"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -33056,7 +30628,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可疑的；多疑的；懷疑的",
         "antonyms": [
-          "trustful",
           "unquestionable"
         ],
         "examCount": 2,
@@ -33076,9 +30647,7 @@ const VOCAB_DATABASE = {
         "word": "swayed",
         "pos": "v.",
         "zh": "（使）搖擺；（使）搖動( sway的過去式和過去分詞 ); 影響、改變…的觀點[行動]",
-        "antonyms": [
-          "unswayed"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 1,
@@ -33098,8 +30667,7 @@ const VOCAB_DATABASE = {
         "zh": "有改革能力的；起改造作用的",
         "antonyms": [
           "stagnant",
-          "conservative",
-          "unchanging"
+          "conservative"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -33120,8 +30688,7 @@ const VOCAB_DATABASE = {
         "zh": "暗中削弱；破壞（基礎）",
         "antonyms": [
           "strengthen",
-          "bolster",
-          "reinforce"
+          "bolster"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -33141,8 +30708,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "活生生的；能活動的；活潑的",
         "antonyms": [
-          "deaden",
-          "unanimated",
           "still"
         ],
         "examCount": 2,
@@ -33163,9 +30728,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "謹慎的；小心的",
         "antonyms": [
-          "brave",
-          "incautious",
-          "immoderate"
+          "brave"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -33205,8 +30768,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "顯示；顯現；展覽品",
         "antonyms": [
-          "concealment",
-          "suppression"
+          "conceal",
+          "hide"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -33225,11 +30788,7 @@ const VOCAB_DATABASE = {
         "word": "hypothesis",
         "pos": "n.",
         "zh": "假說；假設",
-        "antonyms": [
-          "fact",
-          "certainty",
-          "proof"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 0,
@@ -33247,11 +30806,7 @@ const VOCAB_DATABASE = {
         "word": "reconciliation",
         "pos": "n.",
         "zh": "和解；和好；復交",
-        "antonyms": [
-          "estrangement",
-          "alienation",
-          "hostility"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 0,
@@ -33271,8 +30826,7 @@ const VOCAB_DATABASE = {
         "zh": "長者；佔優勢的人；上級",
         "antonyms": [
           "inferior",
-          "subscript",
-          "subordinate"
+          "subscript"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -33293,8 +30847,7 @@ const VOCAB_DATABASE = {
         "zh": "在下面；在...的下面",
         "antonyms": [
           "above",
-          "overhead",
-          "atop"
+          "overhead"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -33330,11 +30883,7 @@ const VOCAB_DATABASE = {
         "word": "retrospection",
         "pos": "n.",
         "zh": "回顧；反思過往",
-        "antonyms": [
-          "anticipation",
-          "foresight",
-          "prospection"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -33352,7 +30901,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "自主的；自治的",
         "antonyms": [
-          "unfree",
           "dependent"
         ],
         "examCount": 1,
@@ -33389,9 +30937,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "中立的；不帶立場的",
         "antonyms": [
-          "subjective",
-          "reactive",
-          "aligned"
+          "biased",
+          "partial"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -33410,9 +30957,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "易接近的；可進入的；可使用的",
         "antonyms": [
-          "inaccessible",
-          "incomprehensible",
-          "unavailable"
+          "inaccessible"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -33430,11 +30975,7 @@ const VOCAB_DATABASE = {
         "word": "scrutiny",
         "pos": "n.",
         "zh": "嚴密審查；仔細檢視",
-        "antonyms": [
-          "neglect",
-          "disregard",
-          "inattention"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -33451,9 +30992,7 @@ const VOCAB_DATABASE = {
         "word": "ban",
         "pos": "n.",
         "zh": "禁令；禁止；取締",
-        "antonyms": [
-          "permit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -33470,11 +31009,7 @@ const VOCAB_DATABASE = {
         "word": "nostalgia",
         "pos": "n.",
         "zh": "懷舊；思鄉之情",
-        "antonyms": [
-          "anticipation",
-          "detachment",
-          "indifference"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -33493,8 +31028,7 @@ const VOCAB_DATABASE = {
         "zh": "器官的；有機的；組織的",
         "antonyms": [
           "inorganic",
-          "functional",
-          "unwholesome"
+          "functional"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -33532,7 +31066,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "使失效( neutralize的過去式和過去分詞 ); 抵消; 中和; 使（一個國家）中立化",
         "antonyms": [
-          "positive",
           "negative"
         ],
         "examCount": 1,
@@ -33552,7 +31085,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "& vi. 延期；緩辦；（使）延遲",
         "antonyms": [
-          "expedited",
           "accelerated",
           "advanced"
         ],
@@ -33591,11 +31123,7 @@ const VOCAB_DATABASE = {
         "word": "correlation",
         "pos": "n.",
         "zh": "相關性；相互關聯",
-        "antonyms": [
-          "independence",
-          "disconnection",
-          "divergence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -33631,11 +31159,7 @@ const VOCAB_DATABASE = {
         "word": "dilemmas",
         "pos": "n.",
         "zh": "左右為難( dilemma的複數形式 ); 窘境；困境",
-        "antonyms": [
-          "solutions",
-          "certainties",
-          "resolutions"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -33654,8 +31178,7 @@ const VOCAB_DATABASE = {
         "zh": "制定法律；扮演；頒佈",
         "antonyms": [
           "repeal",
-          "abolish",
-          "rescind"
+          "abolish"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -33673,9 +31196,7 @@ const VOCAB_DATABASE = {
         "word": "equivalent",
         "pos": "n.",
         "zh": "同等物；等價物；相等物",
-        "antonyms": [
-          "unequal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -33693,7 +31214,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "加亮區；精彩場面；加亮",
         "antonyms": [
-          "background"
+          "downplay",
+          "overlook"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -33712,7 +31234,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "使邊緣化；忽略",
         "antonyms": [
-          "empowered",
           "included",
           "integrated"
         ],
@@ -33752,8 +31273,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "複製( replicate的過去式和過去分詞 ); 重複; 再造; 再生",
         "antonyms": [
-          "originated",
-          "diverged",
           "varied"
         ],
         "examCount": 1,
@@ -33772,9 +31291,7 @@ const VOCAB_DATABASE = {
         "word": "rhetoric",
         "pos": "n.",
         "zh": "修辭；華而不實的言辭",
-        "antonyms": [
-          "unrhetorical"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -33791,10 +31308,7 @@ const VOCAB_DATABASE = {
         "word": "rigor",
         "pos": "n.",
         "zh": "嚴格；嚴厲；苛刻",
-        "antonyms": [
-          "invalid",
-          "clement"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -33831,9 +31345,7 @@ const VOCAB_DATABASE = {
         "word": "argumentative",
         "pos": "adj.",
         "zh": "好辯的；引起爭論的；論證式的",
-        "antonyms": [
-          "unargumentative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -33850,11 +31362,7 @@ const VOCAB_DATABASE = {
         "word": "competitors",
         "pos": "n.",
         "zh": "競爭者( competitor的複數形式 ); 對手; 參賽者; 競賽者",
-        "antonyms": [
-          "allies",
-          "partners",
-          "collaborators"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -33871,9 +31379,7 @@ const VOCAB_DATABASE = {
         "word": "consequences",
         "pos": "n.",
         "zh": "後果；連帶影響",
-        "antonyms": [
-          "inconsequence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -33909,11 +31415,7 @@ const VOCAB_DATABASE = {
         "word": "exploration",
         "pos": "n.",
         "zh": "探險；踏勘；探測",
-        "antonyms": [
-          "avoidance",
-          "neglect",
-          "ignorance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -33930,9 +31432,7 @@ const VOCAB_DATABASE = {
         "word": "fading",
         "pos": "n.",
         "zh": "衰落；褪色",
-        "antonyms": [
-          "unfading"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -33949,9 +31449,7 @@ const VOCAB_DATABASE = {
         "word": "innovation",
         "pos": "n.",
         "zh": "改革；創新；創新",
-        "antonyms": [
-          "novation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -33986,7 +31484,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "保存；保護（免於破壞）",
         "antonyms": [
-          "discontinue"
+          "destroy",
+          "neglect"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -34004,9 +31503,7 @@ const VOCAB_DATABASE = {
         "word": "urgent",
         "pos": "adj.",
         "zh": "緊急的；急迫的；催逼的",
-        "antonyms": [
-          "beseeching"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -34025,8 +31522,7 @@ const VOCAB_DATABASE = {
         "zh": "減少；減輕；減弱",
         "antonyms": [
           "accelerate",
-          "aggravate",
-          "amplify"
+          "aggravate"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -34044,11 +31540,7 @@ const VOCAB_DATABASE = {
         "word": "abdication",
         "pos": "n.",
         "zh": "遜位；棄權；辭職",
-        "antonyms": [
-          "coronation",
-          "accession",
-          "usurpation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34065,10 +31557,7 @@ const VOCAB_DATABASE = {
         "word": "abound",
         "pos": "v.",
         "zh": "大量存在；富於；充滿",
-        "antonyms": [
-          "scarce",
-          "scarcity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34106,8 +31595,7 @@ const VOCAB_DATABASE = {
         "zh": "心不在焉的；健忘的",
         "antonyms": [
           "attentive",
-          "alert",
-          "mindful"
+          "alert"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -34126,9 +31614,7 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "心不在焉",
         "antonyms": [
-          "attentively",
-          "alertly",
-          "mindfully"
+          "attentively"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -34203,11 +31689,7 @@ const VOCAB_DATABASE = {
         "word": "acclamation",
         "pos": "n.",
         "zh": "歡呼；稱讚；喝彩",
-        "antonyms": [
-          "criticism",
-          "condemnation",
-          "denunciation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34224,9 +31706,7 @@ const VOCAB_DATABASE = {
         "word": "accomplishments",
         "pos": "n.",
         "zh": "造詣",
-        "antonyms": [
-          "nonaccomplishments"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34262,9 +31742,7 @@ const VOCAB_DATABASE = {
         "word": "accusations",
         "pos": "n.",
         "zh": "指責( accusation的複數形式 ); 指控; 控告; （被告發、控告的）罪名",
-        "antonyms": [
-          "inquisitorial"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34281,9 +31759,7 @@ const VOCAB_DATABASE = {
         "word": "acquiescence",
         "pos": "n.",
         "zh": "默許；預設；默許",
-        "antonyms": [
-          "dissent"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34301,8 +31777,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "活化；啟用；活化; 活化作用; 啟用; 啟用作用",
         "antonyms": [
-          "inactivation",
-          "deactivation"
+          "inactivation"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -34320,9 +31795,7 @@ const VOCAB_DATABASE = {
         "word": "admiration",
         "pos": "n.",
         "zh": "讚賞；欽佩；引人讚賞的物件",
-        "antonyms": [
-          "disesteem"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34339,11 +31812,7 @@ const VOCAB_DATABASE = {
         "word": "adversity",
         "pos": "n.",
         "zh": "逆境；不幸；災禍",
-        "antonyms": [
-          "prosperity",
-          "fortune",
-          "success"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34360,9 +31829,7 @@ const VOCAB_DATABASE = {
         "word": "agony",
         "pos": "n.",
         "zh": "極大的痛苦；掙扎；瀕死苦悶; 劇痛",
-        "antonyms": [
-          "antagonist"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34400,7 +31867,6 @@ const VOCAB_DATABASE = {
         "zh": "對齊的；均衡的",
         "antonyms": [
           "skew",
-          "nonaligned",
           "crooked"
         ],
         "examCount": 1,
@@ -34419,9 +31885,7 @@ const VOCAB_DATABASE = {
         "word": "alleviated",
         "pos": "v.",
         "zh": "減輕（alleviate的過去分詞）；使…緩和",
-        "antonyms": [
-          "unmitigated"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34438,9 +31902,7 @@ const VOCAB_DATABASE = {
         "word": "ambition",
         "pos": "n.",
         "zh": "野心；志向",
-        "antonyms": [
-          "unambitious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34458,7 +31920,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "（馬）緩行；從容漫步；（馬的）緩行步態",
         "antonyms": [
-          "sprinting",
           "rushing",
           "dashing"
         ],
@@ -34512,11 +31973,7 @@ const VOCAB_DATABASE = {
         "word": "anarchists",
         "pos": "n.",
         "zh": "無政府主義者( anarchist的複數形式 )",
-        "antonyms": [
-          "authoritarians",
-          "statists",
-          "conformists"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34533,10 +31990,7 @@ const VOCAB_DATABASE = {
         "word": "animation",
         "pos": "n.",
         "zh": "活潑；生氣；激勵",
-        "antonyms": [
-          "spiritless",
-          "dull"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34553,11 +32007,7 @@ const VOCAB_DATABASE = {
         "word": "animus",
         "pos": "n.",
         "zh": "基本態度；敵意；意向",
-        "antonyms": [
-          "goodwill",
-          "amity",
-          "affection"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34574,9 +32024,7 @@ const VOCAB_DATABASE = {
         "word": "anonymity",
         "pos": "n.",
         "zh": "匿名；姓氏不明；匿名信件",
-        "antonyms": [
-          "onymous"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34593,11 +32041,7 @@ const VOCAB_DATABASE = {
         "word": "antipathy",
         "pos": "n.",
         "zh": "厭惡；反感；反感",
-        "antonyms": [
-          "sympathy",
-          "affinity",
-          "affection"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34614,9 +32058,7 @@ const VOCAB_DATABASE = {
         "word": "apparel",
         "pos": "n.",
         "zh": "衣服；外表；使穿衣",
-        "antonyms": [
-          "undress"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34633,11 +32075,7 @@ const VOCAB_DATABASE = {
         "word": "appeasement",
         "pos": "n.",
         "zh": "撫慰；緩解；平息",
-        "antonyms": [
-          "provocation",
-          "agitation",
-          "escalation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34673,11 +32111,7 @@ const VOCAB_DATABASE = {
         "word": "apprehension",
         "pos": "n.",
         "zh": "理解；憂懼；逮捕",
-        "antonyms": [
-          "confidence",
-          "calmness",
-          "assurance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34695,9 +32129,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "惴惴不安的；敏悟的；知曉的",
         "antonyms": [
-          "unperceptive",
-          "easy",
-          "unafraid"
+          "easy"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -34715,11 +32147,7 @@ const VOCAB_DATABASE = {
         "word": "appropriation",
         "pos": "n.",
         "zh": "撥用；挪用；撥款",
-        "antonyms": [
-          "restitution",
-          "return",
-          "relinquishment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34736,9 +32164,7 @@ const VOCAB_DATABASE = {
         "word": "arbitrary",
         "pos": "adj.",
         "zh": "任意的；武斷專斷的",
-        "antonyms": [
-          "nonarbitrary"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34794,8 +32220,7 @@ const VOCAB_DATABASE = {
         "zh": "把...存檔；檔案館；檔案檔案",
         "antonyms": [
           "discard",
-          "delete",
-          "purge"
+          "delete"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -34813,9 +32238,7 @@ const VOCAB_DATABASE = {
         "word": "arrogance",
         "pos": "n.",
         "zh": "傲慢態度；自大",
-        "antonyms": [
-          "servility"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34832,9 +32255,7 @@ const VOCAB_DATABASE = {
         "word": "aspiring",
         "pos": "adj.",
         "zh": "有抱負的；有志氣的",
-        "antonyms": [
-          "unambitious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34851,11 +32272,7 @@ const VOCAB_DATABASE = {
         "word": "atrocity",
         "pos": "n.",
         "zh": "殘暴；兇惡；暴行",
-        "antonyms": [
-          "kindness",
-          "mercy",
-          "benevolence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34872,9 +32289,7 @@ const VOCAB_DATABASE = {
         "word": "attain",
         "pos": "v.",
         "zh": "達到；獲得；達到",
-        "antonyms": [
-          "loser"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34892,7 +32307,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "出席；出席的人數；照料",
         "antonyms": [
-          "nonattendance"
+          "absence"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -34931,8 +32346,7 @@ const VOCAB_DATABASE = {
         "zh": "嚴峻的；禁慾的；簡樸的",
         "antonyms": [
           "fancy",
-          "indulgent",
-          "gluttonous"
+          "indulgent"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -34950,9 +32364,7 @@ const VOCAB_DATABASE = {
         "word": "avant-garde",
         "pos": "n.",
         "zh": "先鋒派；前衛派",
-        "antonyms": [
-          "unoriginal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -34971,7 +32383,6 @@ const VOCAB_DATABASE = {
         "zh": "-K；笨拙地；無技巧地",
         "antonyms": [
           "gracefully",
-          "skillfully",
           "effortlessly"
         ],
         "examCount": 1,
@@ -34992,8 +32403,7 @@ const VOCAB_DATABASE = {
         "zh": "連續猛打（尤其指婦女），猛擊；麵糊（食物），擊球員，打擊手",
         "antonyms": [
           "protect",
-          "shield",
-          "caress"
+          "shield"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35033,8 +32443,7 @@ const VOCAB_DATABASE = {
         "zh": "善意的；慈善的",
         "antonyms": [
           "unkind",
-          "stingy",
-          "uncharitable"
+          "stingy"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35052,11 +32461,7 @@ const VOCAB_DATABASE = {
         "word": "binge",
         "pos": "n.",
         "zh": "狂鬧；狂歡；binged",
-        "antonyms": [
-          "abstinence",
-          "moderation",
-          "fast"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35074,9 +32479,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "把（某人）列入黑名單( blacklist的過去式 )",
         "antonyms": [
-          "whitelisted",
-          "approved",
-          "endorsed"
+          "approved"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35113,11 +32516,7 @@ const VOCAB_DATABASE = {
         "word": "blastoff",
         "pos": "n.",
         "zh": "升空；發射",
-        "antonyms": [
-          "landing",
-          "touchdown",
-          "splashdown"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35134,9 +32533,7 @@ const VOCAB_DATABASE = {
         "word": "blooming",
         "pos": "adj.",
         "zh": "盛開的；噴霜",
-        "antonyms": [
-          "mitigated"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35154,8 +32551,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "抵制；拒絕參加( boycott的過去式和過去分詞 )",
         "antonyms": [
-          "patronize",
-          "patronise"
+          "patronize"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35173,9 +32569,7 @@ const VOCAB_DATABASE = {
         "word": "brokering",
         "pos": "v.",
         "zh": "做掮客（或中人等）( broker的現在分詞 ); 作為權力經紀人進行談判; 以中間人等身份安排…",
-        "antonyms": [
-          "rich"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35194,8 +32588,7 @@ const VOCAB_DATABASE = {
         "zh": "結結巴巴地說；犯大錯；踉蹌",
         "antonyms": [
           "excel",
-          "succeed",
-          "glide"
+          "succeed"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35286,8 +32679,7 @@ const VOCAB_DATABASE = {
         "zh": "偶然的；不經意的；便裝的",
         "antonyms": [
           "concerned",
-          "planned",
-          "formal"
+          "planned"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35306,7 +32698,6 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "慎重地",
         "antonyms": [
-          "incautiously",
           "carelessly"
         ],
         "examCount": 1,
@@ -35325,9 +32716,7 @@ const VOCAB_DATABASE = {
         "word": "cavalier",
         "pos": "n.",
         "zh": "騎士；騎手",
-        "antonyms": [
-          "submissive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35402,8 +32791,7 @@ const VOCAB_DATABASE = {
         "zh": "強制；強迫；coerced",
         "antonyms": [
           "persuade",
-          "entice",
-          "allow"
+          "entice"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35440,9 +32828,7 @@ const VOCAB_DATABASE = {
         "word": "collapsed",
         "pos": "adj.",
         "zh": "倒塌的；暴跌的；收縮的",
-        "antonyms": [
-          "noncollapsible"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35460,9 +32846,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "與…戰鬥( combat的現在分詞 ); 與…鬥爭; 防止; 減輕",
         "antonyms": [
-          "supporting",
-          "aiding",
-          "surrendering"
+          "supporting"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35482,7 +32866,6 @@ const VOCAB_DATABASE = {
         "zh": "紀念；慶祝( commemorate的過去式和過去分詞 )",
         "antonyms": [
           "forgotten",
-          "ignored",
           "neglected"
         ],
         "examCount": 1,
@@ -35538,8 +32921,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "能共處的；可並立的；適合的",
         "antonyms": [
-          "incompatible",
-          "immiscible"
+          "incompatible"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35558,8 +32940,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "令人信服的；極具說服力的",
         "antonyms": [
-          "powerless",
-          "dissuasive"
+          "powerless"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35596,11 +32977,7 @@ const VOCAB_DATABASE = {
         "word": "complement",
         "pos": "v./n.",
         "zh": "互補；相輔相成",
-        "antonyms": [
-          "clash",
-          "contradict",
-          "detract"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35618,8 +32995,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "補充的；補足的；補足的",
         "antonyms": [
-          "synonymous",
-          "subtractive"
+          "synonymous"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35637,9 +33013,7 @@ const VOCAB_DATABASE = {
         "word": "completion",
         "pos": "n.",
         "zh": "完成；完井；結束",
-        "antonyms": [
-          "open"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35674,7 +33048,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "順從的；屈從的；適用於",
         "antonyms": [
-          "defiant"
+          "defiant",
+          "noncompliant"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35692,9 +33067,7 @@ const VOCAB_DATABASE = {
         "word": "complication",
         "pos": "n.",
         "zh": "複雜化；複雜情況；併發症",
-        "antonyms": [
-          "simplify"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35712,7 +33085,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "稱讚；恭維；敬意",
         "antonyms": [
-          "uncomplimentary"
+          "insult",
+          "criticism"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35730,11 +33104,7 @@ const VOCAB_DATABASE = {
         "word": "comprehend",
         "pos": "v.",
         "zh": "理解；包括；comprehended",
-        "antonyms": [
-          "incomprehensible",
-          "incomprehension",
-          "noncomprehensive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35771,9 +33141,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "隱蔽的；隱匿的",
         "antonyms": [
-          "show",
-          "visible",
-          "unconcealed"
+          "visible"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35791,11 +33159,7 @@ const VOCAB_DATABASE = {
         "word": "concession",
         "pos": "n.",
         "zh": "特許；讓步；認可",
-        "antonyms": [
-          "refusal",
-          "denial",
-          "resistance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35813,8 +33177,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "將（尤指通常不相配合的）成分混合成某物( concoct的過去式和過去分詞 ); 調製; 編造; 捏造",
         "antonyms": [
-          "verified",
-          "dismantled",
           "separated"
         ],
         "examCount": 1,
@@ -35833,9 +33195,7 @@ const VOCAB_DATABASE = {
         "word": "concord",
         "pos": "n.",
         "zh": "一致；和睦；協定",
-        "antonyms": [
-          "disagree"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35852,11 +33212,7 @@ const VOCAB_DATABASE = {
         "word": "concordance",
         "pos": "n.",
         "zh": "調和；一致；用語索引",
-        "antonyms": [
-          "discord",
-          "disagreement",
-          "conflict"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35873,11 +33229,7 @@ const VOCAB_DATABASE = {
         "word": "condemned",
         "pos": "adj.",
         "zh": "已被定罪的；定了罪的人用的",
-        "antonyms": [
-          "acquitted",
-          "exonerated",
-          "praised"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35894,9 +33246,7 @@ const VOCAB_DATABASE = {
         "word": "condemning",
         "pos": "v.",
         "zh": "廢品率",
-        "antonyms": [
-          "exculpatory"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35914,9 +33264,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "容忍；寬恕；原諒( condone的過去式和過去分詞 )",
         "antonyms": [
-          "condemned",
-          "censured",
-          "punished"
+          "condemned"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35934,10 +33282,7 @@ const VOCAB_DATABASE = {
         "word": "conduit",
         "pos": "n.",
         "zh": "導管；水管；溝渠",
-        "antonyms": [
-          "barrier",
-          "obstruction"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -35972,9 +33317,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "被限制的；狹窄的；在分娩中的",
         "antonyms": [
-          "free",
-          "invasive",
-          "unconfined"
+          "invasive"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -35992,9 +33335,7 @@ const VOCAB_DATABASE = {
         "word": "confiscated",
         "pos": "v.",
         "zh": "沒收；充公( confiscate的過去式和過去分詞 )",
-        "antonyms": [
-          "won"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36013,8 +33354,7 @@ const VOCAB_DATABASE = {
         "zh": "遵照；適合；一致",
         "antonyms": [
           "nonconformity",
-          "noncompliance",
-          "nonconformism"
+          "noncompliance"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -36033,7 +33373,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "困惑的；混亂的",
         "antonyms": [
-          "unperplexed",
           "coherent",
           "oriented"
         ],
@@ -36053,11 +33392,7 @@ const VOCAB_DATABASE = {
         "word": "conjecture",
         "pos": "n.",
         "zh": "推測；猜想；揣摩",
-        "antonyms": [
-          "fact",
-          "proof",
-          "certainty"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36074,11 +33409,7 @@ const VOCAB_DATABASE = {
         "word": "conjectured",
         "pos": "v.",
         "zh": "推測；猜測；猜想( conjecture的過去式和過去分詞 )",
-        "antonyms": [
-          "verified",
-          "proved",
-          "knew"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36095,9 +33426,7 @@ const VOCAB_DATABASE = {
         "word": "connotations",
         "pos": "n.",
         "zh": "含義( connotation的複數形式 ); 隱含意義; 言外之意; 內含",
-        "antonyms": [
-          "denotations"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36115,8 +33444,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有責任心的；負責的；本著良心的",
         "antonyms": [
-          "careless",
-          "unconscientious"
+          "careless"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -36135,8 +33463,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "神聖的；被視為神聖的；把…奉為神聖",
         "antonyms": [
-          "desecrate",
-          "desecrated",
           "unholy"
         ],
         "examCount": 1,
@@ -36173,7 +33499,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "蜜餞；果醬；儲存",
         "antonyms": [
-          "waste"
+          "waste",
+          "squander"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -36191,11 +33518,7 @@ const VOCAB_DATABASE = {
         "word": "consternation",
         "pos": "n.",
         "zh": "驚愕；恐怖；驚惶失措",
-        "antonyms": [
-          "composure",
-          "serenity",
-          "assurance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36231,9 +33554,7 @@ const VOCAB_DATABASE = {
         "word": "constraining",
         "pos": "v.",
         "zh": "強迫( constrain的現在分詞 ); 強使; 限制; 約束",
-        "antonyms": [
-          "unrestrictive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36250,9 +33571,7 @@ const VOCAB_DATABASE = {
         "word": "constriction",
         "pos": "n.",
         "zh": "壓縮；收縮；緊壓的感覺",
-        "antonyms": [
-          "loose"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36288,9 +33607,7 @@ const VOCAB_DATABASE = {
         "word": "contested",
         "pos": "v.",
         "zh": "爭奪；競爭( contest的過去式和過去分詞 ); 爭辯；提出異議",
-        "antonyms": [
-          "uncontested"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36343,11 +33660,7 @@ const VOCAB_DATABASE = {
         "word": "contradiction",
         "pos": "n.",
         "zh": "反駁；矛盾；矛盾",
-        "antonyms": [
-          "agreement",
-          "consistency",
-          "harmony"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36364,11 +33677,7 @@ const VOCAB_DATABASE = {
         "word": "contradictions",
         "pos": "n.",
         "zh": "矛盾( contradiction的名詞複數 ); 否認；反駁",
-        "antonyms": [
-          "agreements",
-          "consistencies",
-          "harmonies"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36385,9 +33694,7 @@ const VOCAB_DATABASE = {
         "word": "contraption",
         "pos": "n.",
         "zh": "奇妙的裝置；稀奇古怪的玩意兒；新發明的玩意兒",
-        "antonyms": [
-          "inconvenient"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36423,9 +33730,7 @@ const VOCAB_DATABASE = {
         "word": "converged",
         "pos": "adj.",
         "zh": "收斂的；聚合的",
-        "antonyms": [
-          "diverge"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36461,11 +33766,7 @@ const VOCAB_DATABASE = {
         "word": "conveyed",
         "pos": "v.",
         "zh": "運輸( convey的過去式和過去分詞 ); 運送; 輸送; 表達",
-        "antonyms": [
-          "inexpressible",
-          "nonconductive",
-          "insulator"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36482,9 +33783,7 @@ const VOCAB_DATABASE = {
         "word": "convict",
         "pos": "n.",
         "zh": "囚犯；罪犯；宣告有罪",
-        "antonyms": [
-          "acquit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36520,11 +33819,7 @@ const VOCAB_DATABASE = {
         "word": "coterie",
         "pos": "n.",
         "zh": "同人；圈內人；小集團",
-        "antonyms": [
-          "outsiders",
-          "public",
-          "masses"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36577,11 +33872,7 @@ const VOCAB_DATABASE = {
         "word": "crumbles",
         "pos": "n.",
         "zh": "酥皮水果甜點( crumble的名詞複數 )；（把…）弄碎；（使）碎成細屑( crumble的第三人稱單數 ); 衰落; 坍塌; 損壞",
-        "antonyms": [
-          "solidifies",
-          "strengthens",
-          "endures"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36615,11 +33906,7 @@ const VOCAB_DATABASE = {
         "word": "culminated",
         "pos": "v.",
         "zh": "達到極點( culminate的過去式和過去分詞 )",
-        "antonyms": [
-          "began",
-          "commenced",
-          "initiated"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36636,9 +33923,7 @@ const VOCAB_DATABASE = {
         "word": "curiosity",
         "pos": "n.",
         "zh": "好奇心；新奇的事物；珍品",
-        "antonyms": [
-          "incurious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36657,8 +33942,7 @@ const VOCAB_DATABASE = {
         "zh": "控制論的；控制論的",
         "antonyms": [
           "organic",
-          "biological",
-          "natural"
+          "biological"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -36695,8 +33979,7 @@ const VOCAB_DATABASE = {
         "zh": "用水壩阻止（dam的過去式與過去分詞形式）",
         "antonyms": [
           "released",
-          "drained",
-          "unleashed"
+          "drained"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -36750,9 +34033,7 @@ const VOCAB_DATABASE = {
         "word": "decasualize",
         "pos": "n.",
         "zh": "減少臨時工人；解僱臨時工人",
-        "antonyms": [
-          "casualize"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36769,9 +34050,7 @@ const VOCAB_DATABASE = {
         "word": "deceive",
         "pos": "v.",
         "zh": "欺騙；行騙；deceived",
-        "antonyms": [
-          "undeceive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36788,11 +34067,7 @@ const VOCAB_DATABASE = {
         "word": "decoration",
         "pos": "n.",
         "zh": "裝飾；裝飾品",
-        "antonyms": [
-          "plainness",
-          "simplicity",
-          "austerity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36829,9 +34104,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "（使）縮短；減小；減少( decrease的過去式和過去分詞 )",
         "antonyms": [
-          "increase",
-          "increased",
-          "increment"
+          "increase"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -36871,8 +34144,7 @@ const VOCAB_DATABASE = {
         "zh": "非刑事化；decriminalized；decriminalizing",
         "antonyms": [
           "outlaw",
-          "criminalize",
-          "criminalise"
+          "criminalize"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -36890,11 +34162,7 @@ const VOCAB_DATABASE = {
         "word": "dedication",
         "pos": "n.",
         "zh": "奉獻；獻身；獻辭",
-        "antonyms": [
-          "apathy",
-          "neglect",
-          "indifference"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36911,9 +34179,7 @@ const VOCAB_DATABASE = {
         "word": "deduce",
         "pos": "v.",
         "zh": "推論；演繹出；推斷",
-        "antonyms": [
-          "inductive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -36950,8 +34216,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "防衛的；防備用的；自衛的",
         "antonyms": [
-          "offensive",
-          "unapologetic"
+          "offensive"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -36969,11 +34234,7 @@ const VOCAB_DATABASE = {
         "word": "delegate",
         "pos": "n.",
         "zh": "代表；委派...為代表",
-        "antonyms": [
-          "retain",
-          "centralize",
-          "monopolize"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37011,8 +34272,7 @@ const VOCAB_DATABASE = {
         "zh": "可嘆的；悲慘的；悽慘的",
         "antonyms": [
           "good",
-          "superior",
-          "right"
+          "superior"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -37030,9 +34290,7 @@ const VOCAB_DATABASE = {
         "word": "deportation",
         "pos": "n.",
         "zh": "驅逐出境；放逐；遞解出境",
-        "antonyms": [
-          "repatriate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37049,9 +34307,7 @@ const VOCAB_DATABASE = {
         "word": "depress",
         "pos": "v.",
         "zh": "使沮喪；壓低；降低",
-        "antonyms": [
-          "elate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37069,7 +34325,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "沮喪的；降低的；抑鬱的",
         "antonyms": [
-          "elate",
           "high",
           "thick"
         ],
@@ -37091,7 +34346,6 @@ const VOCAB_DATABASE = {
         "zh": "壓抑的；壓下的；沉悶的",
         "antonyms": [
           "cheerful",
-          "uplifting",
           "elated"
         ],
         "examCount": 1,
@@ -37130,8 +34384,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "使麻木不仁；使不敏感；脫敏[感]",
         "antonyms": [
-          "sensitize",
-          "sensitise"
+          "sensitize"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -37151,8 +34404,7 @@ const VOCAB_DATABASE = {
         "zh": "去汙名化",
         "antonyms": [
           "stigmatize",
-          "shame",
-          "vilify"
+          "shame"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -37190,11 +34442,7 @@ const VOCAB_DATABASE = {
         "word": "detection",
         "pos": "n.",
         "zh": "發現；察覺；探測",
-        "antonyms": [
-          "concealment",
-          "overlook",
-          "omission"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37211,10 +34459,7 @@ const VOCAB_DATABASE = {
         "word": "deterioration",
         "pos": "n.",
         "zh": "惡化；衰退；退化",
-        "antonyms": [
-          "recuperate",
-          "better"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37232,8 +34477,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "憎惡；嫌惡；痛恨( detest的過去式和過去分詞 )",
         "antonyms": [
-          "love",
-          "loved"
+          "love"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -37270,11 +34514,7 @@ const VOCAB_DATABASE = {
         "word": "devastation",
         "pos": "n.",
         "zh": "毀壞",
-        "antonyms": [
-          "restoration",
-          "preservation",
-          "construction"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37292,8 +34532,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "區別；區分；differentiated",
         "antonyms": [
-          "integrate",
-          "dedifferentiate"
+          "integrate"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -37311,10 +34550,7 @@ const VOCAB_DATABASE = {
         "word": "dignitaries",
         "pos": "n.",
         "zh": "顯要人物；權貴( dignitary的名詞複數 )",
-        "antonyms": [
-          "commoners",
-          "subordinates"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37406,7 +34642,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "丟棄；拋棄；墊牌",
         "antonyms": [
-          "card"
+          "keep",
+          "retain"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -37482,9 +34719,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "不喜歡；厭惡( dislike的過去式和過去分詞 )",
         "antonyms": [
-          "like",
-          "liked",
-          "liking"
+          "like"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -37502,9 +34737,7 @@ const VOCAB_DATABASE = {
         "word": "dismay",
         "pos": "n.",
         "zh": "沮喪；使驚愕；使氣餒",
-        "antonyms": [
-          "elate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37522,8 +34755,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "輕視的",
         "antonyms": [
-          "interested",
-          "acceptive"
+          "interested"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -37542,7 +34774,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "處理；排列；佈置",
         "antonyms": [
-          "indispose",
           "disqualify"
         ],
         "examCount": 1,
@@ -37581,9 +34812,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "擾亂；顛覆（產業/秩序）",
         "antonyms": [
-          "stabilize",
-          "maintain",
-          "harmonize"
+          "stabilize"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -37603,7 +34832,6 @@ const VOCAB_DATABASE = {
         "zh": "使混亂；擾亂( disrupt的現在分詞 )",
         "antonyms": [
           "stabilizing",
-          "maintaining",
           "preserving"
         ],
         "examCount": 1,
@@ -37622,11 +34850,7 @@ const VOCAB_DATABASE = {
         "word": "dissemination",
         "pos": "n.",
         "zh": "散播；傳播；普及",
-        "antonyms": [
-          "suppression",
-          "concealment",
-          "containment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37643,10 +34867,7 @@ const VOCAB_DATABASE = {
         "word": "dissent",
         "pos": "n.",
         "zh": "異議；持異議；不同意",
-        "antonyms": [
-          "assent",
-          "agree"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37663,11 +34884,7 @@ const VOCAB_DATABASE = {
         "word": "dripping",
         "pos": "n.",
         "zh": "滴；滴下物；水滴",
-        "antonyms": [
-          "pouring",
-          "gushing",
-          "flooding"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37684,9 +34901,7 @@ const VOCAB_DATABASE = {
         "word": "droves",
         "pos": "n.",
         "zh": "人群",
-        "antonyms": [
-          "attract"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37704,8 +34919,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "動態變化的；充滿活力的",
         "antonyms": [
-          "undynamic",
-          "stative"
+          "static"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -37723,11 +34937,7 @@ const VOCAB_DATABASE = {
         "word": "ecstasy",
         "pos": "n.",
         "zh": "狂喜；心醉神迷；忘形",
-        "antonyms": [
-          "misery",
-          "agony",
-          "despair"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37745,7 +34955,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有效的；靈驗的",
         "antonyms": [
-          "inefficacious",
           "ineffective"
         ],
         "examCount": 1,
@@ -37784,7 +34993,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "容易的；不費力氣的",
         "antonyms": [
-          "effortful",
           "difficult"
         ],
         "examCount": 1,
@@ -37804,7 +35012,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "平等主義的；平等主義",
         "antonyms": [
-          "elitist",
           "undemocratic"
         ],
         "examCount": 1,
@@ -37824,8 +35031,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "電力驅動的",
         "antonyms": [
-          "manual",
-          "fuel-powered"
+          "manual"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -37844,8 +35050,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "優雅的；端莊的；高雅的",
         "antonyms": [
-          "inelegant",
-          "ungracious",
           "awkward"
         ],
         "examCount": 1,
@@ -37865,7 +35069,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "提高的",
         "antonyms": [
-          "demote",
           "lower",
           "lowered"
         ],
@@ -37885,9 +35088,7 @@ const VOCAB_DATABASE = {
         "word": "embellish",
         "pos": "v.",
         "zh": "修飾；裝飾；潤色",
-        "antonyms": [
-          "uglify"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37941,9 +35142,7 @@ const VOCAB_DATABASE = {
         "word": "emitted",
         "pos": "adj.",
         "zh": "射出的",
-        "antonyms": [
-          "absorb"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37960,11 +35159,7 @@ const VOCAB_DATABASE = {
         "word": "empathy",
         "pos": "n.",
         "zh": "移情作用；共鳴；移情",
-        "antonyms": [
-          "apathy",
-          "indifference",
-          "callousness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -37981,11 +35176,7 @@ const VOCAB_DATABASE = {
         "word": "encloses",
         "pos": "v.",
         "zh": "（用牆、籬笆等）把…圍起來( enclose的第三人稱單數 ); 把…裝入信封; 附入; （尤指牆、籬笆等 ）圍住",
-        "antonyms": [
-          "opens",
-          "releases",
-          "exposes"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38002,11 +35193,7 @@ const VOCAB_DATABASE = {
         "word": "endemic",
         "pos": "n.",
         "zh": "地方病；某地(或某些人中)流行的；地方的",
-        "antonyms": [
-          "epidemic",
-          "ecdemic",
-          "cosmopolitan"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38023,11 +35210,7 @@ const VOCAB_DATABASE = {
         "word": "endorsement",
         "pos": "n.",
         "zh": "支援；認可；背書",
-        "antonyms": [
-          "rejection",
-          "disapproval",
-          "condemnation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38044,9 +35227,7 @@ const VOCAB_DATABASE = {
         "word": "enlisted",
         "pos": "adj.",
         "zh": "應募入伍的",
-        "antonyms": [
-          "discharge"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38064,8 +35245,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "接著發生；因而產生( ensue的過去式和過去分詞 )",
         "antonyms": [
-          "preceded",
-          "ceased",
           "stopped"
         ],
         "examCount": 1,
@@ -38086,8 +35265,7 @@ const VOCAB_DATABASE = {
         "zh": "牽涉；必然伴隨；需要",
         "antonyms": [
           "exclude",
-          "preclude",
-          "omit"
+          "preclude"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -38107,7 +35285,6 @@ const VOCAB_DATABASE = {
         "zh": "使…成為必要( entail的過去式和過去分詞 ); 需要; 限定繼承; 使必需",
         "antonyms": [
           "excluded",
-          "precluded",
           "omitted"
         ],
         "examCount": 1,
@@ -38145,10 +35322,7 @@ const VOCAB_DATABASE = {
         "word": "epidemic",
         "pos": "n.",
         "zh": "傳染病；流行病；流行的",
-        "antonyms": [
-          "endemic",
-          "ecdemic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38165,11 +35339,7 @@ const VOCAB_DATABASE = {
         "word": "eradication",
         "pos": "n.",
         "zh": "連根拔除；殲滅；消滅",
-        "antonyms": [
-          "preservation",
-          "restoration",
-          "proliferation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38188,8 +35358,7 @@ const VOCAB_DATABASE = {
         "zh": "腐蝕；侵蝕；受腐蝕",
         "antonyms": [
           "strengthen",
-          "fortify",
-          "accumulate"
+          "fortify"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -38207,9 +35376,7 @@ const VOCAB_DATABASE = {
         "word": "erudite",
         "pos": "adj.",
         "zh": "博學的；博學者",
-        "antonyms": [
-          "unscholarly"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38226,9 +35393,7 @@ const VOCAB_DATABASE = {
         "word": "escalated",
         "pos": "v.",
         "zh": "（使）逐步升級( escalate的過去式和過去分詞 ); （使）逐步擴大; （使）更高; （使）更大",
-        "antonyms": [
-          "de-escalate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38245,9 +35410,7 @@ const VOCAB_DATABASE = {
         "word": "ethics",
         "pos": "n.",
         "zh": "道德規範；倫理學",
-        "antonyms": [
-          "unethical"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38284,9 +35447,7 @@ const VOCAB_DATABASE = {
         "word": "evoke",
         "pos": "v.",
         "zh": "喚起；引起；召(魂)",
-        "antonyms": [
-          "unprovocative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38303,9 +35464,7 @@ const VOCAB_DATABASE = {
         "word": "evokes",
         "pos": "v.",
         "zh": "產生；引起；喚起( evoke的第三人稱單數 )",
-        "antonyms": [
-          "unprovocative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38322,9 +35481,7 @@ const VOCAB_DATABASE = {
         "word": "evolves",
         "pos": "v.",
         "zh": "演變；進化( evolve的第三人稱單數 ); （動植物等 ）進化；進化形成",
-        "antonyms": [
-          "devolution"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38360,9 +35517,7 @@ const VOCAB_DATABASE = {
         "word": "excess",
         "pos": "n.",
         "zh": "過度；剩於；超過",
-        "antonyms": [
-          "necessary"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38398,9 +35553,7 @@ const VOCAB_DATABASE = {
         "word": "executed",
         "pos": "v.",
         "zh": "執行（法令）( execute的過去式和過去分詞 ); （按計劃或設計）作成; 履行; 演（戲）",
-        "antonyms": [
-          "alive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38417,11 +35570,7 @@ const VOCAB_DATABASE = {
         "word": "exhilarates",
         "pos": "v.",
         "zh": "使高興；使興奮( exhilarate的第三人稱單數 )",
-        "antonyms": [
-          "depresses",
-          "bores",
-          "exhausts"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38438,9 +35587,7 @@ const VOCAB_DATABASE = {
         "word": "expelling",
         "pos": "n.",
         "zh": "壓榨法",
-        "antonyms": [
-          "impel"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38458,8 +35605,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "明確直白的；毫不含糊的",
         "antonyms": [
-          "implicit",
-          "figurative"
+          "implicit"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -38477,9 +35623,7 @@ const VOCAB_DATABASE = {
         "word": "exploratory",
         "pos": "adj.",
         "zh": "探究；探查；探察(傷處)",
-        "antonyms": [
-          "nonexploratory"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38498,8 +35642,7 @@ const VOCAB_DATABASE = {
         "zh": "擦掉( expunge的現在分詞 ); 除去; 刪去; 消除",
         "antonyms": [
           "preserving",
-          "retaining",
-          "recording"
+          "retaining"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -38519,7 +35662,6 @@ const VOCAB_DATABASE = {
         "zh": "精緻的；細膩的；敏銳的",
         "antonyms": [
           "mild",
-          "inelegant",
           "rugged"
         ],
         "examCount": 1,
@@ -38538,9 +35680,7 @@ const VOCAB_DATABASE = {
         "word": "extinguishing",
         "pos": "n.",
         "zh": "熄滅",
-        "antonyms": [
-          "ignite"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38557,11 +35697,7 @@ const VOCAB_DATABASE = {
         "word": "extravagancies",
         "pos": "n.",
         "zh": "(extravagancy 的複數) n. 浪費；揮霍",
-        "antonyms": [
-          "economies",
-          "frugality",
-          "restraints"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38580,8 +35716,7 @@ const VOCAB_DATABASE = {
         "zh": "捏造（謊言/數據）；製造",
         "antonyms": [
           "verify",
-          "authenticate",
-          "disprove"
+          "authenticate"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -38599,11 +35734,7 @@ const VOCAB_DATABASE = {
         "word": "faction",
         "pos": "n.",
         "zh": "小派系；內訌；宗派",
-        "antonyms": [
-          "unity",
-          "harmony",
-          "whole"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38622,8 +35753,7 @@ const VOCAB_DATABASE = {
         "zh": "使人誤解的；謬誤的；不合理的",
         "antonyms": [
           "valid",
-          "honest",
-          "correct"
+          "honest"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -38641,10 +35771,7 @@ const VOCAB_DATABASE = {
         "word": "fallow",
         "pos": "n.",
         "zh": "休耕地；休耕的；淡棕色的",
-        "antonyms": [
-          "plowed",
-          "exploited"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38662,8 +35789,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "（嗓音）顫抖( falter的過去式和過去分詞 ); 支吾其詞; 蹣跚; 搖晃",
         "antonyms": [
-          "persisted",
-          "steadied",
           "advanced"
         ],
         "examCount": 1,
@@ -38683,9 +35808,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可繁殖的；肥沃的；生產多的",
         "antonyms": [
-          "sterile",
-          "unproductive",
-          "unfruitful"
+          "sterile"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -38704,7 +35827,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "虛構的；編造的；小說式的",
         "antonyms": [
-          "nonfictional",
           "real"
         ],
         "examCount": 1,
@@ -38723,11 +35845,7 @@ const VOCAB_DATABASE = {
         "word": "fissure",
         "pos": "n.",
         "zh": "裂縫；裂溝；(使)裂開",
-        "antonyms": [
-          "closure",
-          "fusion",
-          "junction"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38745,8 +35863,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "彈性；適應性；靈活性; 適應性",
         "antonyms": [
-          "inflexibility",
-          "intractability"
+          "inflexibility"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -38766,8 +35883,7 @@ const VOCAB_DATABASE = {
         "zh": "輕率地；沒禮貌地",
         "antonyms": [
           "seriously",
-          "earnestly",
-          "respectfully"
+          "earnestly"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -38785,10 +35901,7 @@ const VOCAB_DATABASE = {
         "word": "flush",
         "pos": "n.",
         "zh": "流溢；面紅；旺盛",
-        "antonyms": [
-          "uneven",
-          "poor"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38805,9 +35918,7 @@ const VOCAB_DATABASE = {
         "word": "forfeiture",
         "pos": "n.",
         "zh": "沒收物；罰金；喪失",
-        "antonyms": [
-          "claim"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38841,9 +35952,7 @@ const VOCAB_DATABASE = {
         "word": "fractions",
         "pos": "n.",
         "zh": "<數>分數( fraction的名詞複數 ); 小部分; 分裂; [化學]（分）餾（部）分",
-        "antonyms": [
-          "multiply"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38880,7 +35989,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "狂亂的；瘋狂的",
         "antonyms": [
-          "unagitated",
           "tame"
         ],
         "examCount": 1,
@@ -38899,11 +36007,7 @@ const VOCAB_DATABASE = {
         "word": "fumble",
         "pos": "n.",
         "zh": "摸索；笨拙的行動；漏球",
-        "antonyms": [
-          "catch",
-          "mastery",
-          "success"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38920,9 +36024,7 @@ const VOCAB_DATABASE = {
         "word": "glorification",
         "pos": "n.",
         "zh": "美化了的東西",
-        "antonyms": [
-          "inglorious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38939,10 +36041,7 @@ const VOCAB_DATABASE = {
         "word": "gregarious",
         "pos": "adj.",
         "zh": "社交的；群居的",
-        "antonyms": [
-          "ungregarious",
-          "unsocial"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -38976,11 +36075,7 @@ const VOCAB_DATABASE = {
         "word": "gyrated",
         "pos": "v.",
         "zh": "旋轉；迴旋( gyrate的過去式和過去分詞 )",
-        "antonyms": [
-          "stabilized",
-          "steadied",
-          "halted"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39018,8 +36113,7 @@ const VOCAB_DATABASE = {
         "zh": "偶然地；隨意地；雜亂地",
         "antonyms": [
           "methodically",
-          "systematically",
-          "carefully"
+          "systematically"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -39037,10 +36131,7 @@ const VOCAB_DATABASE = {
         "word": "happenings",
         "pos": "n.",
         "zh": "事件；意外發生的事（happening的複數形式）",
-        "antonyms": [
-          "dematerialize",
-          "dematerialise"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39058,7 +36149,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "和睦的；調和的；和諧的",
         "antonyms": [
-          "inharmonious",
           "unbalanced",
           "incongruous"
         ],
@@ -39098,7 +36188,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "魁梧有力的",
         "antonyms": [
-          "subhuman",
           "easy"
         ],
         "examCount": 1,
@@ -39156,8 +36245,7 @@ const VOCAB_DATABASE = {
         "zh": "欺騙；哄騙；愚弄",
         "antonyms": [
           "verify",
-          "prove",
-          "authenticate"
+          "prove"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -39193,9 +36281,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "敵人的；懷敵意的；敵對的",
         "antonyms": [
-          "friendly",
           "amicable",
-          "reconcilable"
+          "friendly"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -39214,9 +36301,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "低下的；謙遜的；粗陋的",
         "antonyms": [
-          "superior",
-          "proud",
-          "skilled"
+          "proud"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -39254,11 +36339,7 @@ const VOCAB_DATABASE = {
         "word": "identification",
         "pos": "n.",
         "zh": "識別；身份證明；認同",
-        "antonyms": [
-          "anonymity",
-          "estrangement",
-          "alienation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39275,10 +36356,7 @@ const VOCAB_DATABASE = {
         "word": "ideology",
         "pos": "n.",
         "zh": "思想體系；意識形態；觀念學",
-        "antonyms": [
-          "pragmatism",
-          "empiricism"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39296,7 +36374,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不法的；不正當的；禁止的",
         "antonyms": [
-          "licit",
           "legal"
         ],
         "examCount": 1,
@@ -39315,9 +36392,7 @@ const VOCAB_DATABASE = {
         "word": "illuminating",
         "pos": "adj.",
         "zh": "有啟發性的",
-        "antonyms": [
-          "unenlightening"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39353,11 +36428,7 @@ const VOCAB_DATABASE = {
         "word": "imagination",
         "pos": "n.",
         "zh": "想像；聽覺；想像力",
-        "antonyms": [
-          "reality",
-          "literalness",
-          "fact"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39394,11 +36465,7 @@ const VOCAB_DATABASE = {
         "word": "impedance",
         "pos": "n.",
         "zh": "阻抗；阻抗；電抗",
-        "antonyms": [
-          "conductance",
-          "facilitation",
-          "assistance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39417,8 +36484,7 @@ const VOCAB_DATABASE = {
         "zh": "激烈地；性急地; 率爾; 冒冒失失",
         "antonyms": [
           "cautiously",
-          "deliberately",
-          "prudently"
+          "deliberately"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -39437,9 +36503,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不大可能的；不象發生的；荒謬可笑的",
         "antonyms": [
-          "probable",
-          "plausible",
-          "credible"
+          "probable"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -39459,8 +36523,7 @@ const VOCAB_DATABASE = {
         "zh": "衝動的；受感情驅使的；任性的",
         "antonyms": [
           "induced",
-          "premeditated",
-          "undynamic"
+          "premeditated"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -39479,7 +36542,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不活動的；停止的；怠惰的",
         "antonyms": [
-          "reactive",
           "active",
           "operational"
         ],
@@ -39499,11 +36561,7 @@ const VOCAB_DATABASE = {
         "word": "inception",
         "pos": "n.",
         "zh": "起初；獲得學位",
-        "antonyms": [
-          "conclusion",
-          "termination",
-          "end"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39520,9 +36578,7 @@ const VOCAB_DATABASE = {
         "word": "incognito",
         "pos": "adv.",
         "zh": "微行地；隱姓埋名地；微行者",
-        "antonyms": [
-          "unconcealed"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39560,9 +36616,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "漠不關心的；冷淡的",
         "antonyms": [
-          "interested",
-          "concerned",
-          "heedful"
+          "enthusiastic",
+          "concerned"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -39581,9 +36636,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "間接的；非直截了當的；不坦率的",
         "antonyms": [
-          "immediate",
-          "direct",
-          "lineal"
+          "direct"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -39621,7 +36674,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "無差別的；任意的；雜亂的",
         "antonyms": [
-          "discriminating",
           "discriminate"
         ],
         "examCount": 1,
@@ -39640,10 +36692,7 @@ const VOCAB_DATABASE = {
         "word": "indoctrination",
         "pos": "n.",
         "zh": "教導；教化；教育",
-        "antonyms": [
-          "enlightenment",
-          "open-mindedness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39660,11 +36709,7 @@ const VOCAB_DATABASE = {
         "word": "indulgent",
         "pos": "adj.",
         "zh": "縱容的；任性的；寬容的",
-        "antonyms": [
-          "nonindulgent",
-          "unpermissive",
-          "unfavorable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39681,9 +36726,7 @@ const VOCAB_DATABASE = {
         "word": "inebriety",
         "pos": "n.",
         "zh": "酒醉；陶醉；醉癖",
-        "antonyms": [
-          "soberness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39700,9 +36743,7 @@ const VOCAB_DATABASE = {
         "word": "infer",
         "pos": "v.",
         "zh": "推論出；推斷；作推論",
-        "antonyms": [
-          "inductive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39738,9 +36779,7 @@ const VOCAB_DATABASE = {
         "word": "inherit",
         "pos": "v.",
         "zh": "繼承；遺傳；接受遺產",
-        "antonyms": [
-          "disinherit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39757,9 +36796,7 @@ const VOCAB_DATABASE = {
         "word": "initiating",
         "pos": "v.",
         "zh": "開始（initiate的ing形式）",
-        "antonyms": [
-          "uninitiate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39795,9 +36832,7 @@ const VOCAB_DATABASE = {
         "word": "innumerate",
         "pos": "adj.",
         "zh": "& n. 不懂數學和自然科學的（人）；數學[科學]盲（的）",
-        "antonyms": [
-          "numerate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39814,9 +36849,7 @@ const VOCAB_DATABASE = {
         "word": "inscribing",
         "pos": "n.",
         "zh": "登記；買或賣股票；註冊",
-        "antonyms": [
-          "scribing"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39835,8 +36868,7 @@ const VOCAB_DATABASE = {
         "zh": "教唆；慫恿；煽動",
         "antonyms": [
           "deter",
-          "quell",
-          "pacify"
+          "quell"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -39854,9 +36886,7 @@ const VOCAB_DATABASE = {
         "word": "instructive",
         "pos": "adj.",
         "zh": "有益的；增進知識的",
-        "antonyms": [
-          "uninstructive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39874,7 +36904,6 @@ const VOCAB_DATABASE = {
         "pos": "",
         "zh": "工具化；化了；霸權國工具化",
         "antonyms": [
-          "humanized",
           "respected",
           "valued"
         ],
@@ -39894,9 +36923,7 @@ const VOCAB_DATABASE = {
         "word": "insulated",
         "pos": "adj.",
         "zh": "隔熱的；絕緣的",
-        "antonyms": [
-          "conductor"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39932,11 +36959,7 @@ const VOCAB_DATABASE = {
         "word": "insurrectionists",
         "pos": "n.",
         "zh": "(insurrectionist 的複數) n. 起義者；造反者；支援暴動者",
-        "antonyms": [
-          "loyalists",
-          "pacifists",
-          "conformists"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39954,7 +36977,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "聰明的；智慧的；瞭解的",
         "antonyms": [
-          "unintelligent",
           "naive",
           "unreasonable"
         ],
@@ -39974,11 +36996,7 @@ const VOCAB_DATABASE = {
         "word": "intercept",
         "pos": "n.",
         "zh": "擷取；妨礙；截距",
-        "antonyms": [
-          "release",
-          "forward",
-          "deliver"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -39996,7 +37014,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不同文化間的",
         "antonyms": [
-          "monocultural",
           "insular"
         ],
         "examCount": 1,
@@ -40015,9 +37032,7 @@ const VOCAB_DATABASE = {
         "word": "interfere",
         "pos": "v.",
         "zh": "妨礙；衝突；干涉",
-        "antonyms": [
-          "noninterference"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40034,9 +37049,7 @@ const VOCAB_DATABASE = {
         "word": "interfering",
         "pos": "adj.",
         "zh": "干涉的；多管閒事的",
-        "antonyms": [
-          "unintrusive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40055,8 +37068,7 @@ const VOCAB_DATABASE = {
         "zh": "插嘴；突然插入；interjected",
         "antonyms": [
           "listen",
-          "withhold",
-          "refrain"
+          "withhold"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -40093,9 +37105,7 @@ const VOCAB_DATABASE = {
         "word": "interpose",
         "pos": "v.",
         "zh": "使插入；使介於二者間；使干涉",
-        "antonyms": [
-          "noninterference"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40133,8 +37143,7 @@ const VOCAB_DATABASE = {
         "pos": "",
         "zh": "互文的",
         "antonyms": [
-          "isolated",
-          "standalone"
+          "isolated"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -40152,10 +37161,7 @@ const VOCAB_DATABASE = {
         "word": "intervening",
         "pos": "v.",
         "zh": "-1；中間的；插入的",
-        "antonyms": [
-          "late",
-          "early"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40191,9 +37197,7 @@ const VOCAB_DATABASE = {
         "word": "introspective",
         "pos": "adj.",
         "zh": "內省的；內省的",
-        "antonyms": [
-          "extrospective"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40249,9 +37253,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不敬的；不遜的；無禮的",
         "antonyms": [
-          "reverent",
-          "spiritless",
-          "pious"
+          "reverent"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -40269,9 +37271,7 @@ const VOCAB_DATABASE = {
         "word": "irrevocable",
         "pos": "adj.",
         "zh": "不可撤回的；無法挽回的",
-        "antonyms": [
-          "revocable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40290,8 +37290,7 @@ const VOCAB_DATABASE = {
         "zh": "指極度令人驚訝的；給人深刻印象的；或駭人聽聞的",
         "antonyms": [
           "ordinary",
-          "mundane",
-          "unremarkable"
+          "mundane"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -40309,10 +37308,7 @@ const VOCAB_DATABASE = {
         "word": "landfall",
         "pos": "n.",
         "zh": "初見陸地；到達陸地；著陸",
-        "antonyms": [
-          "departure",
-          "embarkation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40363,11 +37359,7 @@ const VOCAB_DATABASE = {
         "word": "landowner",
         "pos": "n.",
         "zh": "地主；土地所有人；地主",
-        "antonyms": [
-          "tenant",
-          "renter",
-          "squatter"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40384,11 +37376,7 @@ const VOCAB_DATABASE = {
         "word": "layoff",
         "pos": "n.",
         "zh": "臨時解僱；操作停止；活動停止期間",
-        "antonyms": [
-          "hiring",
-          "recruitment",
-          "employment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40406,9 +37394,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "合法的；正當的；婚生的",
         "antonyms": [
-          "outlaw",
-          "criminalize",
-          "criminalise"
+          "illegitimate"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -40428,8 +37414,7 @@ const VOCAB_DATABASE = {
         "zh": "使合法；給…以合法地位( legitimize的過去式和過去分詞 )",
         "antonyms": [
           "outlaw",
-          "criminalize",
-          "criminalise"
+          "criminalize"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -40485,11 +37470,7 @@ const VOCAB_DATABASE = {
         "word": "linkages",
         "pos": "n.",
         "zh": "連線( linkage的複數形式 ); 結合; 聯絡; 聯動裝置",
-        "antonyms": [
-          "separations",
-          "divisions",
-          "disconnections"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40506,9 +37487,7 @@ const VOCAB_DATABASE = {
         "word": "looped",
         "pos": "adj.",
         "zh": "有圈的；成環的；成圈的",
-        "antonyms": [
-          "uncoil"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40546,8 +37525,7 @@ const VOCAB_DATABASE = {
         "zh": "蒼翠繁茂的；多青草的；豐富的",
         "antonyms": [
           "scarce",
-          "poor",
-          "juiceless"
+          "poor"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -40565,10 +37543,7 @@ const VOCAB_DATABASE = {
         "word": "magnetism",
         "pos": "n.",
         "zh": "磁性；吸引力；磁學",
-        "antonyms": [
-          "repulsion",
-          "antipathy"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40605,11 +37580,7 @@ const VOCAB_DATABASE = {
         "word": "manipulation",
         "pos": "n.",
         "zh": "操作；處理；(用手)操作; 使用",
-        "antonyms": [
-          "candor",
-          "honesty",
-          "sincerity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40645,7 +37616,6 @@ const VOCAB_DATABASE = {
         "zh": "好支配人地; 專橫地; 能幹地; 技巧熟練地",
         "antonyms": [
           "clumsily",
-          "ineptly",
           "awkwardly"
         ],
         "examCount": 1,
@@ -40685,8 +37655,7 @@ const VOCAB_DATABASE = {
         "zh": "成熟的；醇的；熟練的",
         "antonyms": [
           "tense",
-          "green",
-          "immature"
+          "green"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -40704,10 +37673,7 @@ const VOCAB_DATABASE = {
         "word": "metabolism",
         "pos": "n.",
         "zh": "新陳代謝；變態；新陳代謝; 代謝",
-        "antonyms": [
-          "nonmetamorphic",
-          "ametabolic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40725,8 +37691,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "一絲不苟的；極度謹慎的",
         "antonyms": [
-          "imprecise",
-          "unfastidious"
+          "imprecise"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -40744,9 +37709,7 @@ const VOCAB_DATABASE = {
         "word": "migrations",
         "pos": "n.",
         "zh": "遷移；移居( migration的複數形式 )",
-        "antonyms": [
-          "immigrations"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40763,9 +37726,7 @@ const VOCAB_DATABASE = {
         "word": "minerals",
         "pos": "n.",
         "zh": "礦物質；礦物；礦產",
-        "antonyms": [
-          "organic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40782,9 +37743,7 @@ const VOCAB_DATABASE = {
         "word": "mitigated",
         "pos": "v.",
         "zh": "減輕；緩和( mitigate的過去式和過去分詞 )",
-        "antonyms": [
-          "unmitigated"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40803,8 +37762,7 @@ const VOCAB_DATABASE = {
         "zh": "巨大的；畸形的；怪異的",
         "antonyms": [
           "small",
-          "little",
-          "good"
+          "little"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -40822,9 +37780,7 @@ const VOCAB_DATABASE = {
         "word": "myriads",
         "pos": "n.",
         "zh": "無數；極大數量( myriad的複數形式 )",
-        "antonyms": [
-          "calculable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40841,10 +37797,7 @@ const VOCAB_DATABASE = {
         "word": "mystification",
         "pos": "n.",
         "zh": "神秘化；騙人的把戲；不可思議",
-        "antonyms": [
-          "clarify",
-          "demystify"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40861,10 +37814,7 @@ const VOCAB_DATABASE = {
         "word": "neglect",
         "pos": "n.",
         "zh": "疏忽；忽略；漏做",
-        "antonyms": [
-          "diligent",
-          "careful"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40881,11 +37831,7 @@ const VOCAB_DATABASE = {
         "word": "nihilists",
         "pos": "n.",
         "zh": "(nihilist 的複數) n. 虛無主義者",
-        "antonyms": [
-          "idealists",
-          "believers",
-          "optimists"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -40920,8 +37866,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "使客體化；使客觀化；使具體化( objectify的現在分詞 )",
         "antonyms": [
-          "personalize",
-          "personalise"
+          "personalize"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -40960,8 +37905,7 @@ const VOCAB_DATABASE = {
         "zh": "遮蔽的；湮沒的",
         "antonyms": [
           "clear",
-          "comprehensible",
-          "unconcealed"
+          "comprehensible"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -40980,9 +37924,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "使…模糊不清；掩蓋( obscure的現在分詞 )",
         "antonyms": [
-          "clear",
-          "comprehensible",
-          "unconcealed"
+          "clear"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -41019,11 +37961,7 @@ const VOCAB_DATABASE = {
         "word": "obstacle",
         "pos": "n.",
         "zh": "障礙；妨害物；阻礙",
-        "antonyms": [
-          "aid",
-          "advantage",
-          "facilitator"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41060,7 +37998,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "overlay的過去式和過去分詞",
         "antonyms": [
-          "underlaid",
           "exposed",
           "uncovered"
         ],
@@ -41080,11 +38017,7 @@ const VOCAB_DATABASE = {
         "word": "overlay",
         "pos": "n.",
         "zh": "覆蓋；覆蓋圖；使負擔過重",
-        "antonyms": [
-          "underlay",
-          "base",
-          "foundation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41101,9 +38034,7 @@ const VOCAB_DATABASE = {
         "word": "oversee",
         "pos": "v.",
         "zh": "向下看；瞭望；監督",
-        "antonyms": [
-          "unmanageable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41120,9 +38051,7 @@ const VOCAB_DATABASE = {
         "word": "overwhelmed",
         "pos": "v.",
         "zh": "淹沒( overwhelm的過去式和過去分詞 ); 壓倒; 覆蓋; 壓垮",
-        "antonyms": [
-          "underwhelm"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41139,9 +38068,7 @@ const VOCAB_DATABASE = {
         "word": "pacifists",
         "pos": "n.",
         "zh": "和平主義者；反戰主義者( pacifist的複數形式 )",
-        "antonyms": [
-          "unpeaceful"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41177,9 +38104,7 @@ const VOCAB_DATABASE = {
         "word": "partisan",
         "pos": "n.",
         "zh": "黨羽；虔誠信徒；同黨",
-        "antonyms": [
-          "nonpartisan"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41197,8 +38122,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可通行的；可渡過的；尚可的",
         "antonyms": [
-          "impassable",
-          "unsatisfactory"
+          "impassable"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -41217,8 +38141,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "消極的；被動的；冷漠的",
         "antonyms": [
-          "active",
-          "violent"
+          "active"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -41289,11 +38212,7 @@ const VOCAB_DATABASE = {
         "word": "pastime",
         "pos": "n.",
         "zh": "消遣；娛樂；遊戲",
-        "antonyms": [
-          "work",
-          "chore",
-          "drudgery"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41329,8 +38248,7 @@ const VOCAB_DATABASE = {
         "zh": "明顯地；公然地",
         "antonyms": [
           "subtly",
-          "obscurely",
-          "dubiously"
+          "obscurely"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -41348,9 +38266,7 @@ const VOCAB_DATABASE = {
         "word": "patrons",
         "pos": "n.",
         "zh": "贊助人( patron的複數形式 ); 資助人; 老主顧; 名義贊助人（支援慈善組織等的名人；名字常用於有關的廣告宣傳中）",
-        "antonyms": [
-          "boycott"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41367,11 +38283,7 @@ const VOCAB_DATABASE = {
         "word": "payoff",
         "pos": "n.",
         "zh": "發工資；分贓；賄賂",
-        "antonyms": [
-          "loss",
-          "penalty",
-          "cost"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41390,8 +38302,7 @@ const VOCAB_DATABASE = {
         "zh": "奇特的；罕見的；特殊的",
         "antonyms": [
           "familiar",
-          "general",
-          "nonspecific"
+          "general"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -41409,9 +38320,7 @@ const VOCAB_DATABASE = {
         "word": "perceptive",
         "pos": "adj.",
         "zh": "知覺的；有知覺力的；感知的",
-        "antonyms": [
-          "unperceptive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41430,8 +38339,7 @@ const VOCAB_DATABASE = {
         "zh": "固執的；堅持的；持續的",
         "antonyms": [
           "sporadic",
-          "forgettable",
-          "caducous"
+          "forgettable"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -41470,8 +38378,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "相關的；中肯的；切題的",
         "antonyms": [
-          "irrelevant",
-          "malapropos"
+          "irrelevant"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -41510,8 +38417,7 @@ const VOCAB_DATABASE = {
         "zh": "乖張的；故意作對的；有悖常情的",
         "antonyms": [
           "neutral",
-          "positive",
-          "obedient"
+          "positive"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -41529,9 +38435,7 @@ const VOCAB_DATABASE = {
         "word": "piety",
         "pos": "n.",
         "zh": "虔誠；孝敬；虔誠的行為",
-        "antonyms": [
-          "impiety"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41548,9 +38452,7 @@ const VOCAB_DATABASE = {
         "word": "pious",
         "pos": "adj.",
         "zh": "虔誠的；敬神的；盡責的",
-        "antonyms": [
-          "impious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41567,11 +38469,7 @@ const VOCAB_DATABASE = {
         "word": "plagiarism",
         "pos": "n.",
         "zh": "剽竊；抄襲；剽竊物",
-        "antonyms": [
-          "originality",
-          "authenticity",
-          "attribution"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41588,9 +38486,7 @@ const VOCAB_DATABASE = {
         "word": "playful",
         "pos": "adj.",
         "zh": "愛打趣的；多趣的；開玩笑的",
-        "antonyms": [
-          "unplayful"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41607,9 +38503,7 @@ const VOCAB_DATABASE = {
         "word": "plush",
         "pos": "n.",
         "zh": "長毛絨；長毛絨褲；長毛絨制的",
-        "antonyms": [
-          "poor"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41643,9 +38537,7 @@ const VOCAB_DATABASE = {
         "word": "poise",
         "pos": "n.",
         "zh": "平衡；均衡；姿勢",
-        "antonyms": [
-          "imbalance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41698,11 +38590,7 @@ const VOCAB_DATABASE = {
         "word": "prediction",
         "pos": "n.",
         "zh": "預言；預報；預測",
-        "antonyms": [
-          "hindsight",
-          "retrospection",
-          "fact"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41720,8 +38608,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "懷偏見的",
         "antonyms": [
-          "objective",
-          "unprejudiced"
+          "objective"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -41757,9 +38644,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有特權的；有特別恩典的；特許的",
         "antonyms": [
-          "underprivileged",
-          "nonexempt",
-          "inclusive"
+          "underprivileged"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -41777,11 +38662,7 @@ const VOCAB_DATABASE = {
         "word": "privileging",
         "pos": "v.",
         "zh": "(藏卵器或半子囊中)某些核優先配子化作用",
-        "antonyms": [
-          "disadvantaging",
-          "marginalizing",
-          "penalizing"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41798,11 +38679,7 @@ const VOCAB_DATABASE = {
         "word": "probe",
         "pos": "n.",
         "zh": "探索；調查；探針",
-        "antonyms": [
-          "neglect",
-          "disregard",
-          "oversight"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41819,9 +38696,7 @@ const VOCAB_DATABASE = {
         "word": "proclaimed",
         "pos": "v.",
         "zh": "正式宣佈( proclaim的過去式和過去分詞 ); 顯示",
-        "antonyms": [
-          "undeclared"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41840,8 +38715,7 @@ const VOCAB_DATABASE = {
         "zh": "龐大的；驚人的；異常的",
         "antonyms": [
           "small",
-          "little",
-          "insignificant"
+          "little"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -41859,10 +38733,7 @@ const VOCAB_DATABASE = {
         "word": "proliferating",
         "pos": "v.",
         "zh": "增生的",
-        "antonyms": [
-          "nonproliferation",
-          "non-proliferation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41899,11 +38770,7 @@ const VOCAB_DATABASE = {
         "word": "proposition",
         "pos": "n.",
         "zh": "建議；命題；主張",
-        "antonyms": [
-          "rejection",
-          "denial",
-          "refusal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41920,9 +38787,7 @@ const VOCAB_DATABASE = {
         "word": "prosperity",
         "pos": "n.",
         "zh": "繁榮；茂盛；成功",
-        "antonyms": [
-          "unsuccessful"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41939,10 +38804,7 @@ const VOCAB_DATABASE = {
         "word": "purifying",
         "pos": "n.",
         "zh": "淨化；精製",
-        "antonyms": [
-          "adulterating",
-          "septic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41959,9 +38821,7 @@ const VOCAB_DATABASE = {
         "word": "quantifying",
         "pos": "n.",
         "zh": "定量法",
-        "antonyms": [
-          "immeasurable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -41978,11 +38838,7 @@ const VOCAB_DATABASE = {
         "word": "realignment",
         "pos": "n.",
         "zh": "重新排列；改組；重新組合",
-        "antonyms": [
-          "stagnation",
-          "disruption",
-          "misalignment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42018,10 +38874,7 @@ const VOCAB_DATABASE = {
         "word": "reallocation",
         "pos": "n.",
         "zh": "再分配",
-        "antonyms": [
-          "retention",
-          "hoarding"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42040,8 +38893,7 @@ const VOCAB_DATABASE = {
         "zh": "再出現；reappeared；reappearing",
         "antonyms": [
           "vanish",
-          "disappear",
-          "fade"
+          "disappear"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -42078,11 +38930,7 @@ const VOCAB_DATABASE = {
         "word": "rebounding",
         "pos": "n.",
         "zh": "蹦跳運動；彈回( rebound的現在分詞 ); 反彈; 產生反作用; 未能奏效",
-        "antonyms": [
-          "collapsing",
-          "sinking",
-          "falling"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42099,11 +38947,7 @@ const VOCAB_DATABASE = {
         "word": "rebuilding",
         "pos": "n.",
         "zh": "重建",
-        "antonyms": [
-          "demolition",
-          "destruction",
-          "dismantling"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42120,11 +38964,7 @@ const VOCAB_DATABASE = {
         "word": "rebuttal",
         "pos": "n.",
         "zh": "辯駁；駁回；反駁",
-        "antonyms": [
-          "endorsement",
-          "confirmation",
-          "agreement"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42158,11 +38998,7 @@ const VOCAB_DATABASE = {
         "word": "reception",
         "pos": "n.",
         "zh": "接待；接受；招待會",
-        "antonyms": [
-          "rejection",
-          "exclusion",
-          "dismissal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42181,8 +39017,7 @@ const VOCAB_DATABASE = {
         "zh": "回報；互換；交換",
         "antonyms": [
           "withhold",
-          "refuse",
-          "neglect"
+          "refuse"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -42220,7 +39055,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "重新分配( redistribute的現在分詞 )",
         "antonyms": [
-          "concentrating",
           "hoarding",
           "withholding"
         ],
@@ -42240,11 +39074,7 @@ const VOCAB_DATABASE = {
         "word": "redistribution",
         "pos": "n.",
         "zh": "重新分配；再分發；重新分配",
-        "antonyms": [
-          "concentration",
-          "accumulation",
-          "monopolization"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42262,7 +39092,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "多餘的；冗贅的；被裁員的",
         "antonyms": [
-          "necessary",
+          "essential",
           "concise"
         ],
         "examCount": 1,
@@ -42281,9 +39111,7 @@ const VOCAB_DATABASE = {
         "word": "reeling",
         "pos": "n.",
         "zh": "卷取；搖紗；矯直",
-        "antonyms": [
-          "unreeling"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42318,7 +39146,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "精煉；淨化；使優雅",
         "antonyms": [
-          "coarsen",
           "corrupt",
           "degrade"
         ],
@@ -42338,9 +39165,7 @@ const VOCAB_DATABASE = {
         "word": "reflex",
         "pos": "n.",
         "zh": "反射；反射光；映像",
-        "antonyms": [
-          "voluntary"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42357,11 +39182,7 @@ const VOCAB_DATABASE = {
         "word": "reformation",
         "pos": "n.",
         "zh": "改革；改正；重新形成",
-        "antonyms": [
-          "corruption",
-          "degeneration",
-          "stagnation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42378,11 +39199,7 @@ const VOCAB_DATABASE = {
         "word": "refuge",
         "pos": "n.",
         "zh": "避難所；安全地帶；避難",
-        "antonyms": [
-          "peril",
-          "exposure",
-          "danger"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42400,7 +39217,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "管制；管理；規定（regulate的過去分詞）",
         "antonyms": [
-          "deregulate",
           "unregulated"
         ],
         "examCount": 1,
@@ -42419,10 +39235,7 @@ const VOCAB_DATABASE = {
         "word": "reigns",
         "pos": "n.",
         "zh": "君主的統治( reign的名詞複數 ); 君主統治時期; 任期; 當政期",
-        "antonyms": [
-          "abdications",
-          "subjugations"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42439,11 +39252,7 @@ const VOCAB_DATABASE = {
         "word": "reimbursement",
         "pos": "n.",
         "zh": "付還；退還；償付",
-        "antonyms": [
-          "forfeiture",
-          "charge",
-          "penalty"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42461,8 +39270,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "加強的；加固的；加筋的",
         "antonyms": [
-          "weak",
-          "unimproved"
+          "weak"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -42501,8 +39309,7 @@ const VOCAB_DATABASE = {
         "zh": "使再結合；再加入；回答",
         "antonyms": [
           "separate",
-          "depart",
-          "leave"
+          "depart"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -42521,9 +39328,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不情願的；勉強的",
         "antonyms": [
-          "willing",
-          "inclined",
-          "eager"
+          "eager",
+          "willing"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -42543,8 +39349,7 @@ const VOCAB_DATABASE = {
         "zh": "勉強地；不甘願地",
         "antonyms": [
           "eagerly",
-          "willingly",
-          "enthusiastically"
+          "willingly"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -42562,11 +39367,7 @@ const VOCAB_DATABASE = {
         "word": "remission",
         "pos": "n.",
         "zh": "寬恕；豁免；免罪",
-        "antonyms": [
-          "relapse",
-          "escalation",
-          "punishment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42638,11 +39439,7 @@ const VOCAB_DATABASE = {
         "word": "repudiation",
         "pos": "n.",
         "zh": "拋棄；否認；拒付",
-        "antonyms": [
-          "acceptance",
-          "endorsement",
-          "ratification"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42659,9 +39456,7 @@ const VOCAB_DATABASE = {
         "word": "retard",
         "pos": "n.",
         "zh": "阻止；延遲；妨礙",
-        "antonyms": [
-          "accelerate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42678,11 +39473,7 @@ const VOCAB_DATABASE = {
         "word": "retort",
         "pos": "n.",
         "zh": "反駁；頂嘴；蒸餾器",
-        "antonyms": [
-          "silence",
-          "agreement",
-          "acquiescence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42701,8 +39492,7 @@ const VOCAB_DATABASE = {
         "zh": "追溯；折回；繞回",
         "antonyms": [
           "advance",
-          "proceed",
-          "forge"
+          "proceed"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -42722,8 +39512,7 @@ const VOCAB_DATABASE = {
         "zh": "縮回；收回；取消",
         "antonyms": [
           "extend",
-          "affirm",
-          "reiterate"
+          "affirm"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -42741,11 +39530,7 @@ const VOCAB_DATABASE = {
         "word": "retraction",
         "pos": "n.",
         "zh": "縮排；撤回；退縮",
-        "antonyms": [
-          "affirmation",
-          "confirmation",
-          "reiteration"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42781,11 +39566,7 @@ const VOCAB_DATABASE = {
         "word": "retribution",
         "pos": "n.",
         "zh": "報應；懲罰；報酬",
-        "antonyms": [
-          "forgiveness",
-          "mercy",
-          "pardon"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42802,9 +39583,7 @@ const VOCAB_DATABASE = {
         "word": "revered",
         "pos": "v.",
         "zh": "崇敬；尊崇；敬畏（ revere的過去式和過去分詞 ）",
-        "antonyms": [
-          "dishonorable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42822,9 +39601,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "修訂( revise的現在分詞 ); 改變; 修正; [主英國英語]複習",
         "antonyms": [
-          "finalizing",
-          "preserving",
-          "maintaining"
+          "preserving"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -42880,11 +39657,7 @@ const VOCAB_DATABASE = {
         "word": "revving",
         "pos": "v.",
         "zh": "<口>（使）加速( rev的現在分詞 ); （數量、活動等）激增; （使發動機）快速旋轉; （使）活躍起來",
-        "antonyms": [
-          "idling",
-          "decelerating",
-          "stalling"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -42902,8 +39675,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "狂熱地說；寫作狂想詩文( rhapsodize的現在分詞 )",
         "antonyms": [
-          "criticizing",
-          "lamenting",
           "disparaging"
         ],
         "examCount": 1,
@@ -42924,8 +39695,7 @@ const VOCAB_DATABASE = {
         "zh": "反彈；跳飛( ricochet的現在分詞 )",
         "antonyms": [
           "sticking",
-          "absorbing",
-          "halting"
+          "absorbing"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -42944,9 +39714,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "成熟的；熟練的；成年的",
         "antonyms": [
-          "green",
-          "unready",
-          "inopportune"
+          "green"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -43002,8 +39770,7 @@ const VOCAB_DATABASE = {
         "zh": "基本的；起碼的；初步的",
         "antonyms": [
           "incidental",
-          "complete",
-          "developed"
+          "complete"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -43021,11 +39788,7 @@ const VOCAB_DATABASE = {
         "word": "ruffle",
         "pos": "n.",
         "zh": "皺褶；波紋；生氣",
-        "antonyms": [
-          "smoothness",
-          "calm",
-          "composure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43042,11 +39805,7 @@ const VOCAB_DATABASE = {
         "word": "safeguard",
         "pos": "n.",
         "zh": "保衛；保護措施；防護設施",
-        "antonyms": [
-          "hazard",
-          "threat",
-          "endangerment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43063,11 +39822,7 @@ const VOCAB_DATABASE = {
         "word": "sagacity",
         "pos": "n.",
         "zh": "睿智；聰敏",
-        "antonyms": [
-          "foolishness",
-          "stupidity",
-          "folly"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43085,7 +39840,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "好色的；猥褻的；黃色的",
         "antonyms": [
-          "unsexy",
           "clean"
         ],
         "examCount": 1,
@@ -43104,9 +39858,7 @@ const VOCAB_DATABASE = {
         "word": "sanctimonious",
         "pos": "adj.",
         "zh": "假裝聖潔的；假裝虔誠的；假裝誠實的",
-        "antonyms": [
-          "impious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43123,9 +39875,7 @@ const VOCAB_DATABASE = {
         "word": "sanction",
         "pos": "n.",
         "zh": "核准；制裁；處罰",
-        "antonyms": [
-          "disapprove"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43142,11 +39892,7 @@ const VOCAB_DATABASE = {
         "word": "scandal",
         "pos": "n.",
         "zh": "醜聞；中傷；恥辱",
-        "antonyms": [
-          "honor",
-          "integrity",
-          "rectitude"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43165,8 +39911,7 @@ const VOCAB_DATABASE = {
         "zh": "簡直不；一定不；僅僅",
         "antonyms": [
           "frequently",
-          "abundantly",
-          "readily"
+          "abundantly"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -43242,10 +39987,7 @@ const VOCAB_DATABASE = {
         "word": "shallow",
         "pos": "n.",
         "zh": "水淺的地方；淺灘；淺的",
-        "antonyms": [
-          "deep",
-          "profound"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43262,11 +40004,7 @@ const VOCAB_DATABASE = {
         "word": "shortchanged",
         "pos": "",
         "zh": "(shortchange 的過去分詞) vt. 少找零錢；欺騙",
-        "antonyms": [
-          "compensated",
-          "overpaid",
-          "rewarded"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43302,9 +40040,7 @@ const VOCAB_DATABASE = {
         "word": "simulations",
         "pos": "n.",
         "zh": "模擬；模擬（simulation的複數）",
-        "antonyms": [
-          "dissimulations"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43321,11 +40057,7 @@ const VOCAB_DATABASE = {
         "word": "skimped",
         "pos": "v.",
         "zh": "少用( skimp的過去式和過去分詞 ); 少給; 剋扣; 節省",
-        "antonyms": [
-          "lavished",
-          "splurged",
-          "squandered"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43343,9 +40075,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "跳躍的",
         "antonyms": [
-          "attended",
-          "included",
-          "lingered"
+          "included"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -43363,11 +40093,7 @@ const VOCAB_DATABASE = {
         "word": "slam",
         "pos": "n.",
         "zh": "砰然聲；猛然；猛烈的抨擊",
-        "antonyms": [
-          "praise",
-          "caress",
-          "whisper"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43385,8 +40111,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "砰地關上（門或窗）( slam的過去式和過去分詞 ); 用力一放; 使勁一推; 猛勁一摔",
         "antonyms": [
-          "praised",
-          "caressed",
           "whispered"
         ],
         "examCount": 1,
@@ -43407,8 +40131,7 @@ const VOCAB_DATABASE = {
         "zh": "不穩地滑動；使滑動",
         "antonyms": [
           "march",
-          "stride",
-          "stomp"
+          "stride"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -43426,11 +40149,7 @@ const VOCAB_DATABASE = {
         "word": "slithered",
         "pos": "v.",
         "zh": "（因地面陡峭或溼滑等）跌跌撞撞地溜行( slither的過去式和過去分詞 ); 滑行; 蛇行; 爬行",
-        "antonyms": [
-          "marched",
-          "strode",
-          "stomped"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43447,9 +40166,7 @@ const VOCAB_DATABASE = {
         "word": "slithering",
         "pos": "v.",
         "zh": "（因地面陡峭或溼滑等）跌跌撞撞地溜行( slither的現在分詞 ); 滑行; 蛇行; 爬行",
-        "antonyms": [
-          "nonslippery"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43466,11 +40183,7 @@ const VOCAB_DATABASE = {
         "word": "slithers",
         "pos": "v.",
         "zh": "（因地面陡峭或溼滑等）跌跌撞撞地溜行( slither的第三人稱單數 ); 滑行; 蛇行; 爬行",
-        "antonyms": [
-          "marches",
-          "strides",
-          "stomps"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43542,9 +40255,7 @@ const VOCAB_DATABASE = {
         "word": "soundness",
         "pos": "n.",
         "zh": "完全堅固；穩固；公正",
-        "antonyms": [
-          "unsoundness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43561,11 +40272,7 @@ const VOCAB_DATABASE = {
         "word": "speculation",
         "pos": "n.",
         "zh": "沉思；推測；投機",
-        "antonyms": [
-          "fact",
-          "certainty",
-          "verification"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43584,8 +40291,7 @@ const VOCAB_DATABASE = {
         "zh": "思索性的；投機的；推測的",
         "antonyms": [
           "sound",
-          "empirical",
-          "incurious"
+          "empirical"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -43621,9 +40327,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "安定；穩定性；堅實",
         "antonyms": [
-          "instability",
-          "unstableness",
-          "inconstancy"
+          "instability"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -43642,8 +40346,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "穩定的；減搖的",
         "antonyms": [
-          "destabilize",
-          "destabilise",
           "unstable"
         ],
         "examCount": 1,
@@ -43664,8 +40366,7 @@ const VOCAB_DATABASE = {
         "zh": "冷淡的；有支架的；冷淡",
         "antonyms": [
           "warm",
-          "friendly",
-          "cordial"
+          "friendly"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -43683,9 +40384,7 @@ const VOCAB_DATABASE = {
         "word": "stimulation",
         "pos": "n.",
         "zh": "刺激；激勵；鼓舞",
-        "antonyms": [
-          "stifle"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43703,9 +40402,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "& vi. 規定; 約定；[法]合同規定的",
         "antonyms": [
-          "waived",
-          "omitted",
-          "left unspecified"
+          "omitted"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -43723,10 +40420,7 @@ const VOCAB_DATABASE = {
         "word": "stomp",
         "pos": "n.",
         "zh": "跺腳；跺；踐踏",
-        "antonyms": [
-          "tiptoe",
-          "glide"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43743,9 +40437,7 @@ const VOCAB_DATABASE = {
         "word": "stranded",
         "pos": "adj.",
         "zh": "處於困境的；進退兩難的",
-        "antonyms": [
-          "accompanied"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43762,11 +40454,7 @@ const VOCAB_DATABASE = {
         "word": "strangulation",
         "pos": "n.",
         "zh": "勒殺；絞死；壓縮",
-        "antonyms": [
-          "liberation",
-          "resuscitation",
-          "relief"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43783,11 +40471,7 @@ const VOCAB_DATABASE = {
         "word": "strife",
         "pos": "n.",
         "zh": "爭吵；競爭；衝突",
-        "antonyms": [
-          "harmony",
-          "peace",
-          "concord"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43824,8 +40508,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "散步（stroll的過去式形式）",
         "antonyms": [
-          "sprinted",
-          "rushed",
           "hurried"
         ],
         "examCount": 1,
@@ -43844,11 +40526,7 @@ const VOCAB_DATABASE = {
         "word": "stumble",
         "pos": "n.",
         "zh": "絆倒；蹣跚而行；失足",
-        "antonyms": [
-          "stride",
-          "steady",
-          "succeed"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43884,7 +40562,6 @@ const VOCAB_DATABASE = {
         "zh": "被侵襲的",
         "antonyms": [
           "assisted",
-          "facilitated",
           "advanced"
         ],
         "examCount": 1,
@@ -43903,10 +40580,7 @@ const VOCAB_DATABASE = {
         "word": "subscription",
         "pos": "n.",
         "zh": "捐獻；訂金；訂閱",
-        "antonyms": [
-          "cancellation",
-          "unsubscription"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43923,10 +40597,7 @@ const VOCAB_DATABASE = {
         "word": "substitute",
         "pos": "n.",
         "zh": "代理；代理人；代用品",
-        "antonyms": [
-          "primary",
-          "natural"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43943,11 +40614,7 @@ const VOCAB_DATABASE = {
         "word": "supposition",
         "pos": "n.",
         "zh": "想像；推測；推想",
-        "antonyms": [
-          "certainty",
-          "fact",
-          "knowledge"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43964,11 +40631,7 @@ const VOCAB_DATABASE = {
         "word": "suppression",
         "pos": "n.",
         "zh": "抑壓；鎮壓；抑制",
-        "antonyms": [
-          "expression",
-          "liberation",
-          "encouragement"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -43985,10 +40648,7 @@ const VOCAB_DATABASE = {
         "word": "susceptible",
         "pos": "adj.",
         "zh": "易受影響的；易感動的；容許...的",
-        "antonyms": [
-          "unsusceptible",
-          "unimpressionable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44005,9 +40665,7 @@ const VOCAB_DATABASE = {
         "word": "swaggered",
         "pos": "v.",
         "zh": "大搖大擺地走路；昂首闊步( swagger的過去式和過去分詞 )",
-        "antonyms": [
-          "unfashionable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44043,9 +40701,7 @@ const VOCAB_DATABASE = {
         "word": "synonyms",
         "pos": "n.",
         "zh": "同義詞( synonym的名詞複數 )",
-        "antonyms": [
-          "antonym"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44079,9 +40735,7 @@ const VOCAB_DATABASE = {
         "word": "tarnished",
         "pos": "v.",
         "zh": "使生鏽；沾汙",
-        "antonyms": [
-          "untarnished"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44185,9 +40839,7 @@ const VOCAB_DATABASE = {
         "word": "tranquility",
         "pos": "n.",
         "zh": "寧靜；平靜",
-        "antonyms": [
-          "unquiet"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44261,9 +40913,7 @@ const VOCAB_DATABASE = {
         "word": "triggered",
         "pos": "adj.",
         "zh": "觸發的；起動的；有扳機的",
-        "antonyms": [
-          "inactivation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44282,8 +40932,7 @@ const VOCAB_DATABASE = {
         "zh": "瑣碎的；不重要的；輕微的",
         "antonyms": [
           "important",
-          "significant",
-          "serious"
+          "significant"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -44302,8 +40951,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可信賴的；可信任的；可靠的",
         "antonyms": [
-          "untrustworthy",
-          "irresponsible"
+          "untrustworthy"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -44339,9 +40987,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "無法接受的；不受歡迎的；不能接受的",
         "antonyms": [
-          "satisfactory",
-          "acceptable",
-          "tolerable"
+          "acceptable"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -44399,8 +41045,7 @@ const VOCAB_DATABASE = {
         "zh": "暗地裡破壞；挖…的下面（undermine的過去分詞）",
         "antonyms": [
           "strengthened",
-          "reinforced",
-          "supported"
+          "reinforced"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -44418,11 +41063,7 @@ const VOCAB_DATABASE = {
         "word": "undertones",
         "pos": "n.",
         "zh": "低調( undertone的複數形式 ); 低聲地; 淡色; 潛在的感情",
-        "antonyms": [
-          "overtones",
-          "declarations",
-          "exclamations"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44477,11 +41118,7 @@ const VOCAB_DATABASE = {
         "word": "upgraded",
         "pos": "adj.",
         "zh": "更新的；提升的；加固的",
-        "antonyms": [
-          "downgrade",
-          "demote",
-          "descent"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44498,11 +41135,7 @@ const VOCAB_DATABASE = {
         "word": "uproar",
         "pos": "n.",
         "zh": "騷動；喧囂",
-        "antonyms": [
-          "calm",
-          "tranquility",
-          "silence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44519,9 +41152,7 @@ const VOCAB_DATABASE = {
         "word": "upstarts",
         "pos": "n.",
         "zh": "暴發戶；新貴( upstart的複數形式 ); 傲慢自負的人",
-        "antonyms": [
-          "unpretentious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44557,9 +41188,7 @@ const VOCAB_DATABASE = {
         "word": "vanishing",
         "pos": "adj.",
         "zh": "消沒的",
-        "antonyms": [
-          "appear"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44577,8 +41206,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "莊嚴的；值得尊敬的",
         "antonyms": [
-          "young",
-          "dishonorable"
+          "young"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -44596,9 +41224,7 @@ const VOCAB_DATABASE = {
         "word": "vigilant",
         "pos": "adj.",
         "zh": "警覺的；警戒的；警惕的",
-        "antonyms": [
-          "unalert"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44615,9 +41241,7 @@ const VOCAB_DATABASE = {
         "word": "vindicated",
         "pos": "v.",
         "zh": "澄清（某人/某事物）受到的責難或嫌疑( vindicate的過去式和過去分詞 ); 表明或證明（所爭辯的事物）屬實、正當、有效等; 維護",
-        "antonyms": [
-          "guilty"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44670,10 +41294,7 @@ const VOCAB_DATABASE = {
         "word": "vying",
         "pos": "adj.",
         "zh": "競爭的；vie的現在分詞",
-        "antonyms": [
-          "noncompetitive",
-          "cooperation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44710,9 +41331,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "（使快速上下或左右）扭動；擺動( wiggle的現在分詞 )",
         "antonyms": [
-          "stiffening",
-          "freezing",
-          "immobilizing"
+          "freezing"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -44730,9 +41349,7 @@ const VOCAB_DATABASE = {
         "word": "withdrawal",
         "pos": "n.",
         "zh": "提款；撤退；退回",
-        "antonyms": [
-          "deposit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44749,10 +41366,7 @@ const VOCAB_DATABASE = {
         "word": "withhold",
         "pos": "v.",
         "zh": "使停止；扣留；保留",
-        "antonyms": [
-          "granter",
-          "nondeductible"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44769,11 +41383,7 @@ const VOCAB_DATABASE = {
         "word": "woes",
         "pos": "n.",
         "zh": "困境( woe的複數形式 ); 悲傷; 我好苦哇; 某人就要倒黴",
-        "antonyms": [
-          "joys",
-          "blessings",
-          "triumphs"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -44807,11 +41417,7 @@ const VOCAB_DATABASE = {
         "word": "announcement",
         "pos": "n.",
         "zh": "公告；發表；告知",
-        "antonyms": [
-          "concealment",
-          "secrecy",
-          "suppression"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -44829,9 +41435,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "對抗的；敵對的；拮抗藥",
         "antonyms": [
-          "neutral",
-          "positive",
-          "amicable"
+          "conciliatory",
+          "synergistic"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -44849,11 +41454,7 @@ const VOCAB_DATABASE = {
         "word": "autonomy",
         "pos": "n.",
         "zh": "自治；自治權；自主性",
-        "antonyms": [
-          "dependence",
-          "subjugation",
-          "subordination"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -44870,10 +41471,7 @@ const VOCAB_DATABASE = {
         "word": "biodiversity",
         "pos": "n.",
         "zh": "生物多樣性",
-        "antonyms": [
-          "monoculture",
-          "uniformity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -44908,9 +41506,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "連貫的；邏輯一致的",
         "antonyms": [
-          "incoherent",
-          "irrational",
-          "nonadhesive"
+          "incoherent"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -44930,8 +41526,7 @@ const VOCAB_DATABASE = {
         "zh": "集合；聚合性；共同",
         "antonyms": [
           "individually",
-          "separately",
-          "alone"
+          "separately"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -44949,11 +41544,7 @@ const VOCAB_DATABASE = {
         "word": "colonialism",
         "pos": "n.",
         "zh": "殖民主義",
-        "antonyms": [
-          "independence",
-          "sovereignty",
-          "self-determination"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -44970,9 +41561,7 @@ const VOCAB_DATABASE = {
         "word": "compose",
         "pos": "v.",
         "zh": "組成；寫作；作曲",
-        "antonyms": [
-          "discompose"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -44989,9 +41578,7 @@ const VOCAB_DATABASE = {
         "word": "composing",
         "pos": "n.",
         "zh": "排字",
-        "antonyms": [
-          "discomposing"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45010,8 +41597,7 @@ const VOCAB_DATABASE = {
         "zh": "克服；征服；戰勝",
         "antonyms": [
           "surrender",
-          "yield",
-          "succumb"
+          "yield"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -45029,9 +41615,7 @@ const VOCAB_DATABASE = {
         "word": "consumed",
         "pos": "adj.",
         "zh": "充滿的；對…著迷的",
-        "antonyms": [
-          "abstain"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45048,9 +41632,7 @@ const VOCAB_DATABASE = {
         "word": "controversial",
         "pos": "adj.",
         "zh": "具爭議性的",
-        "antonyms": [
-          "uncontroversial"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45087,9 +41669,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "合作的；合作社的",
         "antonyms": [
-          "separate",
-          "uncooperative",
-          "competitive"
+          "uncooperative"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -45109,8 +41689,7 @@ const VOCAB_DATABASE = {
         "zh": "培養；耕作；cultivated",
         "antonyms": [
           "neglect",
-          "abandon",
-          "suppress"
+          "abandon"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -45222,11 +41801,7 @@ const VOCAB_DATABASE = {
         "word": "discrimination",
         "pos": "n.",
         "zh": "歧視；【熟詞僻義】辨別力",
-        "antonyms": [
-          "equality",
-          "fairness",
-          "impartiality"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45283,7 +41858,7 @@ const VOCAB_DATABASE = {
         "zh": "過度的；過分的",
         "antonyms": [
           "moderate",
-          "restrained"
+          "insufficient"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -45302,7 +41877,6 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "專門地；排外地",
         "antonyms": [
-          "inclusively",
           "partially",
           "broadly"
         ],
@@ -45322,9 +41896,7 @@ const VOCAB_DATABASE = {
         "word": "extinction",
         "pos": "n.",
         "zh": "滅絕；消亡",
-        "antonyms": [
-          "ignite"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45342,7 +41914,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "致命的；重大的；命運註定的",
         "antonyms": [
-          "nonfatal",
           "indecisive",
           "fortunate"
         ],
@@ -45362,9 +41933,7 @@ const VOCAB_DATABASE = {
         "word": "feasibility",
         "pos": "n.",
         "zh": "可行性；可能性；可行性",
-        "antonyms": [
-          "infeasibility"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45402,8 +41971,7 @@ const VOCAB_DATABASE = {
         "zh": "群集；成群結隊而行( flock的過去式和過去分詞 )",
         "antonyms": [
           "dispersed",
-          "scattered",
-          "separated"
+          "scattered"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -45442,7 +42010,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有害的；傷害的",
         "antonyms": [
-          "harmless"
+          "harmless",
+          "beneficial"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -45460,9 +42029,7 @@ const VOCAB_DATABASE = {
         "word": "highlighted",
         "pos": "adj.",
         "zh": "突出的；突出的",
-        "antonyms": [
-          "background"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45479,10 +42046,7 @@ const VOCAB_DATABASE = {
         "word": "illustrative",
         "pos": "adj.",
         "zh": "說明的；解說的；作例證的",
-        "antonyms": [
-          "uninformative",
-          "uninstructive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45518,11 +42082,7 @@ const VOCAB_DATABASE = {
         "word": "inference",
         "pos": "n.",
         "zh": "推論；推論；推理",
-        "antonyms": [
-          "fact",
-          "observation",
-          "proof"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45556,9 +42116,7 @@ const VOCAB_DATABASE = {
         "word": "irony",
         "pos": "n.",
         "zh": "反諷；諷刺的是",
-        "antonyms": [
-          "unsarcastic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45594,9 +42152,7 @@ const VOCAB_DATABASE = {
         "word": "misconceptions",
         "pos": "n.",
         "zh": "誤解; 錯覺; 誤解；錯誤想法；錯誤印象( misconception的複數形式 )",
-        "antonyms": [
-          "conception"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45615,8 +42171,7 @@ const VOCAB_DATABASE = {
         "zh": "減輕；緩和（傷害/風險）",
         "antonyms": [
           "aggravate",
-          "exacerbate",
-          "intensify"
+          "exacerbate"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -45634,10 +42189,7 @@ const VOCAB_DATABASE = {
         "word": "offspring",
         "pos": "n.",
         "zh": "子孫；後代；產物",
-        "antonyms": [
-          "dematerialize",
-          "dematerialise"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45654,10 +42206,7 @@ const VOCAB_DATABASE = {
         "word": "organisms",
         "pos": "n.",
         "zh": "有機物( organism的複數形式 ); 有機體; 生物; 有機體系",
-        "antonyms": [
-          "inorganic",
-          "functional"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45675,9 +42224,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "痛苦的；困難的；令人煩惱的",
         "antonyms": [
-          "painless",
-          "pleasant",
-          "good"
+          "painless"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -45696,7 +42243,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "永久的；不斷的；無期限的",
         "antonyms": [
-          "impermanent",
           "discontinuous"
         ],
         "examCount": 1,
@@ -45717,8 +42263,7 @@ const VOCAB_DATABASE = {
         "zh": "有細毛的",
         "antonyms": [
           "smooth",
-          "bald",
-          "flat"
+          "bald"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -45737,8 +42282,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "看似合理的；貌似真實的",
         "antonyms": [
-          "implausible",
-          "sincere"
+          "implausible"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -45757,9 +42301,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "能生產的；有生產價值的；多產的",
         "antonyms": [
-          "unproductive",
-          "consumptive",
-          "unsuccessful"
+          "unproductive"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -45778,9 +42320,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "改革論者；進步論者；前進的",
         "antonyms": [
-          "conservative",
-          "regressive",
-          "decreasing"
+          "conservative"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -45799,8 +42339,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "多產的；作品豐富的",
         "antonyms": [
-          "unproductive",
-          "unfruitful"
+          "unproductive"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -45837,9 +42376,7 @@ const VOCAB_DATABASE = {
         "word": "provoke",
         "pos": "v.",
         "zh": "激怒；挑起；引發",
-        "antonyms": [
-          "unprovocative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45856,9 +42393,7 @@ const VOCAB_DATABASE = {
         "word": "random",
         "pos": "n.",
         "zh": "隨意；隨機；任意的",
-        "antonyms": [
-          "nonrandom"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45915,8 +42450,7 @@ const VOCAB_DATABASE = {
         "zh": "反面的；相反的；反向的",
         "antonyms": [
           "unturned",
-          "forward",
-          "obverse"
+          "forward"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -45954,11 +42488,7 @@ const VOCAB_DATABASE = {
         "word": "sensitized",
         "pos": "adj.",
         "zh": "敏化的；啟用的",
-        "antonyms": [
-          "desensitize",
-          "desensitise",
-          "unsusceptible"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45975,11 +42505,7 @@ const VOCAB_DATABASE = {
         "word": "shelter",
         "pos": "n.",
         "zh": "庇護所；避難所；庇護",
-        "antonyms": [
-          "exposure",
-          "vulnerability",
-          "danger"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -45997,9 +42523,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "複雜的；久經世故的；尖端的",
         "antonyms": [
-          "naive",
-          "low-tech",
-          "nonintellectual"
+          "naive"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -46018,9 +42542,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "微妙的；細微難察的",
         "antonyms": [
-          "palpable",
-          "unperceptive",
-          "harmless"
+          "obvious",
+          "blatant"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -46039,8 +42562,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "終止；結束（合約/計畫）",
         "antonyms": [
-          "begin",
-          "hire"
+          "initiate",
+          "commence"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -46059,9 +42582,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "深思的；體貼的",
         "antonyms": [
-          "superficial",
           "thoughtless",
-          "frivolous"
+          "heedless"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -46079,9 +42601,7 @@ const VOCAB_DATABASE = {
         "word": "toxic",
         "pos": "adj.",
         "zh": "有毒的；有害的",
-        "antonyms": [
-          "nontoxic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -46115,10 +42635,7 @@ const VOCAB_DATABASE = {
         "word": "uncovered",
         "pos": "adj.",
         "zh": "無遮蓋的；未戴帽子的；未保險的",
-        "antonyms": [
-          "cover",
-          "clothed"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -46135,11 +42652,7 @@ const VOCAB_DATABASE = {
         "word": "uniform",
         "pos": "n.",
         "zh": "制服；統一的；一律的",
-        "antonyms": [
-          "multiform",
-          "heterogeneous",
-          "differentiated"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -46156,9 +42669,7 @@ const VOCAB_DATABASE = {
         "word": "unprecedented",
         "pos": "adj.",
         "zh": "史無前例的；空前的",
-        "antonyms": [
-          "precedented"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -46176,7 +42687,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "動盪不穩的；易變的",
         "antonyms": [
-          "nonvolatile",
           "stable",
           "constant"
         ],
@@ -46223,8 +42733,7 @@ const VOCAB_DATABASE = {
         "zh": "提升；增強",
         "antonyms": [
           "diminish",
-          "impair",
-          "worsen"
+          "impair"
         ],
         "examCount": 3,
         "totalExams": 10,
@@ -46244,9 +42753,7 @@ const VOCAB_DATABASE = {
         "word": "consequences",
         "pos": "n.",
         "zh": "後果；連帶影響",
-        "antonyms": [
-          "inconsequence"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 10,
         "optionCount": 0,
@@ -46284,11 +42791,7 @@ const VOCAB_DATABASE = {
         "word": "pandemic",
         "pos": "adj.",
         "zh": "大流行的；普遍的；全世界的",
-        "antonyms": [
-          "endemic",
-          "ecdemic",
-          "specific"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 10,
         "optionCount": 0,
@@ -46306,9 +42809,7 @@ const VOCAB_DATABASE = {
         "word": "impulse",
         "pos": "n.",
         "zh": "衝動；驅使；刺激",
-        "antonyms": [
-          "pulse"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 10,
         "optionCount": 1,
@@ -46328,8 +42829,7 @@ const VOCAB_DATABASE = {
         "zh": "傳統的；習慣的；約定的",
         "antonyms": [
           "unconventional",
-          "unorthodox",
-          "nuclear"
+          "unorthodox"
         ],
         "examCount": 2,
         "totalExams": 10,
@@ -46349,9 +42849,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "微妙的；細微難察的",
         "antonyms": [
-          "palpable",
-          "unperceptive",
-          "harmless"
+          "obvious",
+          "blatant"
         ],
         "examCount": 2,
         "totalExams": 10,
@@ -46372,8 +42871,7 @@ const VOCAB_DATABASE = {
         "zh": "減輕；緩和（傷害/風險）",
         "antonyms": [
           "aggravate",
-          "exacerbate",
-          "intensify"
+          "exacerbate"
         ],
         "examCount": 2,
         "totalExams": 10,
@@ -46412,11 +42910,7 @@ const VOCAB_DATABASE = {
         "word": "scorch",
         "pos": "n.",
         "zh": "燒焦；枯萎；燒焦",
-        "antonyms": [
-          "freeze",
-          "chill",
-          "cool"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 10,
         "optionCount": 2,
@@ -46436,7 +42930,7 @@ const VOCAB_DATABASE = {
         "zh": "過度的；過分的",
         "antonyms": [
           "moderate",
-          "restrained"
+          "insufficient"
         ],
         "examCount": 2,
         "totalExams": 10,
@@ -46476,9 +42970,7 @@ const VOCAB_DATABASE = {
         "pos": "v./n.",
         "zh": "提倡；擁護者",
         "antonyms": [
-          "oppose",
-          "criticize",
-          "opponent"
+          "oppose"
         ],
         "examCount": 2,
         "totalExams": 10,
@@ -46498,9 +42990,9 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "模稜兩可的；含糊不清的",
         "antonyms": [
-          "unequivocal",
           "unambiguous",
-          "structured"
+          "explicit",
+          "clear"
         ],
         "examCount": 2,
         "totalExams": 10,
@@ -46521,7 +43013,6 @@ const VOCAB_DATABASE = {
         "zh": "附加的；附屬的",
         "antonyms": [
           "detached",
-          "ceded",
           "separated"
         ],
         "examCount": 2,
@@ -46543,7 +43034,6 @@ const VOCAB_DATABASE = {
         "zh": "想出( conceive的過去式和過去分詞 ); 構想; 設想; 懷孕",
         "antonyms": [
           "abandoned",
-          "dismissed",
           "discarded"
         ],
         "examCount": 2,
@@ -46583,9 +43073,7 @@ const VOCAB_DATABASE = {
         "word": "encompass",
         "pos": "v.",
         "zh": "涵蓋；包含；包圍",
-        "antonyms": [
-          "noncomprehensive"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 10,
         "optionCount": 2,
@@ -46603,9 +43091,7 @@ const VOCAB_DATABASE = {
         "word": "reconciled",
         "pos": "v.",
         "zh": "使和好( reconcile的過去式和過去分詞 ); 和解; 使一致; 使和諧",
-        "antonyms": [
-          "inconsistent"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 10,
         "optionCount": 2,
@@ -46624,7 +43110,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "多餘的；冗贅的；被裁員的",
         "antonyms": [
-          "necessary",
+          "essential",
           "concise"
         ],
         "examCount": 2,
@@ -46644,9 +43130,7 @@ const VOCAB_DATABASE = {
         "word": "adverse",
         "pos": "adj.",
         "zh": "不利的；逆境的；有害的",
-        "antonyms": [
-          "favorable"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 10,
         "optionCount": 1,
@@ -46666,7 +43150,6 @@ const VOCAB_DATABASE = {
         "zh": "依其申述",
         "antonyms": [
           "undeniably",
-          "provably",
           "certainly"
         ],
         "examCount": 2,
@@ -46686,10 +43169,7 @@ const VOCAB_DATABASE = {
         "word": "authorities",
         "pos": "n.",
         "zh": "當局；官方（authority的複數）",
-        "antonyms": [
-          "diffident",
-          "unsure"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 10,
         "optionCount": 1,
@@ -46708,7 +43188,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "批評；嚴肅評論",
         "antonyms": [
-          "uncritical"
+          "praise",
+          "approval"
         ],
         "examCount": 2,
         "totalExams": 10,
@@ -46727,11 +43208,7 @@ const VOCAB_DATABASE = {
         "word": "epitome",
         "pos": "n.",
         "zh": "概要；縮影；象徵",
-        "antonyms": [
-          "antithesis",
-          "opposite",
-          "anomaly"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 10,
         "optionCount": 1,
@@ -46749,11 +43226,7 @@ const VOCAB_DATABASE = {
         "word": "harvest",
         "pos": "n.",
         "zh": "收穫；成果；收穫物",
-        "antonyms": [
-          "sowing",
-          "planting",
-          "dearth"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 10,
         "optionCount": 1,
@@ -46771,9 +43244,7 @@ const VOCAB_DATABASE = {
         "word": "misconceptions",
         "pos": "n.",
         "zh": "誤解; 錯覺; 誤解；錯誤想法；錯誤印象( misconception的複數形式 )",
-        "antonyms": [
-          "conception"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 10,
         "optionCount": 1,
@@ -46813,8 +43284,7 @@ const VOCAB_DATABASE = {
         "zh": "規定的",
         "antonyms": [
           "arbitrary",
-          "unsettled",
-          "irregular"
+          "unsettled"
         ],
         "examCount": 2,
         "totalExams": 10,
@@ -46833,9 +43303,7 @@ const VOCAB_DATABASE = {
         "word": "prescription",
         "pos": "n.",
         "zh": "處方；命令；指定",
-        "antonyms": [
-          "nonprescription"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 10,
         "optionCount": 1,
@@ -46874,9 +43342,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "概述；總結；summarized",
         "antonyms": [
-          "elaborate",
-          "expand",
-          "detail"
+          "elaborate"
         ],
         "examCount": 2,
         "totalExams": 10,
@@ -46915,9 +43381,7 @@ const VOCAB_DATABASE = {
         "word": "controversial",
         "pos": "adj.",
         "zh": "具爭議性的",
-        "antonyms": [
-          "uncontroversial"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 10,
         "optionCount": 0,
@@ -46936,9 +43400,7 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "不可避免地",
         "antonyms": [
-          "avoidably",
-          "uncertainly",
-          "preventably"
+          "uncertainly"
         ],
         "examCount": 2,
         "totalExams": 10,
@@ -46957,9 +43419,7 @@ const VOCAB_DATABASE = {
         "word": "innovation",
         "pos": "n.",
         "zh": "改革；創新；創新",
-        "antonyms": [
-          "novation"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 10,
         "optionCount": 0,
@@ -47015,8 +43475,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "消極的；被動的；冷漠的",
         "antonyms": [
-          "active",
-          "violent"
+          "active"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -47055,7 +43514,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "豐富的；富裕的；支流",
         "antonyms": [
-          "distributary",
           "poor"
         ],
         "examCount": 1,
@@ -47094,11 +43552,7 @@ const VOCAB_DATABASE = {
         "word": "allocation",
         "pos": "n.",
         "zh": "配置；分配；撥給",
-        "antonyms": [
-          "withholding",
-          "deprivation",
-          "retention"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 2,
@@ -47115,10 +43569,7 @@ const VOCAB_DATABASE = {
         "word": "anonymous",
         "pos": "adj.",
         "zh": "匿名的；不具名的",
-        "antonyms": [
-          "onymous",
-          "faced"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 2,
@@ -47137,8 +43588,7 @@ const VOCAB_DATABASE = {
         "zh": "連續的；聯貫的；連續的; 連線的",
         "antonyms": [
           "preceding",
-          "disordered",
-          "discontinuous"
+          "disordered"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -47195,11 +43645,7 @@ const VOCAB_DATABASE = {
         "word": "enunciation",
         "pos": "n.",
         "zh": "說明；發音；宣佈",
-        "antonyms": [
-          "mumbling",
-          "slurring",
-          "silence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 2,
@@ -47216,9 +43662,7 @@ const VOCAB_DATABASE = {
         "word": "induce",
         "pos": "v.",
         "zh": "引誘；招致；歸納出",
-        "antonyms": [
-          "duce"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 2,
@@ -47237,8 +43681,7 @@ const VOCAB_DATABASE = {
         "zh": "清晰易懂的；神智清醒的",
         "antonyms": [
           "unclear",
-          "insane",
-          "irrational"
+          "insane"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -47258,8 +43701,7 @@ const VOCAB_DATABASE = {
         "zh": "微不足道的；可忽略的",
         "antonyms": [
           "maximal",
-          "maximum",
-          "valuable"
+          "maximum"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -47279,8 +43721,7 @@ const VOCAB_DATABASE = {
         "zh": "晦澀難懂的；默默無聞的；掩蓋",
         "antonyms": [
           "clear",
-          "comprehensible",
-          "unconcealed"
+          "obvious"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -47298,11 +43739,7 @@ const VOCAB_DATABASE = {
         "word": "ornamentation",
         "pos": "n.",
         "zh": "裝飾；裝飾術；裝飾品",
-        "antonyms": [
-          "simplicity",
-          "plainness",
-          "austerity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 2,
@@ -47340,7 +43777,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "審慎的；精明深慮的",
         "antonyms": [
-          "imprudent"
+          "imprudent",
+          "reckless"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -47415,9 +43853,7 @@ const VOCAB_DATABASE = {
         "word": "habitation",
         "pos": "n.",
         "zh": "居住；住所",
-        "antonyms": [
-          "inhabitation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -47470,11 +43906,7 @@ const VOCAB_DATABASE = {
         "word": "addiction",
         "pos": "n.",
         "zh": "成癮；沉溺",
-        "antonyms": [
-          "aversion",
-          "abstinence",
-          "detachment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -47510,9 +43942,7 @@ const VOCAB_DATABASE = {
         "word": "completion",
         "pos": "n.",
         "zh": "完成；完井；結束",
-        "antonyms": [
-          "open"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -47529,9 +43959,7 @@ const VOCAB_DATABASE = {
         "word": "curiosity",
         "pos": "n.",
         "zh": "好奇心；新奇的事物；珍品",
-        "antonyms": [
-          "incurious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -47548,9 +43976,7 @@ const VOCAB_DATABASE = {
         "word": "encryption",
         "pos": "n.",
         "zh": "加密",
-        "antonyms": [
-          "decode"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -47586,11 +44012,7 @@ const VOCAB_DATABASE = {
         "word": "paradox",
         "pos": "n.",
         "zh": "悖論；自相矛盾的現象",
-        "antonyms": [
-          "consistency",
-          "logic",
-          "truism"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -47607,11 +44029,7 @@ const VOCAB_DATABASE = {
         "word": "prompt",
         "pos": "n.",
         "zh": "激勵；提示；提醒物",
-        "antonyms": [
-          "unpunctual",
-          "unready",
-          "slow"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -47628,9 +44046,7 @@ const VOCAB_DATABASE = {
         "word": "reflex",
         "pos": "n.",
         "zh": "反射；反射光；映像",
-        "antonyms": [
-          "voluntary"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -47647,10 +44063,7 @@ const VOCAB_DATABASE = {
         "word": "susceptible",
         "pos": "adj.",
         "zh": "易受影響的；易感動的；容許...的",
-        "antonyms": [
-          "unsusceptible",
-          "unimpressionable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -47667,9 +44080,7 @@ const VOCAB_DATABASE = {
         "word": "abduction",
         "pos": "n.",
         "zh": "誘拐；綁架；外展",
-        "antonyms": [
-          "adduct"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -47686,9 +44097,7 @@ const VOCAB_DATABASE = {
         "word": "abstraction",
         "pos": "n.",
         "zh": "抽象化；心不在焉；空想",
-        "antonyms": [
-          "concrete"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -47706,7 +44115,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "豐富；充足；大量",
         "antonyms": [
-          "scarcity"
+          "scarcity",
+          "shortage"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -47741,11 +44151,7 @@ const VOCAB_DATABASE = {
         "word": "acrimony",
         "pos": "n.",
         "zh": "嚴厲；尖刻；辛辣",
-        "antonyms": [
-          "goodwill",
-          "harmony",
-          "amicability"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -47762,9 +44168,7 @@ const VOCAB_DATABASE = {
         "word": "adversary",
         "pos": "n.",
         "zh": "敵手；對手；敵手的",
-        "antonyms": [
-          "agonist"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -47783,8 +44187,7 @@ const VOCAB_DATABASE = {
         "zh": "使極度痛苦；折磨；感到痛苦",
         "antonyms": [
           "comfort",
-          "soothe",
-          "rejoice"
+          "soothe"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -47819,9 +44222,7 @@ const VOCAB_DATABASE = {
         "word": "alignment",
         "pos": "n.",
         "zh": "佇列；結盟；校正",
-        "antonyms": [
-          "nonalignment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -47857,10 +44258,7 @@ const VOCAB_DATABASE = {
         "word": "antagonist",
         "pos": "n.",
         "zh": "敵手；對手；對抗物; 拮抗物; 反協同劑; 反協同試劑",
-        "antonyms": [
-          "agonist",
-          "synergist"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -47877,9 +44275,7 @@ const VOCAB_DATABASE = {
         "word": "appliances",
         "pos": "n.",
         "zh": "電氣用具",
-        "antonyms": [
-          "inconvenient"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -47896,11 +44292,7 @@ const VOCAB_DATABASE = {
         "word": "articulation",
         "pos": "n.",
         "zh": "關節；接合；連貫",
-        "antonyms": [
-          "disconnection",
-          "mumbling",
-          "incoherence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -47919,8 +44311,7 @@ const VOCAB_DATABASE = {
         "zh": "暗殺；行刺；暗殺",
         "antonyms": [
           "protect",
-          "save",
-          "guard"
+          "save"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -47938,10 +44329,7 @@ const VOCAB_DATABASE = {
         "word": "attachment",
         "pos": "n.",
         "zh": "連線；附屬物；連線物",
-        "antonyms": [
-          "detach",
-          "unfasten"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -47958,11 +44346,7 @@ const VOCAB_DATABASE = {
         "word": "attainment",
         "pos": "n.",
         "zh": "達到",
-        "antonyms": [
-          "failure",
-          "loss",
-          "defeat"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -47979,10 +44363,7 @@ const VOCAB_DATABASE = {
         "word": "autocrat",
         "pos": "n.",
         "zh": "獨裁者",
-        "antonyms": [
-          "democrat",
-          "egalitarian"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -47999,11 +44380,7 @@ const VOCAB_DATABASE = {
         "word": "autonomies",
         "pos": "n.",
         "zh": "(autonomy 的複數) n. 自治；自治權；自主性",
-        "antonyms": [
-          "dependencies",
-          "subordinations",
-          "subjections"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48020,11 +44397,7 @@ const VOCAB_DATABASE = {
         "word": "boasting",
         "pos": "v.",
         "zh": "吹噓；誇耀（boast的ing形式）",
-        "antonyms": [
-          "downplaying",
-          "belittling",
-          "understating"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48041,9 +44414,7 @@ const VOCAB_DATABASE = {
         "word": "breeding",
         "pos": "n.",
         "zh": "教養；生育；飼養",
-        "antonyms": [
-          "unfruitful"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48060,11 +44431,7 @@ const VOCAB_DATABASE = {
         "word": "brutality",
         "pos": "n.",
         "zh": "殘忍；無慈悲；野蠻的行為",
-        "antonyms": [
-          "kindness",
-          "compassion",
-          "mercy"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48081,11 +44448,7 @@ const VOCAB_DATABASE = {
         "word": "buoyancy",
         "pos": "n.",
         "zh": "浮力；彈性；快活",
-        "antonyms": [
-          "heaviness",
-          "gloom",
-          "despondency"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48104,8 +44467,7 @@ const VOCAB_DATABASE = {
         "zh": "坦白的；率直的；公正的",
         "antonyms": [
           "indirect",
-          "studied",
-          "disingenuous"
+          "studied"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -48125,8 +44487,7 @@ const VOCAB_DATABASE = {
         "zh": "年代學的；按時間順序的；按照年月順序的",
         "antonyms": [
           "anachronistic",
-          "random",
-          "disordered"
+          "random"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -48146,8 +44507,7 @@ const VOCAB_DATABASE = {
         "zh": "市的；市民的；公民的",
         "antonyms": [
           "private",
-          "personal",
-          "individual"
+          "personal"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -48166,9 +44526,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "連貫的；邏輯一致的",
         "antonyms": [
-          "incoherent",
-          "irrational",
-          "nonadhesive"
+          "incoherent"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -48186,11 +44544,7 @@ const VOCAB_DATABASE = {
         "word": "colonialism",
         "pos": "n.",
         "zh": "殖民主義",
-        "antonyms": [
-          "independence",
-          "sovereignty",
-          "self-determination"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48207,10 +44561,7 @@ const VOCAB_DATABASE = {
         "word": "colonize",
         "pos": "v.",
         "zh": "開拓殖民地；殖民於；移植於",
-        "antonyms": [
-          "decolonize",
-          "decolonise"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48244,11 +44595,7 @@ const VOCAB_DATABASE = {
         "word": "complement",
         "pos": "v./n.",
         "zh": "互補；相輔相成",
-        "antonyms": [
-          "clash",
-          "contradict",
-          "detract"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48266,7 +44613,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "稱讚；恭維；敬意",
         "antonyms": [
-          "uncomplimentary"
+          "insult",
+          "criticism"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -48284,9 +44632,7 @@ const VOCAB_DATABASE = {
         "word": "compose",
         "pos": "v.",
         "zh": "組成；寫作；作曲",
-        "antonyms": [
-          "discompose"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48303,9 +44649,7 @@ const VOCAB_DATABASE = {
         "word": "composing",
         "pos": "n.",
         "zh": "排字",
-        "antonyms": [
-          "discomposing"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48322,9 +44666,7 @@ const VOCAB_DATABASE = {
         "word": "conciliate",
         "pos": "v.",
         "zh": "安撫；調解；平息",
-        "antonyms": [
-          "antagonistic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48341,11 +44683,7 @@ const VOCAB_DATABASE = {
         "word": "configuration",
         "pos": "n.",
         "zh": "結構；表面配置；外形",
-        "antonyms": [
-          "disorder",
-          "disarray",
-          "chaos"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48363,8 +44701,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "一致性的",
         "antonyms": [
-          "deviate",
-          "unorthodox"
+          "deviate"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -48382,11 +44719,7 @@ const VOCAB_DATABASE = {
         "word": "conjunction",
         "pos": "n.",
         "zh": "連線詞；聯合；結合",
-        "antonyms": [
-          "separation",
-          "disjunction",
-          "division"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48405,8 +44738,7 @@ const VOCAB_DATABASE = {
         "zh": "克服；征服；戰勝",
         "antonyms": [
           "surrender",
-          "yield",
-          "succumb"
+          "yield"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -48426,8 +44758,7 @@ const VOCAB_DATABASE = {
         "zh": "不斷地；連續地；連續地",
         "antonyms": [
           "intermittently",
-          "sporadically",
-          "occasionally"
+          "sporadically"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -48500,10 +44831,7 @@ const VOCAB_DATABASE = {
         "word": "corporal",
         "pos": "n.",
         "zh": "下士；肉體的；身體的",
-        "antonyms": [
-          "mental",
-          "incorporeal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48520,9 +44848,7 @@ const VOCAB_DATABASE = {
         "word": "correspondents",
         "pos": "n.",
         "zh": "通訊員；記者( correspondent的複數形式 ); 通訊者",
-        "antonyms": [
-          "dissimilar"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48597,11 +44923,7 @@ const VOCAB_DATABASE = {
         "word": "decree",
         "pos": "n.",
         "zh": "法令；判決；天意",
-        "antonyms": [
-          "request",
-          "plea",
-          "petition"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48618,11 +44940,7 @@ const VOCAB_DATABASE = {
         "word": "dedication",
         "pos": "n.",
         "zh": "奉獻；獻身；獻辭",
-        "antonyms": [
-          "apathy",
-          "neglect",
-          "indifference"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48639,9 +44957,7 @@ const VOCAB_DATABASE = {
         "word": "deduced",
         "pos": "v.",
         "zh": "推論；演繹( deduce的過去式和過去分詞 )",
-        "antonyms": [
-          "inductive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48660,8 +44976,7 @@ const VOCAB_DATABASE = {
         "zh": "沮喪地；灰心地",
         "antonyms": [
           "cheerfully",
-          "joyfully",
-          "optimistically"
+          "joyfully"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -48699,9 +45014,7 @@ const VOCAB_DATABASE = {
         "word": "detergent",
         "pos": "n.",
         "zh": "清潔劑；洗滌劑",
-        "antonyms": [
-          "adulterating"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48737,11 +45050,7 @@ const VOCAB_DATABASE = {
         "word": "devotion",
         "pos": "n.",
         "zh": "熱愛；投入",
-        "antonyms": [
-          "apathy",
-          "indifference",
-          "disloyalty"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48758,11 +45067,7 @@ const VOCAB_DATABASE = {
         "word": "diffusion",
         "pos": "n.",
         "zh": "散播；傳播；蔓延",
-        "antonyms": [
-          "concentration",
-          "containment",
-          "centralization"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48836,9 +45141,7 @@ const VOCAB_DATABASE = {
         "word": "dogmatic",
         "pos": "adj.",
         "zh": "教條的；武斷的",
-        "antonyms": [
-          "broad-minded"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48894,11 +45197,7 @@ const VOCAB_DATABASE = {
         "word": "ecstasy",
         "pos": "n.",
         "zh": "狂喜；心醉神迷；忘形",
-        "antonyms": [
-          "misery",
-          "agony",
-          "despair"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48972,11 +45271,7 @@ const VOCAB_DATABASE = {
         "word": "embeddedness",
         "pos": "n.",
         "zh": "嵌入性",
-        "antonyms": [
-          "detachment",
-          "isolation",
-          "alienation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -48993,9 +45288,7 @@ const VOCAB_DATABASE = {
         "word": "embodiment",
         "pos": "n.",
         "zh": "具體化；化身",
-        "antonyms": [
-          "disincarnate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49012,11 +45305,7 @@ const VOCAB_DATABASE = {
         "word": "enactment",
         "pos": "n.",
         "zh": "制定；條例；法規",
-        "antonyms": [
-          "repeal",
-          "abolition",
-          "annulment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49034,9 +45323,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有知識的；進步的；文明的",
         "antonyms": [
-          "uninitiate",
-          "unenlightened",
-          "uninformed"
+          "unenlightened"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -49076,8 +45363,7 @@ const VOCAB_DATABASE = {
         "zh": "規避；逃避（問題/責任）",
         "antonyms": [
           "confront",
-          "face",
-          "address"
+          "face"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -49097,8 +45383,7 @@ const VOCAB_DATABASE = {
         "zh": "蒸發；失去水分；消失",
         "antonyms": [
           "condense",
-          "materialize",
-          "solidify"
+          "materialize"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -49138,8 +45423,7 @@ const VOCAB_DATABASE = {
         "zh": "（依法從房屋裡或土地上）驅逐；趕出( evict的現在分詞 )",
         "antonyms": [
           "admitting",
-          "housing",
-          "welcoming"
+          "housing"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -49157,9 +45441,7 @@ const VOCAB_DATABASE = {
         "word": "evolved",
         "pos": "n.",
         "zh": "進化了的",
-        "antonyms": [
-          "devolution"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49197,8 +45479,7 @@ const VOCAB_DATABASE = {
         "zh": "外來的；非必要的；無關的",
         "antonyms": [
           "relevant",
-          "intrinsic",
-          "purifying"
+          "intrinsic"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -49216,9 +45497,7 @@ const VOCAB_DATABASE = {
         "word": "feasibility",
         "pos": "n.",
         "zh": "可行性；可能性；可行性",
-        "antonyms": [
-          "infeasibility"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49236,8 +45515,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "多產；豐饒；肥沃",
         "antonyms": [
-          "infertility",
-          "fruitlessness"
+          "infertility"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -49257,8 +45535,7 @@ const VOCAB_DATABASE = {
         "zh": "群集；成群結隊而行( flock的過去式和過去分詞 )",
         "antonyms": [
           "dispersed",
-          "scattered",
-          "separated"
+          "scattered"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -49297,9 +45574,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可摺疊的；摺疊; 摺疊效應",
         "antonyms": [
-          "unfold",
-          "open",
-          "noncollapsible"
+          "open"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -49317,9 +45592,7 @@ const VOCAB_DATABASE = {
         "word": "forecast",
         "pos": "n.",
         "zh": "預想；預測；預報",
-        "antonyms": [
-          "incalculable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49337,7 +45610,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "forsake的過去式",
         "antonyms": [
-          "kept",
           "retained",
           "supported"
         ],
@@ -49357,9 +45629,7 @@ const VOCAB_DATABASE = {
         "word": "fostered",
         "pos": "v.",
         "zh": "培養；促進( foster的過去式和過去分詞 ); 收養；養育",
-        "antonyms": [
-          "biological"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49378,8 +45648,7 @@ const VOCAB_DATABASE = {
         "zh": "斷裂的；挫傷的；折裂的",
         "antonyms": [
           "intact",
-          "whole",
-          "unbroken"
+          "whole"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -49398,9 +45667,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "碎片；破片；片段",
         "antonyms": [
-          "whole",
-          "entirety",
-          "totality"
+          "whole"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -49457,9 +45724,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "慷慨的；有雅量的；大量的",
         "antonyms": [
-          "stingy",
-          "ungenerous",
-          "meager"
+          "stingy"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -49477,11 +45742,7 @@ const VOCAB_DATABASE = {
         "word": "gossiping",
         "pos": "n.",
         "zh": "流言蜚語；閒聊",
-        "antonyms": [
-          "discretion",
-          "confidentiality",
-          "silence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49500,8 +45761,7 @@ const VOCAB_DATABASE = {
         "zh": "生動的；輪廓分明的；繪畫似的",
         "antonyms": [
           "spoken",
-          "implicit",
-          "unrealistic"
+          "implicit"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -49519,10 +45779,7 @@ const VOCAB_DATABASE = {
         "word": "hostility",
         "pos": "n.",
         "zh": "敵意；敵對；反對",
-        "antonyms": [
-          "agonist",
-          "amicable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49539,11 +45796,7 @@ const VOCAB_DATABASE = {
         "word": "idealization",
         "pos": "n.",
         "zh": "理想化；理想化事物；觀念化",
-        "antonyms": [
-          "realism",
-          "disillusionment",
-          "denigration"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49560,11 +45813,7 @@ const VOCAB_DATABASE = {
         "word": "identification",
         "pos": "n.",
         "zh": "識別；身份證明；認同",
-        "antonyms": [
-          "anonymity",
-          "estrangement",
-          "alienation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49581,10 +45830,7 @@ const VOCAB_DATABASE = {
         "word": "ideology",
         "pos": "n.",
         "zh": "思想體系；意識形態；觀念學",
-        "antonyms": [
-          "pragmatism",
-          "empiricism"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49601,11 +45847,7 @@ const VOCAB_DATABASE = {
         "word": "idiosyncrasy",
         "pos": "n.",
         "zh": "氣質；特性；風格",
-        "antonyms": [
-          "conformity",
-          "normality",
-          "uniformity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49622,9 +45864,7 @@ const VOCAB_DATABASE = {
         "word": "ignorance",
         "pos": "n.",
         "zh": "無知；愚味；無知",
-        "antonyms": [
-          "know"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49680,8 +45920,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "隱含的；言外之意的",
         "antonyms": [
-          "explicit",
-          "relative"
+          "explicit"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -49739,8 +45978,7 @@ const VOCAB_DATABASE = {
         "zh": "即席創作；臨時做；improvised",
         "antonyms": [
           "plan",
-          "rehearse",
-          "prepare"
+          "rehearse"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -49815,9 +46053,7 @@ const VOCAB_DATABASE = {
         "word": "indignant",
         "pos": "adj.",
         "zh": "憤怒的；憤慨的",
-        "antonyms": [
-          "unangry"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49854,7 +46090,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不可避免的；必然發生的",
         "antonyms": [
-          "evitable",
           "unpredictable"
         ],
         "examCount": 1,
@@ -49873,11 +46108,7 @@ const VOCAB_DATABASE = {
         "word": "inference",
         "pos": "n.",
         "zh": "推論；推論；推理",
-        "antonyms": [
-          "fact",
-          "observation",
-          "proof"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49894,9 +46125,7 @@ const VOCAB_DATABASE = {
         "word": "ingrained",
         "pos": "adj.",
         "zh": "根深蒂固的",
-        "antonyms": [
-          "unestablished"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49932,9 +46161,7 @@ const VOCAB_DATABASE = {
         "word": "insulated",
         "pos": "adj.",
         "zh": "隔熱的；絕緣的",
-        "antonyms": [
-          "conductor"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49951,10 +46178,7 @@ const VOCAB_DATABASE = {
         "word": "insurmountable",
         "pos": "adj.",
         "zh": "難以克服的；不能超越的",
-        "antonyms": [
-          "surmountable",
-          "conquerable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -49991,9 +46215,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "侵入的；侵略性的；攻擊性的",
         "antonyms": [
-          "noninvasive",
-          "confined",
-          "defensive"
+          "confined"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -50032,8 +46254,7 @@ const VOCAB_DATABASE = {
         "zh": "欺詐的；變戲法的；欺騙的",
         "antonyms": [
           "honest",
-          "straightforward",
-          "candid"
+          "straightforward"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -50053,8 +46274,7 @@ const VOCAB_DATABASE = {
         "zh": "讚美；高度讚揚",
         "antonyms": [
           "criticize",
-          "condemn",
-          "denounce"
+          "condemn"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -50072,9 +46292,7 @@ const VOCAB_DATABASE = {
         "word": "laughter",
         "pos": "n.",
         "zh": "笑；笑聲；笑",
-        "antonyms": [
-          "cry"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50093,8 +46311,7 @@ const VOCAB_DATABASE = {
         "zh": "制定法律；用立法規定",
         "antonyms": [
           "repeal",
-          "abolish",
-          "deregulate"
+          "abolish"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -50113,8 +46330,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "逐字的；字面上的；文字的",
         "antonyms": [
-          "false",
-          "inexact",
           "figurative"
         ],
         "examCount": 1,
@@ -50135,7 +46350,6 @@ const VOCAB_DATABASE = {
         "zh": "使潤滑；塗油；潤滑",
         "antonyms": [
           "clog",
-          "roughen",
           "impede"
         ],
         "examCount": 1,
@@ -50155,8 +46369,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "失調的；不適應環境的",
         "antonyms": [
-          "adjusted",
-          "unneurotic"
+          "adjusted"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -50193,10 +46406,7 @@ const VOCAB_DATABASE = {
         "word": "manual",
         "pos": "n.",
         "zh": "手冊；指南；手的",
-        "antonyms": [
-          "automatic",
-          "white-collar"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50247,9 +46457,7 @@ const VOCAB_DATABASE = {
         "word": "mentality",
         "pos": "n.",
         "zh": "精神力；智力；頭腦作用",
-        "antonyms": [
-          "physical"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50266,9 +46474,7 @@ const VOCAB_DATABASE = {
         "word": "minerals",
         "pos": "n.",
         "zh": "礦物質；礦物；礦產",
-        "antonyms": [
-          "organic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50286,8 +46492,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "單調的；無變化的",
         "antonyms": [
-          "lively",
-          "modulated"
+          "lively"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -50322,10 +46527,7 @@ const VOCAB_DATABASE = {
         "word": "neglected",
         "pos": "adj.",
         "zh": "被忽視的；未被好好照管的；未被好好照管的",
-        "antonyms": [
-          "noticed",
-          "cared-for"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50342,9 +46544,7 @@ const VOCAB_DATABASE = {
         "word": "nonaligned",
         "pos": "adj.",
         "zh": "無黨派的；不結盟的；中立的",
-        "antonyms": [
-          "aligned"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50362,8 +46562,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "諂媚的；奉承的；順從的",
         "antonyms": [
-          "sincere",
-          "unservile"
+          "sincere"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -50401,7 +46600,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "阻塞的；梗阻的；不通的",
         "antonyms": [
-          "free",
           "unobstructed"
         ],
         "examCount": 1,
@@ -50439,9 +46637,7 @@ const VOCAB_DATABASE = {
         "word": "opposable",
         "pos": "adj.",
         "zh": "可反對的；可對抗的；可對立的",
-        "antonyms": [
-          "unopposable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50477,9 +46673,7 @@ const VOCAB_DATABASE = {
         "word": "ornamental",
         "pos": "n.",
         "zh": "裝飾物；觀賞植物；裝飾性的",
-        "antonyms": [
-          "functional"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50496,9 +46690,7 @@ const VOCAB_DATABASE = {
         "word": "painstaking",
         "pos": "n.",
         "zh": "辛苦；苦心；工夫",
-        "antonyms": [
-          "careless"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50537,8 +46729,7 @@ const VOCAB_DATABASE = {
         "zh": "-1；平靜地",
         "antonyms": [
           "violently",
-          "aggressively",
-          "chaotically"
+          "aggressively"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -50575,10 +46766,7 @@ const VOCAB_DATABASE = {
         "word": "possessive",
         "pos": "n.",
         "zh": "所有格；所有的；佔有的",
-        "antonyms": [
-          "unacquisitive",
-          "subordinate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50597,8 +46785,7 @@ const VOCAB_DATABASE = {
         "zh": "臨工",
         "antonyms": [
           "stability",
-          "security",
-          "certainty"
+          "security"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -50616,9 +46803,7 @@ const VOCAB_DATABASE = {
         "word": "precedent",
         "pos": "n.",
         "zh": "先例；慣例",
-        "antonyms": [
-          "succeeding"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50655,7 +46840,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "早產的；過早的；不成熟的",
         "antonyms": [
-          "full-term",
           "middle",
           "late"
         ],
@@ -50676,9 +46860,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "能生產的；有生產價值的；多產的",
         "antonyms": [
-          "unproductive",
-          "consumptive",
-          "unsuccessful"
+          "unproductive"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -50698,8 +46880,7 @@ const VOCAB_DATABASE = {
         "zh": "禁止；被禁止的（prohibite的過去分詞形式）",
         "antonyms": [
           "permit",
-          "allow",
-          "permissible"
+          "allow"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -50736,10 +46917,7 @@ const VOCAB_DATABASE = {
         "word": "provocative",
         "pos": "adj.",
         "zh": "激發感情的；挑撥的；刺激的",
-        "antonyms": [
-          "unprovocative",
-          "unsexy"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50795,11 +46973,7 @@ const VOCAB_DATABASE = {
         "word": "reconciliation",
         "pos": "n.",
         "zh": "和解；和好；復交",
-        "antonyms": [
-          "estrangement",
-          "alienation",
-          "hostility"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50836,8 +47010,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "複製( replicate的過去式和過去分詞 ); 重複; 再造; 再生",
         "antonyms": [
-          "originated",
-          "diverged",
           "varied"
         ],
         "examCount": 1,
@@ -50856,9 +47028,7 @@ const VOCAB_DATABASE = {
         "word": "repulse",
         "pos": "n.",
         "zh": "擊退；拒絕；厭惡",
-        "antonyms": [
-          "attract"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50875,11 +47045,7 @@ const VOCAB_DATABASE = {
         "word": "resentment",
         "pos": "n.",
         "zh": "怨恨；憤恨",
-        "antonyms": [
-          "goodwill",
-          "affection",
-          "forgiveness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50897,8 +47063,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "回答的；應答的；易感應的",
         "antonyms": [
-          "unresponsive",
-          "insensitive"
+          "unresponsive"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -50935,11 +47100,7 @@ const VOCAB_DATABASE = {
         "word": "resurgence",
         "pos": "n.",
         "zh": "再起；復活；再現",
-        "antonyms": [
-          "decline",
-          "disappearance",
-          "extinction"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50957,9 +47118,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可逆的；可撤消的；雙面可用織物",
         "antonyms": [
-          "irreversible",
-          "nonreversible",
-          "irrevocable"
+          "irreversible"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -50977,11 +47136,7 @@ const VOCAB_DATABASE = {
         "word": "revolt",
         "pos": "n.",
         "zh": "叛亂；反抗；反感",
-        "antonyms": [
-          "obedience",
-          "submission",
-          "compliance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -50998,9 +47153,7 @@ const VOCAB_DATABASE = {
         "word": "revolved",
         "pos": "v.",
         "zh": "（使）旋轉( revolve的過去式和過去分詞 ); 細想",
-        "antonyms": [
-          "unturned"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51017,11 +47170,7 @@ const VOCAB_DATABASE = {
         "word": "sanctuary",
         "pos": "n.",
         "zh": "聖所(指教堂、寺院等)；耶路撒冷的神殿；避難所",
-        "antonyms": [
-          "danger",
-          "peril",
-          "exposure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51040,8 +47189,7 @@ const VOCAB_DATABASE = {
         "zh": "未開化的；野蠻的；無禮的",
         "antonyms": [
           "humane",
-          "tame",
-          "civilized"
+          "tame"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51059,11 +47207,7 @@ const VOCAB_DATABASE = {
         "word": "savor",
         "pos": "n.",
         "zh": "滋味；氣味；食慾",
-        "antonyms": [
-          "blandness",
-          "tastelessness",
-          "distaste"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51082,8 +47226,7 @@ const VOCAB_DATABASE = {
         "zh": "簡直不；一定不；僅僅",
         "antonyms": [
           "frequently",
-          "abundantly",
-          "readily"
+          "abundantly"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51101,9 +47244,7 @@ const VOCAB_DATABASE = {
         "word": "scorn",
         "pos": "n.",
         "zh": "輕蔑；藐視；嘲笑",
-        "antonyms": [
-          "acceptive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51122,8 +47263,7 @@ const VOCAB_DATABASE = {
         "zh": "看來似乎；表面上看來",
         "antonyms": [
           "genuinely",
-          "truly",
-          "actually"
+          "truly"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51141,11 +47281,7 @@ const VOCAB_DATABASE = {
         "word": "segment",
         "pos": "n.",
         "zh": "片段；部分；分節",
-        "antonyms": [
-          "whole",
-          "entirety",
-          "totality"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51162,11 +47298,7 @@ const VOCAB_DATABASE = {
         "word": "sensitized",
         "pos": "adj.",
         "zh": "敏化的；啟用的",
-        "antonyms": [
-          "desensitize",
-          "desensitise",
-          "unsusceptible"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51184,9 +47316,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "使變成好色；使耽溺於肉慾( sensualize的過去式和過去分詞 )",
         "antonyms": [
-          "spiritualized",
-          "purified",
-          "asceticized"
+          "purified"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51223,11 +47353,7 @@ const VOCAB_DATABASE = {
         "word": "speculated",
         "pos": "v.",
         "zh": "思索；猜測；推測( speculate的過去式和過去分詞 ); 投機",
-        "antonyms": [
-          "verified",
-          "proved",
-          "knew"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51286,7 +47412,6 @@ const VOCAB_DATABASE = {
         "zh": "次要的；從屬的；下屬",
         "antonyms": [
           "dominant",
-          "insubordinate",
           "independent"
         ],
         "examCount": 1,
@@ -51307,7 +47432,7 @@ const VOCAB_DATABASE = {
         "zh": "表面；外表；表面的",
         "antonyms": [
           "profound",
-          "significant"
+          "thorough"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51347,8 +47472,7 @@ const VOCAB_DATABASE = {
         "zh": "補充物；增補",
         "antonyms": [
           "deplete",
-          "reduce",
-          "deduction"
+          "reduce"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51366,9 +47490,7 @@ const VOCAB_DATABASE = {
         "word": "surrendered",
         "pos": "n.",
         "zh": "電子放單; Telex released；投降( surrender的過去式和過去分詞 ); 放棄；拋棄",
-        "antonyms": [
-          "resist"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51385,9 +47507,7 @@ const VOCAB_DATABASE = {
         "word": "swelling",
         "pos": "n.",
         "zh": "腫脹；腫大；隆起部",
-        "antonyms": [
-          "bad"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51421,11 +47541,7 @@ const VOCAB_DATABASE = {
         "word": "terminal",
         "pos": "n.",
         "zh": "終端機；終點；末端",
-        "antonyms": [
-          "intermediate",
-          "opening",
-          "nonfatal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51443,9 +47559,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "透明公開的；顯而易見的",
         "antonyms": [
-          "opaque",
-          "thick",
-          "crooked"
+          "opaque"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51465,8 +47579,7 @@ const VOCAB_DATABASE = {
         "zh": "瑣碎的；不重要的；輕微的",
         "antonyms": [
           "important",
-          "significant",
-          "serious"
+          "significant"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51484,11 +47597,7 @@ const VOCAB_DATABASE = {
         "word": "turmoil",
         "pos": "n.",
         "zh": "騷動；混亂",
-        "antonyms": [
-          "calm",
-          "peace",
-          "tranquility"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51507,8 +47616,7 @@ const VOCAB_DATABASE = {
         "zh": "在下面；在...的下面",
         "antonyms": [
           "above",
-          "overhead",
-          "atop"
+          "overhead"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51528,7 +47636,6 @@ const VOCAB_DATABASE = {
         "zh": "無疑；必定；確實地",
         "antonyms": [
           "doubtfully",
-          "questionably",
           "uncertainly"
         ],
         "examCount": 1,
@@ -51547,9 +47654,7 @@ const VOCAB_DATABASE = {
         "word": "uniformity",
         "pos": "n.",
         "zh": "無差異；同樣；劃一",
-        "antonyms": [
-          "nonuniformity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51566,9 +47671,7 @@ const VOCAB_DATABASE = {
         "word": "unnerving",
         "pos": "v.",
         "zh": "-1；除神經法",
-        "antonyms": [
-          "unalarming"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51587,8 +47690,7 @@ const VOCAB_DATABASE = {
         "zh": "急切地；迫切地；緊急地",
         "antonyms": [
           "leisurely",
-          "casually",
-          "unhurriedly"
+          "casually"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51607,7 +47709,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "經過驗證的",
         "antonyms": [
-          "invalidate",
           "invalid"
         ],
         "examCount": 1,
@@ -51626,9 +47727,7 @@ const VOCAB_DATABASE = {
         "word": "validation",
         "pos": "n.",
         "zh": "批准；確認；證實",
-        "antonyms": [
-          "invalidation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51645,10 +47744,7 @@ const VOCAB_DATABASE = {
         "word": "venerated",
         "pos": "v.",
         "zh": "敬重（某人或某事物）；崇敬( venerate的過去式和過去分詞 )",
-        "antonyms": [
-          "irreverence",
-          "irreverent"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51665,9 +47761,7 @@ const VOCAB_DATABASE = {
         "word": "vibrancy",
         "pos": "n.",
         "zh": "振動；振響；活力",
-        "antonyms": [
-          "unreverberant"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51701,10 +47795,7 @@ const VOCAB_DATABASE = {
         "word": "voracious",
         "pos": "adj.",
         "zh": "貪吃的；狼吞虎嚥的；貪婪的",
-        "antonyms": [
-          "unacquisitive",
-          "abstemious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51721,9 +47812,7 @@ const VOCAB_DATABASE = {
         "word": "weaving",
         "pos": "n.",
         "zh": "織動",
-        "antonyms": [
-          "unweave"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 1,
@@ -51741,8 +47830,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "反常的；不規則的；變態的",
         "antonyms": [
-          "normal",
-          "moderate"
+          "normal"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51762,8 +47850,7 @@ const VOCAB_DATABASE = {
         "zh": "積聚；堆積；accumulated",
         "antonyms": [
           "disperse",
-          "squander",
-          "deplete"
+          "squander"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51783,8 +47870,7 @@ const VOCAB_DATABASE = {
         "zh": "分配；撥出（資源/預算）",
         "antonyms": [
           "withhold",
-          "hoard",
-          "retain"
+          "hoard"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51802,9 +47888,7 @@ const VOCAB_DATABASE = {
         "word": "ambition",
         "pos": "n.",
         "zh": "野心；志向",
-        "antonyms": [
-          "unambitious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -51841,7 +47925,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "出席；出席的人數；照料",
         "antonyms": [
-          "nonattendance"
+          "absence"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51861,8 +47945,7 @@ const VOCAB_DATABASE = {
         "zh": "有偏見的；邊緣的",
         "antonyms": [
           "impartial",
-          "parallel",
-          "perpendicular"
+          "parallel"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51880,10 +47963,7 @@ const VOCAB_DATABASE = {
         "word": "biodiversity",
         "pos": "n.",
         "zh": "生物多樣性",
-        "antonyms": [
-          "monoculture",
-          "uniformity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -51902,8 +47982,7 @@ const VOCAB_DATABASE = {
         "zh": "偶然的；不經意的；便裝的",
         "antonyms": [
           "concerned",
-          "planned",
-          "formal"
+          "planned"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51922,8 +48001,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "快活的；高興的；興高采烈的",
         "antonyms": [
-          "depressing",
-          "pessimistic"
+          "depressing"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -51960,11 +48038,7 @@ const VOCAB_DATABASE = {
         "word": "competitors",
         "pos": "n.",
         "zh": "競爭者( competitor的複數形式 ); 對手; 參賽者; 競賽者",
-        "antonyms": [
-          "allies",
-          "partners",
-          "collaborators"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -51981,11 +48055,7 @@ const VOCAB_DATABASE = {
         "word": "comprehend",
         "pos": "v.",
         "zh": "理解；包括；comprehended",
-        "antonyms": [
-          "incomprehensible",
-          "incomprehension",
-          "noncomprehensive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52003,9 +48073,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "被限制的；狹窄的；在分娩中的",
         "antonyms": [
-          "free",
-          "invasive",
-          "unconfined"
+          "invasive"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52024,7 +48092,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "困惑的；混亂的",
         "antonyms": [
-          "unperplexed",
           "coherent",
           "oriented"
         ],
@@ -52045,8 +48112,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "意識；知覺；自覺",
         "antonyms": [
-          "unconsciousness",
-          "incognizance"
+          "unconsciousness"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52064,11 +48130,7 @@ const VOCAB_DATABASE = {
         "word": "conservation",
         "pos": "n.",
         "zh": "保護；儲存；儲存",
-        "antonyms": [
-          "waste",
-          "destruction",
-          "depletion"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52086,8 +48148,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "受汙染的；弄髒的",
         "antonyms": [
-          "decontaminate",
-          "uncontaminated",
           "pure"
         ],
         "examCount": 1,
@@ -52125,11 +48185,7 @@ const VOCAB_DATABASE = {
         "word": "decay",
         "pos": "n.",
         "zh": "衰退；腐敗；(使)衰退",
-        "antonyms": [
-          "growth",
-          "flourishing",
-          "renewal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52146,9 +48202,7 @@ const VOCAB_DATABASE = {
         "word": "deceive",
         "pos": "v.",
         "zh": "欺騙；行騙；deceived",
-        "antonyms": [
-          "undeceive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52167,8 +48221,7 @@ const VOCAB_DATABASE = {
         "zh": "轉移（批評/注意力）；使偏斜",
         "antonyms": [
           "confront",
-          "attract",
-          "absorb"
+          "attract"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52187,8 +48240,8 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "故意地",
         "antonyms": [
-          "unintentionally",
-          "accidentally"
+          "accidentally",
+          "unintentionally"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52206,9 +48259,7 @@ const VOCAB_DATABASE = {
         "word": "delightful",
         "pos": "adj.",
         "zh": "令人愉快的；可愛的",
-        "antonyms": [
-          "displeasing"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52283,9 +48334,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "不喜歡；厭惡( dislike的過去式和過去分詞 )",
         "antonyms": [
-          "like",
-          "liked",
-          "liking"
+          "like"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52305,8 +48354,7 @@ const VOCAB_DATABASE = {
         "zh": "佔優勢的；支配的；優性的",
         "antonyms": [
           "subordinate",
-          "recessive",
-          "infrequent"
+          "recessive"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52324,10 +48372,7 @@ const VOCAB_DATABASE = {
         "word": "ecological",
         "pos": "adj.",
         "zh": "生態的；生態學的",
-        "antonyms": [
-          "unecological",
-          "anti-environmental"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52361,9 +48406,7 @@ const VOCAB_DATABASE = {
         "word": "embarrassment",
         "pos": "n.",
         "zh": "困難；阻礙；困窘",
-        "antonyms": [
-          "disembarrassment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52380,9 +48423,7 @@ const VOCAB_DATABASE = {
         "word": "embellish",
         "pos": "v.",
         "zh": "修飾；裝飾；潤色",
-        "antonyms": [
-          "uglify"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52399,11 +48440,7 @@ const VOCAB_DATABASE = {
         "word": "empathy",
         "pos": "n.",
         "zh": "移情作用；共鳴；移情",
-        "antonyms": [
-          "apathy",
-          "indifference",
-          "callousness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52422,8 +48459,7 @@ const VOCAB_DATABASE = {
         "zh": "反覆無常的；不穩定的",
         "antonyms": [
           "unchangeable",
-          "settled",
-          "reliable"
+          "settled"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52442,8 +48478,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "道德的；倫理的",
         "antonyms": [
-          "unethical",
-          "wrong"
+          "unethical"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52462,9 +48497,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "獨家的；排他的",
         "antonyms": [
-          "shared",
-          "inclusive",
-          "distributed"
+          "inclusive"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52483,7 +48516,6 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "專門地；排外地",
         "antonyms": [
-          "inclusively",
           "partially",
           "broadly"
         ],
@@ -52503,11 +48535,7 @@ const VOCAB_DATABASE = {
         "word": "exploration",
         "pos": "n.",
         "zh": "探險；踏勘；探測",
-        "antonyms": [
-          "avoidance",
-          "neglect",
-          "ignorance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52525,8 +48553,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "彈性；適應性；靈活性; 適應性",
         "antonyms": [
-          "inflexibility",
-          "intractability"
+          "inflexibility"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52563,10 +48590,7 @@ const VOCAB_DATABASE = {
         "word": "flush",
         "pos": "n.",
         "zh": "流溢；面紅；旺盛",
-        "antonyms": [
-          "uneven",
-          "poor"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52583,9 +48607,7 @@ const VOCAB_DATABASE = {
         "word": "glorification",
         "pos": "n.",
         "zh": "美化了的東西",
-        "antonyms": [
-          "inglorious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52622,7 +48644,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "加亮區；精彩場面；加亮",
         "antonyms": [
-          "background"
+          "downplay",
+          "overlook"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52642,8 +48665,7 @@ const VOCAB_DATABASE = {
         "zh": "圖示的",
         "antonyms": [
           "obscure",
-          "ordinary",
-          "unremarkable"
+          "ordinary"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52662,7 +48684,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "受損的",
         "antonyms": [
-          "unimpaired",
           "fit"
         ],
         "examCount": 1,
@@ -52682,9 +48703,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "間接的；非直截了當的；不坦率的",
         "antonyms": [
-          "immediate",
-          "direct",
-          "lineal"
+          "direct"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52721,9 +48740,7 @@ const VOCAB_DATABASE = {
         "word": "infer",
         "pos": "v.",
         "zh": "推論出；推斷；作推論",
-        "antonyms": [
-          "inductive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52741,7 +48758,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "聰明的；智慧的；瞭解的",
         "antonyms": [
-          "unintelligent",
           "naive",
           "unreasonable"
         ],
@@ -52763,8 +48779,7 @@ const VOCAB_DATABASE = {
         "zh": "詮釋；解讀；口譯",
         "antonyms": [
           "misinterpret",
-          "misunderstand",
-          "obscure"
+          "misunderstand"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52782,9 +48797,7 @@ const VOCAB_DATABASE = {
         "word": "limitations",
         "pos": "n.",
         "zh": "侷限性；（限制）因素；邊界（limitation的複數形式）",
-        "antonyms": [
-          "derestrict"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52802,8 +48815,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "一絲不苟的；極度謹慎的",
         "antonyms": [
-          "imprecise",
-          "unfastidious"
+          "imprecise"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52822,7 +48834,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "適度的；穩健的；中等的",
         "antonyms": [
-          "immoderate",
           "intense",
           "intemperate"
         ],
@@ -52844,8 +48855,7 @@ const VOCAB_DATABASE = {
         "zh": "變化；產生變異；變化母音",
         "antonyms": [
           "stabilize",
-          "preserve",
-          "maintain"
+          "preserve"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52864,9 +48874,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "中立的；不帶立場的",
         "antonyms": [
-          "subjective",
-          "reactive",
-          "aligned"
+          "biased",
+          "partial"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52884,10 +48893,7 @@ const VOCAB_DATABASE = {
         "word": "notable",
         "pos": "n.",
         "zh": "著名人士；值得注意之事物；值得注意的",
-        "antonyms": [
-          "unworthy",
-          "unknown"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52906,8 +48912,7 @@ const VOCAB_DATABASE = {
         "zh": "遮蔽的；湮沒的",
         "antonyms": [
           "clear",
-          "comprehensible",
-          "unconcealed"
+          "comprehensible"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52926,9 +48931,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "【熟詞僻義】偏袒的；偏愛的（to）",
         "antonyms": [
-          "complete",
-          "impartial",
-          "disinclined"
+          "impartial"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -52946,11 +48949,7 @@ const VOCAB_DATABASE = {
         "word": "pastime",
         "pos": "n.",
         "zh": "消遣；娛樂；遊戲",
-        "antonyms": [
-          "work",
-          "chore",
-          "drudgery"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -52968,7 +48967,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "堅持；固執；持續",
         "antonyms": [
-          "caducous"
+          "cease",
+          "discontinue"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -53004,9 +49004,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有毒的；惡毒的；討厭的",
         "antonyms": [
-          "nontoxic",
-          "edible",
-          "unmalicious"
+          "edible"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -53062,9 +49060,7 @@ const VOCAB_DATABASE = {
         "word": "random",
         "pos": "n.",
         "zh": "隨意；隨機；任意的",
-        "antonyms": [
-          "nonrandom"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -53083,8 +49079,7 @@ const VOCAB_DATABASE = {
         "zh": "迅速地；輕易地；樂意地",
         "antonyms": [
           "reluctantly",
-          "hesitantly",
-          "grudgingly"
+          "hesitantly"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -53102,11 +49097,7 @@ const VOCAB_DATABASE = {
         "word": "rebuilding",
         "pos": "n.",
         "zh": "重建",
-        "antonyms": [
-          "demolition",
-          "destruction",
-          "dismantling"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -53143,9 +49134,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可靠的；可信賴的；可靠的",
         "antonyms": [
-          "unreliable",
-          "undependable",
-          "untrustworthy"
+          "unreliable"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -53183,9 +49172,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "恢復；重新開始",
         "antonyms": [
-          "paused",
-          "suspended",
-          "ceased"
+          "suspended"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -53204,9 +49191,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "修訂( revise的現在分詞 ); 改變; 修正; [主英國英語]複習",
         "antonyms": [
-          "finalizing",
-          "preserving",
-          "maintaining"
+          "preserving"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -53284,11 +49269,7 @@ const VOCAB_DATABASE = {
         "word": "scrutiny",
         "pos": "n.",
         "zh": "嚴密審查；仔細檢視",
-        "antonyms": [
-          "neglect",
-          "disregard",
-          "inattention"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -53305,9 +49286,7 @@ const VOCAB_DATABASE = {
         "word": "simulate",
         "pos": "v.",
         "zh": "模擬；假裝；模仿",
-        "antonyms": [
-          "dissimulate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -53326,8 +49305,7 @@ const VOCAB_DATABASE = {
         "zh": "同時地",
         "antonyms": [
           "separately",
-          "sequentially",
-          "consecutively"
+          "sequentially"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -53366,8 +49344,7 @@ const VOCAB_DATABASE = {
         "zh": "深思；推測；投機",
         "antonyms": [
           "verify",
-          "prove",
-          "ascertain"
+          "prove"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -53387,8 +49364,7 @@ const VOCAB_DATABASE = {
         "zh": "【熟詞僻義】遏止（趨勢）；源自（from）",
         "antonyms": [
           "encourage",
-          "provoke",
-          "foster"
+          "provoke"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -53425,10 +49401,7 @@ const VOCAB_DATABASE = {
         "word": "substitute",
         "pos": "n.",
         "zh": "代理；代理人；代用品",
-        "antonyms": [
-          "primary",
-          "natural"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -53484,8 +49457,7 @@ const VOCAB_DATABASE = {
         "zh": "有改革能力的；起改造作用的",
         "antonyms": [
           "stagnant",
-          "conservative",
-          "unchanging"
+          "conservative"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -53543,8 +49515,7 @@ const VOCAB_DATABASE = {
         "zh": "不幸的；不合適的；不吉利的",
         "antonyms": [
           "fortunate",
-          "auspicious",
-          "felicitous"
+          "auspicious"
         ],
         "examCount": 1,
         "totalExams": 10,
@@ -53562,10 +49533,7 @@ const VOCAB_DATABASE = {
         "word": "vaccination",
         "pos": "n.",
         "zh": "接種疫苗；種痘；接種; 種痘",
-        "antonyms": [
-          "infection",
-          "exposure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 10,
         "optionCount": 0,
@@ -53589,7 +49557,8 @@ const VOCAB_DATABASE = {
         "pos": "v./n.",
         "zh": "嚴厲指責；公開譴責",
         "antonyms": [
-          "communicate"
+          "praise",
+          "commend"
         ],
         "examCount": 3,
         "totalExams": 5,
@@ -53610,7 +49579,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "審慎的；精明深慮的",
         "antonyms": [
-          "imprudent"
+          "imprudent",
+          "reckless"
         ],
         "examCount": 3,
         "totalExams": 5,
@@ -53631,9 +49601,9 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "模稜兩可的；含糊不清的",
         "antonyms": [
-          "unequivocal",
           "unambiguous",
-          "structured"
+          "explicit",
+          "clear"
         ],
         "examCount": 3,
         "totalExams": 5,
@@ -53653,9 +49623,7 @@ const VOCAB_DATABASE = {
         "word": "solace",
         "pos": "n./v.",
         "zh": "安慰；慰藉",
-        "antonyms": [
-          "inconsolable"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 5,
         "optionCount": 2,
@@ -53674,11 +49642,7 @@ const VOCAB_DATABASE = {
         "word": "pandemic",
         "pos": "adj.",
         "zh": "大流行的；普遍的；全世界的",
-        "antonyms": [
-          "endemic",
-          "ecdemic",
-          "specific"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 5,
         "optionCount": 0,
@@ -53716,9 +49680,7 @@ const VOCAB_DATABASE = {
         "word": "arcane",
         "pos": "adj.",
         "zh": "深奧晦澀的；鮮為人知的",
-        "antonyms": [
-          "exoteric"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 5,
         "optionCount": 2,
@@ -53738,8 +49700,7 @@ const VOCAB_DATABASE = {
         "zh": "良性的；溫和無害的",
         "antonyms": [
           "malignant",
-          "malign",
-          "unkind"
+          "malign"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -53759,8 +49720,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "濃縮；精簡（文章）",
         "antonyms": [
-          "dilution",
-          "expansion"
+          "expand"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -53780,8 +49740,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "精力充沛的；積極的",
         "antonyms": [
-          "lethargic",
-          "unenterprising"
+          "lethargic"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -53802,8 +49761,7 @@ const VOCAB_DATABASE = {
         "zh": "反覆無常的；不穩定的",
         "antonyms": [
           "unchangeable",
-          "settled",
-          "reliable"
+          "settled"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -53823,9 +49781,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "漠不關心的；冷淡的",
         "antonyms": [
-          "interested",
-          "concerned",
-          "heedful"
+          "enthusiastic",
+          "concerned"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -53865,9 +49822,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "無害的；無傷大雅的",
         "antonyms": [
-          "noxious",
-          "offensive",
-          "harmful"
+          "noxious"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -53888,8 +49843,7 @@ const VOCAB_DATABASE = {
         "zh": "恐嚇；威脅",
         "antonyms": [
           "reassure",
-          "encourage",
-          "comfort"
+          "encourage"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -53909,8 +49863,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "義務的；強制性的",
         "antonyms": [
-          "optional",
-          "unnecessary"
+          "optional"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -53951,8 +49904,7 @@ const VOCAB_DATABASE = {
         "zh": "公開放棄；斷絕關係",
         "antonyms": [
           "embrace",
-          "claim",
-          "affirm"
+          "claim"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -53973,8 +49925,7 @@ const VOCAB_DATABASE = {
         "zh": "沉默寡言的；有所保留的",
         "antonyms": [
           "voluble",
-          "demonstrative",
-          "assertive"
+          "demonstrative"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -54035,8 +49986,7 @@ const VOCAB_DATABASE = {
         "zh": "哄騙；用甜言蜜語勸誘",
         "antonyms": [
           "coerce",
-          "demand",
-          "browbeat"
+          "demand"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -54056,8 +50006,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "多產的；作品豐富的",
         "antonyms": [
-          "unproductive",
-          "unfruitful"
+          "unproductive"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -54098,7 +50047,7 @@ const VOCAB_DATABASE = {
         "zh": "抱持懷疑態度的",
         "antonyms": [
           "credulous",
-          "trustful"
+          "convinced"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -54118,9 +50067,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "大量的；實質性的",
         "antonyms": [
-          "inconsiderable",
-          "inessential",
-          "insubstantial"
+          "insubstantial",
+          "negligible"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -54182,9 +50130,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "中立的；不帶立場的",
         "antonyms": [
-          "subjective",
-          "reactive",
-          "aligned"
+          "biased",
+          "partial"
         ],
         "examCount": 2,
         "totalExams": 5,
@@ -54256,8 +50203,7 @@ const VOCAB_DATABASE = {
         "zh": "分散；傳播；散開",
         "antonyms": [
           "gather",
-          "assemble",
-          "congregate"
+          "assemble"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54296,7 +50242,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "保存；保護（免於破壞）",
         "antonyms": [
-          "discontinue"
+          "destroy",
+          "neglect"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54315,9 +50262,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "安定；穩定性；堅實",
         "antonyms": [
-          "instability",
-          "unstableness",
-          "inconstancy"
+          "instability"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54336,9 +50281,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有同情心的；合意的；贊成的",
         "antonyms": [
-          "unsympathetic",
-          "unkind",
-          "dissimilar"
+          "unsympathetic"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54374,8 +50317,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "動態變化的；充滿活力的",
         "antonyms": [
-          "undynamic",
-          "stative"
+          "static"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54431,11 +50373,7 @@ const VOCAB_DATABASE = {
         "word": "abhorrence",
         "pos": "n.",
         "zh": "厭惡；痛恨",
-        "antonyms": [
-          "adoration",
-          "love",
-          "fondness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -54454,8 +50392,7 @@ const VOCAB_DATABASE = {
         "zh": "絕望無助的；可憐的；糟透的",
         "antonyms": [
           "estimable",
-          "fortunate",
-          "hopeful"
+          "fortunate"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54474,8 +50411,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "反常的；不規則的；變態的",
         "antonyms": [
-          "normal",
-          "moderate"
+          "normal"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54551,9 +50487,7 @@ const VOCAB_DATABASE = {
         "word": "absorptive",
         "pos": "adj.",
         "zh": "吸收性的；有吸收力的；吸收的",
-        "antonyms": [
-          "nonabsorbent"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -54572,8 +50506,7 @@ const VOCAB_DATABASE = {
         "zh": "積聚；堆積；accumulated",
         "antonyms": [
           "disperse",
-          "squander",
-          "deplete"
+          "squander"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54592,8 +50525,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有利的；有益的",
         "antonyms": [
-          "disadvantageous",
-          "inexpedient"
+          "disadvantageous"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54611,11 +50543,7 @@ const VOCAB_DATABASE = {
         "word": "adversity",
         "pos": "n.",
         "zh": "逆境；不幸；災禍",
-        "antonyms": [
-          "prosperity",
-          "fortune",
-          "success"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -54633,9 +50561,7 @@ const VOCAB_DATABASE = {
         "pos": "v./n.",
         "zh": "提倡；擁護者",
         "antonyms": [
-          "oppose",
-          "criticize",
-          "opponent"
+          "oppose"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54655,8 +50581,7 @@ const VOCAB_DATABASE = {
         "zh": "受委屈的；權利受到不法侵害的",
         "antonyms": [
           "content",
-          "pleased",
-          "satisfied"
+          "pleased"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54674,11 +50599,7 @@ const VOCAB_DATABASE = {
         "word": "alarm",
         "pos": "n.",
         "zh": "驚恐；警報；警鐘",
-        "antonyms": [
-          "calm",
-          "reassurance",
-          "composure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -54750,9 +50671,7 @@ const VOCAB_DATABASE = {
         "word": "anguish",
         "pos": "n.",
         "zh": "劇痛；痛苦；使極痛苦",
-        "antonyms": [
-          "pleasure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -54789,9 +50708,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "對抗的；敵對的；拮抗藥",
         "antonyms": [
-          "neutral",
-          "positive",
-          "amicable"
+          "conciliatory",
+          "synergistic"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54810,8 +50728,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "前情；先行詞；先前的",
         "antonyms": [
-          "descendant",
-          "subsequent"
+          "descendant"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54830,7 +50747,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "無感情；無興趣；冷漠",
         "antonyms": [
-          "spirited"
+          "enthusiasm",
+          "concern"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54867,9 +50785,7 @@ const VOCAB_DATABASE = {
         "word": "argumentative",
         "pos": "adj.",
         "zh": "好辯的；引起爭論的；論證式的",
-        "antonyms": [
-          "unargumentative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -54886,9 +50802,7 @@ const VOCAB_DATABASE = {
         "word": "arrogance",
         "pos": "n.",
         "zh": "傲慢態度；自大",
-        "antonyms": [
-          "servility"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -54924,9 +50838,7 @@ const VOCAB_DATABASE = {
         "word": "assault",
         "pos": "n.",
         "zh": "攻擊；襲擊；襲擊",
-        "antonyms": [
-          "honor"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -54945,8 +50857,7 @@ const VOCAB_DATABASE = {
         "zh": "平息；緩和；減輕",
         "antonyms": [
           "aggravate",
-          "intensify",
-          "provoke"
+          "intensify"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -54964,9 +50875,7 @@ const VOCAB_DATABASE = {
         "word": "atone",
         "pos": "v.",
         "zh": "補償；彌補；賠償",
-        "antonyms": [
-          "unrepentant"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -54985,8 +50894,7 @@ const VOCAB_DATABASE = {
         "zh": "增加；增長；增加; 增量; 新增",
         "antonyms": [
           "diminish",
-          "decrease",
-          "reduce"
+          "decrease"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55004,11 +50912,7 @@ const VOCAB_DATABASE = {
         "word": "autonomy",
         "pos": "n.",
         "zh": "自治；自治權；自主性",
-        "antonyms": [
-          "dependence",
-          "subjugation",
-          "subordination"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55027,8 +50931,7 @@ const VOCAB_DATABASE = {
         "zh": "為...報復；報仇；avenged",
         "antonyms": [
           "forgive",
-          "pardon",
-          "excuse"
+          "pardon"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55048,8 +50951,7 @@ const VOCAB_DATABASE = {
         "zh": "轉開；避免；防止",
         "antonyms": [
           "cause",
-          "provoke",
-          "attract"
+          "provoke"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55069,8 +50971,7 @@ const VOCAB_DATABASE = {
         "zh": "禿頭的；光禿的；單調的",
         "antonyms": [
           "covert",
-          "hairy",
-          "covered"
+          "hairy"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55088,11 +50989,7 @@ const VOCAB_DATABASE = {
         "word": "beatitude",
         "pos": "n.",
         "zh": "至福；祝福",
-        "antonyms": [
-          "misery",
-          "torment",
-          "wretchedness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55109,9 +51006,7 @@ const VOCAB_DATABASE = {
         "word": "bellicose",
         "pos": "adj.",
         "zh": "好戰的；好鬥的；好戰的",
-        "antonyms": [
-          "unaggressive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55130,8 +51025,7 @@ const VOCAB_DATABASE = {
         "zh": "嚴責；berated；berating",
         "antonyms": [
           "praise",
-          "commend",
-          "compliment"
+          "commend"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55225,9 +51119,7 @@ const VOCAB_DATABASE = {
         "word": "bully",
         "pos": "n.",
         "zh": "欺凌弱小者；土霸；威脅",
-        "antonyms": [
-          "bad"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55244,10 +51136,7 @@ const VOCAB_DATABASE = {
         "word": "burgeon",
         "pos": "n.",
         "zh": "芽；嫩枝；萌芽",
-        "antonyms": [
-          "decline",
-          "withering"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55285,8 +51174,7 @@ const VOCAB_DATABASE = {
         "zh": "哄騙；軟語勸誘",
         "antonyms": [
           "coerce",
-          "bully",
-          "dissuade"
+          "bully"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55304,11 +51192,7 @@ const VOCAB_DATABASE = {
         "word": "calamity",
         "pos": "n.",
         "zh": "災難；不幸事件",
-        "antonyms": [
-          "blessing",
-          "fortune",
-          "miracle"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55327,8 +51211,7 @@ const VOCAB_DATABASE = {
         "zh": "(有條件)投降；投降；投降",
         "antonyms": [
           "resist",
-          "defy",
-          "persevere"
+          "defy"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55348,8 +51231,7 @@ const VOCAB_DATABASE = {
         "zh": "懲罰；苛評；修訂",
         "antonyms": [
           "praise",
-          "commend",
-          "reward"
+          "commend"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55368,9 +51250,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "謹慎的；小心的",
         "antonyms": [
-          "brave",
-          "incautious",
-          "immoderate"
+          "brave"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55388,9 +51268,7 @@ const VOCAB_DATABASE = {
         "word": "chase",
         "pos": "n.",
         "zh": "追求；狩獵；追逐",
-        "antonyms": [
-          "precede"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55408,7 +51286,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "貞潔的；純潔的；樸素的",
         "antonyms": [
-          "unchaste",
           "fancy",
           "immoral"
         ],
@@ -55429,8 +51306,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "快活的；高興的；興高采烈的",
         "antonyms": [
-          "depressing",
-          "pessimistic"
+          "depressing"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55465,9 +51341,7 @@ const VOCAB_DATABASE = {
         "word": "clamor",
         "pos": "n.",
         "zh": "喧鬧；叫嚷；大聲的要求",
-        "antonyms": [
-          "euphonious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55504,9 +51378,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "笨拙的；不雅觀的；粗陋的",
         "antonyms": [
-          "graceful",
-          "felicitous",
-          "wieldy"
+          "graceful"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55526,8 +51398,7 @@ const VOCAB_DATABASE = {
         "zh": "合併；聯合；合生",
         "antonyms": [
           "separate",
-          "divide",
-          "disperse"
+          "divide"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55546,9 +51417,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "粗糙的；下等的；粗俗的",
         "antonyms": [
-          "fine",
-          "refined",
-          "superior"
+          "fine"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55568,8 +51437,7 @@ const VOCAB_DATABASE = {
         "zh": "哄；誘騙；耐心地擺弄",
         "antonyms": [
           "force",
-          "coerce",
-          "deter"
+          "coerce"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55587,11 +51455,7 @@ const VOCAB_DATABASE = {
         "word": "coercion",
         "pos": "n.",
         "zh": "強迫；威壓；高壓統治",
-        "antonyms": [
-          "persuasion",
-          "consent",
-          "freedom"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55610,8 +51474,7 @@ const VOCAB_DATABASE = {
         "zh": "思考；考慮；cogitated",
         "antonyms": [
           "ignore",
-          "disregard",
-          "neglect"
+          "disregard"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55648,9 +51511,7 @@ const VOCAB_DATABASE = {
         "word": "comical",
         "pos": "adj.",
         "zh": "好笑的；滑稽的",
-        "antonyms": [
-          "humorless"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55667,9 +51528,7 @@ const VOCAB_DATABASE = {
         "word": "compassionate",
         "pos": "adj.",
         "zh": "慈悲的；富於同情心的；照顧性的",
-        "antonyms": [
-          "uncompassionate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55686,11 +51545,7 @@ const VOCAB_DATABASE = {
         "word": "complement",
         "pos": "v./n.",
         "zh": "互補；相輔相成",
-        "antonyms": [
-          "clash",
-          "contradict",
-          "detract"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55708,7 +51563,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "順從的；屈從的；適用於",
         "antonyms": [
-          "defiant"
+          "defiant",
+          "noncompliant"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55727,7 +51583,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "稱讚；恭維；敬意",
         "antonyms": [
-          "uncomplimentary"
+          "insult",
+          "criticism"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55745,9 +51602,7 @@ const VOCAB_DATABASE = {
         "word": "composure",
         "pos": "n.",
         "zh": "鎮靜；沉著",
-        "antonyms": [
-          "discomposure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55764,10 +51619,7 @@ const VOCAB_DATABASE = {
         "word": "compulsive",
         "pos": "adj.",
         "zh": "強制的；強迫的；強迫性的",
-        "antonyms": [
-          "unneurotic",
-          "unambitious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55786,8 +51638,7 @@ const VOCAB_DATABASE = {
         "zh": "判刑；責備；譴責",
         "antonyms": [
           "praise",
-          "absolve",
-          "acquit"
+          "absolve"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55807,8 +51658,7 @@ const VOCAB_DATABASE = {
         "zh": "使混淆；使狼狽；挫敗",
         "antonyms": [
           "clarify",
-          "enlighten",
-          "aid"
+          "enlighten"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55827,8 +51677,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "意識；知覺；自覺",
         "antonyms": [
-          "unconsciousness",
-          "incognizance"
+          "unconsciousness"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55847,7 +51696,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "蜜餞；果醬；儲存",
         "antonyms": [
-          "waste"
+          "waste",
+          "squander"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55886,8 +51736,7 @@ const VOCAB_DATABASE = {
         "zh": "鞏固；使聯合；統一",
         "antonyms": [
           "divide",
-          "scatter",
-          "weaken"
+          "scatter"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55905,11 +51754,7 @@ const VOCAB_DATABASE = {
         "word": "contradiction",
         "pos": "n.",
         "zh": "反駁；矛盾；矛盾",
-        "antonyms": [
-          "agreement",
-          "consistency",
-          "harmony"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55927,9 +51772,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "合作的；合作社的",
         "antonyms": [
-          "separate",
-          "uncooperative",
-          "competitive"
+          "uncooperative"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -55966,9 +51809,7 @@ const VOCAB_DATABASE = {
         "word": "correspondent",
         "pos": "n.",
         "zh": "通訊記者；通訊者；客戶",
-        "antonyms": [
-          "dissimilar"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -55987,8 +51828,7 @@ const VOCAB_DATABASE = {
         "zh": "世界主義的；世界性的；全世界的",
         "antonyms": [
           "endemic",
-          "provincial",
-          "noncomprehensive"
+          "provincial"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -56025,11 +51865,7 @@ const VOCAB_DATABASE = {
         "word": "craving",
         "pos": "n.",
         "zh": "渴望；熱望；癮",
-        "antonyms": [
-          "aversion",
-          "loathing",
-          "indifference"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56046,9 +51882,7 @@ const VOCAB_DATABASE = {
         "word": "credential",
         "pos": "n.",
         "zh": "國書；憑據；證明書",
-        "antonyms": [
-          "decertify"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56066,8 +51900,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "輕信的；易受騙的",
         "antonyms": [
-          "incredulous",
-          "sophisticated"
+          "incredulous"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -56086,7 +51919,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "批評；嚴肅評論",
         "antonyms": [
-          "uncritical"
+          "praise",
+          "approval"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -56105,9 +51939,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "神秘的；含義模糊的；隱藏的",
         "antonyms": [
-          "explicable",
-          "exoteric",
-          "prolix"
+          "explicable"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -56125,10 +51957,7 @@ const VOCAB_DATABASE = {
         "word": "culmination",
         "pos": "n.",
         "zh": "頂點；高潮；最高點",
-        "antonyms": [
-          "anticlimactic",
-          "open"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56145,9 +51974,7 @@ const VOCAB_DATABASE = {
         "word": "damnation",
         "pos": "n.",
         "zh": "非難；被罰下地獄；詛咒",
-        "antonyms": [
-          "salvation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56200,9 +52027,7 @@ const VOCAB_DATABASE = {
         "word": "delicacy",
         "pos": "n.",
         "zh": "細軟；精緻；精美的食品",
-        "antonyms": [
-          "indelicacy"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56219,9 +52044,7 @@ const VOCAB_DATABASE = {
         "word": "delightful",
         "pos": "adj.",
         "zh": "令人愉快的；可愛的",
-        "antonyms": [
-          "displeasing"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56258,7 +52081,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "沮喪的；降低的；抑鬱的",
         "antonyms": [
-          "elate",
           "high",
           "thick"
         ],
@@ -56279,9 +52101,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "【熟詞僻義】超然客觀的；冷漠疏離的",
         "antonyms": [
-          "attach",
-          "concerned",
-          "joint"
+          "attached"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -56300,8 +52120,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可察覺的；易發現的；可檢測的",
         "antonyms": [
-          "imperceptible",
-          "unnoticeable"
+          "imperceptible"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -56339,7 +52158,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "無自信的；謙虛謹慎的；羞怯的",
         "antonyms": [
-          "unreserved",
           "confident"
         ],
         "examCount": 1,
@@ -56397,9 +52215,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "不滿；discontented；discontenting",
         "antonyms": [
-          "contentment",
-          "content",
-          "contented"
+          "contentment"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -56417,9 +52233,7 @@ const VOCAB_DATABASE = {
         "word": "discord",
         "pos": "n.",
         "zh": "不調和；不和；不一致",
-        "antonyms": [
-          "agree"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56456,9 +52270,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "小心的；慎重的",
         "antonyms": [
-          "indiscreet",
-          "tactless",
-          "imprudent"
+          "indiscreet"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -56477,9 +52289,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不符合的；有差異的；矛盾的",
         "antonyms": [
-          "consistent",
-          "congruous",
-          "accordant"
+          "consistent"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -56536,7 +52346,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不名譽的；無恥的；恥辱的",
         "antonyms": [
-          "honorable",
           "honest"
         ],
         "examCount": 1,
@@ -56575,7 +52384,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不願意的；無意於...的",
         "antonyms": [
-          "dispose",
           "inclined"
         ],
         "examCount": 1,
@@ -56613,9 +52421,7 @@ const VOCAB_DATABASE = {
         "word": "dissenter",
         "pos": "n.",
         "zh": "持異議者；不同意者；不順從國教者",
-        "antonyms": [
-          "senter"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56651,9 +52457,7 @@ const VOCAB_DATABASE = {
         "word": "distort",
         "pos": "v.",
         "zh": "扭曲；歪曲；歪區",
-        "antonyms": [
-          "untwist"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56670,11 +52474,7 @@ const VOCAB_DATABASE = {
         "word": "disturbance",
         "pos": "n.",
         "zh": "擾亂；不安；憂慮",
-        "antonyms": [
-          "calm",
-          "peace",
-          "tranquility"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56693,8 +52493,7 @@ const VOCAB_DATABASE = {
         "zh": "分為兩叉；叉開；分叉的",
         "antonyms": [
           "converge",
-          "merge",
-          "unite"
+          "merge"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -56714,8 +52513,7 @@ const VOCAB_DATABASE = {
         "zh": "可疑的；半信半疑的",
         "antonyms": [
           "certain",
-          "sure",
-          "unquestionable"
+          "sure"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -56750,11 +52548,7 @@ const VOCAB_DATABASE = {
         "word": "duplicity",
         "pos": "n.",
         "zh": "口是心非；不誠實；表裡不一",
-        "antonyms": [
-          "honesty",
-          "sincerity",
-          "candor"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56771,9 +52565,7 @@ const VOCAB_DATABASE = {
         "word": "ebullient",
         "pos": "adj.",
         "zh": "沸騰的；熱情的；熱情洋溢的",
-        "antonyms": [
-          "spiritless"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56810,9 +52602,7 @@ const VOCAB_DATABASE = {
         "word": "embarrassment",
         "pos": "n.",
         "zh": "困難；阻礙；困窘",
-        "antonyms": [
-          "disembarrassment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56829,9 +52619,7 @@ const VOCAB_DATABASE = {
         "word": "embellish",
         "pos": "v.",
         "zh": "修飾；裝飾；潤色",
-        "antonyms": [
-          "uglify"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56848,9 +52636,7 @@ const VOCAB_DATABASE = {
         "word": "encumbrance",
         "pos": "n.",
         "zh": "阻礙；妨害物；累贅",
-        "antonyms": [
-          "permissive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56867,9 +52653,7 @@ const VOCAB_DATABASE = {
         "word": "endorse",
         "pos": "v.",
         "zh": "支援；贊同；背書於",
-        "antonyms": [
-          "unsupportive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56886,11 +52670,7 @@ const VOCAB_DATABASE = {
         "word": "endorsement",
         "pos": "n.",
         "zh": "支援；認可；背書",
-        "antonyms": [
-          "rejection",
-          "disapproval",
-          "condemnation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56907,9 +52687,7 @@ const VOCAB_DATABASE = {
         "word": "enlightenment",
         "pos": "n.",
         "zh": "啟迪；教化",
-        "antonyms": [
-          "unenlightenment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56928,8 +52706,7 @@ const VOCAB_DATABASE = {
         "zh": "使成為奴隸( enslave的過去式和過去分詞 ); 奴役; <正>使受控制; 征服",
         "antonyms": [
           "freed",
-          "liberated",
-          "emancipated"
+          "liberated"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -56966,9 +52743,7 @@ const VOCAB_DATABASE = {
         "word": "epitomize",
         "pos": "v.",
         "zh": "摘要；概括；epitomized",
-        "antonyms": [
-          "antitype"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -56985,9 +52760,7 @@ const VOCAB_DATABASE = {
         "word": "equanimity",
         "pos": "n.",
         "zh": "平靜；鎮定；沉著",
-        "antonyms": [
-          "discomposure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57004,9 +52777,7 @@ const VOCAB_DATABASE = {
         "word": "equivalent",
         "pos": "n.",
         "zh": "同等物；等價物；相等物",
-        "antonyms": [
-          "unequal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57025,8 +52796,7 @@ const VOCAB_DATABASE = {
         "zh": "說模稜兩可的話；支吾；equivocated",
         "antonyms": [
           "clarify",
-          "specify",
-          "explain"
+          "specify"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57044,9 +52814,7 @@ const VOCAB_DATABASE = {
         "word": "erudite",
         "pos": "adj.",
         "zh": "博學的；博學者",
-        "antonyms": [
-          "unscholarly"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57065,8 +52833,7 @@ const VOCAB_DATABASE = {
         "zh": "避開；遠避；eschewed",
         "antonyms": [
           "embrace",
-          "pursue",
-          "seek"
+          "pursue"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57084,9 +52851,7 @@ const VOCAB_DATABASE = {
         "word": "esoteric",
         "pos": "adj.",
         "zh": "秘教的；奧秘的；秘傳的",
-        "antonyms": [
-          "exoteric"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57105,8 +52870,7 @@ const VOCAB_DATABASE = {
         "zh": "使疏遠；離間；使離開",
         "antonyms": [
           "reconcile",
-          "unite",
-          "endear"
+          "unite"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57125,7 +52889,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "永恆的；永遠的；不滅的",
         "antonyms": [
-          "impermanent",
           "short"
         ],
         "examCount": 1,
@@ -57146,8 +52909,7 @@ const VOCAB_DATABASE = {
         "zh": "稱讚；頌揚；eulogized",
         "antonyms": [
           "criticize",
-          "condemn",
-          "vilify"
+          "condemn"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57167,8 +52929,7 @@ const VOCAB_DATABASE = {
         "zh": "疏散；撤出；排洩",
         "antonyms": [
           "occupy",
-          "enter",
-          "populate"
+          "enter"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57226,8 +52987,7 @@ const VOCAB_DATABASE = {
         "zh": "傑出的；異常罕見的",
         "antonyms": [
           "ordinary",
-          "common",
-          "normal"
+          "common"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57247,7 +53007,7 @@ const VOCAB_DATABASE = {
         "zh": "過度的；過分的",
         "antonyms": [
           "moderate",
-          "restrained"
+          "insufficient"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57266,9 +53026,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "獨家的；排他的",
         "antonyms": [
-          "shared",
-          "inclusive",
-          "distributed"
+          "inclusive"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57286,11 +53044,7 @@ const VOCAB_DATABASE = {
         "word": "exculpation",
         "pos": "n.",
         "zh": "使無罪；免罪；赦罪",
-        "antonyms": [
-          "conviction",
-          "condemnation",
-          "blame"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57307,11 +53061,7 @@ const VOCAB_DATABASE = {
         "word": "exhausted",
         "pos": "adj.",
         "zh": "耗盡的；疲憊的",
-        "antonyms": [
-          "rested",
-          "unexhausted",
-          "undrained"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57329,8 +53079,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "顯示；顯現；展覽品",
         "antonyms": [
-          "concealment",
-          "suppression"
+          "conceal",
+          "hide"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57388,8 +53138,7 @@ const VOCAB_DATABASE = {
         "zh": "頌揚；稱讚；吹捧",
         "antonyms": [
           "criticize",
-          "condemn",
-          "denigrate"
+          "condemn"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57409,8 +53158,7 @@ const VOCAB_DATABASE = {
         "zh": "促進；使便利",
         "antonyms": [
           "hinder",
-          "impede",
-          "obstruct"
+          "impede"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57429,7 +53177,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "熱的；炎熱的；熱心的",
         "antonyms": [
-          "passionless",
           "cold"
         ],
         "examCount": 1,
@@ -57468,7 +53215,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "兇猛的；猛烈的；熱烈的",
         "antonyms": [
-          "nonviolent",
           "mild",
           "merciful"
         ],
@@ -57490,8 +53236,7 @@ const VOCAB_DATABASE = {
         "zh": "易曲的；靈活的；柔順的",
         "antonyms": [
           "inflexible",
-          "unadaptable",
-          "inelastic"
+          "uncompromising"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57510,9 +53255,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "易壞的；脆弱的；淺薄的",
         "antonyms": [
-          "strong",
-          "convincing",
-          "significant"
+          "convincing"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57532,8 +53275,7 @@ const VOCAB_DATABASE = {
         "zh": "鞭打；鞭策；嚴厲的批評",
         "antonyms": [
           "praise",
-          "caress",
-          "pamper"
+          "caress"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57551,10 +53293,7 @@ const VOCAB_DATABASE = {
         "word": "forceful",
         "pos": "adj.",
         "zh": "有力的；強烈的；有說服力的",
-        "antonyms": [
-          "forceless",
-          "unassertive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57571,9 +53310,7 @@ const VOCAB_DATABASE = {
         "word": "forebear",
         "pos": "n.",
         "zh": "祖先；祖宗",
-        "antonyms": [
-          "afterbear"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57590,11 +53327,7 @@ const VOCAB_DATABASE = {
         "word": "forgetfulness",
         "pos": "n.",
         "zh": "忽視",
-        "antonyms": [
-          "mindfulness",
-          "memory",
-          "attentiveness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57631,11 +53364,7 @@ const VOCAB_DATABASE = {
         "word": "fortuity",
         "pos": "n.",
         "zh": "偶然事件；偶然性；偶然事故; 意外事故",
-        "antonyms": [
-          "design",
-          "intent",
-          "certainty"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57652,9 +53381,7 @@ const VOCAB_DATABASE = {
         "word": "frankness",
         "pos": "n.",
         "zh": "率直；坦白",
-        "antonyms": [
-          "indirect"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57671,9 +53398,7 @@ const VOCAB_DATABASE = {
         "word": "generosity",
         "pos": "n.",
         "zh": "慷慨；寬大",
-        "antonyms": [
-          "stinginess"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57690,11 +53415,7 @@ const VOCAB_DATABASE = {
         "word": "gloominess",
         "pos": "n.",
         "zh": "黑暗；沮喪",
-        "antonyms": [
-          "brightness",
-          "cheerfulness",
-          "optimism"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57713,8 +53434,7 @@ const VOCAB_DATABASE = {
         "zh": "抑沉的；憂悶的；黑暗的",
         "antonyms": [
           "light",
-          "elated",
-          "cheerful"
+          "elated"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57733,7 +53453,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "親切的；慈善的",
         "antonyms": [
-          "ungracious",
           "unkind",
           "impolite"
         ],
@@ -57772,9 +53491,7 @@ const VOCAB_DATABASE = {
         "word": "harass",
         "pos": "v.",
         "zh": "使困擾；使煩惱；折磨",
-        "antonyms": [
-          "unprovocative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57792,7 +53509,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "和睦的；調和的；和諧的",
         "antonyms": [
-          "inharmonious",
           "unbalanced",
           "incongruous"
         ],
@@ -57830,8 +53546,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "憎恨的；可恨的；可惡的",
         "antonyms": [
-          "lovable",
-          "nice"
+          "lovable"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57869,7 +53584,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "魁梧有力的",
         "antonyms": [
-          "subhuman",
           "easy"
         ],
         "examCount": 1,
@@ -57928,8 +53642,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "好客的；招待周到的",
         "antonyms": [
-          "inhospitable",
-          "unreceptive"
+          "inhospitable"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57948,9 +53661,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "敵人的；懷敵意的；敵對的",
         "antonyms": [
-          "friendly",
           "amicable",
-          "reconcilable"
+          "friendly"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -57968,10 +53680,7 @@ const VOCAB_DATABASE = {
         "word": "hysterical",
         "pos": "adj.",
         "zh": "歇斯底里的；異常興奮的；癔病的",
-        "antonyms": [
-          "unneurotic",
-          "unagitated"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -57988,10 +53697,7 @@ const VOCAB_DATABASE = {
         "word": "ideology",
         "pos": "n.",
         "zh": "思想體系；意識形態；觀念學",
-        "antonyms": [
-          "pragmatism",
-          "empiricism"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -58008,11 +53714,7 @@ const VOCAB_DATABASE = {
         "word": "idolater",
         "pos": "n.",
         "zh": "偶像崇拜者；崇拜者；皈依者",
-        "antonyms": [
-          "iconoclast",
-          "atheist",
-          "skeptic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -58030,8 +53732,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不動的；不變的；固定的",
         "antonyms": [
-          "mobile",
-          "unfixed"
+          "mobile"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58050,8 +53751,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不道德的；邪惡的；放蕩的",
         "antonyms": [
-          "moral",
-          "right"
+          "moral"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58089,9 +53789,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不可觸知的；不能感知的；難以理解的",
         "antonyms": [
-          "tangible",
-          "palpable",
-          "perceptible"
+          "tangible"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58129,7 +53827,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不能透過的；不可理喻的；費解的",
         "antonyms": [
-          "penetrable",
           "thin",
           "comprehensible"
         ],
@@ -58168,11 +53865,7 @@ const VOCAB_DATABASE = {
         "word": "imperturbability",
         "pos": "n.",
         "zh": "沉著；冷靜；泰然自若",
-        "antonyms": [
-          "agitation",
-          "anxiety",
-          "nervousness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -58190,8 +53883,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不充分的；不適當的；不充分的",
         "antonyms": [
-          "adequate",
-          "sufficient"
+          "adequate"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58248,7 +53940,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不能辨別的；不能區別的",
         "antonyms": [
-          "different",
           "distinguishable"
         ],
         "examCount": 1,
@@ -58267,9 +53958,7 @@ const VOCAB_DATABASE = {
         "word": "indomitable",
         "pos": "adj.",
         "zh": "不屈服的；不屈不撓的",
-        "antonyms": [
-          "conquerable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -58286,9 +53975,7 @@ const VOCAB_DATABASE = {
         "word": "indorse",
         "pos": "v.",
         "zh": "背書（限指收款人自己背書）；承認；贊成",
-        "antonyms": [
-          "unsupportive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -58305,11 +53992,7 @@ const VOCAB_DATABASE = {
         "word": "indulgent",
         "pos": "adj.",
         "zh": "縱容的；任性的；寬容的",
-        "antonyms": [
-          "nonindulgent",
-          "unpermissive",
-          "unfavorable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -58346,7 +54029,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不適當的；不理智的；笨拙的",
         "antonyms": [
-          "felicitous",
           "competent",
           "adroit"
         ],
@@ -58366,11 +54048,7 @@ const VOCAB_DATABASE = {
         "word": "infinite",
         "pos": "n.",
         "zh": "無限；神；無窮的",
-        "antonyms": [
-          "finite",
-          "calculable",
-          "relative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -58408,8 +54086,7 @@ const VOCAB_DATABASE = {
         "zh": "教唆；慫恿；煽動",
         "antonyms": [
           "deter",
-          "quell",
-          "pacify"
+          "quell"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58447,9 +54124,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "難以明瞭的；無形的；無形的",
         "antonyms": [
-          "tangible",
-          "identifiable",
-          "material"
+          "tangible"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58488,8 +54163,7 @@ const VOCAB_DATABASE = {
         "zh": "誘騙；誘使；inveigled",
         "antonyms": [
           "dissuade",
-          "deter",
-          "repel"
+          "deter"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58508,7 +54182,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "裝甲的；鐵定的；打不破",
         "antonyms": [
-          "unsheathed",
           "flexible"
         ],
         "examCount": 1,
@@ -58548,8 +54221,7 @@ const VOCAB_DATABASE = {
         "zh": "使隔離；使孤立；使絕緣",
         "antonyms": [
           "integrate",
-          "unite",
-          "connect"
+          "unite"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58569,8 +54241,7 @@ const VOCAB_DATABASE = {
         "zh": "孤立的；孤零零的；隔離的",
         "antonyms": [
           "continual",
-          "joint",
-          "accompanied"
+          "joint"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58588,9 +54259,7 @@ const VOCAB_DATABASE = {
         "word": "laconic",
         "pos": "adj.",
         "zh": "簡潔的；簡明的",
-        "antonyms": [
-          "prolix"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -58627,9 +54296,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "合法的；正當的；婚生的",
         "antonyms": [
-          "outlaw",
-          "criminalize",
-          "criminalise"
+          "illegitimate"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58667,8 +54334,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "倦怠的；無精打采的；交易清淡的",
         "antonyms": [
-          "energetic",
-          "spirited"
+          "energetic"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58686,9 +54352,7 @@ const VOCAB_DATABASE = {
         "word": "loquacious",
         "pos": "adj.",
         "zh": "多嘴的；好辯的；吵鬧的",
-        "antonyms": [
-          "taciturn"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -58707,8 +54371,7 @@ const VOCAB_DATABASE = {
         "zh": "清晰易懂的；神智清醒的",
         "antonyms": [
           "unclear",
-          "insane",
-          "irrational"
+          "insane"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58727,7 +54390,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可笑的；滑稽的；荒唐的",
         "antonyms": [
-          "humorless",
           "wise"
         ],
         "examCount": 1,
@@ -58767,8 +54429,7 @@ const VOCAB_DATABASE = {
         "zh": "蒼翠繁茂的；多青草的；豐富的",
         "antonyms": [
           "scarce",
-          "poor",
-          "juiceless"
+          "poor"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58824,10 +54485,7 @@ const VOCAB_DATABASE = {
         "word": "melancholy",
         "pos": "n.",
         "zh": "憂鬱；悲哀；愁思",
-        "antonyms": [
-          "glad",
-          "cheerful"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -58863,9 +54521,7 @@ const VOCAB_DATABASE = {
         "word": "merge",
         "pos": "v.",
         "zh": "使合併；使消失；吞沒",
-        "antonyms": [
-          "disunify"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -58882,9 +54538,7 @@ const VOCAB_DATABASE = {
         "word": "mimic",
         "pos": "adj.",
         "zh": "模仿的；摹擬的；效顰者",
-        "antonyms": [
-          "nonimitative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -58901,11 +54555,7 @@ const VOCAB_DATABASE = {
         "word": "minuscule",
         "pos": "n.",
         "zh": "小書寫體；小寫字；用小書寫體的",
-        "antonyms": [
-          "uppercase",
-          "majuscule",
-          "large"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -58923,8 +54573,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "愉快的；高興的",
         "antonyms": [
-          "joyless",
-          "humorless"
+          "joyless"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58944,8 +54593,7 @@ const VOCAB_DATABASE = {
         "zh": "減輕；緩和（傷害/風險）",
         "antonyms": [
           "aggravate",
-          "exacerbate",
-          "intensify"
+          "exacerbate"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -58964,7 +54612,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "適度的；穩健的；中等的",
         "antonyms": [
-          "immoderate",
           "intense",
           "intemperate"
         ],
@@ -58984,11 +54631,7 @@ const VOCAB_DATABASE = {
         "word": "mollifying",
         "pos": "adj.",
         "zh": "撫慰的；使軟化的；使緩和的",
-        "antonyms": [
-          "aggravating",
-          "provoking",
-          "inflaming"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59025,9 +54668,7 @@ const VOCAB_DATABASE = {
         "word": "morose",
         "pos": "adj.",
         "zh": "鬱悶的；孤僻的",
-        "antonyms": [
-          "good-natured"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59044,11 +54685,7 @@ const VOCAB_DATABASE = {
         "word": "mumble",
         "pos": "n.",
         "zh": "喃喃而語；咕噥；喃喃而語",
-        "antonyms": [
-          "enunciate",
-          "articulate",
-          "shout"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59067,8 +54704,7 @@ const VOCAB_DATABASE = {
         "zh": "變化；產生變異；變化母音",
         "antonyms": [
           "stabilize",
-          "preserve",
-          "maintain"
+          "preserve"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -59086,9 +54722,7 @@ const VOCAB_DATABASE = {
         "word": "myriad",
         "pos": "n.",
         "zh": "無數；無數的人(或物)；無數的",
-        "antonyms": [
-          "calculable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59125,9 +54759,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "天真的；純真的；幼稚的",
         "antonyms": [
-          "sophisticated",
-          "trained",
-          "conditioned"
+          "sophisticated"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -59203,11 +54835,7 @@ const VOCAB_DATABASE = {
         "word": "nourishment",
         "pos": "n.",
         "zh": "滋養品；養料；營養",
-        "antonyms": [
-          "starvation",
-          "deprivation",
-          "poison"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59245,8 +54873,7 @@ const VOCAB_DATABASE = {
         "zh": "晦澀難懂的；默默無聞的；掩蓋",
         "antonyms": [
           "clear",
-          "comprehensible",
-          "unconcealed"
+          "obvious"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -59285,8 +54912,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "諂媚的；奉承的；順從的",
         "antonyms": [
-          "sincere",
-          "unservile"
+          "sincere"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -59323,10 +54949,7 @@ const VOCAB_DATABASE = {
         "word": "offspring",
         "pos": "n.",
         "zh": "子孫；後代；產物",
-        "antonyms": [
-          "dematerialize",
-          "dematerialise"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59363,8 +54986,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "滲透的；滲透性的；滲透的",
         "antonyms": [
-          "impermeable",
-          "nonporous"
+          "impermeable"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -59403,7 +55025,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "裝飾表面的；鋪張的；誇示的",
         "antonyms": [
-          "unostentatious",
           "tasteful"
         ],
         "examCount": 1,
@@ -59442,9 +55063,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "痛苦的；困難的；令人煩惱的",
         "antonyms": [
-          "painless",
-          "pleasant",
-          "good"
+          "painless"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -59500,8 +55119,7 @@ const VOCAB_DATABASE = {
         "zh": "減輕；緩和；掩飾(罪過等)",
         "antonyms": [
           "aggravate",
-          "exacerbate",
-          "worsen"
+          "exacerbate"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -59519,11 +55137,7 @@ const VOCAB_DATABASE = {
         "word": "parallel",
         "pos": "n.",
         "zh": "平行；對比；相匹敵之物",
-        "antonyms": [
-          "perpendicular",
-          "oblique",
-          "asynchronous"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59540,9 +55154,7 @@ const VOCAB_DATABASE = {
         "word": "particulate",
         "pos": "n.",
         "zh": "微粒；微粒的",
-        "antonyms": [
-          "nonparticulate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59559,9 +55171,7 @@ const VOCAB_DATABASE = {
         "word": "passionate",
         "pos": "adj.",
         "zh": "熱情的；熱烈的；易怒的",
-        "antonyms": [
-          "passionless"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59579,8 +55189,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "周邊的；周圍的；圓周的",
         "antonyms": [
-          "central",
-          "basic"
+          "central"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -59599,7 +55208,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "永久的；不斷的；無期限的",
         "antonyms": [
-          "impermanent",
           "discontinuous"
         ],
         "examCount": 1,
@@ -59620,8 +55228,7 @@ const VOCAB_DATABASE = {
         "zh": "固執的；堅持的；持續的",
         "antonyms": [
           "sporadic",
-          "forgettable",
-          "caducous"
+          "forgettable"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -59658,9 +55265,7 @@ const VOCAB_DATABASE = {
         "word": "piety",
         "pos": "n.",
         "zh": "虔誠；孝敬；虔誠的行為",
-        "antonyms": [
-          "impiety"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59677,9 +55282,7 @@ const VOCAB_DATABASE = {
         "word": "placating",
         "pos": "v.",
         "zh": "安撫；撫慰；使平靜( placate的現在分詞 )",
-        "antonyms": [
-          "antagonistic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59697,8 +55300,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "兩極的；極地的；正好相反的",
         "antonyms": [
-          "uncharged",
-          "same",
           "equatorial"
         ],
         "examCount": 1,
@@ -59719,8 +55320,7 @@ const VOCAB_DATABASE = {
         "zh": "自負地談論；執行教皇職務；pontificated",
         "antonyms": [
           "listen",
-          "inquire",
-          "defer"
+          "inquire"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -59738,9 +55338,7 @@ const VOCAB_DATABASE = {
         "word": "posture",
         "pos": "n.",
         "zh": "姿勢；態度；情形",
-        "antonyms": [
-          "imposture"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59757,11 +55355,7 @@ const VOCAB_DATABASE = {
         "word": "pragmatism",
         "pos": "n.",
         "zh": "實用主義；實用主義；干涉主義",
-        "antonyms": [
-          "idealism",
-          "dogmatism",
-          "impracticality"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59778,9 +55372,7 @@ const VOCAB_DATABASE = {
         "word": "preclude",
         "pos": "v.",
         "zh": "排除；阻止…發生",
-        "antonyms": [
-          "permissive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59798,8 +55390,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "早熟的；像大人的；早熟的",
         "antonyms": [
-          "retarded",
-          "late"
+          "retarded"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -59817,11 +55408,7 @@ const VOCAB_DATABASE = {
         "word": "predilection",
         "pos": "n.",
         "zh": "偏愛；嗜好；偏好",
-        "antonyms": [
-          "aversion",
-          "dislike",
-          "antipathy"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59838,11 +55425,7 @@ const VOCAB_DATABASE = {
         "word": "prejudice",
         "pos": "n.",
         "zh": "偏見；成見；侵害",
-        "antonyms": [
-          "fairness",
-          "impartiality",
-          "tolerance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59879,9 +55462,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "自負的；自命不凡的；誇耀的",
         "antonyms": [
-          "unpretentious",
-          "unostentatious",
-          "tasteful"
+          "unpretentious"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -59899,11 +55480,7 @@ const VOCAB_DATABASE = {
         "word": "probity",
         "pos": "n.",
         "zh": "誠實；正直",
-        "antonyms": [
-          "dishonesty",
-          "corruption",
-          "deceit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59922,8 +55499,7 @@ const VOCAB_DATABASE = {
         "zh": "龐大的；驚人的；異常的",
         "antonyms": [
           "small",
-          "little",
-          "insignificant"
+          "little"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -59960,11 +55536,7 @@ const VOCAB_DATABASE = {
         "word": "progenitor",
         "pos": "n.",
         "zh": "祖先；先輩；原本",
-        "antonyms": [
-          "descendant",
-          "offspring",
-          "successor"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -59981,11 +55553,7 @@ const VOCAB_DATABASE = {
         "word": "prompt",
         "pos": "n.",
         "zh": "激勵；提示；提醒物",
-        "antonyms": [
-          "unpunctual",
-          "unready",
-          "slow"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60042,8 +55610,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "好鬥的；好爭辯的",
         "antonyms": [
-          "tender",
-          "unaggressive"
+          "tender"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60061,11 +55628,7 @@ const VOCAB_DATABASE = {
         "word": "purgatory",
         "pos": "n.",
         "zh": "滌罪；煉獄；滌罪的",
-        "antonyms": [
-          "paradise",
-          "heaven",
-          "bliss"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60082,11 +55645,7 @@ const VOCAB_DATABASE = {
         "word": "quarantine",
         "pos": "n.",
         "zh": "隔離；封鎖交通；檢疫期",
-        "antonyms": [
-          "integration",
-          "release",
-          "freedom"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60122,10 +55681,7 @@ const VOCAB_DATABASE = {
         "word": "radiate",
         "pos": "v.",
         "zh": "放射；散發；輻射",
-        "antonyms": [
-          "asymmetrical",
-          "simple"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60162,9 +55718,7 @@ const VOCAB_DATABASE = {
         "word": "recollection",
         "pos": "n.",
         "zh": "記憶；回想；回憶",
-        "antonyms": [
-          "forget"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60198,9 +55752,7 @@ const VOCAB_DATABASE = {
         "word": "regal",
         "pos": "adj.",
         "zh": "帝王的；適於帝王的",
-        "antonyms": [
-          "lowborn"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60236,11 +55788,7 @@ const VOCAB_DATABASE = {
         "word": "relapsing",
         "pos": "n.",
         "zh": "復發的；迴歸的",
-        "antonyms": [
-          "recovery",
-          "remission",
-          "healing"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60259,8 +55807,7 @@ const VOCAB_DATABASE = {
         "zh": "寬恕；赦免；免除",
         "antonyms": [
           "enforce",
-          "impose",
-          "exact"
+          "impose"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60280,8 +55827,7 @@ const VOCAB_DATABASE = {
         "zh": "申斥；譴責；非難",
         "antonyms": [
           "praise",
-          "commend",
-          "approve"
+          "commend"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60339,8 +55885,7 @@ const VOCAB_DATABASE = {
         "zh": "廢止；使無效；取消",
         "antonyms": [
           "enact",
-          "enforce",
-          "uphold"
+          "enforce"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60378,8 +55923,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "相反；背面；倒退",
         "antonyms": [
-          "obverse",
-          "forward"
+          "obverse"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60437,9 +55981,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "神聖的；獻給上帝的；莊嚴的",
         "antonyms": [
-          "profane",
-          "unworthy",
-          "unholy"
+          "profane"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60459,8 +56001,7 @@ const VOCAB_DATABASE = {
         "zh": "行禮；致意；問候",
         "antonyms": [
           "ignore",
-          "insult",
-          "snub"
+          "insult"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60478,11 +56019,7 @@ const VOCAB_DATABASE = {
         "word": "salvation",
         "pos": "n.",
         "zh": "拯救；救助；救世",
-        "antonyms": [
-          "damnation",
-          "destruction",
-          "ruin"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60499,9 +56036,7 @@ const VOCAB_DATABASE = {
         "word": "sanction",
         "pos": "n.",
         "zh": "核准；制裁；處罰",
-        "antonyms": [
-          "disapprove"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60537,9 +56072,7 @@ const VOCAB_DATABASE = {
         "word": "scatter",
         "pos": "n.",
         "zh": "消散；分散；散播",
-        "antonyms": [
-          "gather"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60556,11 +56089,7 @@ const VOCAB_DATABASE = {
         "word": "scold",
         "pos": "n.",
         "zh": "好罵街的人；責罵；責罵",
-        "antonyms": [
-          "praise",
-          "compliment",
-          "commend"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60596,9 +56125,7 @@ const VOCAB_DATABASE = {
         "word": "segregate",
         "pos": "adj.",
         "zh": "分離的；被隔離的；分離",
-        "antonyms": [
-          "desegregate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60615,9 +56142,7 @@ const VOCAB_DATABASE = {
         "word": "sensibility",
         "pos": "n.",
         "zh": "感性；感覺；情感",
-        "antonyms": [
-          "insensibility"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60635,9 +56160,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有感覺的；敏感的；明智的",
         "antonyms": [
-          "unreasonable",
-          "insensible",
-          "imperceptible"
+          "unreasonable"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60657,8 +56180,7 @@ const VOCAB_DATABASE = {
         "zh": "蔭涼的；成蔭的；陰暗的",
         "antonyms": [
           "trustworthy",
-          "reputable",
-          "unquestionable"
+          "reputable"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60677,7 +56199,6 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "誠實；真實；誠心誠意",
         "antonyms": [
-          "insincerity",
           "frivolity"
         ],
         "examCount": 1,
@@ -60718,8 +56239,7 @@ const VOCAB_DATABASE = {
         "zh": "未醉的；穩重的；節制的",
         "antonyms": [
           "intoxicated",
-          "frivolous",
-          "colorful"
+          "playful"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60738,9 +56258,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "複雜的；久經世故的；尖端的",
         "antonyms": [
-          "naive",
-          "low-tech",
-          "nonintellectual"
+          "naive"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60777,9 +56295,7 @@ const VOCAB_DATABASE = {
         "word": "staunch",
         "pos": "v.",
         "zh": "止住；止血；堅固的",
-        "antonyms": [
-          "inconstant"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60796,11 +56312,7 @@ const VOCAB_DATABASE = {
         "word": "stigma",
         "pos": "n.",
         "zh": "恥辱；汙名；烙印",
-        "antonyms": [
-          "honor",
-          "pride",
-          "esteem"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60819,8 +56331,7 @@ const VOCAB_DATABASE = {
         "zh": "使麻醉；使失去知覺；使驚呆",
         "antonyms": [
           "enlighten",
-          "awaken",
-          "invigorate"
+          "awaken"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60840,8 +56351,7 @@ const VOCAB_DATABASE = {
         "zh": "屈服的；被抑制的；減弱的",
         "antonyms": [
           "loud",
-          "unrestrained",
-          "wild"
+          "unrestrained"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60860,8 +56370,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "服從的；順從的",
         "antonyms": [
-          "domineering",
-          "unservile"
+          "domineering"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60880,9 +56389,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "概述；總結；summarized",
         "antonyms": [
-          "elaborate",
-          "expand",
-          "detail"
+          "elaborate"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60900,11 +56407,7 @@ const VOCAB_DATABASE = {
         "word": "superfluity",
         "pos": "n.",
         "zh": "多餘；過剩；多餘物",
-        "antonyms": [
-          "scarcity",
-          "shortage",
-          "lack"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -60943,8 +56446,7 @@ const VOCAB_DATABASE = {
         "zh": "長者；佔優勢的人；上級",
         "antonyms": [
           "inferior",
-          "subscript",
-          "subordinate"
+          "subscript"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -60981,11 +56483,7 @@ const VOCAB_DATABASE = {
         "word": "sycophant",
         "pos": "n.",
         "zh": "奉承者；諂媚者；追隨者",
-        "antonyms": [
-          "critic",
-          "detractor",
-          "rebel"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -61041,9 +56539,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "深思的；體貼的",
         "antonyms": [
-          "superficial",
           "thoughtless",
-          "frivolous"
+          "heedless"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -61138,9 +56635,7 @@ const VOCAB_DATABASE = {
         "word": "traditionalist",
         "pos": "n.",
         "zh": "-1；傳統主義者；因循守舊者",
-        "antonyms": [
-          "liberal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -61157,9 +56652,7 @@ const VOCAB_DATABASE = {
         "word": "tranquility",
         "pos": "n.",
         "zh": "寧靜；平靜",
-        "antonyms": [
-          "unquiet"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -61248,11 +56741,7 @@ const VOCAB_DATABASE = {
         "word": "turmoil",
         "pos": "n.",
         "zh": "騷動；混亂",
-        "antonyms": [
-          "calm",
-          "peace",
-          "tranquility"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -61289,9 +56778,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "未經耕作的；不文明的；無教養的",
         "antonyms": [
-          "cultivated",
-          "refined",
-          "intellectual"
+          "cultivated"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -61349,8 +56836,7 @@ const VOCAB_DATABASE = {
         "zh": "不幸的；不合適的；不吉利的",
         "antonyms": [
           "fortunate",
-          "auspicious",
-          "felicitous"
+          "auspicious"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -61368,11 +56854,7 @@ const VOCAB_DATABASE = {
         "word": "uniform",
         "pos": "n.",
         "zh": "制服；統一的；一律的",
-        "antonyms": [
-          "multiform",
-          "heterogeneous",
-          "differentiated"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -61463,10 +56945,7 @@ const VOCAB_DATABASE = {
         "word": "vaccination",
         "pos": "n.",
         "zh": "接種疫苗；種痘；接種; 種痘",
-        "antonyms": [
-          "infection",
-          "exposure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -61485,8 +56964,7 @@ const VOCAB_DATABASE = {
         "zh": "打敗；征服；克服",
         "antonyms": [
           "surrender",
-          "yield",
-          "lose"
+          "yield"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -61506,8 +56984,7 @@ const VOCAB_DATABASE = {
         "zh": "邪惡的；墮落的；品性不端的",
         "antonyms": [
           "humane",
-          "virtuous",
-          "right"
+          "virtuous"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -61526,9 +57003,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "浪費的；不經濟的",
         "antonyms": [
-          "efficient",
-          "thrifty",
-          "constructive"
+          "thrifty"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -61547,8 +57022,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "（使）變得更壞；（使）惡化( worsen的現在分詞 )",
         "antonyms": [
-          "better",
-          "bettering"
+          "better"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -61566,9 +57040,7 @@ const VOCAB_DATABASE = {
         "word": "zealot",
         "pos": "n.",
         "zh": "熱心者；狂熱者；猶太教狂熱信徒",
-        "antonyms": [
-          "nonpartisan"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 1,
@@ -61585,11 +57057,7 @@ const VOCAB_DATABASE = {
         "word": "ambivalence",
         "pos": "n.",
         "zh": "矛盾心理；既愛又恨的情感",
-        "antonyms": [
-          "certainty",
-          "conviction",
-          "decisiveness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 0,
@@ -61608,8 +57076,7 @@ const VOCAB_DATABASE = {
         "zh": "增強；支撐；提振（信心）",
         "antonyms": [
           "weaken",
-          "undermine",
-          "erode"
+          "undermine"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -61628,8 +57095,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有責任心的；負責的；本著良心的",
         "antonyms": [
-          "careless",
-          "unconscientious"
+          "careless"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -61667,7 +57133,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "爭議；公開爭論",
         "antonyms": [
-          "uncontroversial"
+          "consensus",
+          "agreement"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -61702,9 +57169,7 @@ const VOCAB_DATABASE = {
         "word": "enlisted",
         "pos": "adj.",
         "zh": "應募入伍的",
-        "antonyms": [
-          "discharge"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 0,
@@ -61721,9 +57186,7 @@ const VOCAB_DATABASE = {
         "word": "excess",
         "pos": "n.",
         "zh": "過度；剩於；超過",
-        "antonyms": [
-          "necessary"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 0,
@@ -61740,9 +57203,7 @@ const VOCAB_DATABASE = {
         "word": "extinction",
         "pos": "n.",
         "zh": "滅絕；消亡",
-        "antonyms": [
-          "ignite"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 0,
@@ -61760,7 +57221,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "狂亂的；瘋狂的",
         "antonyms": [
-          "unagitated",
           "tame"
         ],
         "examCount": 1,
@@ -61780,7 +57240,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "通用的；非品牌（學名）的",
         "antonyms": [
-          "varietal",
           "proprietary",
           "specific"
         ],
@@ -61800,11 +57259,7 @@ const VOCAB_DATABASE = {
         "word": "inception",
         "pos": "n.",
         "zh": "起初；獲得學位",
-        "antonyms": [
-          "conclusion",
-          "termination",
-          "end"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 0,
@@ -61821,11 +57276,7 @@ const VOCAB_DATABASE = {
         "word": "inference",
         "pos": "n.",
         "zh": "推論；推論；推理",
-        "antonyms": [
-          "fact",
-          "observation",
-          "proof"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 0,
@@ -61843,8 +57294,6 @@ const VOCAB_DATABASE = {
         "pos": "adj./n.",
         "zh": "智力的；知識分子",
         "antonyms": [
-          "physical",
-          "nonintellectual",
           "emotional"
         ],
         "examCount": 1,
@@ -61883,8 +57332,7 @@ const VOCAB_DATABASE = {
         "pos": "adj./n.",
         "zh": "青少年的；幼稚的",
         "antonyms": [
-          "adult",
-          "mature"
+          "adult"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -61904,8 +57352,7 @@ const VOCAB_DATABASE = {
         "zh": "忠誠的；忠實的；忠貞的",
         "antonyms": [
           "disloyal",
-          "unpatriotic",
-          "unfaithful"
+          "unpatriotic"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -61923,9 +57370,7 @@ const VOCAB_DATABASE = {
         "word": "obsessive",
         "pos": "adj.",
         "zh": "著迷的",
-        "antonyms": [
-          "unneurotic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 0,
@@ -61962,9 +57407,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "【熟詞僻義】偏袒的；偏愛的（to）",
         "antonyms": [
-          "complete",
-          "impartial",
-          "disinclined"
+          "impartial"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -62020,8 +57463,7 @@ const VOCAB_DATABASE = {
         "zh": "勉強地；不甘願地",
         "antonyms": [
           "eagerly",
-          "willingly",
-          "enthusiastically"
+          "willingly"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -62039,9 +57481,7 @@ const VOCAB_DATABASE = {
         "word": "renewed",
         "pos": "adj.",
         "zh": "復興的；更新的；重建的",
-        "antonyms": [
-          "unrevived"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 0,
@@ -62060,8 +57500,7 @@ const VOCAB_DATABASE = {
         "zh": "引起共鳴；迴響",
         "antonyms": [
           "clash",
-          "alienate",
-          "discord"
+          "alienate"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -62079,11 +57518,7 @@ const VOCAB_DATABASE = {
         "word": "rivals",
         "pos": "n.",
         "zh": "競爭對手( rival的名詞複數 )",
-        "antonyms": [
-          "allies",
-          "partners",
-          "friends"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 0,
@@ -62100,9 +57535,7 @@ const VOCAB_DATABASE = {
         "word": "simulations",
         "pos": "n.",
         "zh": "模擬；模擬（simulation的複數）",
-        "antonyms": [
-          "dissimulations"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 0,
@@ -62121,8 +57554,7 @@ const VOCAB_DATABASE = {
         "zh": "冷淡的；有支架的；冷淡",
         "antonyms": [
           "warm",
-          "friendly",
-          "cordial"
+          "friendly"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -62141,8 +57573,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "永續的；可持續的",
         "antonyms": [
-          "unsustainable",
-          "destructive"
+          "unsustainable"
         ],
         "examCount": 1,
         "totalExams": 5,
@@ -62179,11 +57610,7 @@ const VOCAB_DATABASE = {
         "word": "urgency",
         "pos": "n.",
         "zh": "緊急；催促；緊急",
-        "antonyms": [
-          "calmness",
-          "leisure",
-          "indifference"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 0,
@@ -62200,9 +57627,7 @@ const VOCAB_DATABASE = {
         "word": "validation",
         "pos": "n.",
         "zh": "批准；確認；證實",
-        "antonyms": [
-          "invalidation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 5,
         "optionCount": 0,
@@ -62242,9 +57667,7 @@ const VOCAB_DATABASE = {
         "word": "consumed",
         "pos": "adj.",
         "zh": "充滿的；對…著迷的",
-        "antonyms": [
-          "abstain"
-        ],
+        "antonyms": [],
         "examCount": 4,
         "totalExams": 9,
         "optionCount": 4,
@@ -62265,7 +57688,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "保存；保護（免於破壞）",
         "antonyms": [
-          "discontinue"
+          "destroy",
+          "neglect"
         ],
         "examCount": 4,
         "totalExams": 9,
@@ -62287,9 +57711,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可靠的；可信賴的；可靠的",
         "antonyms": [
-          "unreliable",
-          "undependable",
-          "untrustworthy"
+          "unreliable"
         ],
         "examCount": 4,
         "totalExams": 9,
@@ -62312,8 +57734,7 @@ const VOCAB_DATABASE = {
         "zh": "提升；增強",
         "antonyms": [
           "diminish",
-          "impair",
-          "worsen"
+          "impair"
         ],
         "examCount": 4,
         "totalExams": 9,
@@ -62335,7 +57756,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有害的；傷害的",
         "antonyms": [
-          "harmless"
+          "harmless",
+          "beneficial"
         ],
         "examCount": 4,
         "totalExams": 9,
@@ -62357,9 +57779,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "長壽；持久性",
         "antonyms": [
-          "brevity",
-          "ephemerality",
-          "impermanence"
+          "brevity"
         ],
         "examCount": 3,
         "totalExams": 9,
@@ -62379,11 +57799,7 @@ const VOCAB_DATABASE = {
         "word": "destinations",
         "pos": "n.",
         "zh": "目的地；終點( destination的複數形式 ); 目的；目標; [罕用語]預定",
-        "antonyms": [
-          "origins",
-          "departures",
-          "sources"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 9,
         "optionCount": 1,
@@ -62403,9 +57819,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "脆弱的；易受衝擊的",
         "antonyms": [
-          "invulnerable",
-          "unsusceptible",
-          "strong"
+          "invulnerable"
         ],
         "examCount": 3,
         "totalExams": 9,
@@ -62426,8 +57840,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "顯示；顯現；展覽品",
         "antonyms": [
-          "concealment",
-          "suppression"
+          "conceal",
+          "hide"
         ],
         "examCount": 3,
         "totalExams": 9,
@@ -62448,8 +57862,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "適度；節制",
         "antonyms": [
-          "immoderation",
-          "intemperance"
+          "excess"
         ],
         "examCount": 3,
         "totalExams": 9,
@@ -62470,7 +57883,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "減輕；救濟；解除",
         "antonyms": [
-          "enforce"
+          "aggravate",
+          "intensify"
         ],
         "examCount": 3,
         "totalExams": 9,
@@ -62491,8 +57905,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "終止；結束（合約/計畫）",
         "antonyms": [
-          "begin",
-          "hire"
+          "initiate",
+          "commence"
         ],
         "examCount": 3,
         "totalExams": 9,
@@ -62512,9 +57926,7 @@ const VOCAB_DATABASE = {
         "word": "appliances",
         "pos": "n.",
         "zh": "電氣用具",
-        "antonyms": [
-          "inconvenient"
-        ],
+        "antonyms": [],
         "examCount": 3,
         "totalExams": 9,
         "optionCount": 2,
@@ -62534,8 +57946,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "永續的；可持續的",
         "antonyms": [
-          "unsustainable",
-          "destructive"
+          "unsustainable"
         ],
         "examCount": 3,
         "totalExams": 9,
@@ -62555,9 +57966,7 @@ const VOCAB_DATABASE = {
         "word": "span",
         "pos": "n.",
         "zh": "指距；全長；跨距",
-        "antonyms": [
-          "inspan"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 1,
@@ -62575,11 +57984,7 @@ const VOCAB_DATABASE = {
         "word": "vibrant",
         "pos": "adj.",
         "zh": "振動的；戰慄的；響亮的",
-        "antonyms": [
-          "spiritless",
-          "unreverberant",
-          "colorless"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 1,
@@ -62599,8 +58004,7 @@ const VOCAB_DATABASE = {
         "zh": "停留；遵守；居留",
         "antonyms": [
           "depart",
-          "violate",
-          "disobey"
+          "violate"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -62620,8 +58024,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "活生生的；能活動的；活潑的",
         "antonyms": [
-          "deaden",
-          "unanimated",
           "still"
         ],
         "examCount": 2,
@@ -62643,8 +58045,7 @@ const VOCAB_DATABASE = {
         "zh": "集合；聚合性；共同",
         "antonyms": [
           "individually",
-          "separately",
-          "alone"
+          "separately"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -62664,9 +58065,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "被限制的；狹窄的；在分娩中的",
         "antonyms": [
-          "free",
-          "invasive",
-          "unconfined"
+          "invasive"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -62686,7 +58085,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "蜜餞；果醬；儲存",
         "antonyms": [
-          "waste"
+          "waste",
+          "squander"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -62706,7 +58106,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "丟棄；拋棄；墊牌",
         "antonyms": [
-          "card"
+          "keep",
+          "retain"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -62768,9 +58169,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "擾亂；顛覆（產業/秩序）",
         "antonyms": [
-          "stabilize",
-          "maintain",
-          "harmonize"
+          "stabilize"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -62791,7 +58190,6 @@ const VOCAB_DATABASE = {
         "zh": "持久的；耐用的",
         "antonyms": [
           "short",
-          "unserviceable",
           "perishable"
         ],
         "examCount": 2,
@@ -62812,8 +58210,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "動態變化的；充滿活力的",
         "antonyms": [
-          "undynamic",
-          "stative"
+          "static"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -62832,9 +58229,7 @@ const VOCAB_DATABASE = {
         "word": "extinction",
         "pos": "n.",
         "zh": "滅絕；消亡",
-        "antonyms": [
-          "ignite"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 2,
@@ -62874,9 +58269,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "碎片；破片；片段",
         "antonyms": [
-          "whole",
-          "entirety",
-          "totality"
+          "whole"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -62895,11 +58288,7 @@ const VOCAB_DATABASE = {
         "word": "hazard",
         "pos": "n.",
         "zh": "冒險；危險；機會",
-        "antonyms": [
-          "safety",
-          "security",
-          "protection"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 2,
@@ -62918,7 +58307,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "加亮區；精彩場面；加亮",
         "antonyms": [
-          "background"
+          "downplay",
+          "overlook"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -62938,9 +58328,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "無能力的；無資格的；機能不全的",
         "antonyms": [
-          "competent",
-          "skilled",
-          "good"
+          "competent"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -62959,11 +58347,7 @@ const VOCAB_DATABASE = {
         "word": "preservation",
         "pos": "n.",
         "zh": "儲存；保藏；保護",
-        "antonyms": [
-          "destruction",
-          "neglect",
-          "ruin"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 2,
@@ -62982,7 +58366,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "管制；管理；規定（regulate的過去分詞）",
         "antonyms": [
-          "deregulate",
           "unregulated"
         ],
         "examCount": 2,
@@ -63004,8 +58387,7 @@ const VOCAB_DATABASE = {
         "zh": "遷移；重新安置",
         "antonyms": [
           "remain",
-          "stay",
-          "settle"
+          "stay"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -63025,9 +58407,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不情願的；勉強的",
         "antonyms": [
-          "willing",
-          "inclined",
-          "eager"
+          "eager",
+          "willing"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -63048,8 +58429,7 @@ const VOCAB_DATABASE = {
         "zh": "有抵抗力的；抗拒的",
         "antonyms": [
           "susceptible",
-          "intolerable",
-          "pervious"
+          "intolerable"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -63069,9 +58449,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "恢復；重新開始",
         "antonyms": [
-          "paused",
-          "suspended",
-          "ceased"
+          "suspended"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -63092,8 +58470,7 @@ const VOCAB_DATABASE = {
         "zh": "補充物；增補",
         "antonyms": [
           "deplete",
-          "reduce",
-          "deduction"
+          "reduce"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -63112,10 +58489,7 @@ const VOCAB_DATABASE = {
         "word": "transmit",
         "pos": "v.",
         "zh": "傳播；傳染；傳輸",
-        "antonyms": [
-          "nonconductive",
-          "insulator"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 2,
@@ -63133,10 +58507,7 @@ const VOCAB_DATABASE = {
         "word": "uncovered",
         "pos": "adj.",
         "zh": "無遮蓋的；未戴帽子的；未保險的",
-        "antonyms": [
-          "cover",
-          "clothed"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 2,
@@ -63175,9 +58546,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "易接近的；可進入的；可使用的",
         "antonyms": [
-          "inaccessible",
-          "incomprehensible",
-          "unavailable"
+          "inaccessible"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -63196,11 +58565,7 @@ const VOCAB_DATABASE = {
         "word": "adapt",
         "pos": "v.",
         "zh": "使適應；改編；適應",
-        "antonyms": [
-          "unadaptable",
-          "nonconformist",
-          "maladaptive"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 1,
@@ -63241,8 +58606,7 @@ const VOCAB_DATABASE = {
         "zh": "易曲的；靈活的；柔順的",
         "antonyms": [
           "inflexible",
-          "unadaptable",
-          "inelastic"
+          "uncompromising"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -63261,11 +58625,7 @@ const VOCAB_DATABASE = {
         "word": "hazards",
         "pos": "n.",
         "zh": "危險( hazard的名詞複數 ); 冒險的事; 危害物; 危險的根源；冒險做（無把握之事）( hazard的第三人稱單數 ); 冒險做出; 嘗試著做[提出]; 冒…的風險",
-        "antonyms": [
-          "safeties",
-          "protections",
-          "securities"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 1,
@@ -63285,8 +58645,7 @@ const VOCAB_DATABASE = {
         "zh": "圖示的",
         "antonyms": [
           "obscure",
-          "ordinary",
-          "unremarkable"
+          "ordinary"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -63306,8 +58665,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不完美的；不完整的；減弱的",
         "antonyms": [
-          "perfect",
-          "nonhuman"
+          "perfect"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -63344,11 +58702,7 @@ const VOCAB_DATABASE = {
         "word": "isolation",
         "pos": "n.",
         "zh": "孤立；隔離",
-        "antonyms": [
-          "integration",
-          "inclusion",
-          "companionship"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 1,
@@ -63367,7 +58721,8 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "堅持；固執；持續",
         "antonyms": [
-          "caducous"
+          "cease",
+          "discontinue"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -63387,9 +58742,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "能生產的；有生產價值的；多產的",
         "antonyms": [
-          "unproductive",
-          "consumptive",
-          "unsuccessful"
+          "unproductive"
         ],
         "examCount": 2,
         "totalExams": 9,
@@ -63428,10 +58781,7 @@ const VOCAB_DATABASE = {
         "word": "biodiversity",
         "pos": "n.",
         "zh": "生物多樣性",
-        "antonyms": [
-          "monoculture",
-          "uniformity"
-        ],
+        "antonyms": [],
         "examCount": 2,
         "totalExams": 9,
         "optionCount": 0,
@@ -63450,9 +58800,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "慢性的；長期積習難改的",
         "antonyms": [
-          "acute",
-          "short",
-          "unusual"
+          "acute"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -63471,9 +58819,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "流通的",
         "antonyms": [
-          "withheld",
-          "suppressed",
-          "hoarded"
+          "suppressed"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -63493,8 +58839,7 @@ const VOCAB_DATABASE = {
         "zh": "忠誠的；忠實的；忠貞的",
         "antonyms": [
           "disloyal",
-          "unpatriotic",
-          "unfaithful"
+          "unpatriotic"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -63514,8 +58859,7 @@ const VOCAB_DATABASE = {
         "zh": "懸；吊；使懸浮",
         "antonyms": [
           "continue",
-          "resume",
-          "reinstate"
+          "resume"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -63552,9 +58896,7 @@ const VOCAB_DATABASE = {
         "word": "innovation",
         "pos": "n.",
         "zh": "改革；創新；創新",
-        "antonyms": [
-          "novation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -63571,9 +58913,7 @@ const VOCAB_DATABASE = {
         "word": "prosperity",
         "pos": "n.",
         "zh": "繁榮；茂盛；成功",
-        "antonyms": [
-          "unsuccessful"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -63626,9 +58966,7 @@ const VOCAB_DATABASE = {
         "word": "abiding",
         "pos": "adj.",
         "zh": "永久的；持久的；不變的",
-        "antonyms": [
-          "impermanent"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -63646,7 +58984,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "全神貫注的；一心一意的；被吸收的",
         "antonyms": [
-          "emit",
           "inattentive",
           "reflected"
         ],
@@ -63666,10 +59003,7 @@ const VOCAB_DATABASE = {
         "word": "absorption",
         "pos": "n.",
         "zh": "吸收；專心；全神貫注",
-        "antonyms": [
-          "emit",
-          "dissimilate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -63687,7 +59021,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "豐富；充足；大量",
         "antonyms": [
-          "scarcity"
+          "scarcity",
+          "shortage"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -63724,9 +59059,7 @@ const VOCAB_DATABASE = {
         "word": "accommodate",
         "pos": "v.",
         "zh": "使適應；調和；通融",
-        "antonyms": [
-          "disoblige"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -63745,8 +59078,7 @@ const VOCAB_DATABASE = {
         "zh": "積聚；堆積；accumulated",
         "antonyms": [
           "disperse",
-          "squander",
-          "deplete"
+          "squander"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -63765,8 +59097,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "新增的；附加的；加法的",
         "antonyms": [
-          "nonlinear",
-          "subtractive"
+          "nonlinear"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -63785,7 +59116,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "聚集的；聚集(作用)",
         "antonyms": [
-          "distributive",
           "single"
         ],
         "examCount": 1,
@@ -63804,10 +59134,7 @@ const VOCAB_DATABASE = {
         "word": "alarms",
         "pos": "n.",
         "zh": "警鐘( alarm的名詞複數 )；警告( alarm的第三人稱單數 ); 使驚慌; 使驚恐; 給（門等）安裝警報器",
-        "antonyms": [
-          "calms",
-          "reassurances"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -63824,11 +59151,7 @@ const VOCAB_DATABASE = {
         "word": "alerting",
         "pos": "n.",
         "zh": "報警",
-        "antonyms": [
-          "unalert",
-          "lethargic",
-          "unaware"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -63845,11 +59168,7 @@ const VOCAB_DATABASE = {
         "word": "allocated",
         "pos": "adj.",
         "zh": "分配的；指派的",
-        "antonyms": [
-          "unassigned",
-          "unallocated",
-          "withheld"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -63866,10 +59185,7 @@ const VOCAB_DATABASE = {
         "word": "ambiguities",
         "pos": "n.",
         "zh": "歧義；模稜兩可",
-        "antonyms": [
-          "unambiguity",
-          "unequivocalness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -63887,7 +59203,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有野心的；抱負不凡的；雄心勃勃的",
         "antonyms": [
-          "unambitious",
           "easy"
         ],
         "examCount": 1,
@@ -63925,10 +59240,7 @@ const VOCAB_DATABASE = {
         "word": "animation",
         "pos": "n.",
         "zh": "活潑；生氣；激勵",
-        "antonyms": [
-          "spiritless",
-          "dull"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -63945,11 +59257,7 @@ const VOCAB_DATABASE = {
         "word": "announcement",
         "pos": "n.",
         "zh": "公告；發表；告知",
-        "antonyms": [
-          "concealment",
-          "secrecy",
-          "suppression"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -63966,11 +59274,7 @@ const VOCAB_DATABASE = {
         "word": "anticipation",
         "pos": "n.",
         "zh": "預期；預料；提前出現(如遺傳病)",
-        "antonyms": [
-          "surprise",
-          "dread",
-          "indifference"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64006,11 +59310,7 @@ const VOCAB_DATABASE = {
         "word": "apprehension",
         "pos": "n.",
         "zh": "理解；憂懼；逮捕",
-        "antonyms": [
-          "confidence",
-          "calmness",
-          "assurance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64046,11 +59346,7 @@ const VOCAB_DATABASE = {
         "word": "assertion",
         "pos": "n.",
         "zh": "斷言；主張；宣稱",
-        "antonyms": [
-          "denial",
-          "retraction",
-          "doubt"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64067,9 +59363,7 @@ const VOCAB_DATABASE = {
         "word": "attained",
         "pos": "v.",
         "zh": "取得；得到；獲得（attain的過去式）",
-        "antonyms": [
-          "unearned"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64087,7 +59381,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "出席；出席的人數；照料",
         "antonyms": [
-          "nonattendance"
+          "absence"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -64105,11 +59399,7 @@ const VOCAB_DATABASE = {
         "word": "authorization",
         "pos": "n.",
         "zh": "授權；許可；授權",
-        "antonyms": [
-          "prohibition",
-          "denial",
-          "veto"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64127,9 +59417,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "授權",
         "antonyms": [
-          "prohibiting",
-          "forbidding",
-          "denying"
+          "forbidding"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -64147,9 +59435,7 @@ const VOCAB_DATABASE = {
         "word": "automatizing",
         "pos": "v.",
         "zh": "使自動化( automatize的現在分詞 )",
-        "antonyms": [
-          "manual"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64168,8 +59454,7 @@ const VOCAB_DATABASE = {
         "zh": "喚醒；喚起；使意識到",
         "antonyms": [
           "lull",
-          "sedate",
-          "suppress"
+          "sedate"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -64187,9 +59472,7 @@ const VOCAB_DATABASE = {
         "word": "ban",
         "pos": "n.",
         "zh": "禁令；禁止；取締",
-        "antonyms": [
-          "permit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64244,10 +59527,7 @@ const VOCAB_DATABASE = {
         "word": "capability",
         "pos": "n.",
         "zh": "能力；效能；約束力",
-        "antonyms": [
-          "incapability",
-          "incapableness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64283,11 +59563,7 @@ const VOCAB_DATABASE = {
         "word": "chaos",
         "pos": "n.",
         "zh": "大混亂；混沌；混沌; 渾沌",
-        "antonyms": [
-          "order",
-          "harmony",
-          "organization"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64304,9 +59580,7 @@ const VOCAB_DATABASE = {
         "word": "circulating",
         "pos": "adj.",
         "zh": "迴圈的；流通的；流動",
-        "antonyms": [
-          "noncurrent"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64323,11 +59597,7 @@ const VOCAB_DATABASE = {
         "word": "cluster",
         "pos": "n.",
         "zh": "串；叢；群",
-        "antonyms": [
-          "dispersion",
-          "isolation",
-          "individual"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64344,11 +59614,7 @@ const VOCAB_DATABASE = {
         "word": "collaboration",
         "pos": "n.",
         "zh": "合作；勾結；通敵賣國者",
-        "antonyms": [
-          "opposition",
-          "rivalry",
-          "isolation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64365,9 +59631,7 @@ const VOCAB_DATABASE = {
         "word": "commute",
         "pos": "v.",
         "zh": "交換；折償；減輕",
-        "antonyms": [
-          "inconvertible"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64404,8 +59668,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "能幹的；勝任的；有效的",
         "antonyms": [
-          "incompetent",
-          "inadequate"
+          "incompetent"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -64423,11 +59686,7 @@ const VOCAB_DATABASE = {
         "word": "competitors",
         "pos": "n.",
         "zh": "競爭者( competitor的複數形式 ); 對手; 參賽者; 競賽者",
-        "antonyms": [
-          "allies",
-          "partners",
-          "collaborators"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64445,7 +59704,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "順從的；屈從的；適用於",
         "antonyms": [
-          "defiant"
+          "defiant",
+          "noncompliant"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -64481,9 +59741,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "隱蔽的；隱匿的",
         "antonyms": [
-          "show",
-          "visible",
-          "unconcealed"
+          "visible"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -64502,7 +59760,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "承認( concede的過去式和過去分詞 ); 出讓；容許; 承認(比賽、選舉等失敗",
         "antonyms": [
-          "denied",
           "contested",
           "disputed"
         ],
@@ -64524,8 +59781,7 @@ const VOCAB_DATABASE = {
         "zh": "構思；認為；懷孕",
         "antonyms": [
           "destroy",
-          "forget",
-          "ignore"
+          "forget"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -64544,8 +59800,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "濃縮；精簡（文章）",
         "antonyms": [
-          "dilution",
-          "expansion"
+          "expand"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -64563,10 +59818,7 @@ const VOCAB_DATABASE = {
         "word": "condensed",
         "pos": "adj.",
         "zh": "濃縮的；扼要的",
-        "antonyms": [
-          "dilution",
-          "expansion"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64583,11 +59835,7 @@ const VOCAB_DATABASE = {
         "word": "conservation",
         "pos": "n.",
         "zh": "保護；儲存；儲存",
-        "antonyms": [
-          "waste",
-          "destruction",
-          "depletion"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64626,8 +59874,7 @@ const VOCAB_DATABASE = {
         "zh": "強迫；限制；關押",
         "antonyms": [
           "liberate",
-          "free",
-          "release"
+          "free"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -64646,9 +59893,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "建設性的；構造上的；構成的",
         "antonyms": [
-          "destructive",
-          "negative",
-          "neutral"
+          "destructive"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -64686,8 +59931,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "受汙染的；弄髒的",
         "antonyms": [
-          "decontaminate",
-          "uncontaminated",
           "pure"
         ],
         "examCount": 1,
@@ -64706,10 +59949,7 @@ const VOCAB_DATABASE = {
         "word": "contestants",
         "pos": "n.",
         "zh": "競爭者；參賽者( contestant的複數形式 )",
-        "antonyms": [
-          "spectators",
-          "observers"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64764,11 +60004,7 @@ const VOCAB_DATABASE = {
         "word": "convertible",
         "pos": "adj.",
         "zh": "可改變的；可交換的；有活動篷的汽車",
-        "antonyms": [
-          "inconvertible",
-          "unadaptable",
-          "incommutable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64785,10 +60021,7 @@ const VOCAB_DATABASE = {
         "word": "counterparts",
         "pos": "n.",
         "zh": "相對物；相對應的人；（契約）副本（counterpart的複數）",
-        "antonyms": [
-          "opposites",
-          "contrasts"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64805,9 +60038,7 @@ const VOCAB_DATABASE = {
         "word": "credentials",
         "pos": "n.",
         "zh": "-1；信任狀；國書",
-        "antonyms": [
-          "decertify"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64845,8 +60076,7 @@ const VOCAB_DATABASE = {
         "zh": "培養；耕作；cultivated",
         "antonyms": [
           "neglect",
-          "abandon",
-          "suppress"
+          "abandon"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -64865,9 +60095,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可爭論的；成問題的；未決定的",
         "antonyms": [
-          "unquestionable",
-          "uncontroversial",
-          "incontestable"
+          "unquestionable"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -64885,11 +60113,7 @@ const VOCAB_DATABASE = {
         "word": "decay",
         "pos": "n.",
         "zh": "衰退；腐敗；(使)衰退",
-        "antonyms": [
-          "growth",
-          "flourishing",
-          "renewal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64925,11 +60149,7 @@ const VOCAB_DATABASE = {
         "word": "declaration",
         "pos": "n.",
         "zh": "宣告；說明；宣佈",
-        "antonyms": [
-          "denial",
-          "concealment",
-          "silence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -64948,8 +60168,7 @@ const VOCAB_DATABASE = {
         "zh": "分解；(使)腐爛；decomposed",
         "antonyms": [
           "compose",
-          "combine",
-          "preserve"
+          "combine"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -64969,8 +60188,7 @@ const VOCAB_DATABASE = {
         "zh": "無防備的",
         "antonyms": [
           "invulnerable",
-          "protected",
-          "armed"
+          "protected"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -65009,8 +60227,7 @@ const VOCAB_DATABASE = {
         "zh": "偏離的；（使）偏斜；（使）偏離",
         "antonyms": [
           "direct",
-          "straight",
-          "unturned"
+          "straight"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -65047,11 +60264,7 @@ const VOCAB_DATABASE = {
         "word": "departure",
         "pos": "n.",
         "zh": "離開；出發；違背",
-        "antonyms": [
-          "stay",
-          "come",
-          "conform"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65088,8 +60301,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "區別；區分；differentiated",
         "antonyms": [
-          "integrate",
-          "dedifferentiate"
+          "integrate"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -65107,9 +60319,7 @@ const VOCAB_DATABASE = {
         "word": "digested",
         "pos": "v.",
         "zh": "消化( digest的過去式和過去分詞 ); 透徹瞭解",
-        "antonyms": [
-          "undigested"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65145,11 +60355,7 @@ const VOCAB_DATABASE = {
         "word": "diminished",
         "pos": "adj.",
         "zh": "減退了的；減弱的",
-        "antonyms": [
-          "increase",
-          "unimpaired",
-          "hypertrophied"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65223,9 +60429,7 @@ const VOCAB_DATABASE = {
         "word": "discloses",
         "pos": "v.",
         "zh": "說出( disclose的第三人稱單數 ); 揭露; 使顯露; 使暴露",
-        "antonyms": [
-          "closes"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65242,9 +60446,7 @@ const VOCAB_DATABASE = {
         "word": "disguised",
         "pos": "v.",
         "zh": "假扮( disguise的過去式和過去分詞 ); 化裝; 偽裝; 掩蓋",
-        "antonyms": [
-          "overt"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65281,9 +60483,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "（使）分散( disperse的現在分詞 ); 疏散; 驅散; 散佈",
         "antonyms": [
-          "gathering",
-          "assembling",
-          "congregating"
+          "gathering"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -65320,9 +60520,7 @@ const VOCAB_DATABASE = {
         "word": "disrupted",
         "pos": "v.",
         "zh": "使混亂；擾亂( disrupt的過去式和過去分詞 )",
-        "antonyms": [
-          "continuous"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65341,7 +60539,6 @@ const VOCAB_DATABASE = {
         "zh": "散佈；傳播( disseminate的過去式和過去分詞 )",
         "antonyms": [
           "concealed",
-          "withheld",
           "suppressed"
         ],
         "examCount": 1,
@@ -65362,8 +60559,7 @@ const VOCAB_DATABASE = {
         "zh": "區別地；特殊地",
         "antonyms": [
           "ordinarily",
-          "commonly",
-          "similarly"
+          "commonly"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -65381,9 +60577,7 @@ const VOCAB_DATABASE = {
         "word": "distract",
         "pos": "v.",
         "zh": "轉移；分心；使發狂",
-        "antonyms": [
-          "tract"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65420,7 +60614,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "痛苦的；哀傷的",
         "antonyms": [
-          "untroubled",
           "euphoric"
         ],
         "examCount": 1,
@@ -65460,8 +60653,7 @@ const VOCAB_DATABASE = {
         "zh": "家庭式地；國內地",
         "antonyms": [
           "internationally",
-          "abroad",
-          "foreignly"
+          "abroad"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -65481,8 +60673,7 @@ const VOCAB_DATABASE = {
         "zh": "佔優勢的；支配的；優性的",
         "antonyms": [
           "subordinate",
-          "recessive",
-          "infrequent"
+          "recessive"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -65501,7 +60692,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "（尤指向慈善機構）捐贈( donate的過去式和過去分詞 ); 獻（血）; 捐（血）; 捐獻（器官）",
         "antonyms": [
-          "kept",
           "retained",
           "received"
         ],
@@ -65522,7 +60712,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "可怕的",
         "antonyms": [
-          "unalarming",
           "good",
           "pleasant"
         ],
@@ -65542,11 +60731,7 @@ const VOCAB_DATABASE = {
         "word": "dynamism",
         "pos": "n.",
         "zh": "物力論；力本說；動力說",
-        "antonyms": [
-          "stagnation",
-          "inertia",
-          "lethargy"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65619,11 +60804,7 @@ const VOCAB_DATABASE = {
         "word": "elimination",
         "pos": "n.",
         "zh": "除去；消除；消滅",
-        "antonyms": [
-          "inclusion",
-          "retention",
-          "creation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65679,9 +60860,7 @@ const VOCAB_DATABASE = {
         "word": "emitted",
         "pos": "adj.",
         "zh": "射出的",
-        "antonyms": [
-          "absorb"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65736,9 +60915,7 @@ const VOCAB_DATABASE = {
         "word": "endowed",
         "pos": "v.",
         "zh": "捐錢( endow的過去式和過去分詞 ); 捐贈; 資助; 使（某人）天生具有（好資質、能力等）",
-        "antonyms": [
-          "unendowed"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65756,8 +60933,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "精力充沛的；積極的",
         "antonyms": [
-          "lethargic",
-          "unenterprising"
+          "lethargic"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -65794,11 +60970,7 @@ const VOCAB_DATABASE = {
         "word": "engagements",
         "pos": "n.",
         "zh": "訂婚( engagement的複數形式 ); 婚約; 約會; 約定",
-        "antonyms": [
-          "non-engagement",
-          "nonparticipation",
-          "non-involvement"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65836,8 +61008,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "使有資格；使有權( entitle的現在分詞 ); 給…題名",
         "antonyms": [
-          "disqualifying",
-          "depriving",
           "barring"
         ],
         "examCount": 1,
@@ -65856,9 +61026,7 @@ const VOCAB_DATABASE = {
         "word": "entity",
         "pos": "n.",
         "zh": "實體；實存物；存在",
-        "antonyms": [
-          "nonentity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65893,8 +61061,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "受人尊敬的",
         "antonyms": [
-          "disrespect",
-          "disesteem",
           "disreputable"
         ],
         "examCount": 1,
@@ -65913,9 +61079,7 @@ const VOCAB_DATABASE = {
         "word": "evacuation",
         "pos": "n.",
         "zh": "撤退；疏散；抽空; 排空",
-        "antonyms": [
-          "fill"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65932,9 +61096,7 @@ const VOCAB_DATABASE = {
         "word": "evolved",
         "pos": "n.",
         "zh": "進化了的",
-        "antonyms": [
-          "devolution"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65951,9 +61113,7 @@ const VOCAB_DATABASE = {
         "word": "evolving",
         "pos": "adj.",
         "zh": "展開的；進化的",
-        "antonyms": [
-          "devolution"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -65972,7 +61132,7 @@ const VOCAB_DATABASE = {
         "zh": "過度的；過分的",
         "antonyms": [
           "moderate",
-          "restrained"
+          "insufficient"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -65991,7 +61151,6 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "專門地；排外地",
         "antonyms": [
-          "inclusively",
           "partially",
           "broadly"
         ],
@@ -66011,10 +61170,7 @@ const VOCAB_DATABASE = {
         "word": "executing",
         "pos": "n.",
         "zh": "執行",
-        "antonyms": [
-          "cancellation",
-          "abandonment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66031,11 +61187,7 @@ const VOCAB_DATABASE = {
         "word": "exhausted",
         "pos": "adj.",
         "zh": "耗盡的；疲憊的",
-        "antonyms": [
-          "rested",
-          "unexhausted",
-          "undrained"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66052,11 +61204,7 @@ const VOCAB_DATABASE = {
         "word": "exhaustion",
         "pos": "n.",
         "zh": "抽空；耗盡；疲憊",
-        "antonyms": [
-          "energy",
-          "vigor",
-          "vitality"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66073,11 +61221,7 @@ const VOCAB_DATABASE = {
         "word": "exploration",
         "pos": "n.",
         "zh": "探險；踏勘；探測",
-        "antonyms": [
-          "avoidance",
-          "neglect",
-          "ignorance"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66096,8 +61240,7 @@ const VOCAB_DATABASE = {
         "zh": "促進；使便利",
         "antonyms": [
           "hinder",
-          "impede",
-          "obstruct"
+          "impede"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -66115,9 +61258,7 @@ const VOCAB_DATABASE = {
         "word": "fading",
         "pos": "n.",
         "zh": "衰落；褪色",
-        "antonyms": [
-          "unfading"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66135,8 +61276,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "忠實的；詳確的；可靠的",
         "antonyms": [
-          "unfaithful",
-          "inaccurate"
+          "unfaithful"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -66155,7 +61295,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "致命的；重大的；命運註定的",
         "antonyms": [
-          "nonfatal",
           "indecisive",
           "fortunate"
         ],
@@ -66175,11 +61314,7 @@ const VOCAB_DATABASE = {
         "word": "firmness",
         "pos": "n.",
         "zh": "堅固；堅牢；堅定",
-        "antonyms": [
-          "unsoundness",
-          "irresoluteness",
-          "unsteadiness"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66235,9 +61370,7 @@ const VOCAB_DATABASE = {
         "word": "forecast",
         "pos": "n.",
         "zh": "預想；預測；預報",
-        "antonyms": [
-          "incalculable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66254,9 +61387,7 @@ const VOCAB_DATABASE = {
         "word": "forecasting",
         "pos": "n.",
         "zh": "預報；預測；預測",
-        "antonyms": [
-          "incalculable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66275,8 +61406,7 @@ const VOCAB_DATABASE = {
         "zh": "挫敗；擊敗；破壞",
         "antonyms": [
           "facilitate",
-          "assist",
-          "encourage"
+          "assist"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -66294,10 +61424,7 @@ const VOCAB_DATABASE = {
         "word": "halt",
         "pos": "n.",
         "zh": "停止；立定；休息",
-        "antonyms": [
-          "start",
-          "fit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66314,9 +61441,7 @@ const VOCAB_DATABASE = {
         "word": "hassles",
         "pos": "n.",
         "zh": "困難的事情( hassle的名詞複數 ); 麻煩的事情; 爭論；不斷煩擾( hassle的第三人稱單數 )",
-        "antonyms": [
-          "unprovocative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66333,9 +61458,7 @@ const VOCAB_DATABASE = {
         "word": "highlighted",
         "pos": "adj.",
         "zh": "突出的；突出的",
-        "antonyms": [
-          "background"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66372,8 +61495,7 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "水平置中",
         "antonyms": [
-          "vertically",
-          "perpendicularly"
+          "vertically"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -66391,11 +61513,7 @@ const VOCAB_DATABASE = {
         "word": "hygiene",
         "pos": "n.",
         "zh": "衛生保健；衛生學；保健法",
-        "antonyms": [
-          "filth",
-          "unsanitariness",
-          "contamination"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66412,10 +61530,7 @@ const VOCAB_DATABASE = {
         "word": "illustrative",
         "pos": "adj.",
         "zh": "說明的；解說的；作例證的",
-        "antonyms": [
-          "uninformative",
-          "uninstructive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66433,8 +61548,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "沉浸；專心；陷入",
         "antonyms": [
-          "egress",
-          "emersion"
+          "egress"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -66453,7 +61567,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "受損的",
         "antonyms": [
-          "unimpaired",
           "fit"
         ],
         "examCount": 1,
@@ -66511,8 +61624,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不充分的；不適當的；不充分的",
         "antonyms": [
-          "adequate",
-          "sufficient"
+          "adequate"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -66531,9 +61643,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "無能力的；不能的；不能行的",
         "antonyms": [
-          "capable",
-          "susceptible",
-          "adequate"
+          "capable"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -66552,8 +61662,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "無效率的；無能的；無效的",
         "antonyms": [
-          "efficient",
-          "competent"
+          "efficient"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -66572,8 +61681,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "用不完的；無窮盡的；不知疲倦的",
         "antonyms": [
-          "finite",
-          "exhaustible"
+          "finite"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -66592,7 +61700,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "被感染的；被感染的",
         "antonyms": [
-          "disinfect",
           "antiseptic"
         ],
         "examCount": 1,
@@ -66611,9 +61718,7 @@ const VOCAB_DATABASE = {
         "word": "inflection",
         "pos": "n.",
         "zh": "屈曲；變調；音調變化",
-        "antonyms": [
-          "flection"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66630,9 +61735,7 @@ const VOCAB_DATABASE = {
         "word": "ingenious",
         "pos": "adj.",
         "zh": "靈敏的；精巧的；聰明的",
-        "antonyms": [
-          "maladroit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66688,9 +61791,7 @@ const VOCAB_DATABASE = {
         "word": "inhibition",
         "pos": "n.",
         "zh": "禁止；抑制；壓抑",
-        "antonyms": [
-          "permit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66707,9 +61808,7 @@ const VOCAB_DATABASE = {
         "word": "innumerable",
         "pos": "adj.",
         "zh": "無數的；數不清的",
-        "antonyms": [
-          "calculable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66727,8 +61826,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不安全的；不牢靠的；不堅固的",
         "antonyms": [
-          "secure",
-          "invulnerable"
+          "secure"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -66746,9 +61844,7 @@ const VOCAB_DATABASE = {
         "word": "insistence",
         "pos": "n.",
         "zh": "堅持；堅決主張",
-        "antonyms": [
-          "beseeching"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66787,7 +61883,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "加強的；內涵的；集中的",
         "antonyms": [
-          "mild",
           "extensive"
         ],
         "examCount": 1,
@@ -66806,9 +61901,7 @@ const VOCAB_DATABASE = {
         "word": "interfere",
         "pos": "v.",
         "zh": "妨礙；衝突；干涉",
-        "antonyms": [
-          "noninterference"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66842,11 +61935,7 @@ const VOCAB_DATABASE = {
         "word": "interruption",
         "pos": "n.",
         "zh": "打擾；中斷；障礙物",
-        "antonyms": [
-          "continuation",
-          "continuity",
-          "persistence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66902,7 +61991,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不可抵抗的；不能壓制的；不可抗力",
         "antonyms": [
-          "resistible",
           "unattractive"
         ],
         "examCount": 1,
@@ -66922,7 +62010,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "易怒的；急躁的；應激性的",
         "antonyms": [
-          "good-natured",
           "insensitive"
         ],
         "examCount": 1,
@@ -66941,9 +62028,7 @@ const VOCAB_DATABASE = {
         "word": "irritations",
         "pos": "n.",
         "zh": "激怒( irritation的複數形式 ); 惱怒; 生氣; 令人惱火的事",
-        "antonyms": [
-          "soothe"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -66962,8 +62047,7 @@ const VOCAB_DATABASE = {
         "zh": "使隔離；使孤立；使絕緣",
         "antonyms": [
           "integrate",
-          "unite",
-          "connect"
+          "unite"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -67021,8 +62105,7 @@ const VOCAB_DATABASE = {
         "zh": "有義務的；應負責的；有...傾向的",
         "antonyms": [
           "unlikely",
-          "exempt",
-          "unsusceptible"
+          "exempt"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -67040,11 +62123,7 @@ const VOCAB_DATABASE = {
         "word": "manipulation",
         "pos": "n.",
         "zh": "操作；處理；(用手)操作; 使用",
-        "antonyms": [
-          "candor",
-          "honesty",
-          "sincerity"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67080,8 +62159,7 @@ const VOCAB_DATABASE = {
         "zh": "-1；記在頁邊；有旁註",
         "antonyms": [
           "significantly",
-          "substantially",
-          "centrally"
+          "substantially"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -67099,11 +62177,7 @@ const VOCAB_DATABASE = {
         "word": "margins",
         "pos": "n.",
         "zh": "邊緣；（期權）保證金；利潤",
-        "antonyms": [
-          "centers",
-          "cores",
-          "interiors"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67120,11 +62194,7 @@ const VOCAB_DATABASE = {
         "word": "marvel",
         "pos": "n.",
         "zh": "奇異事物；罕見例子；驚異於",
-        "antonyms": [
-          "banality",
-          "ordinariness",
-          "disappointment"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67141,11 +62211,7 @@ const VOCAB_DATABASE = {
         "word": "mentors",
         "pos": "n.",
         "zh": "（無經驗之人的）有經驗可信賴的顧問( mentor的名詞複數 )；（無經驗之人的）有經驗可信賴的顧問( mentor的第三人稱單數 )",
-        "antonyms": [
-          "mentees",
-          "novices",
-          "apprentices"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67162,11 +62228,7 @@ const VOCAB_DATABASE = {
         "word": "midst",
         "pos": "n.",
         "zh": "中間；在...中間",
-        "antonyms": [
-          "edge",
-          "periphery",
-          "outskirts"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67184,7 +62246,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "適度的；穩健的；中等的",
         "antonyms": [
-          "immoderate",
           "intense",
           "intemperate"
         ],
@@ -67204,10 +62265,7 @@ const VOCAB_DATABASE = {
         "word": "notable",
         "pos": "n.",
         "zh": "著名人士；值得注意之事物；值得注意的",
-        "antonyms": [
-          "unworthy",
-          "unknown"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67226,8 +62284,7 @@ const VOCAB_DATABASE = {
         "zh": "滋養；使健壯；懷有",
         "antonyms": [
           "starve",
-          "neglect",
-          "deprive"
+          "neglect"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -67245,9 +62302,7 @@ const VOCAB_DATABASE = {
         "word": "nurture",
         "pos": "n.",
         "zh": "養育；營養物；培育",
-        "antonyms": [
-          "child"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67264,9 +62319,7 @@ const VOCAB_DATABASE = {
         "word": "nutrients",
         "pos": "n.",
         "zh": "（食品或化學品）營養物；營養品( nutrient的複數形式 )",
-        "antonyms": [
-          "unwholesome"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67283,10 +62336,7 @@ const VOCAB_DATABASE = {
         "word": "obliged",
         "pos": "adj.",
         "zh": "感激的；有責任的；必須的",
-        "antonyms": [
-          "disoblige",
-          "unobligated"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67303,9 +62353,7 @@ const VOCAB_DATABASE = {
         "word": "obsessive",
         "pos": "adj.",
         "zh": "著迷的",
-        "antonyms": [
-          "unneurotic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67322,11 +62370,7 @@ const VOCAB_DATABASE = {
         "word": "obstacle",
         "pos": "n.",
         "zh": "障礙；妨害物；阻礙",
-        "antonyms": [
-          "aid",
-          "advantage",
-          "facilitator"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67344,7 +62388,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "阻塞的；梗阻的；不通的",
         "antonyms": [
-          "free",
           "unobstructed"
         ],
         "examCount": 1,
@@ -67363,10 +62406,7 @@ const VOCAB_DATABASE = {
         "word": "offending",
         "pos": "adj.",
         "zh": "不愉快的；厭惡的",
-        "antonyms": [
-          "keep",
-          "unoffending"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67402,9 +62442,7 @@ const VOCAB_DATABASE = {
         "word": "oppressed",
         "pos": "adj.",
         "zh": "受壓制的；受壓迫的",
-        "antonyms": [
-          "unburdened"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67423,8 +62461,7 @@ const VOCAB_DATABASE = {
         "zh": "器官的；有機的；組織的",
         "antonyms": [
           "inorganic",
-          "functional",
-          "unwholesome"
+          "functional"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -67442,10 +62479,7 @@ const VOCAB_DATABASE = {
         "word": "organisms",
         "pos": "n.",
         "zh": "有機物( organism的複數形式 ); 有機體; 生物; 有機體系",
-        "antonyms": [
-          "inorganic",
-          "functional"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67482,8 +62516,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "做得比…更好；勝過( outperform的過去式和過去分詞 )",
         "antonyms": [
-          "underperformed",
-          "trailed",
           "lost"
         ],
         "examCount": 1,
@@ -67502,9 +62534,7 @@ const VOCAB_DATABASE = {
         "word": "panicked",
         "pos": "v.",
         "zh": "使恐慌（panic的過去式與過去分詞形式）",
-        "antonyms": [
-          "unafraid"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67521,9 +62551,7 @@ const VOCAB_DATABASE = {
         "word": "passionate",
         "pos": "adj.",
         "zh": "熱情的；熱烈的；易怒的",
-        "antonyms": [
-          "passionless"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67540,9 +62568,7 @@ const VOCAB_DATABASE = {
         "word": "peril",
         "pos": "n.",
         "zh": "危險；冒...之險；險境",
-        "antonyms": [
-          "imperil"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67559,11 +62585,7 @@ const VOCAB_DATABASE = {
         "word": "petition",
         "pos": "n.",
         "zh": "請願；訴狀；陳情書",
-        "antonyms": [
-          "command",
-          "decree",
-          "demand"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67582,8 +62604,7 @@ const VOCAB_DATABASE = {
         "zh": "有細毛的",
         "antonyms": [
           "smooth",
-          "bald",
-          "flat"
+          "bald"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -67601,9 +62622,7 @@ const VOCAB_DATABASE = {
         "word": "plagued",
         "pos": "v.",
         "zh": "困擾（plague的過去分詞）",
-        "antonyms": [
-          "unprovocative"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67620,11 +62639,7 @@ const VOCAB_DATABASE = {
         "word": "plea",
         "pos": "n.",
         "zh": "懇求；辯解；抗辯",
-        "antonyms": [
-          "demand",
-          "command",
-          "ultimatum"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67642,9 +62657,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有毒的；惡毒的；討厭的",
         "antonyms": [
-          "nontoxic",
-          "edible",
-          "unmalicious"
+          "edible"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -67664,8 +62677,7 @@ const VOCAB_DATABASE = {
         "zh": "延遲；使延期；緩辦",
         "antonyms": [
           "advance",
-          "expedite",
-          "accelerate"
+          "expedite"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -67683,9 +62695,7 @@ const VOCAB_DATABASE = {
         "word": "precaution",
         "pos": "n.",
         "zh": "預防；留心；警戒",
-        "antonyms": [
-          "incautious"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67702,11 +62712,7 @@ const VOCAB_DATABASE = {
         "word": "prediction",
         "pos": "n.",
         "zh": "預言；預報；預測",
-        "antonyms": [
-          "hindsight",
-          "retrospection",
-          "fact"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67724,9 +62730,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "自負的；自命不凡的；誇耀的",
         "antonyms": [
-          "unpretentious",
-          "unostentatious",
-          "tasteful"
+          "unpretentious"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -67744,9 +62748,7 @@ const VOCAB_DATABASE = {
         "word": "prevention",
         "pos": "n.",
         "zh": "阻止；妨礙；預防",
-        "antonyms": [
-          "let"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67763,10 +62765,7 @@ const VOCAB_DATABASE = {
         "word": "prey",
         "pos": "n.",
         "zh": "被掠食者；犧牲者；捕食",
-        "antonyms": [
-          "predator",
-          "hunter"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -67784,9 +62783,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有特權的；有特別恩典的；特許的",
         "antonyms": [
-          "underprivileged",
-          "nonexempt",
-          "inclusive"
+          "underprivileged"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -67843,9 +62840,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "改革論者；進步論者；前進的",
         "antonyms": [
-          "conservative",
-          "regressive",
-          "decreasing"
+          "conservative"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -67864,7 +62859,6 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "進步；先進；向前進",
         "antonyms": [
-          "regressively",
           "abruptly",
           "suddenly"
         ],
@@ -67886,8 +62880,7 @@ const VOCAB_DATABASE = {
         "zh": "禁止；被禁止的（prohibite的過去分詞形式）",
         "antonyms": [
           "permit",
-          "allow",
-          "permissible"
+          "allow"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -67926,8 +62919,7 @@ const VOCAB_DATABASE = {
         "zh": "敏捷地；迅速地",
         "antonyms": [
           "belatedly",
-          "slowly",
-          "tardily"
+          "slowly"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -67966,8 +62958,7 @@ const VOCAB_DATABASE = {
         "zh": "繁榮的；興旺的",
         "antonyms": [
           "poor",
-          "unsuccessful",
-          "unhappy"
+          "unsuccessful"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -67985,9 +62976,7 @@ const VOCAB_DATABASE = {
         "word": "random",
         "pos": "n.",
         "zh": "隨意；隨機；任意的",
-        "antonyms": [
-          "nonrandom"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68005,7 +62994,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "反動的；反應的；反應的",
         "antonyms": [
-          "unreactive",
           "insensitive"
         ],
         "examCount": 1,
@@ -68025,8 +63013,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "現實的；逼真的；現實主義的",
         "antonyms": [
-          "unrealistic",
-          "nonrepresentational"
+          "unrealistic"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68045,9 +63032,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "能接納的；接受的；感受的",
         "antonyms": [
-          "impervious",
-          "unreceptive",
-          "efferent"
+          "impervious"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68067,8 +63052,7 @@ const VOCAB_DATABASE = {
         "zh": "充電( recharge的過去式和過去分詞 ); 給（槍）再裝彈藥; 養精蓄銳; 休整",
         "antonyms": [
           "depleted",
-          "drained",
-          "exhausted"
+          "drained"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68087,7 +63071,6 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "精煉；淨化；使優雅",
         "antonyms": [
-          "coarsen",
           "corrupt",
           "degrade"
         ],
@@ -68107,11 +63090,7 @@ const VOCAB_DATABASE = {
         "word": "regeneration",
         "pos": "n.",
         "zh": "再生；重建；再生作用",
-        "antonyms": [
-          "degeneration",
-          "decay",
-          "destruction"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68147,11 +63126,7 @@ const VOCAB_DATABASE = {
         "word": "reliance",
         "pos": "n.",
         "zh": "信任；信賴；受信賴的人(或事)",
-        "antonyms": [
-          "independence",
-          "distrust",
-          "self-sufficiency"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68169,7 +63144,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "寬慰的；解除的；減輕的",
         "antonyms": [
-          "enforce",
           "unmitigated",
           "intrusive"
         ],
@@ -68189,9 +63163,7 @@ const VOCAB_DATABASE = {
         "word": "relieving",
         "pos": "adj.",
         "zh": "救助的；救援的",
-        "antonyms": [
-          "enforce"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68208,11 +63180,7 @@ const VOCAB_DATABASE = {
         "word": "remedy",
         "pos": "n.",
         "zh": "藥物；治療法；治療",
-        "antonyms": [
-          "harm",
-          "poison",
-          "disease"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68229,9 +63197,7 @@ const VOCAB_DATABASE = {
         "word": "renewed",
         "pos": "adj.",
         "zh": "復興的；更新的；重建的",
-        "antonyms": [
-          "unrevived"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68250,8 +63216,7 @@ const VOCAB_DATABASE = {
         "zh": "翻新；修復；整修( renovate的過去式和過去分詞 )",
         "antonyms": [
           "neglected",
-          "dilapidated",
-          "ruined"
+          "dilapidated"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68269,11 +63234,7 @@ const VOCAB_DATABASE = {
         "word": "renovation",
         "pos": "n.",
         "zh": "革新；重新整理；修理",
-        "antonyms": [
-          "deterioration",
-          "neglect",
-          "demolition"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68347,11 +63308,7 @@ const VOCAB_DATABASE = {
         "word": "restorations",
         "pos": "n.",
         "zh": "(restoration 的複數) n. 恢復；歸還；復位",
-        "antonyms": [
-          "destructions",
-          "demolitions",
-          "deteriorations"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68368,9 +63325,7 @@ const VOCAB_DATABASE = {
         "word": "restrain",
         "pos": "v.",
         "zh": "抑制；阻止；束縛",
-        "antonyms": [
-          "unrestrictive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68389,8 +63344,7 @@ const VOCAB_DATABASE = {
         "zh": "反面的；相反的；反向的",
         "antonyms": [
           "unturned",
-          "forward",
-          "obverse"
+          "forward"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68410,8 +63364,7 @@ const VOCAB_DATABASE = {
         "zh": "迴轉的；旋轉的；旋轉式的",
         "antonyms": [
           "stationary",
-          "fixed",
-          "static"
+          "fixed"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68429,10 +63382,7 @@ const VOCAB_DATABASE = {
         "word": "risk-taker",
         "pos": "n.",
         "zh": "冒險者；喜歡冒險的人",
-        "antonyms": [
-          "coward",
-          "conformist"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68469,11 +63419,7 @@ const VOCAB_DATABASE = {
         "word": "rivals",
         "pos": "n.",
         "zh": "競爭對手( rival的名詞複數 )",
-        "antonyms": [
-          "allies",
-          "partners",
-          "friends"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68491,8 +63437,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "實施懲罰( sanction的現在分詞 ); 實施制裁",
         "antonyms": [
-          "disapprove",
-          "disabling"
+          "disapprove"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68549,11 +63494,7 @@ const VOCAB_DATABASE = {
         "word": "shelter",
         "pos": "n.",
         "zh": "庇護所；避難所；庇護",
-        "antonyms": [
-          "exposure",
-          "vulnerability",
-          "danger"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68570,9 +63511,7 @@ const VOCAB_DATABASE = {
         "word": "simulate",
         "pos": "v.",
         "zh": "模擬；假裝；模仿",
-        "antonyms": [
-          "dissimulate"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68610,7 +63549,7 @@ const VOCAB_DATABASE = {
         "zh": "抱持懷疑態度的",
         "antonyms": [
           "credulous",
-          "trustful"
+          "convinced"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68629,9 +63568,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "複雜的；久經世故的；尖端的",
         "antonyms": [
-          "naive",
-          "low-tech",
-          "nonintellectual"
+          "naive"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68649,11 +63586,7 @@ const VOCAB_DATABASE = {
         "word": "speculation",
         "pos": "n.",
         "zh": "沉思；推測；投機",
-        "antonyms": [
-          "fact",
-          "certainty",
-          "verification"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68670,10 +63603,7 @@ const VOCAB_DATABASE = {
         "word": "spoil",
         "pos": "n.",
         "zh": "戰利品；贓物；獎品",
-        "antonyms": [
-          "preservation",
-          "protection"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68690,10 +63620,7 @@ const VOCAB_DATABASE = {
         "word": "spoiled",
         "pos": "v.",
         "zh": "spoil的過去式和過去分詞；損壞的",
-        "antonyms": [
-          "good-natured",
-          "fresh"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68712,8 +63639,7 @@ const VOCAB_DATABASE = {
         "zh": "險峻地",
         "antonyms": [
           "gradually",
-          "gently",
-          "flatly"
+          "gently"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68732,9 +63658,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "受激的",
         "antonyms": [
-          "stifle",
-          "sedate",
-          "de-energize"
+          "sedate"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68753,8 +63677,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "服從的；順從的",
         "antonyms": [
-          "domineering",
-          "unservile"
+          "domineering"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68773,9 +63696,8 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "微妙的；細微難察的",
         "antonyms": [
-          "palpable",
-          "unperceptive",
-          "harmless"
+          "obvious",
+          "blatant"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68813,9 +63735,7 @@ const VOCAB_DATABASE = {
         "pos": "v.",
         "zh": "概述；總結；summarized",
         "antonyms": [
-          "elaborate",
-          "expand",
-          "detail"
+          "elaborate"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68834,9 +63754,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "可觸知的東西；有形資產；可觸控的",
         "antonyms": [
-          "intangible",
-          "abstract",
-          "impalpable"
+          "intangible"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -68873,11 +63791,7 @@ const VOCAB_DATABASE = {
         "word": "temptation",
         "pos": "n.",
         "zh": "誘惑；誘惑物；誘惑",
-        "antonyms": [
-          "repulsion",
-          "aversion",
-          "deterrence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68894,10 +63808,7 @@ const VOCAB_DATABASE = {
         "word": "tempting",
         "pos": "adj.",
         "zh": "誘惑人的；吸引人的",
-        "antonyms": [
-          "unseductive",
-          "uninviting"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68914,11 +63825,7 @@ const VOCAB_DATABASE = {
         "word": "terminals",
         "pos": "n.",
         "zh": "終端；終端機；接線端子",
-        "antonyms": [
-          "intermediate",
-          "opening",
-          "nonfatal"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68935,11 +63842,7 @@ const VOCAB_DATABASE = {
         "word": "testimonial",
         "pos": "n.",
         "zh": "證明書；介紹信；獎品",
-        "antonyms": [
-          "criticism",
-          "condemnation",
-          "denunciation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68956,10 +63859,7 @@ const VOCAB_DATABASE = {
         "word": "tolerate",
         "pos": "v.",
         "zh": "寬容；容許；有耐力",
-        "antonyms": [
-          "intolerant",
-          "unpermissive"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68976,9 +63876,7 @@ const VOCAB_DATABASE = {
         "word": "torture",
         "pos": "n.",
         "zh": "拷問；苦悶；拷問",
-        "antonyms": [
-          "antagonist"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -68995,9 +63893,7 @@ const VOCAB_DATABASE = {
         "word": "toxic",
         "pos": "adj.",
         "zh": "有毒的；有害的",
-        "antonyms": [
-          "nontoxic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -69016,8 +63912,7 @@ const VOCAB_DATABASE = {
         "zh": "超越；勝過；transcended",
         "antonyms": [
           "lag",
-          "fall",
-          "submit"
+          "fall"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -69037,7 +63932,6 @@ const VOCAB_DATABASE = {
         "zh": "超出或超越（經驗、信念、描寫能力等）的範圍( transcend的現在分詞 ); 優於或勝過…",
         "antonyms": [
           "lagging",
-          "succumbing",
           "failing"
         ],
         "examCount": 1,
@@ -69056,9 +63950,7 @@ const VOCAB_DATABASE = {
         "word": "transmitted",
         "pos": "v.",
         "zh": "傳輸；傳送（transmit的過去分詞）",
-        "antonyms": [
-          "noninheritable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -69095,7 +63987,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "說真話的；誠實的；真實的",
         "antonyms": [
-          "untruthful",
           "false"
         ],
         "examCount": 1,
@@ -69115,9 +64006,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不矯揉造作的；自然的；未受影響的",
         "antonyms": [
-          "affected",
-          "sensitive",
-          "moved"
+          "affected"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -69136,9 +64025,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不平衡的；錯亂的；不穩定的",
         "antonyms": [
-          "balance",
-          "balanced",
-          "sane"
+          "balanced"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -69214,8 +64101,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "不生產的；無出產的；不毛的",
         "antonyms": [
-          "productive",
-          "effective"
+          "productive"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -69252,10 +64138,7 @@ const VOCAB_DATABASE = {
         "word": "updating",
         "pos": "n.",
         "zh": "校正；更新；使現代化",
-        "antonyms": [
-          "stagnation",
-          "obsolescence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -69272,10 +64155,7 @@ const VOCAB_DATABASE = {
         "word": "urbanization",
         "pos": "n.",
         "zh": "都市化；都市化；人口城市集中",
-        "antonyms": [
-          "ruralization",
-          "depopulation"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -69292,11 +64172,7 @@ const VOCAB_DATABASE = {
         "word": "urgency",
         "pos": "n.",
         "zh": "緊急；催促；緊急",
-        "antonyms": [
-          "calmness",
-          "leisure",
-          "indifference"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -69313,9 +64189,7 @@ const VOCAB_DATABASE = {
         "word": "urgent",
         "pos": "adj.",
         "zh": "緊急的；急迫的；催逼的",
-        "antonyms": [
-          "beseeching"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -69332,9 +64206,7 @@ const VOCAB_DATABASE = {
         "word": "utilizing",
         "pos": "v.",
         "zh": "利用；使用( utilize的現在分詞 )",
-        "antonyms": [
-          "inutility"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -69353,8 +64225,7 @@ const VOCAB_DATABASE = {
         "zh": "含糊地；曖昧地",
         "antonyms": [
           "clearly",
-          "precisely",
-          "explicitly"
+          "precisely"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -69372,10 +64243,7 @@ const VOCAB_DATABASE = {
         "word": "variant",
         "pos": "n.",
         "zh": "變體；異體；不同的",
-        "antonyms": [
-          "same",
-          "invariable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -69392,10 +64260,7 @@ const VOCAB_DATABASE = {
         "word": "variants",
         "pos": "n.",
         "zh": "變體( variant的複數形式 ); 變種; 變型; （詞等的）變體",
-        "antonyms": [
-          "same",
-          "invariable"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -69451,10 +64316,7 @@ const VOCAB_DATABASE = {
         "word": "vitality",
         "pos": "n.",
         "zh": "活力；生命力；生機",
-        "antonyms": [
-          "lethargic",
-          "de-energize"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -69491,7 +64353,6 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "有益健康的；合乎衛生的；健全的",
         "antonyms": [
-          "unwholesome",
           "unhealthy"
         ],
         "examCount": 1,
@@ -69511,8 +64372,7 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "拓寬；拓展",
         "antonyms": [
-          "narrowing",
-          "narrow"
+          "narrowing"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -69530,9 +64390,7 @@ const VOCAB_DATABASE = {
         "word": "wilderness",
         "pos": "n.",
         "zh": "荒野；荒地；大量",
-        "antonyms": [
-          "tame"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -69549,9 +64407,7 @@ const VOCAB_DATABASE = {
         "word": "withdrawal",
         "pos": "n.",
         "zh": "提款；撤退；退回",
-        "antonyms": [
-          "deposit"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 1,
@@ -69638,10 +64494,7 @@ const VOCAB_DATABASE = {
         "word": "authorities",
         "pos": "n.",
         "zh": "當局；官方（authority的複數）",
-        "antonyms": [
-          "diffident",
-          "unsure"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -69660,8 +64513,7 @@ const VOCAB_DATABASE = {
         "zh": "禿頭的；光禿的；單調的",
         "antonyms": [
           "covert",
-          "hairy",
-          "covered"
+          "hairy"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -69679,9 +64531,7 @@ const VOCAB_DATABASE = {
         "word": "chase",
         "pos": "n.",
         "zh": "追求；狩獵；追逐",
-        "antonyms": [
-          "precede"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -69698,9 +64548,7 @@ const VOCAB_DATABASE = {
         "word": "consequences",
         "pos": "n.",
         "zh": "後果；連帶影響",
-        "antonyms": [
-          "inconsequence"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -69718,7 +64566,8 @@ const VOCAB_DATABASE = {
         "pos": "n.",
         "zh": "爭議；公開爭論",
         "antonyms": [
-          "uncontroversial"
+          "consensus",
+          "agreement"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -69754,8 +64603,8 @@ const VOCAB_DATABASE = {
         "pos": "adv.",
         "zh": "故意地",
         "antonyms": [
-          "unintentionally",
-          "accidentally"
+          "accidentally",
+          "unintentionally"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -69824,9 +64673,7 @@ const VOCAB_DATABASE = {
         "word": "impulse",
         "pos": "n.",
         "zh": "衝動；驅使；刺激",
-        "antonyms": [
-          "pulse"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -69843,9 +64690,7 @@ const VOCAB_DATABASE = {
         "word": "irony",
         "pos": "n.",
         "zh": "反諷；諷刺的是",
-        "antonyms": [
-          "unsarcastic"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -69864,8 +64709,7 @@ const VOCAB_DATABASE = {
         "zh": "孤立的；孤零零的；隔離的",
         "antonyms": [
           "continual",
-          "joint",
-          "accompanied"
+          "joint"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -69883,9 +64727,7 @@ const VOCAB_DATABASE = {
         "word": "limitations",
         "pos": "n.",
         "zh": "侷限性；（限制）因素；邊界（limitation的複數形式）",
-        "antonyms": [
-          "derestrict"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -69902,11 +64744,7 @@ const VOCAB_DATABASE = {
         "word": "pandemic",
         "pos": "adj.",
         "zh": "大流行的；普遍的；全世界的",
-        "antonyms": [
-          "endemic",
-          "ecdemic",
-          "specific"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -69940,9 +64778,7 @@ const VOCAB_DATABASE = {
         "word": "posture",
         "pos": "n.",
         "zh": "姿勢；態度；情形",
-        "antonyms": [
-          "imposture"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -69959,9 +64795,7 @@ const VOCAB_DATABASE = {
         "word": "prescription",
         "pos": "n.",
         "zh": "處方；命令；指定",
-        "antonyms": [
-          "nonprescription"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,
@@ -69979,9 +64813,7 @@ const VOCAB_DATABASE = {
         "pos": "adj.",
         "zh": "極深的；深厚的；深刻的",
         "antonyms": [
-          "superficial",
-          "mild",
-          "insignificant"
+          "superficial"
         ],
         "examCount": 1,
         "totalExams": 9,
@@ -70018,9 +64850,7 @@ const VOCAB_DATABASE = {
         "word": "regulations",
         "pos": "n.",
         "zh": "規章；法規條例",
-        "antonyms": [
-          "nonstandard"
-        ],
+        "antonyms": [],
         "examCount": 1,
         "totalExams": 9,
         "optionCount": 0,

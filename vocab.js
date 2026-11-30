@@ -150,6 +150,21 @@ function escapeHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
+function renderAntonymChips(antonyms) {
+  if (!Array.isArray(antonyms) || antonyms.length === 0) return '';
+  return antonyms.map(a =>
+    `<button type="button" class="vocab-ant-chip" onclick="lookupAntonym('${escapeHtml(a)}', this, event)" title="點擊查看 ${escapeHtml(a)} 單字介紹">${escapeHtml(a)}</button>`
+  ).join('');
+}
+
+function lookupAntonym(word, el, event) {
+  if (event) {
+    event.stopPropagation();
+    event.preventDefault();
+  }
+  showWordPopover(word, el);
+}
+
 function renderVocabList() {
   const grid = document.getElementById('vocab-grid');
   const summaryBar = document.getElementById('vocab-summary-bar');
@@ -214,7 +229,7 @@ function renderVocabList() {
         ${ants.length ? `
           <div class="vocab-antonyms">
             <span class="vocab-ant-label">反義詞：</span>
-            ${ants.map(a => `<span class="vocab-ant-chip">${escapeHtml(a)}</span>`).join('')}
+            ${renderAntonymChips(ants)}
           </div>
         ` : ''}
 
@@ -385,7 +400,7 @@ function renderVocabPractice() {
           ${item.antonyms && item.antonyms.length ? `
             <div class="vp-antonyms">
               <span class="vocab-ant-label">反義詞：</span>
-              ${item.antonyms.map(a => `<span class="vocab-ant-chip">${escapeHtml(a)}</span>`).join('')}
+              ${renderAntonymChips(item.antonyms)}
             </div>
           ` : ''}
           ${item.example ? `
@@ -447,7 +462,7 @@ function renderVocabPractice() {
             ${item.antonyms && item.antonyms.length ? `
               <div class="vp-fb-antonyms">
                 <span class="vocab-ant-label">反義詞：</span>
-                ${item.antonyms.map(a => `<span class="vocab-ant-chip">${escapeHtml(a)}</span>`).join('')}
+                ${renderAntonymChips(item.antonyms)}
               </div>
             ` : ''}
             ${item.example ? `
@@ -505,7 +520,7 @@ function renderVocabPractice() {
             ${item.antonyms && item.antonyms.length ? `
               <div class="vp-fb-antonyms">
                 <span class="vocab-ant-label">反義詞：</span>
-                ${item.antonyms.map(a => `<span class="vocab-ant-chip">${escapeHtml(a)}</span>`).join('')}
+                ${renderAntonymChips(item.antonyms)}
               </div>
             ` : ''}
             <button class="btn btn-primary vp-next-btn" onclick="nextVocabQuestion()">下一題 →</button>
@@ -1059,7 +1074,13 @@ async function showWordPopover(rawWord, anchorEl) {
       ${localEntry.antonyms && localEntry.antonyms.length ? `
         <div class="wlp-antonyms">
           <span class="vocab-ant-label">反義詞：</span>
-          ${localEntry.antonyms.map(a => `<span class="vocab-ant-chip">${escapeHtml(a)}</span>`).join('')}
+          ${renderAntonymChips(localEntry.antonyms)}
+        </div>
+      ` : ''}
+      ${localEntry.example ? `
+        <div class="wlp-example">
+          <div class="wlp-ex-label">${localEntry.exampleIsOriginal ? '例句' : `考題例句（${escapeHtml(localEntry.exampleSource)}）`}</div>
+          <p>${highlightWordInSentence(localEntry.example, localEntry.word)}</p>
         </div>
       ` : ''}
       <div class="wlp-actions">

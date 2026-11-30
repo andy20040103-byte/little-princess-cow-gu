@@ -1899,13 +1899,41 @@ body {
 
 .vocab-ant-chip {
   display: inline-block;
-  padding: 1px 7px;
+  padding: 1px 8px;
   border-radius: var(--radius-full);
   background: #FEF3C7;
   color: #92400E;
   font-size: 11.5px;
   font-weight: 500;
+  font-family: inherit;
   border: 1px solid #FDE68A;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.vocab-ant-chip:hover {
+  background: #FDE68A;
+  border-color: #F59E0B;
+  color: #78350F;
+  transform: translateY(-1px);
+}
+
+.wlp-example {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--text-primary);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 7px 9px;
+  margin-bottom: 8px;
+}
+
+.wlp-ex-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 3px;
 }
 
 .vp-antonyms {
