@@ -1,4 +1,4 @@
-// Auto-generated from website/data.js English past exams (All Vocab & Cloze Options + Antonyms + Exam/Original Examples)
+// Auto-generated from website/data.js English past exams (Level 3-6+ Vocab & Cloze Options + Antonyms + Exam/Original Examples)
 const VOCAB_DATABASE = {
   "all": {
     "label": "全部英文考題",
@@ -34,369 +34,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "like",
-        "pos": "adj.",
-        "zh": "相似的；同樣的；喜歡",
-        "antonyms": [
-          "dislike",
-          "unlike",
-          "unalike"
-        ],
-        "examCount": 22,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 62,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          109,
-          108,
-          107
-        ],
-        "example": "These skills enabled them to settle remote islands in the Pacific, including Hawaii and Easter Island, as well as regions like Madagascar off the coast of Africa.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "make",
-        "pos": "v.",
-        "zh": "製造；安排；創造",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 22,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 46,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          108,
-          107,
-          106,
-          105
-        ],
-        "example": "The lecture emphasized the importance of critical thinking in an age of information overload, where the sheer volume of digital content can make it difficult to distinguish fact from fiction.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "life",
-        "pos": "n.",
-        "zh": "生活；生命；人生",
-        "antonyms": [
-          "death",
-          "extinction",
-          "nonexistence"
-        ],
-        "examCount": 18,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 32,
-        "years": [
-          115,
-          114,
-          112,
-          111,
-          110,
-          109,
-          108,
-          107,
-          106
-        ],
-        "example": "These risks have already been impacting real-life practices.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "better",
-        "pos": "adj.",
-        "zh": "較好的；比較好",
-        "antonyms": [
-          "worsen",
-          "worse",
-          "inadvisable"
-        ],
-        "examCount": 18,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 25,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          109,
-          108,
-          107
-        ],
-        "example": "The data suggest a clear correlation between education level and health outcomes, indicating that individuals with higher degrees often have better access to preventative care.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "study",
-        "pos": "n.",
-        "zh": "學習；研究；學科",
-        "antonyms": [
-          "synthesis"
-        ],
-        "examCount": 17,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 27,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          109,
-          108,
-          107,
-          105
-        ],
-        "example": "The researcher's claims were supported by extensive empirical evidence gathered over a ten-year longitudinal study.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "take",
-        "pos": "v.",
-        "zh": "拿；取；抓",
-        "antonyms": [
-          "give",
-          "refuse",
-          "obviate"
-        ],
-        "examCount": 16,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 26,
-        "years": [
-          114,
-          113,
-          112,
-          111,
-          110,
-          108,
-          107,
-          105
-        ],
-        "example": "People take opposing positions about something and then each proceeds to try to convince the other(s) that they are right.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "help",
-        "pos": "n.",
-        "zh": "幫忙；幫助者；補救辦法",
-        "antonyms": [
-          "unavailable"
-        ],
-        "examCount": 15,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 32,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          106
-        ],
-        "example": "sometimes for fun and sometimes to help deal with our anxiety.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "meaning",
-        "pos": "n.",
-        "zh": "意義；含義；目的",
-        "antonyms": [
-          "meaningless",
-          "abnormal",
-          "nice"
-        ],
-        "examCount": 15,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 27,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          108,
-          107,
-          106
-        ],
-        "example": "As universities work to cultivate critical awareness of technological mediation, language education must extend beyond mere proficiency to include an interrogation of the conditions under which meaning is produced.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "likely",
-        "pos": "adj.",
-        "zh": "有可能的；合適的；前途有望的",
-        "antonyms": [
-          "unlikely",
-          "improbable",
-          "retrospective"
-        ],
-        "examCount": 15,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 24,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          108,
-          107,
-          106
-        ],
-        "example": "This article is most likely to be:",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "important",
-        "pos": "adj.",
-        "zh": "重要的；有地位的；大量的",
-        "antonyms": [
-          "unimportant",
-          "insignificant",
-          "noncrucial"
-        ],
-        "examCount": 15,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 23,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          108,
-          107,
-          106
-        ],
-        "example": "In addition, it is important to remember that scams often appear in ways that make them look genuine, so being cautious and skeptical is key.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "think",
-        "pos": "v.",
-        "zh": "想；考慮；想起",
-        "antonyms": [
-          "forget"
-        ],
-        "examCount": 14,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 19,
-        "years": [
-          115,
-          113,
-          112,
-          111,
-          110,
-          109,
-          108,
-          107,
-          106
-        ],
-        "example": "They think that they have to \"prove\" their thesis by anticipating and rejecting all possibilities other than the one they are advancing.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "makes",
-        "pos": "v.",
-        "zh": "做；製作（make的第三人稱單數）",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 14,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 18,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          109,
-          107
-        ],
-        "example": "Rising sea temperatures, in particular, have caused widespread coral bleaching, which weakens the reef and makes it more vulnerable to disease.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "create",
-        "pos": "v.",
-        "zh": "創造；建造；引起",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 14,
-        "totalExams": 33,
-        "optionCount": 5,
-        "totalCount": 17,
-        "years": [
-          114,
-          113,
-          112,
-          111,
-          110,
-          107,
-          106,
-          105
-        ],
-        "example": "Generative Artificial Intelligence is a type of artificial intelligence technology that uses machine learning to create new things.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "despite",
         "pos": "n.",
         "zh": "輕視；憎恨；雖然",
@@ -420,63 +57,6 @@ const VOCAB_DATABASE = {
           105
         ],
         "example": "Despite these objections, the theory remains the primary framework used in the field today.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "support",
-        "pos": "n.",
-        "zh": "支援；支撐；援助",
-        "antonyms": [
-          "negate"
-        ],
-        "examCount": 13,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 13,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          109,
-          108,
-          107,
-          106
-        ],
-        "example": "Moreover, genetic studies of modern populations have provided further support for the movement of Austronesian-speaking peoples.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "different",
-        "pos": "adj.",
-        "zh": "不同的；差動；微分的",
-        "antonyms": [
-          "same",
-          "usual",
-          "like"
-        ],
-        "examCount": 12,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 22,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          108,
-          107,
-          106
-        ],
-        "example": "The findings were later replicated by independent studies conducted at three different universities.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
@@ -537,85 +117,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "company",
-        "pos": "n.",
-        "zh": "公司；友伴；交往",
-        "antonyms": [
-          "solitude",
-          "isolation",
-          "loneliness"
-        ],
-        "examCount": 11,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 18,
-        "years": [
-          115,
-          114,
-          112,
-          111,
-          110,
-          106
-        ],
-        "example": "As a widely used social media platform faces mounting criticism over data breaches and algorithmic bias, the controversy has raised the stakes for a company already under intense regulatory and public scrutiny.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "possible",
-        "pos": "adj.",
-        "zh": "可能的；潛在的；合適的",
-        "antonyms": [
-          "impossible",
-          "actual"
-        ],
-        "examCount": 11,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 18,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          108
-        ],
-        "example": "This is the resolutely declarative writer, itching for the duel at dawn, refusing to acknowledge that other positions are possible.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "value",
-        "pos": "n.",
-        "zh": "價值；價格；購買力",
-        "antonyms": [
-          "disrespect",
-          "disesteem"
-        ],
-        "examCount": 11,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 18,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          108,
-          107
-        ],
-        "example": "The study is among the most comprehensive analyses of restoration projects to date, but it's just one example in a litany of failed campaigns that call into question the value of big tree-planting campaigns.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "access",
         "pos": "n.",
         "zh": "通路；入口；接近",
@@ -665,34 +166,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "live",
-        "pos": "adj.",
-        "zh": "活的；生動的；精力充沛的",
-        "antonyms": [
-          "recorded",
-          "dead",
-          "unreverberant"
-        ],
-        "examCount": 11,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 14,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          108,
-          107,
-          106
-        ],
-        "example": "You often see the helmets-on-lances-at-the-ready academic stance on social media, but it's also very live at conferences.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "challenge",
         "pos": "n.",
         "zh": "挑戰；盤問；向...挑戰",
@@ -720,31 +193,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "deal",
-        "pos": "n.",
-        "zh": "交易；協定；數量",
-        "antonyms": [
-          "unmanageable"
-        ],
-        "examCount": 10,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 23,
-        "years": [
-          115,
-          113,
-          112,
-          111,
-          110,
-          108,
-          107
-        ],
-        "example": "On the one hand, there are those who argue that calling out discriminatory behavior is a good thing because it helps the vulnerable deal with perpetrators.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "global",
         "pos": "adj.",
         "zh": "通用的；全球的；球形的",
@@ -768,106 +216,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The report highlights the urgent need to address global income inequality, noting that the wealth gap between the top 1% and the rest of the population has reached historic levels.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "knowledge",
-        "pos": "n.",
-        "zh": "知識；學問；認識",
-        "antonyms": [
-          "ignorance",
-          "naivety",
-          "nescience"
-        ],
-        "examCount": 10,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 10,
-        "years": [
-          114,
-          113,
-          112,
-          111,
-          110,
-          108,
-          107
-        ],
-        "example": "The loss of a language represents not only a loss of linguistic diversity but also the disappearance of unique cultural knowledge embedded within the language.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "power",
-        "pos": "n.",
-        "zh": "力；體力；力量",
-        "antonyms": [
-          "powerlessness",
-          "inability"
-        ],
-        "examCount": 9,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 17,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          110,
-          108
-        ],
-        "example": "Language has long functioned not merely as a medium of communication but as a site where power is negotiated and exercised.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "making",
-        "pos": "n.",
-        "zh": "製造；(手工)製造業；製作",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 9,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 16,
-        "years": [
-          115,
-          113,
-          112,
-          111,
-          108,
-          107
-        ],
-        "example": "The narrative that billionaire-funded spaceflight is making space more accessible is not true beyond these specific, individual cases, however.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "products",
-        "pos": "n.",
-        "zh": "產品；商品（product的複數）",
-        "antonyms": [],
-        "examCount": 9,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 16,
-        "years": [
-          115,
-          112,
-          111,
-          109,
-          107,
-          106,
-          105
-        ],
-        "example": "industries were already greenwashing their products and serves to calm fears about the dangers of air pollution,",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -923,32 +271,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "able",
-        "pos": "adj.",
-        "zh": "能幹的；能夠的",
-        "antonyms": [
-          "unable",
-          "incompetent",
-          "incapable"
-        ],
-        "examCount": 9,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 13,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          107
-        ],
-        "example": "By providing raw data and measurable results, the team was able to move the theory from a mere hypothesis to a widely accepted scientific fact.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "considered",
         "pos": "adj.",
         "zh": "考慮過的；被尊重的",
@@ -971,30 +293,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The indigenous languages of Taiwan, known as Formosan languages, are considered the most diverse within the Austronesian family, providing crucial evidence for the Taiwan origin hypothesis.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "natural",
-        "pos": "n.",
-        "zh": "白痴；自然的；自然界的",
-        "antonyms": [
-          "unnatural",
-          "artificial",
-          "supernatural"
-        ],
-        "examCount": 9,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 13,
-        "years": [
-          115,
-          114,
-          112,
-          108
-        ],
-        "example": "The policy aims to promote sustainable development rather than short-term gains that satisfy quarterly shareholders but deplete natural resources.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -1053,60 +351,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "similar",
-        "pos": "adj.",
-        "zh": "相似的；類似的；相似的東西",
-        "antonyms": [
-          "dissimilar",
-          "unalike",
-          "unlike"
-        ],
-        "examCount": 9,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 11,
-        "years": [
-          115,
-          114,
-          113,
-          111,
-          109,
-          107,
-          106
-        ],
-        "example": "Which word below has a similar meaning to 'hubris'?",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "living",
-        "pos": "n.",
-        "zh": "生活；生計；生存",
-        "antonyms": [
-          "dead",
-          "unrealistic",
-          "relative"
-        ],
-        "examCount": 9,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 10,
-        "years": [
-          115,
-          114,
-          113,
-          111,
-          110,
-          109,
-          108
-        ],
-        "example": "The study focuses on communities that are socially and economically marginalized, specifically those living in \"food deserts\" with limited access to fresh produce.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "enhance",
         "pos": "v.",
         "zh": "提升；增強",
@@ -1133,33 +377,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "spread",
-        "pos": "n.",
-        "zh": "傳播；散佈；伸展",
-        "antonyms": [
-          "gather",
-          "fold",
-          "concentrated"
-        ],
-        "examCount": 9,
-        "totalExams": 33,
-        "optionCount": 4,
-        "totalCount": 9,
-        "years": [
-          115,
-          114,
-          112,
-          111,
-          110,
-          108,
-          107
-        ],
-        "example": "\"We went out and we ordered American fast food, paid for by me,\" Trump boasted to the reporters gathered before the fast-food spread, grinning his fast-food grin beneath a brooding portrait of Abraham Lincoln, painted in 1869, by George Peter Alexander Healy, and praised by Lincoln's eldest son as the greatest likeness ever captured of the man.",
-        "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "advantages",
         "pos": "n.",
         "zh": "優勢；特點；有利",
@@ -1182,80 +399,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "short, both approaches have their advantages and disadvantages.",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "thinking",
-        "pos": "n.",
-        "zh": "思考；思想；思考的",
-        "antonyms": [
-          "forget",
-          "irrational"
-        ],
-        "examCount": 9,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 9,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          107
-        ],
-        "example": "The lecture emphasized the importance of critical thinking in an age of information overload, where the sheer volume of digital content can make it difficult to distinguish fact from fiction.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "business",
-        "pos": "n.",
-        "zh": "生意；事情；業務",
-        "antonyms": [
-          "leisure",
-          "idleness",
-          "recreation"
-        ],
-        "examCount": 8,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 28,
-        "years": [
-          115,
-          113,
-          112,
-          111,
-          110,
-          107
-        ],
-        "example": "He or she will communicate often with the executive for the purpose of discussing the business's growth.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "language",
-        "pos": "n.",
-        "zh": "語言；文字；措辭",
-        "antonyms": [],
-        "examCount": 8,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 28,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          108
-        ],
-        "example": "Language has long functioned not merely as a medium of communication but as a site where power is negotiated and exercised.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -1307,58 +450,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "After years of pandemic restrictions, Japan has experienced a dramatic rebound in international tourism, driven by a weak yen, expanded flight routes, and pent-up global demand.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "effects",
-        "pos": "n.",
-        "zh": "財物；個人財產；動產",
-        "antonyms": [
-          "ineffective"
-        ],
-        "examCount": 8,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 12,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          108
-        ],
-        "example": "coping mechanism, by maintaining an awareness of its effects, we can also improve the accuracy of our judgment",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "next",
-        "pos": "n.",
-        "zh": "下一個；下一個的；其次的",
-        "antonyms": [
-          "preceding",
-          "distant",
-          "outgoing"
-        ],
-        "examCount": 8,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 11,
-        "years": [
-          115,
-          114,
-          111,
-          110,
-          109,
-          107,
-          106
-        ],
-        "example": "“The next stage will be the more structured products – such as steaks and chicken breasts.",
-        "exampleSource": "台大 109年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -1437,154 +528,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "increase",
-        "pos": "n.",
-        "zh": "增加；增進；利益",
-        "antonyms": [
-          "decrease",
-          "decrement"
-        ],
-        "examCount": 8,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 10,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          110,
-          108
-        ],
-        "example": "Critics worry that such restrooms could lead to misuse or make certain users uncomfortable, though studies have shown no increase in safety issues related to their implementation.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "large",
-        "pos": "adj.",
-        "zh": "大的；大量的；寬大的",
-        "antonyms": [
-          "small",
-          "little",
-          "insignificant"
-        ],
-        "examCount": 8,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 10,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          108
-        ],
-        "example": "Trained on large datasets that reflect existing social patterns, AI systems may reproduce or amplify historical inequalities.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "lead",
-        "pos": "n.",
-        "zh": "鉛；鉛條；領導",
-        "antonyms": [
-          "deficit",
-          "follow"
-        ],
-        "examCount": 8,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 10,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          107
-        ],
-        "example": "Critics worry that such restrooms could lead to misuse or make certain users uncomfortable, though studies have shown no increase in safety issues related to their implementation.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "school",
-        "pos": "n.",
-        "zh": "學校；魚群；門派",
-        "antonyms": [],
-        "examCount": 8,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 10,
-        "years": [
-          115,
-          114,
-          112,
-          111,
-          110
-        ],
-        "example": "This could involve leading a school group, staffing an information desk, helping with family activities, running a guided tour or any number of other ways in which volunteers provide such excellent support to museum visitors.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "serious",
-        "pos": "adj.",
-        "zh": "嚴肅的；認真的；重要的",
-        "antonyms": [
-          "frivolous",
-          "unimportant",
-          "noncritical"
-        ],
-        "examCount": 8,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 10,
-        "years": [
-          115,
-          114,
-          112,
-          111,
-          108,
-          107,
-          105
-        ],
-        "example": "Advances in biotechnology, such as CRISPR and gene editing, have raised serious ethical dilemmas regarding the limits of human intervention.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "appear",
-        "pos": "v.",
-        "zh": "出現；顯得；來到",
-        "antonyms": [
-          "disappear"
-        ],
-        "examCount": 8,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 9,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          107,
-          106
-        ],
-        "example": "One major concern is the phenomenon known as \"hallucination,\" in which AI systems generate responses that appear fluent and authoritative but are factually incorrect.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "complex",
         "pos": "n.",
         "zh": "綜合體；情結；絡合物",
@@ -1606,81 +549,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The phenomenon of cancel culture is much more complex than a binary scheme between those who argue for or against it.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "created",
-        "pos": "adj.",
-        "zh": "創造的；創造的；建立的",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 8,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 9,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          106
-        ],
-        "example": "The university said that the new regulations were created with input from the graduate student association, the academic affairs office, the gender equity committee, the legal affairs office, and the NTU President.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "field",
-        "pos": "n.",
-        "zh": "領域；田地；場地",
-        "antonyms": [
-          "infield"
-        ],
-        "examCount": 8,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 9,
-        "years": [
-          115,
-          113,
-          112,
-          111,
-          108,
-          107,
-          106
-        ],
-        "example": "Despite these objections, the theory remains the primary framework used in the field today.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "lives",
-        "pos": "n.",
-        "zh": "life的複數",
-        "antonyms": [
-          "recorded",
-          "dead",
-          "unreverberant"
-        ],
-        "examCount": 8,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 9,
-        "years": [
-          114,
-          113,
-          112,
-          111,
-          110
-        ],
-        "example": "Since 1962, we have been changing society's attitude and transforming individuals' lives.",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -1731,56 +599,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "reduce",
-        "pos": "v.",
-        "zh": "減少；分解；降低",
-        "antonyms": [
-          "oxidize",
-          "oxidise",
-          "expand"
-        ],
-        "examCount": 8,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 8,
-        "years": [
-          115,
-          114,
-          112,
-          110,
-          108,
-          107
-        ],
-        "example": "Technical improvements—such as better training data or refined model architecture—may reduce error rates, but they cannot eliminate these limitations.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "animals",
-        "pos": "n.",
-        "zh": "動物；動物世界；牲畜（animal的複數形式）",
-        "antonyms": [
-          "mental"
-        ],
-        "examCount": 7,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 17,
-        "years": [
-          115,
-          114,
-          110,
-          109,
-          108,
-          107
-        ],
-        "example": "Words for domesticated animals, agricultural practices, and seafaring tools are commonly reconstructed, offering insights into the lifestyles and innovations of early Austronesian speakers.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "infrastructure",
         "pos": "n.",
         "zh": "基礎結構；基礎設施；基礎設施",
@@ -1797,28 +615,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "As a result, linguistic authority becomes intertwined with technical infrastructure.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "place",
-        "pos": "n.",
-        "zh": "地方；地點；位置",
-        "antonyms": [
-          "divest"
-        ],
-        "examCount": 7,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 11,
-        "years": [
-          113,
-          112,
-          111,
-          107
-        ],
-        "example": "If one argues that state-run astronaut selection processes are gatekeeping access to space, then billionaires selecting crews (including themselves) only substitutes an even less transparent arbiter of access in place of a national space agency.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -1842,55 +638,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "As artificial intelligence systems become increasingly embedded in education, research, and professional practice, concerns about their reliability have grown more urgent.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "rise",
-        "pos": "n.",
-        "zh": "上升；增加；上漲",
-        "antonyms": [
-          "fall",
-          "descent",
-          "wane"
-        ],
-        "examCount": 7,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 10,
-        "years": [
-          114,
-          112,
-          111,
-          110,
-          105
-        ],
-        "example": "Scams in Taiwan have been on the rise in recent years, and they often target unsuspecting individuals.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "loss",
-        "pos": "n.",
-        "zh": "損失；遺失；失敗",
-        "antonyms": [
-          "gain"
-        ],
-        "examCount": 7,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 9,
-        "years": [
-          115,
-          114,
-          113,
-          110,
-          108,
-          107
-        ],
-        "example": "The loss of a language represents not only a loss of linguistic diversity but also the disappearance of unique cultural knowledge embedded within the language.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -1920,32 +667,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "seemed",
-        "pos": "v.",
-        "zh": "裝作；似乎（seem的過去式）",
-        "antonyms": [
-          "concealed",
-          "hid"
-        ],
-        "examCount": 7,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 9,
-        "years": [
-          114,
-          113,
-          112,
-          111,
-          108,
-          107,
-          106
-        ],
-        "example": "Rather, no one seemed sure of what to call the Inspiration4 crew.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "vulnerable",
         "pos": "adj.",
         "zh": "脆弱的；易受衝擊的",
@@ -1967,56 +688,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Rising sea temperatures, in particular, have caused widespread coral bleaching, which weakens the reef and makes it more vulnerable to disease.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "form",
-        "pos": "n.",
-        "zh": "形狀；形體；型別",
-        "antonyms": [
-          "inform"
-        ],
-        "examCount": 7,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 8,
-        "years": [
-          115,
-          113,
-          110,
-          109,
-          108,
-          107
-        ],
-        "example": "This objective approach allows readers to form their own conclusions based on the presented facts.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "close",
-        "pos": "n.",
-        "zh": "結束；完結；靠近的",
-        "antonyms": [
-          "open",
-          "distant",
-          "far"
-        ],
-        "examCount": 7,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 8,
-        "years": [
-          115,
-          114,
-          112,
-          109,
-          108,
-          107
-        ],
-        "example": "Close Test (30%): Choose the BEST answer for each missing word or phrase in the following excerpted passages.",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -2069,30 +740,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "cause",
-        "pos": "n.",
-        "zh": "原因；目標；引起",
-        "antonyms": [
-          "noncausative"
-        ],
-        "examCount": 7,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 7,
-        "years": [
-          112,
-          111,
-          110,
-          108,
-          107,
-          105
-        ],
-        "example": "Reading comprehension ( 20 % ) Passage 1 In 1981 , Richard Feynman, an American physicist, introduced the idea that, by harnessing quantum mechanics, it might be possible to build a new kind of computer, capable of tackling problems that would cause a run-of-the- m 1 machine to choke.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "resources",
         "pos": "n.",
         "zh": "資源；物力（resource的複數）",
@@ -2137,125 +784,6 @@ const VOCAB_DATABASE = {
           107
         ],
         "example": "This objective approach allows readers to form their own conclusions based on the presented facts.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "improve",
-        "pos": "v.",
-        "zh": "改良；提高...的價值；改善",
-        "antonyms": [
-          "worsen"
-        ],
-        "examCount": 7,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 7,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          110,
-          107
-        ],
-        "example": "It said the changes reflect students' and teachers' efforts to improve the campus environment.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "press",
-        "pos": "n.",
-        "zh": "壓；撳；按",
-        "antonyms": [
-          "impress"
-        ],
-        "examCount": 7,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 7,
-        "years": [
-          113,
-          112,
-          111,
-          109,
-          108,
-          107
-        ],
-        "example": "Amid breathless press coverage of the event, journalists struggled to find the right words—and not just because the spectacle of spaceflight often defies description.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "strong",
-        "pos": "adj.",
-        "zh": "強壯的；堅固的；堅強的",
-        "antonyms": [
-          "weak",
-          "mild",
-          "powerless"
-        ],
-        "examCount": 7,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 7,
-        "years": [
-          115,
-          114,
-          111,
-          110,
-          108,
-          107,
-          106
-        ],
-        "example": "Strong verbal and written communication skills are mandatory.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "models",
-        "pos": "n.",
-        "zh": "模型( model的名詞複數 ); 模特兒; 模式; 典型",
-        "antonyms": [
-          "unworthy"
-        ],
-        "examCount": 6,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 13,
-        "years": [
-          115,
-          114,
-          112
-        ],
-        "example": "These errors arise from the probabilistic nature of language models, which predict plausible sequences of words rather than verify truth.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "widely",
-        "pos": "adv.",
-        "zh": "廣泛地",
-        "antonyms": [
-          "narrowly",
-          "rarely",
-          "locally"
-        ],
-        "examCount": 6,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 11,
-        "years": [
-          115,
-          114,
-          111
-        ],
-        "example": "By providing raw data and measurable results, the team was able to move the theory from a mere hypothesis to a widely accepted scientific fact.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
@@ -2321,55 +849,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Closely related is the issue of bias.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "seems",
-        "pos": "v.",
-        "zh": "好像；彷彿（ seem的第三人稱單數 ）",
-        "antonyms": [
-          "conceals",
-          "hides"
-        ],
-        "examCount": 6,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 9,
-        "years": [
-          112,
-          111,
-          110,
-          108,
-          107
-        ],
-        "example": "A summer trip with the family to a theme park seems like a wonderful idea.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "united",
-        "pos": "adj.",
-        "zh": "聯合的；團結的；一致的",
-        "antonyms": [
-          "divide",
-          "disunify",
-          "divided"
-        ],
-        "examCount": 6,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 9,
-        "years": [
-          114,
-          113,
-          110,
-          109,
-          108
-        ],
-        "example": "That's just in the United States.",
-        "exampleSource": "台大 110年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -2465,102 +944,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "esteem and belief in personal control over influences that shape our lives.",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "course",
-        "pos": "n.",
-        "zh": "課程；路線；過程",
-        "antonyms": [
-          "unnaturally"
-        ],
-        "examCount": 6,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 8,
-        "years": [
-          112,
-          111,
-          110,
-          108,
-          106
-        ],
-        "example": "Well, that depends on your standards of course.",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "events",
-        "pos": "n.",
-        "zh": "事件；[體育]專案（event的複數）",
-        "antonyms": [
-          "nonevents"
-        ],
-        "examCount": 6,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 8,
-        "years": [
-          114,
-          113,
-          112,
-          109,
-          107
-        ],
-        "example": "Besides social media, the phenomenon of cancel culture has also penetrated universities through events such as speaker cancellations and campaigns in college campuses that demand the 'cancelling' of artworks, monuments or buildings associated with racism, colonialism, and sexism.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "order",
-        "pos": "n.",
-        "zh": "次序；規則；命令",
-        "antonyms": [
-          "disorder",
-          "disorderliness",
-          "deregulate"
-        ],
-        "examCount": 6,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 8,
-        "years": [
-          113,
-          112,
-          111,
-          108,
-          107
-        ],
-        "example": "In order to reduce its ecological",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "risk",
-        "pos": "n.",
-        "zh": "冒險；危險；保險額",
-        "antonyms": [
-          "safety",
-          "security",
-          "certainty"
-        ],
-        "examCount": 6,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 8,
-        "years": [
-          115,
-          114,
-          113,
-          110,
-          108
-        ],
-        "example": "When AI-generated content is treated as neutral or objective, biased outputs risk being accepted uncritically, particularly in academic or institutional contexts.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -2707,54 +1090,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "case",
-        "pos": "n.",
-        "zh": "情形；情況；箱",
-        "antonyms": [
-          "uncase"
-        ],
-        "examCount": 6,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 7,
-        "years": [
-          115,
-          113,
-          112,
-          111,
-          105
-        ],
-        "example": "Other linguists believe, therefore, that empirical observation is better, and prefer to (34) field studies and case",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "risks",
-        "pos": "n.",
-        "zh": "風險；危險（risk複數）",
-        "antonyms": [
-          "safeties",
-          "certainties",
-          "securities"
-        ],
-        "examCount": 6,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 7,
-        "years": [
-          115,
-          114,
-          112,
-          110,
-          107
-        ],
-        "example": "Scientists and philosophers alike are now debating whether the ability to \"design\" offspring outweighs the potential social risks.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "vital",
         "pos": "adj.",
         "zh": "生命的；重要的；充滿活力的",
@@ -2853,31 +1188,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "force",
-        "pos": "n.",
-        "zh": "力量；武力；勢力",
-        "antonyms": [
-          "pull",
-          "push"
-        ],
-        "examCount": 6,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 6,
-        "years": [
-          114,
-          113,
-          111,
-          110,
-          108,
-          107
-        ],
-        "example": "Air Force and graduated with a degree in professional aeronautics from Embry-Riddle University after leaving active-duty military service.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "prevent",
         "pos": "v.",
         "zh": "預防；防止；阻止",
@@ -2897,55 +1207,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "consequences can prevent us from learning valuable lessons.",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "causes",
-        "pos": "n.",
-        "zh": "原因",
-        "antonyms": [
-          "noncausative"
-        ],
-        "examCount": 6,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          114,
-          113,
-          111,
-          110,
-          108,
-          107
-        ],
-        "example": "NotabIy, emotional tears have a higher protein level than basal and reflex tears, which makes them thicker and causes them to 1 more slowly.",
-        "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "choice",
-        "pos": "n.",
-        "zh": "選擇；精選品；選擇權",
-        "antonyms": [
-          "inferior",
-          "tasteless"
-        ],
-        "examCount": 6,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          114,
-          113,
-          112,
-          111,
-          108,
-          107
-        ],
-        "example": "As she writes, \"philanthropy isn't the solution to inequality, and we don't actually face a choice between basic human needs and exciting journeys into the universe.\" [excerpt taken and adapted from Don't Count on Billionaires to Get Humanity into Space by Lucianne Walkowicz, Scientific American]",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -3111,27 +1372,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "house",
-        "pos": "n.",
-        "zh": "房子；住宅；機構",
-        "antonyms": [],
-        "examCount": 5,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 8,
-        "years": [
-          112,
-          111,
-          109,
-          108,
-          107
-        ],
-        "example": "People throughout the reptile house screamed and started running for the exits.",
-        "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "primarily",
         "pos": "adv.",
         "zh": "主要地；首先地",
@@ -3198,29 +1438,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "memory",
-        "pos": "n.",
-        "zh": "記憶；記憶力；回憶",
-        "antonyms": [
-          "forget",
-          "unretentive"
-        ],
-        "examCount": 5,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 7,
-        "years": [
-          115,
-          114,
-          112,
-          111
-        ],
-        "example": "The memory changes described above are what psychologists call \"rosy retrospection\", a cognitive bias that",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "original",
         "pos": "adj.",
         "zh": "最初的；原始的；有創意的",
@@ -3242,53 +1459,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "This successful reproduction of the original results confirmed the reliability of the initial data and strengthened the scientific consensus.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "popular",
-        "pos": "adj.",
-        "zh": "通俗的；流行的；受歡迎的",
-        "antonyms": [
-          "unpopular",
-          "undemocratic",
-          "uncommon"
-        ],
-        "examCount": 5,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 7,
-        "years": [
-          112,
-          111,
-          110
-        ],
-        "example": "it's 100 million updates each day on Sina Weibo, the country's most popular microblogging tool,",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "supply",
-        "pos": "n.",
-        "zh": "補給；供給；供應品",
-        "antonyms": [
-          "demand",
-          "recall"
-        ],
-        "examCount": 5,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 7,
-        "years": [
-          115,
-          114,
-          112,
-          111,
-          110
-        ],
-        "example": "readily I believe that something I need is in short supply.",
-        "exampleSource": "台大 110年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -3409,53 +1579,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "alone",
-        "pos": "adj.",
-        "zh": "孤獨的；單獨的；獨自的",
-        "antonyms": [
-          "social",
-          "accompanied",
-          "inclusive"
-        ],
-        "examCount": 5,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          115,
-          114,
-          113,
-          109,
-          107
-        ],
-        "example": "But will that “substantial market share” ever be enough to topple the 2.4-million-year-old human habit of eating slaughtered animals, an industry that last year alone turned over \\$1 trillion worldwide?",
-        "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "appears",
-        "pos": "v.",
-        "zh": "出現；呈現；看上去好像（appear的三單形式）",
-        "antonyms": [
-          "disappear"
-        ],
-        "examCount": 5,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          115,
-          112,
-          111,
-          107
-        ],
-        "example": "Following a series of legal challenges and conflicting interpretations of constitutional law, the proposed legislation now appears to be on shaky ground, raising doubts about whether it can withstand judicial review.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "capacity",
         "pos": "n.",
         "zh": "容量；能力；才能",
@@ -3504,73 +1627,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "control",
-        "pos": "n.",
-        "zh": "控制；管理；剋制",
-        "antonyms": [
-          "unrestraint"
-        ],
-        "examCount": 5,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          114,
-          112,
-          110,
-          108,
-          107
-        ],
-        "example": "Furthermore, as AI becomes more advanced, it raises ethical concerns about autonomy and control.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "effect",
-        "pos": "n.",
-        "zh": "結果；影響；效果",
-        "antonyms": [
-          "ineffective"
-        ],
-        "examCount": 5,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          112,
-          108,
-          107
-        ],
-        "example": "This distorted yet rosy view of the past seems to have a largely positive effect on our well-being as viewing",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "grown",
-        "pos": "adj.",
-        "zh": "長大的；成年的；長滿某物的",
-        "antonyms": [
-          "immature"
-        ],
-        "examCount": 5,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          115,
-          113,
-          112,
-          109,
-          108
-        ],
-        "example": "As artificial intelligence systems become increasingly embedded in education, research, and professional practice, concerns about their reliability have grown more urgent.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "reflect",
         "pos": "v.",
         "zh": "反射；反映；招致",
@@ -3611,28 +1667,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Students were encouraged to verify sources before sharing headlines.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "thought",
-        "pos": "n.",
-        "zh": "想法；思想；思維",
-        "antonyms": [
-          "forget"
-        ],
-        "examCount": 5,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          112,
-          111,
-          110,
-          106
-        ],
-        "example": "It is thought that there was once a long wall of volcanoes in the area, but large chunks of it sank into the ocean millions of years ago.",
-        "exampleSource": "台大 111年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -3842,31 +1876,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Archaeological evidence complements linguistic research and adds depth to our understanding of Austronesian migration.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "experiment",
-        "pos": "n.",
-        "zh": "實驗；試驗；實驗儀器",
-        "antonyms": [
-          "certainty",
-          "routine",
-          "tradition"
-        ],
-        "examCount": 5,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 5,
-        "years": [
-          115,
-          113,
-          111,
-          110,
-          107
-        ],
-        "example": "Despite misconceptions that consuming Pop ROCks with soda could lead to stomach explosions, hese fears were unfounded and stemmed 丘 om a misgulded association WIth a science experiment involving aking soda and vinegar.",
-        "exampleSource": "政大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -4168,51 +2177,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "reach",
-        "pos": "n.",
-        "zh": "伸出；延伸；區域",
-        "antonyms": [
-          "loser"
-        ],
-        "examCount": 5,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          115,
-          112,
-          111,
-          108
-        ],
-        "example": "Which conclusion does the author reach?",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "record",
-        "pos": "n.",
-        "zh": "記錄；履歷；檔案",
-        "antonyms": [
-          "erase"
-        ],
-        "examCount": 5,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          114,
-          113,
-          111,
-          108,
-          107
-        ],
-        "example": "In one northern city, the tree-planting campaign set the Guinness World Record for the most saplings planted in one hour in a single location: 303,150.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "regular",
         "pos": "adj.",
         "zh": "規則的；常例的；有秩序的",
@@ -4370,28 +2334,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "In addition, the proliferation of AI technologies can exacerbate existing inequalities, as access to advanced AI tools often depends on financial and technical resources that are unevenly distributed.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "build",
-        "pos": "v.",
-        "zh": "建立；建築；構造",
-        "antonyms": [
-          "demolish",
-          "destroy",
-          "dismantle"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 7,
-        "years": [
-          112,
-          111
-        ],
-        "example": "Reading comprehension ( 20 % ) Passage 1 In 1981 , Richard Feynman, an American physicist, introduced the idea that, by harnessing quantum mechanics, it might be possible to build a new kind of computer, capable of tackling problems that would cause a run-of-the- m 1 machine to choke.",
-        "exampleSource": "政大 111年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -4573,27 +2515,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "creating",
-        "pos": "v.",
-        "zh": "生成的",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          114,
-          113,
-          111
-        ],
-        "example": "ESA's move is an incremental one, but it sets an important precedent for creating a more capacious future vision of who can go to space—one that certainly pushes the bar for what people can demand of public space agencies such as NASA, which, unlike private companies, answer to the public.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "innovation",
         "pos": "n.",
         "zh": "改革；創新；創新",
@@ -4633,29 +2554,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Linguists have traced the origins of Austronesian languages to Taiwan, where it is believed the family began around 5,000 years ago.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "share",
-        "pos": "n.",
-        "zh": "部分；參與；一份",
-        "antonyms": [
-          "whole",
-          "entirety"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          114,
-          113,
-          110,
-          109
-        ],
-        "example": "“With the advantages of novel vegan meat replacements and cultured meat over conventionally produced meat, it is only a matter of time before they capture a substantial market share.”",
-        "exampleSource": "台大 109年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -4818,49 +2716,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "track",
-        "pos": "n.",
-        "zh": "軌跡；足跡；徑跡",
-        "antonyms": [],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 5,
-        "years": [
-          112,
-          110,
-          108,
-          107
-        ],
-        "example": "they feel they've got to get on the right \"track,\" because, after all, this is a long and terrifying",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "closed",
-        "pos": "adj.",
-        "zh": "關閉的；限於少數人的；關閉指令",
-        "antonyms": [
-          "open",
-          "nonunion",
-          "unshuttered"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          115,
-          114,
-          109
-        ],
-        "example": "Following weeks of intense media scrutiny and public criticism over the handling of the controversy, party members quickly closed ranks, presenting a unified front in an effort to contain political fallout.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "creation",
         "pos": "n.",
         "zh": "創造；創作物；發明",
@@ -4881,28 +2736,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "becoming a god, poised to acquire not only eternal youth, but also the divine abilities of creation",
         "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "design",
-        "pos": "n.",
-        "zh": "設計；圖樣；方案",
-        "antonyms": [
-          "accident",
-          "chance",
-          "improvisation"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          115,
-          114
-        ],
-        "example": "Scientists and philosophers alike are now debating whether the ability to \"design\" offspring outweighs the potential social risks.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -4998,28 +2831,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "introduced",
-        "pos": "adj.",
-        "zh": "[醫]引種的；引進的；提出( introduce的過去式和過去分詞 ); 介紹; 引進; 作為…的開頭",
-        "antonyms": [
-          "native",
-          "indigenous",
-          "removed"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          115,
-          111
-        ],
-        "example": "Through detailed testimony that challenged earlier assumptions and introduced new evidence, the witness helped reshape the narrative surrounding the crisis, shifting public perception of who bore responsibility.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "japanese",
         "pos": "n.",
         "zh": "日本人；日語；日本的",
@@ -5035,51 +2846,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "\"The South African wild abalone are heavier, and they are better than the farmed Japanese and Australian ones in terms of fresh flavor and texture,\" said Lau, general manager of Ah Yat Abalones restaurant in Hong Kong.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "movement",
-        "pos": "n.",
-        "zh": "運動；動作；運轉",
-        "antonyms": [
-          "stay"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          114,
-          113,
-          112,
-          108
-        ],
-        "example": "Moreover, genetic studies of modern populations have provided further support for the movement of Austronesian-speaking peoples.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "reduced",
-        "pos": "adj.",
-        "zh": "減少的；簡化的；縮減的",
-        "antonyms": [
-          "oxidize",
-          "oxidise",
-          "expand"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          114,
-          111,
-          110
-        ],
-        "example": "(A) reused fransported (C) reduced dominated 8 is high school is very considerit 伍 e top choice.",
-        "exampleSource": "政大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -5106,30 +2872,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "start",
-        "pos": "n.",
-        "zh": "驚起；出發；開端",
-        "antonyms": [
-          "middle",
-          "end",
-          "finish"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          112,
-          110,
-          109,
-          105
-        ],
-        "example": "This was the start of the corporate",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "substantial",
         "pos": "adj.",
         "zh": "大量的；實質性的",
@@ -5150,29 +2892,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The authors found \"no evidence\" that planting offered substantial climate benefits or supported the livelihoods of local communities.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "success",
-        "pos": "n.",
-        "zh": "成功；成就；勝利",
-        "antonyms": [
-          "failure",
-          "loser"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          115,
-          114,
-          110,
-          108
-        ],
-        "example": "The development of sophisticated maritime skills, such as the ability to navigate vast ocean distances using only the stars and ocean currents, was crucial for their success.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -5630,49 +3349,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "cover",
-        "pos": "n.",
-        "zh": "蓋子；封面；藉口",
-        "antonyms": [
-          "uncover"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 4,
-        "years": [
-          114,
-          112,
-          111
-        ],
-        "example": "Anyone within the organization who wishes to apply for this job should e-mail a cover letter and résumé to Emma Singh of administrative services at emsingh@PlatformX.com.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "creates",
-        "pos": "v.",
-        "zh": "創造；建造；引起",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 4,
-        "years": [
-          115,
-          114,
-          111,
-          106
-        ],
-        "example": "3 8 · The author of this passage creates a tonc that can be best described as",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "demonstrate",
         "pos": "v.",
         "zh": "示範；證明；示威",
@@ -6061,27 +3737,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "chance",
-        "pos": "n.",
-        "zh": "機會；意外；可能性",
-        "antonyms": [
-          "planned"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          113,
-          107,
-          105
-        ],
-        "example": "The game gives players the chance to catch Pokemon 36 on a real-world view from the phone’s camera.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "connected",
         "pos": "adj.",
         "zh": "連線的；連貫的；有聯絡的",
@@ -6194,29 +3849,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "facing",
-        "pos": "n.",
-        "zh": "貼邊；飾面；襯片; 蓋面; 鋪面; 飾面; 貼面; 密封面",
-        "antonyms": [
-          "avoid",
-          "back"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          115,
-          114,
-          113,
-          111
-        ],
-        "example": "After facing widespread backlash from both the public and opposition lawmakers, officials attempted to walk back their earlier remarks, clarifying their position and softening the language used in the original statement.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "familiar",
         "pos": "adj.",
         "zh": "熟悉的；常見的；親密的",
@@ -6236,73 +3868,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Most people know that one meaning of green is eco-friendly, but are you familiar with greenwashing, a verb",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "gain",
-        "pos": "n.",
-        "zh": "增益；獲得；利潤",
-        "antonyms": [
-          "loss",
-          "lose",
-          "reduce"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          115,
-          114,
-          110
-        ],
-        "example": "Despite these challenges, the movement for inclusive restrooms continues to gain momentum, driven by advocacy groups and progressive policies.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "hardly",
-        "pos": "adv.",
-        "zh": "剛剛；幾乎不；勉強是",
-        "antonyms": [
-          "easily",
-          "fully",
-          "frequently"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          115,
-          114,
-          112,
-          111
-        ],
-        "example": "can hardly contain their excitement.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "hunting",
-        "pos": "n.",
-        "zh": "狩獵；獵狐；探求",
-        "antonyms": [],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          113,
-          112,
-          111,
-          108
-        ],
-        "example": "By the 1960s sociobiologists were asserting that natural selection, operating throughout the long human prehistory of hunting and gathering, had predisposed males to leadership and exploration and females to crouching around the campfire with the kids.",
-        "exampleSource": "台大 108年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -6493,27 +4058,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "praised",
-        "pos": "v.",
-        "zh": "稱讚( praise的過去式和過去分詞 ); 讚美; 頌揚; 崇拜",
-        "antonyms": [
-          "criticize"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          115,
-          108,
-          105
-        ],
-        "example": "\"We went out and we ordered American fast food, paid for by me,\" Trump boasted to the reporters gathered before the fast-food spread, grinning his fast-food grin beneath a brooding portrait of Abraham Lincoln, painted in 1869, by George Peter Alexander Healy, and praised by Lincoln's eldest son as the greatest likeness ever captured of the man.",
-        "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "predicted",
         "pos": "v.",
         "zh": "預言；預測；預示( predict的過去式和過去分詞 )",
@@ -6555,27 +4099,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "discourage public transit use normalize routine phone distractron pressure regulators to ease oversight and accelerate market approval deflect corporate accountability and reassign blame to software engineers 1 15 34 · 35 · Why d0 critics question Tesla's safety claims?",
         "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "produces",
-        "pos": "n.",
-        "zh": "過程管理；產品（produce複數形式）",
-        "antonyms": [
-          "nondevelopment"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          114,
-          113,
-          111
-        ],
-        "example": "Something which produces supporting evidence for both claims and conclusions.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -6690,29 +4213,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "respect",
-        "pos": "n.",
-        "zh": "尊敬；尊重；問候",
-        "antonyms": [
-          "disesteem",
-          "disrespect"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          115,
-          114,
-          111,
-          108
-        ],
-        "example": "The push for gender-neutral restrooms underscores a broader societal effort to recognize and respect the diversity of human experiences.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "security",
         "pos": "n.",
         "zh": "安全；安全性；防護物",
@@ -6731,52 +4231,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Dr César elgado described them as pnmary pollinators In the Amazon, contrlbutmg not only to plant reproduction but alSO to biodiversity, forest conservation, and glObal fOOd security.",
         "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "served",
-        "pos": "v.",
-        "zh": "招待；服役；發球",
-        "antonyms": [
-          "insufficient",
-          "insufficiency"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          113,
-          109,
-          108,
-          105
-        ],
-        "example": "Jude Children's Research Hospital, would have an advantage in becoming an astronaut through the traditional route: he served in the U.S.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "sold",
-        "pos": "v.",
-        "zh": "sell的過去式和過去分詞",
-        "antonyms": [
-          "buy",
-          "unsold"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          113,
-          112,
-          111,
-          107
-        ],
-        "example": "A flat in Kyiv changed hands this year, when NFT representing it was sold in a deal recognized by Ukraine's authorities.",
-        "exampleSource": "政大 111年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -6801,28 +4255,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Without a solid starting point, the reviewers felt the project's goals were unattainable.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "trouble",
-        "pos": "n.",
-        "zh": "煩惱；麻煩；困難",
-        "antonyms": [
-          "convenience"
-        ],
-        "examCount": 4,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          114,
-          113,
-          110,
-          107
-        ],
-        "example": "They ask for personal information or urge victims to make an immediate payment to avoid legal trouble.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -6909,26 +4341,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "But for most people, the word \"accessible\" doesn't just mean being able to go somewhere; something being \"accessible\" suggests that it has become attainable to people for whom it might not have been otherwise, specifically by breaking barriers to their participation.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "weather",
-        "pos": "v.",
-        "zh": "【熟詞僻義】經受住；度過（危機/風暴）",
-        "antonyms": [
-          "leeward"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 0,
-        "totalCount": 6,
-        "years": [
-          114,
-          111
-        ],
-        "example": "They can tell you the weather and order you food.",
-        "exampleSource": "台大 111年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -7385,29 +4797,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "allowed",
-        "pos": "adj.",
-        "zh": "允許；容許的",
-        "antonyms": [
-          "prevent",
-          "forbid",
-          "disallow"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          113,
-          112,
-          109
-        ],
-        "example": "Even when people don’t expect recognition or reward for a good deed, however, they often feel energized and happy afterward, a sensation sometimes called the \"helper's high.\" Cooperative behavior allowed our ancestors to survive under harsh conditions, and it still serves a purpose in a highly complex society.",
-        "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "authority",
         "pos": "n.",
         "zh": "權力；當權者；當局",
@@ -7628,27 +5017,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "expensive",
-        "pos": "adj.",
-        "zh": "貴的；奢華的；費用浩大的",
-        "antonyms": [
-          "cheap"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          115,
-          113,
-          111
-        ],
-        "example": "For most legal and tax advisers thIS IS a11 V1rgn territor The process expensive: we need to pay ga , 、 、 cy 、 0 : d f0 「 f00 and 0the 「 le 、 , 0 ~ Ⅰ \" 0 , dex 0 b000 \" 、 0 、 ai , 丶 00 、 , appllcations in d000 ” f 「 i ∕ ed finance will have to be as asy to use as iPhone and cheaper than de ing with conventional financial intennediaries.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "exploration",
         "pos": "n.",
         "zh": "探險；踏勘；探測",
@@ -7668,70 +5036,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "By the 1960s sociobiologists were asserting that natural selection, operating throughout the long human prehistory of hunting and gathering, had predisposed males to leadership and exploration and females to crouching around the campfire with the kids.",
         "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "followed",
-        "pos": "adj.",
-        "zh": "跟隨的；服從的",
-        "antonyms": [
-          "precede",
-          "predate"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          113,
-          111,
-          108
-        ],
-        "example": "Other metro counties were not far behind, with Hennepin County 146 crashes, followed by 126 in Carver ( 25 ) County, 88 Anoka Co , 82 in Washington County, 63 in Scott County and 3 8 in Ramsey County, according to numbers 丘 om the Mmnesota Department of Public Safety.",
-        "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "forms",
-        "pos": "n.",
-        "zh": "窗體；表單；表格（form的複數形式）",
-        "antonyms": [
-          "informs"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          115,
-          107
-        ],
-        "example": "Algorithms that rank, filter, or generate language do not eliminate power relations; instead, they reconfigure them in less visible forms.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "gains",
-        "pos": "n.",
-        "zh": "收益；利益；腰槽",
-        "antonyms": [
-          "loss",
-          "lose",
-          "reduce"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          115,
-          111
-        ],
-        "example": "The policy aims to promote sustainable development rather than short-term gains that satisfy quarterly shareholders but deplete natural resources.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -7822,27 +5126,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "playing",
-        "pos": "n.",
-        "zh": "遊戲；玩耍；競技",
-        "antonyms": [
-          "tightness"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          115,
-          113,
-          107
-        ],
-        "example": "But it’s very easy to 40 and carried away, and there are likely to be a lot of children playing.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "restrictions",
         "pos": "n.",
         "zh": "限制；限制條件（restriction的複數形式）",
@@ -7860,25 +5143,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "After years of pandemic restrictions, Japan has experienced a dramatic rebound in international tourism, driven by a weak yen, expanded flight routes, and pent-up global demand.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "temperature",
-        "pos": "n.",
-        "zh": "溫度；發燒；熱度",
-        "antonyms": [],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          111,
-          108,
-          105
-        ],
-        "example": "According to the passage, how do you know when the water is at the right temperature?",
-        "exampleSource": "中正 111年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -8553,28 +5817,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "block",
-        "pos": "n.",
-        "zh": "街區；木塊；石塊",
-        "antonyms": [
-          "unstuff",
-          "free",
-          "remember"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 3,
-        "years": [
-          114,
-          113
-        ],
-        "example": "Which block would the following sentence best fit?",
-        "exampleSource": "中正 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "collectively",
         "pos": "adv.",
         "zh": "集合；聚合性；共同",
@@ -9162,29 +6404,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "lying",
-        "pos": "n.",
-        "zh": "說謊；橫躺的；說謊的",
-        "antonyms": [
-          "stand",
-          "sit",
-          "arise"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 3,
-        "years": [
-          112,
-          111,
-          107
-        ],
-        "example": "Unlike lying, which tends to be between individuals, and fraud, which tends to involve organizations, gaslighting applies in both personal and political contexts.",
-        "exampleSource": "清大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "moderate",
         "pos": "adj.",
         "zh": "適度的；穩健的；中等的",
@@ -9683,74 +6902,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "allow",
-        "pos": "v.",
-        "zh": "允許；同意給予；承認",
-        "antonyms": [
-          "prevent",
-          "forbid",
-          "disallow"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          115,
-          114,
-          112
-        ],
-        "example": "Speaking to investors, Musk suggested Tesla would \"allow\" texting while drivmg, and later replied online that it could be acceptable depending 0 surrounding traffic.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "allowing",
-        "pos": "v.",
-        "zh": "允許（allow的現在分詞）",
-        "antonyms": [
-          "prevent",
-          "forbid",
-          "disallow"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          115,
-          112
-        ],
-        "example": "known as \"fading affect bias\", that is, how the brain retains positive memories while allowing negative ones to",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "allows",
-        "pos": "n.",
-        "zh": "允許",
-        "antonyms": [
-          "prevent",
-          "forbid",
-          "disallow"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          115,
-          112,
-          111
-        ],
-        "example": "This objective approach allows readers to form their own conclusions based on the presented facts.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "approaches",
         "pos": "n.",
         "zh": "處理",
@@ -9904,29 +7055,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "break",
-        "pos": "n.",
-        "zh": "休息；中斷；破裂處",
-        "antonyms": [
-          "repair",
-          "keep",
-          "make"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          112,
-          110,
-          107
-        ],
-        "example": "And they are everywhere Seoul, where halfthe pop ation lives, contains several mountams that an be conquered during a long lunch break.",
-        "exampleSource": "政大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "carefully",
         "pos": "adv.",
         "zh": "小心地；謹慎地",
@@ -9966,52 +7094,6 @@ const VOCAB_DATABASE = {
           113
         ],
         "example": "Although the initial results were promising, the researchers remained cautious, knowing that the small sample size was a caveat to their conclusions.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "closing",
-        "pos": "n.",
-        "zh": "結束；結束的",
-        "antonyms": [
-          "opening",
-          "open",
-          "distant"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          114,
-          112,
-          109
-        ],
-        "example": "Amazon.com stock is within a hair's breadth of closing below its pandemic low.",
-        "exampleSource": "清大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "collected",
-        "pos": "adj.",
-        "zh": "收整合的；鎮定的",
-        "antonyms": [
-          "spread",
-          "uncollected",
-          "ungathered"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          115,
-          112,
-          108
-        ],
-        "example": "As public concern over digital surveillance and data misuse continues to grow, several governments around the world have begun to enact new regulations requiring technology companies to disclose in greater detail how user data are collected, stored, and monetized.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
@@ -10130,26 +7212,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "dangers",
-        "pos": "n.",
-        "zh": "危險( danger的複數形式 ); 可能造成損傷、疼痛等的人或物; 危險因素; 危害",
-        "antonyms": [
-          "safety"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          112,
-          107
-        ],
-        "example": "industries were already greenwashing their products and serves to calm fears about the dangers of air pollution,",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "deliberate",
         "pos": "adj./v.",
         "zh": "【熟詞僻義】蓄意的；審慎的；深思熟慮",
@@ -10235,27 +7297,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "difference",
-        "pos": "n.",
-        "zh": "不同；差異；差分",
-        "antonyms": [
-          "sameness"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          114,
-          112,
-          108
-        ],
-        "example": "What cultural difference does the article highlight about the adoption of all-gender restrooms?",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "discipline",
         "pos": "n.",
         "zh": "訓練；紀律；訓練",
@@ -10277,27 +7318,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "discover",
-        "pos": "v.",
-        "zh": "發現；找到；暴露",
-        "antonyms": [
-          "cover"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          111,
-          107,
-          106
-        ],
-        "example": "When students are faced with the concrete problem of proof by field demonstration, they usually discover that many of the \"important relationships ” they may have cnticized 0ther researchers for failing to demonstrate are very elusive indeed.",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "displayed",
         "pos": "adj.",
         "zh": "顯示的",
@@ -10315,28 +7335,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "We visited the museum, historical artifacts were displayed, to learn about the region's rich past.",
         "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "drop",
-        "pos": "n.",
-        "zh": "滴；微量；落下",
-        "antonyms": [
-          "sharpen",
-          "recuperate"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          114,
-          107,
-          105
-        ],
-        "example": "Under the worst-case scenario, which assumes a one-time 15% drop in prospective students — known as the “demographic cliff” — 80 additional colleges would shut, impacting more than 100,000 students and 20,880 staff members.",
-        "exampleSource": "清大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -10406,27 +7404,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "entered",
-        "pos": "adj.",
-        "zh": "進入的",
-        "antonyms": [
-          "exit"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          112,
-          109,
-          108
-        ],
-        "example": "that entered dictionaries in the late '90s?",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "entertainment",
         "pos": "n.",
         "zh": "娛樂；款待；娛樂表演",
@@ -10473,29 +7450,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "excuse",
-        "pos": "v.",
-        "zh": "原諒；申辯；做為...的託辭",
-        "antonyms": [
-          "blame",
-          "condemn",
-          "punish"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          115,
-          114,
-          112
-        ],
-        "example": "Harry: Excuse me, Professor, I don’t have my goggles today.",
-        "exampleSource": "中正 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "exposure",
         "pos": "n.",
         "zh": "暴露；揭發；揭露",
@@ -10515,28 +7469,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Fitzgerald cautions that Amazon may be paying for the wrong kind of exposure.",
         "exampleSource": "清大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "expressed",
-        "pos": "v.",
-        "zh": "表達( express的過去式和過去分詞 ); （用符號等）表示; 榨; [express oneself]（如在說話、寫作或繪畫中）表達（自己）的意見",
-        "antonyms": [
-          "written",
-          "implicit",
-          "local"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          112,
-          108
-        ],
-        "example": "By the same tOken, 111 citing evidence for the cormptive conseq to the Dahmer-related uences of serialhlller-cenfred na1Tatives, some have pointed Tik T0ks that have sprung up the=show's wake, in which users have apparently expressed sorrow or sympathy for Dahmer or created \"romantic\" edit$of scenes with him.",
-        "exampleSource": "政大 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -10757,28 +7689,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "improving",
-        "pos": "adj.",
-        "zh": "有啟發的；有教育意義的",
-        "antonyms": [
-          "worsen",
-          "falling"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          115,
-          114,
-          112
-        ],
-        "example": "He created the Christopher Reeve Foundation, which iküedlcated to ra1Sing funds for research 0 spinal injury, finding 廿 ea , and improving the quality 0 life for the isabled.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "incidents",
         "pos": "n.",
         "zh": "發生的事( incident的複數形式 ); 小插曲; 敵對行動; 騷亂",
@@ -10839,29 +7749,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Efforts are underway to protect and preserve the reef, including regulations on fishing, restrictions on coastal development, and initiatives to reduce pollution.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "invention",
-        "pos": "n.",
-        "zh": "發明；創作能力；虛構的故事",
-        "antonyms": [
-          "imitation",
-          "copy",
-          "discovery"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          112,
-          108,
-          105
-        ],
-        "example": "In fact, much of our genetic legacy of sex differences has already been rendered moot by that uniquely human invention: technology.",
-        "exampleSource": "台大 108年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -10932,48 +7819,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "meet",
-        "pos": "n.",
-        "zh": "會；集會；適宜的",
-        "antonyms": [
-          "diverge",
-          "unjust"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          114,
-          112
-        ],
-        "example": "technically correct, the bottles could take up to 1,000 years to disintegrate in landfills, which did not meet local",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "minds",
-        "pos": "n.",
-        "zh": "思想；主意（mind的複數）",
-        "antonyms": [
-          "forget"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          112,
-          110,
-          109
-        ],
-        "example": "(excerpt from Smarter Than You Think: How Technology is Changing Our Minds for the Better",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "misconceptions",
         "pos": "n.",
         "zh": "誤解; 錯覺; 誤解；錯誤想法；錯誤印象( misconception的複數形式 )",
@@ -11040,51 +7885,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "pioneering",
-        "pos": "adj.",
-        "zh": "-1；首創的；先驅的",
-        "antonyms": [
-          "imitative",
-          "conventional",
-          "traditional"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          114,
-          113,
-          110
-        ],
-        "example": "Drivers under the influence of alcohol or drugs could be caught by a pioneering AI camera which is being tested by Devon and Cornwall in England.",
-        "exampleSource": "中正 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "pleasant",
-        "pos": "adj.",
-        "zh": "愉快的；可愛的；活潑的",
-        "antonyms": [
-          "unpleasant",
-          "nasty"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          114,
-          111,
-          107
-        ],
-        "example": "To be whole of limb is, I know from experience, infinitely more pleasant and useful than to be crippled; and if that knowledge leaves me open to bitterness at my loss, the physical 22 I once enjoyed (though I did not enjoy it half enough) is well worth the occasional stab of regret.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "popularity",
         "pos": "n.",
         "zh": "名聲；受大眾歡迎；流行",
@@ -11123,27 +7923,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "27 · What may you d in a prescription section?",
         "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "pressing",
-        "pos": "adj.",
-        "zh": "緊迫的；迫切的；熱切的",
-        "antonyms": [
-          "beseeching"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          114,
-          113,
-          107
-        ],
-        "example": "These critics question whether the practice of 'cancelling' really succeeds in addressing very real, structural, and pressing issues of social injustice.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -11450,74 +8229,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "returned",
-        "pos": "adj.",
-        "zh": "被送回的；歸來的；已回來的",
-        "antonyms": [
-          "departed",
-          "kept",
-          "retained"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          113,
-          112,
-          111
-        ],
-        "example": "But if nostalgia saved the pumpkin's reputation, the crop returned the favor.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "rising",
-        "pos": "n.",
-        "zh": "上升；造反；叛亂",
-        "antonyms": [
-          "fall",
-          "wane",
-          "set"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          114,
-          112
-        ],
-        "example": "Rising sea temperatures, in particular, have caused widespread coral bleaching, which weakens the reef and makes it more vulnerable to disease.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "rush",
-        "pos": "n.",
-        "zh": "匆促；衝進；急流",
-        "antonyms": [
-          "linger",
-          "delay",
-          "reserved"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          115,
-          113,
-          110
-        ],
-        "example": "innovation.' The phrase sound \"Universities rush to promlse 'AI literac e way C anies promrse ut it 0ften means nothing beyon 'try a few to ls.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "scattered",
         "pos": "adj.",
         "zh": "分散的；零星的",
@@ -11652,52 +8363,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "spreading",
-        "pos": "n.",
-        "zh": "攤開；塗布；套期圖利",
-        "antonyms": [
-          "gather",
-          "fold",
-          "concentrated"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          114,
-          111,
-          105
-        ],
-        "example": "From Taiwan, Austronesian-speaking populations migrated southward, spreading their languages and cultures to the Philippines, Indonesia, and beyond.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "straight",
-        "pos": "n.",
-        "zh": "直線；直；直的",
-        "antonyms": [
-          "discontinuous",
-          "crooked",
-          "curly"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          113,
-          112,
-          111
-        ],
-        "example": "It's not just that he–and I use the term he here, because that's how Jibo refers to himself–looks like something straight out of a Pixar movie, with a big, round head and a face that uses animated icons to convey emotion.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "suggested",
         "pos": "adj.",
         "zh": "建議的；暗示的",
@@ -11741,28 +8406,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "supplies",
-        "pos": "n.",
-        "zh": "供應品；日用必需品；生活用品",
-        "antonyms": [
-          "demand",
-          "recall"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          113,
-          108,
-          106
-        ],
-        "example": "In summer, picnic supplies might stand in the busy front section of the store, while in November and December, holiday decorations occupy that space.",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "tackle",
         "pos": "v.",
         "zh": "著手處理；應對（難題）",
@@ -11780,29 +8423,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "so what's a better way to tackle that aim?",
         "exampleSource": "政大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "taking",
-        "pos": "n.",
-        "zh": "取得；捕獲；進款",
-        "antonyms": [
-          "give",
-          "refuse",
-          "obviate"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          111,
-          106,
-          105
-        ],
-        "example": "Instead of position-taking, they see their task as becoming more informed themselves, as well as offering their readers deeper engagement with a topic.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -11973,27 +8593,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "(A) weigh in (B) ing begu hen several-frarticipants aised objections.",
         "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "worries",
-        "pos": "n.",
-        "zh": "憂慮；擔心；煩惱",
-        "antonyms": [
-          "reassure"
-        ],
-        "examCount": 3,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          112,
-          107,
-          105
-        ],
-        "example": "“We are how we read.” Wolf worries that the style of reading promoted by the Net, a style that puts “efficiency” and “immediacy” above all else, may be weakening our capacity for the kind of deep reading that emerged when an earlier technology, the printing press, made long and complex works of prose commonplace.",
-        "exampleSource": "台大 107年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -12523,28 +9122,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "raise",
-        "pos": "n.",
-        "zh": "上升；高地；增高",
-        "antonyms": [
-          "descent",
-          "lower",
-          "level"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 3,
-        "years": [
-          111,
-          110
-        ],
-        "example": "Under attack, pangolins roll into a ball and raise their tough scales.",
-        "exampleSource": "中正 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "replicated",
         "pos": "v.",
         "zh": "複製( replicate的過去式和過去分詞 ); 重複; 再造; 再生",
@@ -12832,26 +9409,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "handle",
-        "pos": "n.",
-        "zh": "柄；把手；把柄",
-        "antonyms": [
-          "unmanageable"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          115,
-          107
-        ],
-        "example": "The structure of the relationship suggests Amazon would primarily handle training workloads, the compute-intensive process of building new models.",
-        "exampleSource": "清大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "indicated",
         "pos": "adj.",
         "zh": "表明的; 指示的；標示( indicate的過去式和過去分詞 ); 指示; 象徵; 表明或暗示…的可能性",
@@ -12892,24 +9449,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "laboratory",
-        "pos": "n.",
-        "zh": "實驗室；研究室；化工廠",
-        "antonyms": [],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          112,
-          107
-        ],
-        "example": "Some linguists believe that we can best (31) how language is processed by laboratory experiments.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "marsh",
         "pos": "n.",
         "zh": "沼澤；溼地；沼澤的",
@@ -12946,26 +9485,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The lecture emphasized the importance of critical thinking in an age of information overload, where the sheer volume of digital content can make it difficult to distinguish fact from fiction.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "positions",
-        "pos": "n.",
-        "zh": "定位；位置（position的複數）",
-        "antonyms": [
-          "impositions"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          113,
-          110
-        ],
-        "example": "People take opposing positions about something and then each proceeds to try to convince the other(s) that they are right.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -14762,28 +11281,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "lively",
-        "pos": "adj.",
-        "zh": "活潑的；鮮明的；生動的",
-        "antonyms": [
-          "dull",
-          "spiritless",
-          "lethargic"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 2,
-        "years": [
-          114,
-          108
-        ],
-        "example": "A lively discussion.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "high"
-      },
-      {
         "word": "lush",
         "pos": "adj.",
         "zh": "蒼翠繁茂的；多青草的；豐富的",
@@ -15116,26 +11613,6 @@ const VOCAB_DATABASE = {
           106
         ],
         "example": "They took possession of the ball on their own goal line.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "high"
-      },
-      {
-        "word": "praise",
-        "pos": "n.",
-        "zh": "讚美；稱讚；崇拜",
-        "antonyms": [
-          "criticize"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 2,
-        "totalCount": 2,
-        "years": [
-          113,
-          112
-        ],
-        "example": "He always appreciated praise for his work.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "high"
@@ -16090,46 +12567,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "acting",
-        "pos": "n.",
-        "zh": "演戲；裝腔作勢；代理的",
-        "antonyms": [
-          "refrain",
-          "permanent"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          112
-        ],
-        "example": "Despite being seriousl injured, Reeve didn't let this challenge stan in his way.' He made every e 仠 0 to lead a norm li , He eve resumed acting and started directing.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "acts",
-        "pos": "abbr.",
-        "zh": "聲控遙測系統（Acoustic Control and Telemetry System）；聲控制與遙測系統（Acoustic Control and Telemetry System）",
-        "antonyms": [
-          "refrain"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111
-        ],
-        "example": "1 · Whereas there are recent reports of declines in movie violence and fewer portrayals ofviolence as media poltraits of crime oreatly overemphasize individual acts of violence.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "adapt",
         "pos": "v.",
         "zh": "使適應；改編；適應",
@@ -16297,24 +12734,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "amounts",
-        "pos": "n.",
-        "zh": "數量；總額（amount的複數）",
-        "antonyms": [],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          113
-        ],
-        "example": "In one recent study in the journal Nature, for example, researchers examined long-term restoration efforts in northern India, a country that has invested huge amounts of money into planting over the last 50 years.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "ancestor",
         "pos": "n.",
         "zh": "祖先；祖宗",
@@ -16441,26 +12860,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "arrived",
-        "pos": "v.",
-        "zh": "抵達；抵港（arrive的過去式）；已到達的",
-        "antonyms": [
-          "leave"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          110
-        ],
-        "example": "22 · The police that the car had been stolen when they arrived at the scene.",
-        "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "assured",
         "pos": "adj.",
         "zh": "確定的；自信的；被保險人",
@@ -16479,46 +12878,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "At the negotiatio table GrOl 'kO was very witty, friendly, and even charming; however he CO ld alSO be an lron-wil)geuaegotlator, if necessa .It is probably this iron will that assured his survival as a ma or,political figure in Russia.",
         "exampleSource": "政大 109年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "attack",
-        "pos": "n.",
-        "zh": "攻擊；抨擊；攻擊",
-        "antonyms": [
-          "defend"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111,
-          110
-        ],
-        "example": "Under attack, pangolins roll into a ball and raise their tough scales.",
-        "exampleSource": "中正 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "attacked",
-        "pos": "v.",
-        "zh": "攻擊；侵害（attack的過去分詞）",
-        "antonyms": [
-          "defend"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          113
-        ],
-        "example": "As such, he's being attacked from a variety of angles...",
-        "exampleSource": "清大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -16605,46 +12964,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "She is bald with a silver back.",
         "exampleSource": "中正 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "balls",
-        "pos": "n.",
-        "zh": "胡說八道",
-        "antonyms": [
-          "truth",
-          "sense",
-          "wisdom"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          107
-        ],
-        "example": "I also enjoyed dancing: I 24 through countless dim hours in the arms of one man or another under the scattered shot of light from mirrored balls, and 25 through countless more as Tab Hunter and Johnny Mathis gave way to the Rolling Stones, Credence Clearwater Revival, Cream.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "beach",
-        "pos": "n.",
-        "zh": "海灘；beached；beaching",
-        "antonyms": [],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          106
-        ],
-        "example": "Woman: I am thinking about going to the beach over the weekend.",
-        "exampleSource": "中正 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -16774,28 +13093,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "carrying",
-        "pos": "v.",
-        "zh": "運載",
-        "antonyms": [
-          "nonconductive",
-          "insulator",
-          "inexpressible"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          108
-        ],
-        "example": "The RoboDog is the size of adult Labrador and is powerful enough to ralse itself from the ground carrying five-year old child.",
-        "exampleSource": "政大 108年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "casual",
         "pos": "adj.",
         "zh": "偶然的；不經意的；便裝的",
@@ -16814,27 +13111,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "(A) subtle (B) casual (C) random ( Ⅰ ) ) excessive 3 · Several assumptions underlying the stud raisin concerns bout the validity of its remam conclusions.",
         "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "catching",
-        "pos": "adj.",
-        "zh": "易傳染的；有魅力的；吸引人的",
-        "antonyms": [
-          "unhitch",
-          "noninfectious"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          107,
-          105
-        ],
-        "example": "Like the original game, it’s all about catching and battling Pokemon, although things work a little bit differently.",
-        "exampleSource": "台大 107年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -17059,25 +13335,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "They may not match Nvidia’s latest offerings on raw performance, but they’re available and might even be preferable in “commercial contexts,” Sag said.",
         "exampleSource": "清大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "compares",
-        "pos": "v.",
-        "zh": "比較；對照( compare的第三人稱單數 ); 把…比做; 比喻; 比擬（常與 to連用）",
-        "antonyms": [
-          "incomparable"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112
-        ],
-        "example": "That compares with a 5% year-over-year rise in October.",
-        "exampleSource": "清大 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -17741,7 +13998,7 @@ const VOCAB_DATABASE = {
         "example": "Ⅰ 11 an auction, we can define the property rights using the default conditions on the platfon-n.",
         "exampleSource": "政大 111年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "delightful",
@@ -17761,7 +14018,7 @@ const VOCAB_DATABASE = {
         "example": "NevertheIess, the true essence of Pop Rocks ies in the simple oy of consuming them straight from the bag, p ing sensation Ⅰ ou 1 · 0 elaborate recipes or concerns about urban legends are nJOYing the delightful po eeded to relish this treat lly.",
         "exampleSource": "政大 113年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "democracy",
@@ -17781,27 +14038,7 @@ const VOCAB_DATABASE = {
         "example": "It’s an oligarchy with a Silicon Valley twist, and it’s reshaping democracy in real time.",
         "exampleSource": "清大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "difficulties",
-        "pos": "n.",
-        "zh": "困難( difficulty的名詞複數 ); 難度; 難事; 麻煩",
-        "antonyms": [
-          "ease"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          105
-        ],
-        "example": "But all of us have difficulties with communicating and interacting with other people.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "discourage",
@@ -17821,7 +14058,7 @@ const VOCAB_DATABASE = {
         "example": "discourage public transit use normalize routine phone distractron pressure regulators to ease oversight and accelerate market approval deflect corporate accountability and reassign blame to software engineers 1 15 34 · 35 · Why d0 critics question Tesla's safety claims?",
         "exampleSource": "政大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "discovery",
@@ -17841,7 +14078,7 @@ const VOCAB_DATABASE = {
         "example": "Many of the pioneers in the field of X-ray crystallography—which involves three-dimensional visualization and heavy doses of math—were female, including biophysicist Rosalyn Franklin, whose work was indispensable to the discovery of the double-helical structure of DNA.",
         "exampleSource": "台大 108年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "discrete",
@@ -17861,7 +14098,7 @@ const VOCAB_DATABASE = {
         "example": "In its urge to weave discrete experiences into a desirable narrative, the memory will edit and elide, embellish and deceive.",
         "exampleSource": "政大 111年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "disliked",
@@ -17883,7 +14120,7 @@ const VOCAB_DATABASE = {
         "example": "The press generally disliked Gromyk0, Om som • 一 fthem called \"Stoneface.",
         "exampleSource": "政大 109年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "dismissed",
@@ -17904,7 +14141,7 @@ const VOCAB_DATABASE = {
         "example": "Patients who have felt that their symptoms were inappropriately dismissed as minor or primarily psychological by doctors are using the term \"medical gaslighting\" to describe their experiences and sharing their stories.",
         "exampleSource": "清大 112年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "distinctions",
@@ -17926,28 +14163,7 @@ const VOCAB_DATABASE = {
         "example": "8 · The philosopher criticized the key distinctions.",
         "exampleSource": "政大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "divide",
-        "pos": "v.",
-        "zh": "分開；分配；分裂",
-        "antonyms": [
-          "unite",
-          "multiply"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          111
-        ],
-        "example": "Passage Ⅱ Few recent cu 辽 works have shown the divide between critics and audiences quite 1 e this year s awkwardly-titled Netflix series Dahmer—Monster: , Dahmer Story.",
-        "exampleSource": "政大 112年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "domesticated",
@@ -17968,29 +14184,7 @@ const VOCAB_DATABASE = {
         "example": "Words for domesticated animals, agricultural practices, and seafaring tools are commonly reconstructed, offering insights into the lifestyles and innovations of early Austronesian speakers.",
         "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "drawn",
-        "pos": "adj.",
-        "zh": "拔出的；draw的過去分詞",
-        "antonyms": [
-          "push",
-          "deposit",
-          "repel"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          111
-        ],
-        "example": "Looking at the billionaire-funded civilian flights thus far—not just Inspiration4 but also the recent flights of Jeff Bezos and Richard Branson—one notes that the crews have been drawn largely from a demographic that faces few barriers: wealthy, able-bodied, cisgender white men.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "eliminated",
@@ -18010,7 +14204,7 @@ const VOCAB_DATABASE = {
         "example": "To some, it's a pest to be eliminated.",
         "exampleSource": "中正 108年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "embarrassment",
@@ -18029,7 +14223,7 @@ const VOCAB_DATABASE = {
         "example": "But rather than 100 ng at tears with a predetermined belief in their value, or away 丘 om them embarrassment or disgust, it can be clarifying to 100k through, intO or 0 nd tears, to trace the small and large pattems that they create and reveal.",
         "exampleSource": "政大 113年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "emblems",
@@ -18046,7 +14240,7 @@ const VOCAB_DATABASE = {
         "example": "Kangaroos are among the world's most iconic species—the bounding emblems of the country's unique biodiversity.",
         "exampleSource": "中正 108年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "empathy",
@@ -18068,7 +14262,7 @@ const VOCAB_DATABASE = {
         "example": "Most of us have the sense that reading is good for us—like getting enough sleep or eating more vegetables• And it's h sho s that readmg benefits mental healtf, gives us more empathy for others, mitigates absolutely tme.",
         "exampleSource": "政大 114年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "employment",
@@ -18088,7 +14282,7 @@ const VOCAB_DATABASE = {
         "example": "“Even ignoring the potential negative effects due to reduced training capacity in a county that loses a college, the immediate employment effects as a share of the labor force might be large,” the researchers wrote.",
         "exampleSource": "清大 114年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "enable",
@@ -18108,27 +14302,7 @@ const VOCAB_DATABASE = {
         "example": "Both techniques enable companies to develop talents who can react faster to external challenges.",
         "exampleSource": "中正 112年",
         "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "enemy",
-        "pos": "n.",
-        "zh": "敵人；仇敵；敵軍",
-        "antonyms": [
-          "friend"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          107
-        ],
-        "example": "However, opponents of a ban have countered that autonomous weapons might be able to more precisely target the enemy and avoid civilians better than humans can, just as self-driving cars might someday make roads safer.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "enhancing",
@@ -18150,7 +14324,7 @@ const VOCAB_DATABASE = {
         "example": "Closing the gap in data is crucial for enhancing response efforts in at-risk communities.",
         "exampleSource": "中正 114年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "enlisted",
@@ -18170,7 +14344,7 @@ const VOCAB_DATABASE = {
         "example": "It has enlisted support from allies in Europe and Asia as it restricts sales of the most advanced chips and manufacturing equipment to its geopolitical rival.",
         "exampleSource": "清大 114年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "epitome",
@@ -18192,7 +14366,7 @@ const VOCAB_DATABASE = {
         "example": "Einstein, the epitome of a genius, clearly had curiosity, character and determination.",
         "exampleSource": "政大 107年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "exacerbate",
@@ -18212,7 +14386,7 @@ const VOCAB_DATABASE = {
         "example": "In addition, the proliferation of AI technologies can exacerbate existing inequalities, as access to advanced AI tools often depends on financial and technical resources that are unevenly distributed.",
         "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "exceed",
@@ -18234,7 +14408,7 @@ const VOCAB_DATABASE = {
         "example": "These figures far exceed comparable statistics for other industrialized countries.",
         "exampleSource": "中正 108年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "excess",
@@ -18254,7 +14428,7 @@ const VOCAB_DATABASE = {
         "example": "There is real demand, real revenue, and real scarcity—alongside very real excess.",
         "exampleSource": "清大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "exclusive",
@@ -18276,7 +14450,7 @@ const VOCAB_DATABASE = {
         "example": "With a house, car or company stock, your title brings proof of ownership, the right to exclusive use, the ability to charge for its use by others and the right to receive the proceeds of a sale.",
         "exampleSource": "政大 111年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "expand",
@@ -18296,7 +14470,7 @@ const VOCAB_DATABASE = {
         "example": "Rather, advertising is intended to expand the pool of desires, awakening wants that would 34 otherwise— or, as critics say, manufacturing wants that would not otherwise exist.",
         "exampleSource": "台大 107年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "expansion",
@@ -18315,7 +14489,7 @@ const VOCAB_DATABASE = {
         "example": "Excavations have uncovered pottery styles, seafaring technology, and agricultural tools consistent with Austronesian expansion patterns.",
         "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "explore",
@@ -18335,7 +14509,7 @@ const VOCAB_DATABASE = {
         "example": "More research will be needed to explore whether YO-YO dieting has impact on long-term health.",
         "exampleSource": "政大 108年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "fabric",
@@ -18353,29 +14527,7 @@ const VOCAB_DATABASE = {
         "example": "14 · There is a growlng discus io about clrmate change and other ( , ) environmental (B) ho zo 址 (C) judgemental ) digital fabric · Other parts are poisonous.",
         "exampleSource": "政大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "failing",
-        "pos": "n.",
-        "zh": "失敗；缺點；如果沒有...",
-        "antonyms": [
-          "passing",
-          "succeed",
-          "manage"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          106
-        ],
-        "example": "When students are faced with the concrete problem of proof by field demonstration, they usually discover that many of the \"important relationships ” they may have cnticized 0ther researchers for failing to demonstrate are very elusive indeed.",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "fatal",
@@ -18397,7 +14549,7 @@ const VOCAB_DATABASE = {
         "example": "This drains the corals of their color and is fatal unless conditions are reversed in a reasonably short time.",
         "exampleSource": "台大 107年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "feasibility",
@@ -18417,7 +14569,7 @@ const VOCAB_DATABASE = {
         "example": "There are glimmers of hope: in the past year, the European Space Agency (ESA) took a step in that direction by issuing an open call for people with disabilities to participate in the Parastronaut Feasibility Project, an effort to study the potential inclusion of people with physical disabilities in astronaut selection.",
         "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "festive",
@@ -18437,45 +14589,7 @@ const VOCAB_DATABASE = {
         "example": "A few dozen wings and thighs from Popeyes or a Chick-fil-A nugget tray make for a festive dinner-party centerpiece.",
         "exampleSource": "台大 108年",
         "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "fields",
-        "pos": "n.",
-        "zh": "域；欄位；場設定（field複數形式）",
-        "antonyms": [
-          "infields"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111,
-          107
-        ],
-        "example": "Reading comprehension ()0 % ) Passage 1 the news stories talked of ly woman to wi the Fields Medal 一 = the mathematical eqwvalent of a Nobel prize 一 and her as a genius.",
-        "exampleSource": "政大 107年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "fishing",
-        "pos": "n.",
-        "zh": "釣魚；魚業；釣魚的",
-        "antonyms": [],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          113
-        ],
-        "example": "Efforts are underway to protect and preserve the reef, including regulations on fishing, restrictions on coastal development, and initiatives to reduce pollution.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "flexibility",
@@ -18496,7 +14610,7 @@ const VOCAB_DATABASE = {
         "example": "But this kind of flexibility is not cheaply available to consumers and small firms.",
         "exampleSource": "政大 111年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "flocked",
@@ -18518,7 +14632,7 @@ const VOCAB_DATABASE = {
         "example": "(Hence the nursery rhyme \"Peter, Peter, Pumpkin Eater,\" about a man who can't read or spell.) Things began to change when Americans flocked to cities in the mid-19th century.",
         "exampleSource": "台大 111年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "fluctuating",
@@ -18537,7 +14651,7 @@ const VOCAB_DATABASE = {
         "example": "Thoug eating right over the long-terrn +educe the risk of cardiovascular les a out hOW a fluctuating-dietar lan impacts our heart health.",
         "exampleSource": "政大 108年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "fluent",
@@ -18558,7 +14672,7 @@ const VOCAB_DATABASE = {
         "example": "One major concern is the phenomenon known as \"hallucination,\" in which AI systems generate responses that appear fluent and authoritative but are factually incorrect.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "flush",
@@ -18578,28 +14692,7 @@ const VOCAB_DATABASE = {
         "example": "The human body produces three kinds: basal, which form oily layer over the eyeball to keep it 丘 om drying out; reflex, which appear when eye is bothered by cutung omons or a speck of dust and needs to flush the irritant away; and psychogenic, which are shed for emotional reasons.",
         "exampleSource": "政大 113年",
         "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "forget",
-        "pos": "v.",
-        "zh": "忘記；忽略；忘",
-        "antonyms": [
-          "remember",
-          "mind"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          106
-        ],
-        "example": "As time goes by, people may gradually forget an 01d",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "frantic",
@@ -18620,29 +14713,7 @@ const VOCAB_DATABASE = {
         "example": "Sag sees the deal less as financial maneuvering and more as part of OpenAI’s frantic hunt for computing power.",
         "exampleSource": "清大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "gained",
-        "pos": "v.",
-        "zh": "增進；獲得；得到（gain的過去式）",
-        "antonyms": [
-          "lose",
-          "reduce",
-          "loss"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111,
-          110
-        ],
-        "example": "[3] After the Second World War, most of these colonies gained their independence, but many have turned into politically somewhat unstable countries.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "geologists",
@@ -18660,28 +14731,7 @@ const VOCAB_DATABASE = {
         "example": "Geologists examine 29 of rock called \"strata\", which tell a story of changes to the functioning of Earth's surface and near-surface processes, be these oceanic, biological, terrestrial, riverine, atmospheric, tectonic or chemical.",
         "exampleSource": "台大 107年",
         "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "giving",
-        "pos": "n.",
-        "zh": "禮物；給予物；給予物",
-        "antonyms": [
-          "take",
-          "starve",
-          "stingy"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          107
-        ],
-        "example": "〔 oa y , there• environmental implicat 04s of ZOOS• ore el g than previously study after study as shown that many animal spec 】 es are far smarter an understood, giving new lnsights int0 how they may suffer from anxiety and depression when they are removed om nature.",
-        "exampleSource": "政大 107年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "glorification",
@@ -18701,7 +14751,7 @@ const VOCAB_DATABASE = {
         "example": "Without doubt, the conversation ound it lends itself to a wider discussion about the whOle nature of what we watch, or should watch, when it comes to true-crime drama and beyond, First of all, it ralses the question of focus: is giung a serial killer a narrative pla 01 in itself act of mythologising and glorification?",
         "exampleSource": "政大 112年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "harmony",
@@ -18721,7 +14771,7 @@ const VOCAB_DATABASE = {
         "example": "the past, he says, climbing mountains was about finding harmony with nature and reflecting 0 \"It's not about ge!!jpg up-i0 the top and winning but about 100king up to the top thinking our own short-comings.",
         "exampleSource": "政大 110年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "harvest",
@@ -18743,7 +14793,7 @@ const VOCAB_DATABASE = {
         "example": "Pumpkin pie is iconic Thanksgiving dish, and a symbol Ofthe struggle to through the harvest holiday.",
         "exampleSource": "政大 107年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "hazards",
@@ -18765,7 +14815,7 @@ const VOCAB_DATABASE = {
         "example": "Additionally, AI translation services allow authorities to quickly translate weather warnings into multiple languages within minutes, keeping residents informed about natural hazards.",
         "exampleSource": "中正 114年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "heritage",
@@ -18783,7 +14833,7 @@ const VOCAB_DATABASE = {
         "example": "Language documentation and revitalization efforts are being carried out in various regions to preserve this rich linguistic heritage.",
         "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "highlighted",
@@ -18803,7 +14853,7 @@ const VOCAB_DATABASE = {
         "example": "Two sentences are highlighted in the text.",
         "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "ignore",
@@ -18824,7 +14874,7 @@ const VOCAB_DATABASE = {
         "example": "Why do the media tend to get excited when scientists find an area of difference, and ignore the many reputable studies that come up with no differences at all?",
         "exampleSource": "台大 108年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "illustrative",
@@ -18845,7 +14895,7 @@ const VOCAB_DATABASE = {
         "example": "This word list provides excellent illustrative sentences for each word; it cannot, however,",
         "exampleSource": "台大 110年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "impaired",
@@ -18866,7 +14916,7 @@ const VOCAB_DATABASE = {
         "example": "of sleep, the majority of individuals expenence impaired functiomng.",
         "exampleSource": "政大 113年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "imperfect",
@@ -18887,7 +14937,7 @@ const VOCAB_DATABASE = {
         "example": "(B) In response, some shops now sell imperfect food at a lower price.",
         "exampleSource": "中正 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "implementation",
@@ -18909,7 +14959,7 @@ const VOCAB_DATABASE = {
         "example": "Critics worry that such restrooms could lead to misuse or make certain users uncomfortable, though studies have shown no increase in safety issues related to their implementation.",
         "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "inception",
@@ -18931,7 +14981,7 @@ const VOCAB_DATABASE = {
         "example": "worst performance since the index's inception in 1976.",
         "exampleSource": "清大 112年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "incessant",
@@ -18951,7 +15001,7 @@ const VOCAB_DATABASE = {
         "example": "This is something that's hard to grasp for professionals whose jobs require incessant",
         "exampleSource": "台大 110年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "indicating",
@@ -18971,7 +15021,7 @@ const VOCAB_DATABASE = {
         "example": "The data suggest a clear correlation between education level and health outcomes, indicating that individuals with higher degrees often have better access to preventative care.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "indirect",
@@ -18993,7 +15043,7 @@ const VOCAB_DATABASE = {
         "example": "They then find indirect ways to show how they really feel.",
         "exampleSource": "政大 111年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "infection",
@@ -19013,7 +15063,7 @@ const VOCAB_DATABASE = {
         "example": "Some models have ssumed that China an infection fatality ratio very S1milar to Hong Kong's the early stages of its outbreak.",
         "exampleSource": "政大 112年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "infer",
@@ -19033,7 +15083,7 @@ const VOCAB_DATABASE = {
         "example": "32 · We can infer om the passage that—",
         "exampleSource": "政大 109年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "initiative",
@@ -19053,7 +15103,7 @@ const VOCAB_DATABASE = {
         "example": "Gray wolves are coming home in the southern Rocky Mountains after the approval of a ballot initiative in Colorado.",
         "exampleSource": "中正 110年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "intelligent",
@@ -19075,7 +15125,7 @@ const VOCAB_DATABASE = {
         "example": "On top of that, research is clear that brains are malleable, new neural pathways can be forged, and IQ (intelligent quotient) isn't fixed.",
         "exampleSource": "政大 107年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "investigate",
@@ -19097,7 +15147,7 @@ const VOCAB_DATABASE = {
         "example": "roblems, we know much A research team fro m urdue Universit m the_y S set out 0 nvestigate the effect of fluctuating fOOd labits on markers of cardiovascular diseas TO investigate 丶 the scientlsts inspected data om tWO previous studies intO dietary interventions c rried out by th same group ofresearchers a Purdue Univ rsity.",
         "exampleSource": "政大 108年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "isolated",
@@ -19118,7 +15168,7 @@ const VOCAB_DATABASE = {
         "example": "While AI tools offer the potential for personalized learning, they may also create a more isolated learning experience, as students might interact more with virtual assistants than with their peers and teachers.",
         "exampleSource": "中正 114年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "isolation",
@@ -19140,7 +15190,7 @@ const VOCAB_DATABASE = {
         "example": "Social isolation, especially in older adults, can lead to a number of physical and mental disorders.",
         "exampleSource": "中正 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "layers",
@@ -19158,7 +15208,7 @@ const VOCAB_DATABASE = {
         "example": "They consist of five layers, including a fluid channel, a silicone-based elastomeric tube to contain the fluid, and a soft sensor that uses electrical resistance to detect how much the fibers are being stretched.",
         "exampleSource": "清大 113年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "maintain",
@@ -19180,7 +15230,7 @@ const VOCAB_DATABASE = {
         "example": "The correct answer must maintain the original meaning without altering the sentence's logical or grammatical structure.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "mandatory",
@@ -19200,49 +15250,7 @@ const VOCAB_DATABASE = {
         "example": "Strong verbal and written communication skills are mandatory.",
         "exampleSource": "台大 111年",
         "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "marched",
-        "pos": "v.",
-        "zh": "（堅定地向某地）前進( march的過去式和過去分詞 ); 進軍; 進展; 遊行示威（或抗議）",
-        "antonyms": [
-          "halted",
-          "retreated",
-          "stopped"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          108,
-          107
-        ],
-        "example": "I pushed baby carriages, changed tires in the rain, marched for peace.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "marks",
-        "pos": "n.",
-        "zh": "標記；記號；嘜頭",
-        "antonyms": [
-          "ignore"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          107
-        ],
-        "example": "Constanza PrietO, Latin American director at the Earth Law ℃ ente , hO was part of the campaign, said: \"This ordinance marks a turnin 01nt in 0 relafionshlp wit nature: it make stingless bees viSIble, recogmzes hem as rights-beanng subjects and afflflllS eir essential role in reserving e systems.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "mediocre",
@@ -19264,7 +15272,7 @@ const VOCAB_DATABASE = {
         "example": "usual high prices, long lines, occasional rudeness, and mediocre food.",
         "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "meticulous",
@@ -19285,7 +15293,7 @@ const VOCAB_DATABASE = {
         "example": "(A) juåcious (B) meticulous 2 · 3 · 4 · 5 · 6 · 7 · The professor s explanation was so",
         "exampleSource": "政大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "modernity",
@@ -19305,7 +15313,7 @@ const VOCAB_DATABASE = {
         "example": "For Erlanger and Ortega Govela, who speculate with more brevity, the garage is a latter-day arcade, a symbol of modernity—or maybe postmodernity.",
         "exampleSource": "台大 108年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "mutate",
@@ -19326,49 +15334,7 @@ const VOCAB_DATABASE = {
         "example": "The general lack of clarity has led to worries that the size ofthe outbreak could create more opportunities for the virus circulatm through China 1 orted verslons of Omicron—to mutate into a more dangerous vanant.",
         "exampleSource": "政大 112年",
         "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "name",
-        "pos": "n.",
-        "zh": "名字；名稱；姓名",
-        "antonyms": [
-          "elective",
-          "unidentifiable"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          108
-        ],
-        "example": "In the '60s and '70s, before we had a name for this phenomenon, the chemical, automobile, and energy",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "necessary",
-        "pos": "adj.",
-        "zh": "必要的；必然的；必需的",
-        "antonyms": [
-          "inessential",
-          "unnecessary",
-          "evitable"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111
-        ],
-        "example": "3 生 Why is it necessary for the authors to refer to theHong Kong study an the survival of our species?",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "niceties",
@@ -19390,7 +15356,7 @@ const VOCAB_DATABASE = {
         "example": "But the more the term is used, the more confusion 27 , at least for those not familiar with the niceties of the underpinning science.",
         "exampleSource": "台大 107年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "notable",
@@ -19411,7 +15377,7 @@ const VOCAB_DATABASE = {
         "example": "Accordmg to the passage, what makes op ROCks a notable candy ·",
         "exampleSource": "政大 113年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "notions",
@@ -19433,7 +15399,7 @@ const VOCAB_DATABASE = {
         "example": "考 試 目 英 文 考 試 時 問 2 月 2 日 ( 五 ) 第 2 節 in public debates over contending notions of 22.",
         "exampleSource": "政大 107年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "obscured",
@@ -19455,7 +15421,7 @@ const VOCAB_DATABASE = {
         "example": "30 · 丆 hy does the author says, 'The obscured the piles Q 丆 o “",
         "exampleSource": "政大 111年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "obsessive",
@@ -19475,7 +15441,7 @@ const VOCAB_DATABASE = {
         "example": "According to two veteran industry watchers—Charles Fitzgerald, a cloud infrastructure investor, former Microsoft employee, and self-described “capex obsessive,” and Anshel Sag, a principal analyst at Moor Insights & Strategy—the Amazon talks look less like a partnership and more like a framework.",
         "exampleSource": "清大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "occasions",
@@ -19825,28 +15791,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "player",
-        "pos": "n.",
-        "zh": "競賽者；上場隊員；遊戲者",
-        "antonyms": [
-          "spectator",
-          "observer",
-          "bystander"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          107
-        ],
-        "example": "Despite being the world’s largest cloud provider, Amazon has struggled to position itself as a first-tier player in generative AI.",
-        "exampleSource": "清大 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "poisonous",
         "pos": "adj.",
         "zh": "有毒的；惡毒的；討厭的",
@@ -19904,26 +15848,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "■ (C) The mistaken belief and self-defense posture make pangolins the most heavily trafficked mammal in the world.",
         "exampleSource": "中正 110年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "pouring",
-        "pos": "v.",
-        "zh": "澆鑄；澆注",
-        "antonyms": [
-          "standing"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111,
-          107
-        ],
-        "example": "Grammar ( 20 % ) 16 · It's pouring rain outsid , Ⅰ canit lmagine Tim going (D) gone",
-        "exampleSource": "政大 111年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -19986,28 +15910,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "This shift in strategy prioritizes the health of the ecosystem for future generations over immediate financial profit.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "prized",
-        "pos": "adj.",
-        "zh": "被看作最有價值的",
-        "antonyms": [
-          "disrespect",
-          "disesteem",
-          "inferior"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          105
-        ],
-        "example": "The hawksbill is prized for its beautiful shell.",
-        "exampleSource": "中正 112年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -20094,46 +15996,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "prove",
-        "pos": "v.",
-        "zh": "證明；查驗；檢驗",
-        "antonyms": [
-          "disprove"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          113
-        ],
-        "example": "They think that they have to \"prove\" their thesis by anticipating and rejecting all possibilities other than the one they are advancing.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "punish",
-        "pos": "v.",
-        "zh": "處罰；懲罰；嚴厲對待",
-        "antonyms": [
-          "rehabilitative"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          113
-        ],
-        "example": "Questions related to transitional justice, then, are not merely about justice, but about justice and prudence: not merely whom to punish and by what authority, but to what ends.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "pursue",
         "pos": "v.",
         "zh": "追趕；追蹤；追隨",
@@ -20150,28 +16012,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "He decided to pursue a pasS10n and ope would sell snowboard om third p 1es.•RIEht he ran a huge problem• Every Snowdevil where he software t001 that Lütke tried to use to build Snowdevil frustrated him• What he really wanted was a simpl% user-friendly t001 一 一 one that didn't exist yet.",
         "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "raising",
-        "pos": "n.",
-        "zh": "起油",
-        "antonyms": [
-          "lower",
-          "level",
-          "demote"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          112
-        ],
-        "example": "Following a series of legal challenges and conflicting interpretations of constitutional law, the proposed legislation now appears to be on shaky ground, raising doubts about whether it can withstand judicial review.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -20255,27 +16095,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Stocks are overwhelmingly owned by the wealthy, and the stoc arket has recovered 丘 om its early-pandemic depths much more quickly than other parts of the economy.",
         "exampleSource": "政大 110年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "reduces",
-        "pos": "v.",
-        "zh": "減少；降低；將…歸納",
-        "antonyms": [
-          "oxidize",
-          "oxidise",
-          "expand"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112
-        ],
-        "example": "memories reduces anxiety and enhances productivity.",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -20399,27 +16218,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "In some high-profile cases, dynamic pricing was used to set prices for concert tickets, resulting in fans (often reluctantly) paying very high prices to see their favorite artists.",
         "exampleSource": "清大 114年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "removed",
-        "pos": "adj.",
-        "zh": "離開的；間隔的；遠離的",
-        "antonyms": [
-          "close",
-          "near"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111,
-          107
-        ],
-        "example": "〔 oa y , there• environmental implicat 04s of ZOOS• ore el g than previously study after study as shown that many animal spec 】 es are far smarter an understood, giving new lnsights int0 how they may suffer from anxiety and depression when they are removed om nature.",
-        "exampleSource": "政大 107年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -20617,108 +16415,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "rolling",
-        "pos": "adj.",
-        "zh": "旋轉的；波動的；起伏的",
-        "antonyms": [
-          "unwind",
-          "unpronounceable"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          109,
-          107
-        ],
-        "example": "I also enjoyed dancing: I 24 through countless dim hours in the arms of one man or another under the scattered shot of light from mirrored balls, and 25 through countless more as Tab Hunter and Johnny Mathis gave way to the Rolling Stones, Credence Clearwater Revival, Cream.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "rope",
-        "pos": "n.",
-        "zh": "繩；索；粗繩",
-        "antonyms": [],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          109,
-          107
-        ],
-        "example": "I climbed trees, played hopscotch, jumped rope, skated, swam, rode my bicycle, sailed.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "satisfy",
-        "pos": "v.",
-        "zh": "使滿意；滿足；符合",
-        "antonyms": [
-          "dissatisfy"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          110
-        ],
-        "example": "The policy aims to promote sustainable development rather than short-term gains that satisfy quarterly shareholders but deplete natural resources.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "score",
-        "pos": "n.",
-        "zh": "得分；抓痕；二十個",
-        "antonyms": [
-          "failure",
-          "loss"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          112
-        ],
-        "example": "Whether all those eyeballs on it were favourable—though a 83 % audience score on R0tten Tomatoes would suggest most ofthem were—undeniably people could not stop watching its incredibly grim story play out.",
-        "exampleSource": "政大 112年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "searching",
-        "pos": "adj.",
-        "zh": "搜尋的；遍尋的；徹底的",
-        "antonyms": [
-          "uninquiring",
-          "unintelligent",
-          "nonexploratory"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111,
-          108
-        ],
-        "example": "addiction that it was only recently 一 while searching for some way to frame this idea of accumu atmg experience to fill a VOid 一 that Ⅰ came across the work of Daniel Kahn eman.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "seismic",
         "pos": "adj.",
         "zh": "地震的",
@@ -20824,23 +16520,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "shares",
-        "pos": "n.",
-        "zh": "股份（share的複數形式）",
-        "antonyms": [],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111
-        ],
-        "example": "(A) stables (B) shares (C) stakes (D stocks are high.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "shelter",
         "pos": "n.",
         "zh": "庇護所；避難所；庇護",
@@ -20881,28 +16560,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Through detailed testimony that challenged earlier assumptions and introduced new evidence, the witness helped reshape the narrative surrounding the crisis, shifting public perception of who bore responsibility.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "shining",
-        "pos": "adj.",
-        "zh": "光亮的；華麗的",
-        "antonyms": [
-          "inferior",
-          "unpolished",
-          "dull"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          111
-        ],
-        "example": "When you're at home, make it a rule that you can't be online if the sun is shining.",
-        "exampleSource": "台大 111年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -21010,47 +16667,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "stolen",
-        "pos": "v.",
-        "zh": "steal的過去分詞；被偷竊的",
-        "antonyms": [
-          "returned",
-          "restored",
-          "gifted"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113
-        ],
-        "example": "22 · The police that the car had been stolen when they arrived at the scene.",
-        "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "strike",
-        "pos": "n.",
-        "zh": "罷工；打擊；毆打",
-        "antonyms": [
-          "miss"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          109,
-          107
-        ],
-        "example": "Questions 31-35: An alert, warning of an imminent ballistic missile strike...",
-        "exampleSource": "中正 107年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "stringent",
         "pos": "adj.",
         "zh": "嚴格的；嚴厲的（法規等）",
@@ -21105,28 +16721,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "market in 2008 , many in the nutritional community were over the moon about the health potential ofthis new sugar substitute.",
         "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "suppose",
-        "pos": "v.",
-        "zh": "推想；假設；以為",
-        "antonyms": [
-          "know",
-          "prove",
-          "verify"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111,
-          108
-        ],
-        "example": "But suppose that the feminists' worst-case scenario turns out to be true, and that males really are better, on average, at certain mathematical tasks.",
-        "exampleSource": "台大 108年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -21187,26 +16781,6 @@ const VOCAB_DATABASE = {
           109
         ],
         "example": "Tesla Offers \"Autopilot ” for lane centering and a more advanced FSD ackage that can navigate, park, and even summon the vehicle, but bOth are marketed as supervised systems reating a tension with laws that prohibit texting behind the wheel.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "thinks",
-        "pos": "v.",
-        "zh": "想( think的第三人稱單數 ); 思索; 以為; 認為",
-        "antonyms": [
-          "forget"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          111
-        ],
-        "example": "Perlman 1S even considering payin oughly $ 8 , 000 to add the feature permanently, partly because he thinks it could help his 89-year-old father-in-la ontinue driving with less strain.",
         "exampleSource": "政大 115年",
         "exampleIsOriginal": false,
         "prob": "medium"
@@ -21315,28 +16889,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "translate",
-        "pos": "v.",
-        "zh": "翻譯；解釋；轉化",
-        "antonyms": [
-          "misinterpret",
-          "obscure",
-          "distort"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          107
-        ],
-        "example": "Additionally, AI translation services allow authorities to quickly translate weather warnings into multiple languages within minutes, keeping residents informed about natural hazards.",
-        "exampleSource": "中正 114年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "trendy",
         "pos": "adj.",
         "zh": "隨潮流的；時髦的；趕潮流的",
@@ -21353,28 +16905,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Jim, Ahce and R0b Walton' three 0 e largest shareholders of Walmart, saw their combined wealth grow bY $ 47 billion dunng the pandemic• Two ye ago, Bezos was the only centibillionaire on earth 一 the trendy neologism for peopl whose wealth exceeds $ 10 illion.",
         "exampleSource": "政大 110年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "truth",
-        "pos": "n.",
-        "zh": "事實；實情；真實",
-        "antonyms": [
-          "falsity",
-          "falsehood",
-          "inaccuracy"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          108
-        ],
-        "example": "These errors arise from the probabilistic nature of language models, which predict plausible sequences of words rather than verify truth.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -21675,26 +17205,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "wake",
-        "pos": "v.",
-        "zh": "叫醒；激發；醒來",
-        "antonyms": [
-          "sleep"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          109
-        ],
-        "example": "By the same tOken, 111 citing evidence for the cormptive conseq to the Dahmer-related uences of serialhlller-cenfred na1Tatives, some have pointed Tik T0ks that have sprung up the=show's wake, in which users have apparently expressed sorrow or sympathy for Dahmer or created \"romantic\" edit$of scenes with him.",
-        "exampleSource": "政大 112年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "withdraw",
         "pos": "v.",
         "zh": "撤回；取回；撤消",
@@ -21731,26 +17241,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The structure of the relationship suggests Amazon would primarily handle training workloads, the compute-intensive process of building new models.",
         "exampleSource": "清大 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "worry",
-        "pos": "n.",
-        "zh": "擔心；煩惱；憂慮",
-        "antonyms": [
-          "reassure"
-        ],
-        "examCount": 2,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          112
-        ],
-        "example": "Critics worry that such restrooms could lead to misuse or make certain users uncomfortable, though studies have shown no increase in safety issues related to their implementation.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -21861,27 +17351,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "cancel",
-        "pos": "n.",
-        "zh": "取消；撤消；蓋銷(郵票)",
-        "antonyms": [
-          "confirm",
-          "schedule",
-          "reinstate"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 15,
-        "years": [
-          113
-        ],
-        "example": "'Cancel culture' has recently become the focus of heated public debates and controversies in countries around the world.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "greenwashing",
         "pos": "n.",
         "zh": "漂綠（假環保行銷手法）",
@@ -21936,44 +17405,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "For the past several years, a consortium of nongovernmental organizations have called for a ban on lethal autonomous weapons before they can be built.",
         "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "cancelling",
-        "pos": "v.",
-        "zh": "取消的；登出；取消",
-        "antonyms": [
-          "confirming",
-          "scheduling",
-          "reinstating"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          113
-        ],
-        "example": "Besides social media, the phenomenon of cancel culture has also penetrated universities through events such as speaker cancellations and campaigns in college campuses that demand the 'cancelling' of artworks, monuments or buildings associated with racism, colonialism, and sexism.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "hill",
-        "pos": "n.",
-        "zh": "小山；丘陵；小土堆",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          106
-        ],
-        "example": "McAvoy said that new lab tests of material 丘 om Cactus Hill, some 45 miles south of Richmond, confirmed human habitation at two levels.",
-        "exampleSource": "政大 106年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -22814,25 +18245,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The committee reached a unanimous decision after extensive discussion, ensuring that every member was in full agreement before moving forward.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "warning",
-        "pos": "n.",
-        "zh": "警告；預告；預兆",
-        "antonyms": [
-          "persuasive"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          107
-        ],
-        "example": "Questions 31-35: An alert, warning of an imminent ballistic missile strike...",
-        "exampleSource": "中正 107年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -25213,25 +20625,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "attacks",
-        "pos": "n.",
-        "zh": "攻擊；評擊（attack的複數形式）",
-        "antonyms": [
-          "defend"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "Attacks on women increased last year.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "attain",
         "pos": "v.",
         "zh": "達到；獲得；達到",
@@ -25921,25 +21314,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "boil",
-        "pos": "n.",
-        "zh": "煮沸；沸騰；癤",
-        "antonyms": [
-          "freeze"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "They brought the water to a boil.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "boundaries",
         "pos": "n.",
         "zh": "分界線( boundary的名詞複數 ); 範圍; 使球越過邊界線的擊球（得加分）; 疆界",
@@ -26072,27 +21446,6 @@ const VOCAB_DATABASE = {
           113
         ],
         "example": "Neutral diplomats spent months brokering a ceasefire agreement between the two neighboring provinces.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "brushed",
-        "pos": "adj.",
-        "zh": "拉過絨的",
-        "antonyms": [
-          "untouched",
-          "ungroomed",
-          "hard"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "Johnson brushed the hairs from his jacket.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -26331,46 +21684,6 @@ const VOCAB_DATABASE = {
           110
         ],
         "example": "A callous indifference to suffering.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "cancelled",
-        "pos": "adj.",
-        "zh": "被取消的；取消( cancel的過去式和過去分詞 ); 廢除; 登出; 刪去",
-        "antonyms": [
-          "on"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "Airlines cancelled dozens of morning departures after dense fog reduced runway visibility below safe limits.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "cancels",
-        "pos": "v.",
-        "zh": "取消( cancel的第三人稱單數 ); 廢除; 登出; 刪去",
-        "antonyms": [
-          "confirms",
-          "schedules",
-          "reinstates"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "A severe thunderstorm warning automatically cancels all outdoor athletic competitions scheduled at the municipal stadium.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -26784,27 +22097,6 @@ const VOCAB_DATABASE = {
           108
         ],
         "example": "She cloistered herself in the office.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "closes",
-        "pos": "v.",
-        "zh": "（使）關；關閉( close的第三人稱單數 ); 終止; （使）縮小; 合上",
-        "antonyms": [
-          "open",
-          "distant",
-          "far"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "My business closes every night at 8 P.M.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -28632,26 +23924,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "corners",
-        "pos": "n.",
-        "zh": "角落；窘境（corner的複數形式）",
-        "antonyms": [
-          "centers",
-          "middles"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "The corners of a rectangle.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "coronary",
         "pos": "adj.",
         "zh": "冠的；花冠的；冠狀的",
@@ -28942,25 +24214,6 @@ const VOCAB_DATABASE = {
           115
         ],
         "example": "The crowning accomplishment of his career.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "cruel",
-        "pos": "adj.",
-        "zh": "殘酷的；令人極痛苦的；殘忍的",
-        "antonyms": [
-          "humane"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Cruel tortures.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -31578,27 +26831,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "double",
-        "pos": "n.",
-        "zh": "兩倍；兩倍的；雙重的",
-        "antonyms": [
-          "single",
-          "multivalent",
-          "univalent"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "Many of the pioneers in the field of X-ray crystallography—which involves three-dimensional visualization and heavy doses of math—were female, including biophysicist Rosalyn Franklin, whose work was indispensable to the discovery of the double-helical structure of DNA.",
-        "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "dreadful",
         "pos": "adj.",
         "zh": "可怕的",
@@ -31792,27 +27024,6 @@ const VOCAB_DATABASE = {
           115
         ],
         "example": "The ebullient conductor inspired the youth orchestra to deliver an energetic and memorable performance.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "edges",
-        "pos": "n.",
-        "zh": "邊界；邊緣；優勢（edge的複數）",
-        "antonyms": [
-          "centers",
-          "interiors",
-          "cores"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "He rounded the edges of the box.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -33696,23 +28907,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "factories",
-        "pos": "n.",
-        "zh": "工廠；車廠（factory複數形式）",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Automated assembly lines allowed modern factories to double output while reducing repetitive worker injuries.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "faculties",
         "pos": "n.",
         "zh": "能力( faculty的名詞複數 ); 全體教職員; 技巧; 院",
@@ -33833,7 +29027,7 @@ const VOCAB_DATABASE = {
         "example": "The speaker faltered when he saw his opponent enter the room.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fecundity",
@@ -33853,7 +29047,7 @@ const VOCAB_DATABASE = {
         "example": "Alluvial soil along the river delta is renowned for its extraordinary agricultural fecundity.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fertile",
@@ -33874,7 +29068,7 @@ const VOCAB_DATABASE = {
         "example": "Fertile farmland.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fervent",
@@ -33894,7 +29088,7 @@ const VOCAB_DATABASE = {
         "example": "A fervent desire to change society.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fictional",
@@ -33914,7 +29108,7 @@ const VOCAB_DATABASE = {
         "example": "Clever fictional devices.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fierce",
@@ -33935,7 +29129,7 @@ const VOCAB_DATABASE = {
         "example": "Fierce fighting.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "firmness",
@@ -33956,7 +29150,7 @@ const VOCAB_DATABASE = {
         "example": "His muscular firmness.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fissure",
@@ -33977,7 +29171,7 @@ const VOCAB_DATABASE = {
         "example": "Steam escaped steadily from a narrow fissure along the eastern flank of the dormant volcano.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "flimsy",
@@ -33998,7 +29192,7 @@ const VOCAB_DATABASE = {
         "example": "A flimsy table.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "flippantly",
@@ -34019,7 +29213,7 @@ const VOCAB_DATABASE = {
         "example": "He answered the reporters' questions flippantly.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "flog",
@@ -34040,7 +29234,7 @@ const VOCAB_DATABASE = {
         "example": "Outdated maritime laws once permitted captains to flog sailors for minor disciplinary infractions.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "folding",
@@ -34061,7 +29255,7 @@ const VOCAB_DATABASE = {
         "example": "Understanding protein folding is the next step in deciphering the genetic code.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "forbid",
@@ -34081,7 +29275,7 @@ const VOCAB_DATABASE = {
         "example": "I forbid you to call me late at night.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "forceful",
@@ -34101,7 +29295,7 @@ const VOCAB_DATABASE = {
         "example": "A forceful speaker.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "forebear",
@@ -34120,7 +29314,7 @@ const VOCAB_DATABASE = {
         "example": "Each linguistic forebear left recognizable grammatical traces in the modern regional dialect.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "forecasting",
@@ -34139,7 +29333,7 @@ const VOCAB_DATABASE = {
         "example": "Modern hurricane forecasting relies on supercomputer simulations and real-time oceanic buoy measurements.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "forfeiture",
@@ -34158,7 +29352,7 @@ const VOCAB_DATABASE = {
         "example": "Failure to meet environmental cleanup deadlines results in automatic forfeiture of the mining company's security deposit.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "forgetfulness",
@@ -34179,7 +29373,7 @@ const VOCAB_DATABASE = {
         "example": "His forgetfulness increased as he grew older.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "formation",
@@ -34198,7 +29392,7 @@ const VOCAB_DATABASE = {
         "example": "A defensive formation.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "forsook",
@@ -34219,7 +29413,7 @@ const VOCAB_DATABASE = {
         "example": "The disillusioned scholar forsook his academic tenure to pursue independent fieldwork in remote villages.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fortresses",
@@ -34236,7 +29430,7 @@ const VOCAB_DATABASE = {
         "example": "Medieval hill fortresses commanded strategic views over river crossings and mountain trade passes.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fortuitous",
@@ -34256,7 +29450,7 @@ const VOCAB_DATABASE = {
         "example": "Fortuitous encounters--strange accidents of fortune.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fortuity",
@@ -34277,7 +29471,7 @@ const VOCAB_DATABASE = {
         "example": "It was due to an accident or fortuity.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fostered",
@@ -34296,7 +29490,7 @@ const VOCAB_DATABASE = {
         "example": "Open-access journals have fostered greater transparency and collaboration across the global scientific community.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fractions",
@@ -34315,7 +29509,7 @@ const VOCAB_DATABASE = {
         "example": "Industrial distillation columns separate crude oil into distinct chemical fractions based on their boiling points.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fractured",
@@ -34336,7 +29530,7 @@ const VOCAB_DATABASE = {
         "example": "The pothole fractured a bolt on the axle.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fragmented",
@@ -34355,7 +29549,7 @@ const VOCAB_DATABASE = {
         "example": "The plate fragmented.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "frankness",
@@ -34374,7 +29568,7 @@ const VOCAB_DATABASE = {
         "example": "Diplomats appreciated the ambassador's frankness, even though his assessment of the treaty was sobering.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fraudulent",
@@ -34393,7 +29587,7 @@ const VOCAB_DATABASE = {
         "example": "A fraudulent scheme to escape paying taxes.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "frosted",
@@ -34412,7 +29606,7 @@ const VOCAB_DATABASE = {
         "example": "Ice crystals frosted the glass.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "frustrate",
@@ -34433,7 +29627,7 @@ const VOCAB_DATABASE = {
         "example": "Unexpected visa delays often frustrate international researchers scheduled to attend summer conferences.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "fumble",
@@ -34454,7 +29648,7 @@ const VOCAB_DATABASE = {
         "example": "Fumble a grounder.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "gears",
@@ -34471,7 +29665,7 @@ const VOCAB_DATABASE = {
         "example": "Precision steel gears transfer rotational torque smoothly inside heavy industrial wind turbines.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "generosity",
@@ -34490,7 +29684,7 @@ const VOCAB_DATABASE = {
         "example": "Philanthropic generosity funded three new endowed chairs in computational biology at the university.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "generous",
@@ -34509,27 +29703,6 @@ const VOCAB_DATABASE = {
           115
         ],
         "example": "A generous donation.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "gentle",
-        "pos": "adj.",
-        "zh": "溫和的；文雅的；gentled",
-        "antonyms": [
-          "intense",
-          "unkind",
-          "loud"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "A gentle reprimand.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -34716,45 +29889,6 @@ const VOCAB_DATABASE = {
           112
         ],
         "example": "There is no guarantee that they are not lying.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "guarded",
-        "pos": "adj.",
-        "zh": "被防護著的；被監視著的；警戒著的",
-        "antonyms": [
-          "incautious"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Guarded optimism.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "guides",
-        "pos": "n.",
-        "zh": "輔助線；參考線；指南",
-        "antonyms": [
-          "rear",
-          "follower"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "Experienced mountain guides equipped climbers with crampons before crossing the crevasse-ridden glacier.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -34972,25 +30106,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "height",
-        "pos": "n.",
-        "zh": "高度；海拔；高地",
-        "antonyms": [
-          "short"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "At the height of her career.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "herds",
         "pos": "n.",
         "zh": "獸群( herd的名詞複數 ); 牧群; 人群; 群眾；群集；糾結( herd的第三人稱單數 ); 放牧; （使）向…移動",
@@ -35024,65 +30139,6 @@ const VOCAB_DATABASE = {
           107
         ],
         "example": "Astronomers quickly debunked the viral meteorite photograph as a digitally altered hoax.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "hobby",
-        "pos": "n.",
-        "zh": "嗜好；癖好；愛好",
-        "antonyms": [
-          "profession",
-          "vocation",
-          "chore"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Botanical illustration began as a quiet hobby before evolving into her primary academic career.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "hold",
-        "pos": "n.",
-        "zh": "把握；把持力；柄",
-        "antonyms": [
-          "disagree"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "She kept a firm hold on the railing.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "holes",
-        "pos": "n.",
-        "zh": "小孔；破洞（hole的複數）",
-        "antonyms": [
-          "solid"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "He played 18 holes.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -35124,25 +30180,6 @@ const VOCAB_DATABASE = {
           111
         ],
         "example": "A gallery quite often is added to make use of space vertically as well as horizontally.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "horses",
-        "pos": "n.",
-        "zh": "馬；馬匹（horse的複數形式）",
-        "antonyms": [
-          "unhorses"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Before mechanized agriculture, draft horses provided the primary pulling power for plowing heavy farmland.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -35205,23 +30242,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "houses",
-        "pos": "n.",
-        "zh": "住宅；房子的總稱；家園",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "A bicameral legislature has two houses.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "humble",
         "pos": "adj.",
         "zh": "低下的；謙遜的；粗陋的",
@@ -35258,25 +30278,6 @@ const VOCAB_DATABASE = {
           113
         ],
         "example": "Not everyone regards humility as a virtue.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "humorous",
-        "pos": "adj.",
-        "zh": "富幽默感的；滑稽的；詼諧的",
-        "antonyms": [
-          "humorless"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Humorous stories.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -37298,44 +32299,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "invent",
-        "pos": "v.",
-        "zh": "發明；創作；虛構",
-        "antonyms": [
-          "vent"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Engineers worked together to invent a low-cost water filter capable of operating without electricity.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "inventing",
-        "pos": "v.",
-        "zh": "發明；創造( invent的現在分詞 ); 編造",
-        "antonyms": [
-          "venting"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "Patent offices evaluate whether applicants are genuinely inventing novel mechanisms or merely repackaging existing tools.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "ironclad",
         "pos": "adj.",
         "zh": "裝甲的；鐵定的；打不破",
@@ -37533,45 +32496,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "joining",
-        "pos": "n.",
-        "zh": "接縫；連線；連線物",
-        "antonyms": [
-          "disjoin"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "The joining of hands around the table.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "joys",
-        "pos": "n.",
-        "zh": "歡樂( joy的名詞複數 ); 樂事; 成功; 滿意",
-        "antonyms": [
-          "sorrow",
-          "sadden"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "The joys and demands of parenthood.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "juggling",
         "pos": "adj.",
         "zh": "欺詐的；變戲法的；欺騙的",
@@ -37607,46 +32531,6 @@ const VOCAB_DATABASE = {
           115
         ],
         "example": "The laconic reply; `yes'.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "lain",
-        "pos": "v.",
-        "zh": "lie的過去分詞",
-        "antonyms": [
-          "stand",
-          "sit",
-          "arise"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "The sunken merchant vessel had lain undisturbed on the seabed for nearly three centuries.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "landed",
-        "pos": "adj.",
-        "zh": "擁有土地的；有田地的；不動產的",
-        "antonyms": [
-          "landless"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "The bird landed on the highest branch.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -37800,27 +32684,6 @@ const VOCAB_DATABASE = {
           109
         ],
         "example": "He launched into a long diatribe.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "laying",
-        "pos": "n.",
-        "zh": "佈置；敷設；敷設; 鋪設(管道等)",
-        "antonyms": [
-          "stand",
-          "sit",
-          "arise"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "The laying of undersea fiber-optic cables dramatically expanded high-speed internet bandwidth between continents.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -37981,27 +32844,6 @@ const VOCAB_DATABASE = {
           110
         ],
         "example": "Expanding affordable high-speed internet is liberating rural entrepreneurs from geographic isolation.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "lied",
-        "pos": "n.",
-        "zh": "(德國)歌曲",
-        "antonyms": [
-          "stand",
-          "sit",
-          "arise"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "She lied when she told me she was only 29.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -38336,25 +33178,6 @@ const VOCAB_DATABASE = {
           113
         ],
         "example": "A maladroit movement of his hand caused the car to swerve.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "manages",
-        "pos": "v.",
-        "zh": "管理；負責；控制",
-        "antonyms": [
-          "fail"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "An independent oversight board manages the endowment to guarantee long-term scholarship funding.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -38891,25 +33714,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "mistake",
-        "pos": "n.",
-        "zh": "錯誤；誤會；犯錯",
-        "antonyms": [
-          "inerrancy"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "He made a bad mistake.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "mitigated",
         "pos": "v.",
         "zh": "減輕；緩和( mitigate的過去式和過去分詞 )",
@@ -39116,25 +33920,6 @@ const VOCAB_DATABASE = {
           106
         ],
         "example": "Clinical trials evaluated whether antiseptic mouthwash reduces oral bacteria more effectively than saline rinses.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "movements",
-        "pos": "n.",
-        "zh": "運動；運轉；運動健身",
-        "antonyms": [
-          "stay"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Social movements throughout history have relied on grassroots organizing to achieve legislative reform.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -39373,27 +34158,6 @@ const VOCAB_DATABASE = {
           115
         ],
         "example": "Shaw's neglected one-act comedy, `A Village Wooing'.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "nervous",
-        "pos": "adj.",
-        "zh": "神經緊張的；不安的；神經的",
-        "antonyms": [
-          "relaxed",
-          "untroubled",
-          "unexcited"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "A nervous addict.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -39893,27 +34657,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "opening",
-        "pos": "n.",
-        "zh": "開始；口子；穴",
-        "antonyms": [
-          "closing",
-          "close",
-          "fold"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "There was a small opening between the trees.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "openness",
         "pos": "n.",
         "zh": "公開；寬闊；率真",
@@ -40404,27 +35147,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "pardon",
-        "pos": "n.",
-        "zh": "原諒；赦免；寬恕",
-        "antonyms": [
-          "punishment",
-          "condemnation",
-          "blame"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "The governor granted a formal pardon after newly discovered DNA evidence proved the inmate's innocence.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "parsimonious",
         "pos": "adj.",
         "zh": "過度節儉的；吝嗇小氣的",
@@ -40516,27 +35238,6 @@ const VOCAB_DATABASE = {
           110
         ],
         "example": "The road is passable.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "passes",
-        "pos": "v.",
-        "zh": "及格；經過；超過",
-        "antonyms": [
-          "failing",
-          "fail",
-          "running"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "The media representatives had special passes.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -41091,23 +35792,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "pipe",
-        "pos": "n.",
-        "zh": "管；導管；輸送管",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "Pipe oil, water, and gas into the desert.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "placating",
         "pos": "v.",
         "zh": "安撫；撫慰；使平靜( placate的現在分詞 )",
@@ -41302,25 +35986,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "polluting",
-        "pos": "v.",
-        "zh": "汙染；玷汙（pollute的ing形式）",
-        "antonyms": [
-          "decontamination"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Agricultural runoff is steadily polluting freshwater aquifers that supply drinking water to nearby towns.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "pontificate",
         "pos": "v.",
         "zh": "自負地談論；執行教皇職務；pontificated",
@@ -41433,25 +36098,6 @@ const VOCAB_DATABASE = {
           110
         ],
         "example": "Let's postpone the exam.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "posts",
-        "pos": "n.",
-        "zh": "標杆；崗位；帖子",
-        "antonyms": [
-          "imposts"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "He set a row of posts in the ground and strung barbwire between them.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -41988,25 +36634,6 @@ const VOCAB_DATABASE = {
           115
         ],
         "example": "Atmospheric carbon concentrations have risen progressively since the onset of large-scale industrialization.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "projected",
-        "pos": "adj.",
-        "zh": "投影的；投射",
-        "antonyms": [
-          "intrusive"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "He projected his feelings.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -43129,27 +37756,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "relax",
-        "pos": "v.",
-        "zh": "放鬆；鬆懈；鬆弛",
-        "antonyms": [
-          "tense",
-          "stiffen",
-          "strain"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "Let's all relax after a hard day's work.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "relenting",
         "pos": "v.",
         "zh": "憐憫；變溫和；變寬厚( relent的現在分詞 ); 堆成垛( rick的過去式和過去分詞 )",
@@ -43334,25 +37940,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "remove",
-        "pos": "v.",
-        "zh": "移動；調動；除去",
-        "antonyms": [
-          "presence"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Just one remove from madness.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "renovated",
         "pos": "v.",
         "zh": "翻新；修復；整修( renovate的過去式和過去分詞 )",
@@ -43390,44 +37977,6 @@ const VOCAB_DATABASE = {
           114
         ],
         "example": "They are pursuing a general program of renovation to the entire property.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "repaired",
-        "pos": "v.",
-        "zh": "糾正( repair的過去式和過去分詞 ); 補救",
-        "antonyms": [
-          "break"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "She repaired her TV set.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "repeat",
-        "pos": "n.",
-        "zh": "重複；反覆；重做",
-        "antonyms": [
-          "nonrepetitive"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "The events today were a repeat of yesterday's.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -43992,25 +38541,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "reviewed",
-        "pos": "v.",
-        "zh": "評估；複習；評論",
-        "antonyms": [
-          "prospective"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "I reviewed the material before the test.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "revolt",
         "pos": "n.",
         "zh": "叛亂；反抗；反感",
@@ -44170,27 +38700,6 @@ const VOCAB_DATABASE = {
           109
         ],
         "example": "Ripe peaches.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "risen",
-        "pos": "adj.",
-        "zh": "升起的；復活的；rise的過去分詞",
-        "antonyms": [
-          "fall",
-          "wane",
-          "set"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Christ is risen!",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -44520,26 +39029,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "saving",
-        "pos": "n.",
-        "zh": "存款；挽救；節約",
-        "antonyms": [
-          "evil",
-          "wasteful"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "1 1 · The govemment introduced new water-saving policies to agriculture.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "savor",
         "pos": "n.",
         "zh": "滋味；氣味；食慾",
@@ -44817,25 +39306,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "seeming",
-        "pos": "adj.",
-        "zh": "表面上的；外觀",
-        "antonyms": [
-          "profound"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "His seeming honesty.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "seemingly",
         "pos": "adv.",
         "zh": "看來似乎；表面上看來",
@@ -45052,25 +39522,6 @@ const VOCAB_DATABASE = {
           110
         ],
         "example": "Shallow water.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "shame",
-        "pos": "n.",
-        "zh": "羞恥；羞愧；恥辱",
-        "antonyms": [
-          "honor"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "One mistake brought shame to all his family.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -45398,27 +39849,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "smooth",
-        "pos": "adj.",
-        "zh": "平滑的；平穩的；流暢的",
-        "antonyms": [
-          "roughen",
-          "rough",
-          "undiplomatic"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "He gave his hair a quick smooth.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "sober",
         "pos": "adj.",
         "zh": "未醉的；穩重的；節制的",
@@ -45715,23 +40145,6 @@ const VOCAB_DATABASE = {
         "example": "Staunch the blood flow.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "steam",
-        "pos": "n.",
-        "zh": "蒸汽；精力；蒸汽的",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "In 1838 , the ship was d' smantled;and Turner's ainting depicts her being towed d0 Ⅷ 1 the River Thames by a steam-powere tugboa Many observers 1nte1Tret the work nostalgically: the Temeraire as the hero and the tugboat as the vil ain, insinuating aded national glory.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
         "prob": "low"
       },
       {
@@ -46201,27 +40614,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "supposed",
-        "pos": "adj.",
-        "zh": "想象上的；假定的；被信以為真的",
-        "antonyms": [
-          "unobligated",
-          "probable",
-          "unquestionable"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "Scientists supposed that large dinosaurs lived in swamps.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "supposition",
         "pos": "n.",
         "zh": "想像；推測；推想",
@@ -46647,25 +41039,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "tent",
-        "pos": "n.",
-        "zh": "帳篷；帷幕；住處",
-        "antonyms": [
-          "intent"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          106
-        ],
-        "example": "He pitched his tent near the creek.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "tentacles",
         "pos": "n.",
         "zh": "<動>觸手( tentacle的複數形式 ); 觸角; 觸鬚; <植>觸毛",
@@ -46976,46 +41349,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "tracked",
-        "pos": "adj.",
-        "zh": "有履帶的",
-        "antonyms": [
-          "trackless"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "New snow tracked by rabbits.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "traded",
-        "pos": "v.",
-        "zh": "交易；貿易（trade的過去分詞形式）",
-        "antonyms": [
-          "hoarded",
-          "retained",
-          "kept"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "The stock traded around $20 a share.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "traditionalist",
         "pos": "n.",
         "zh": "-1；傳統主義者；因循守舊者",
@@ -47172,43 +41505,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "translated",
-        "pos": "n.",
-        "zh": "譯本",
-        "antonyms": [
-          "original",
-          "untranslated"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "Braque translated collage into oil.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "translating",
-        "pos": "v.",
-        "zh": "翻譯；轉換",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "AI tools assist linguists in translating routine business documents, though literary nuance still requires human judgment.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "transmitted",
         "pos": "v.",
         "zh": "傳輸；傳送（transmit的過去分詞）",
@@ -47261,67 +41557,6 @@ const VOCAB_DATABASE = {
           110
         ],
         "example": "He was trapped in a difficult situation.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "treasured",
-        "pos": "adj.",
-        "zh": "寶貴的；珍貴的；重視( treasure的過去式和過去分詞 ); 珍惜; 珍視; 珍愛",
-        "antonyms": [
-          "unloved"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "A treasured heirloom.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "treating",
-        "pos": "v.",
-        "zh": "處理",
-        "antonyms": [
-          "neglecting",
-          "ignoring",
-          "harming"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "Don't worry about the expensive wine--I'm treating.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "trick",
-        "pos": "n.",
-        "zh": "詭計；欺詐；謀略",
-        "antonyms": [
-          "honesty",
-          "truth",
-          "candor"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "He played a trick on me.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -47991,27 +42226,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "upset",
-        "pos": "adj.",
-        "zh": "弄翻的；混亂的；心煩的",
-        "antonyms": [
-          "untroubled",
-          "organized",
-          "expected"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "She didn't realize the upset she caused me.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "upstarts",
         "pos": "n.",
         "zh": "暴發戶；新貴( upstart的複數形式 ); 傲慢自負的人",
@@ -48558,23 +42772,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "wave",
-        "pos": "n.",
-        "zh": "波；波浪；波動",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "A wave of settlers.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "weakness",
         "pos": "n.",
         "zh": "虛弱；薄弱；弱點",
@@ -48608,25 +42805,6 @@ const VOCAB_DATABASE = {
           113
         ],
         "example": "Traditional textile weaving requires remarkable precision, patience, and an understanding of intricate geometric patterns.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "whisper",
-        "pos": "n.",
-        "zh": "耳語；密談；謠傳",
-        "antonyms": [
-          "shout"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "A faint whisper of dissent circulated among delegates before the formal vote began.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -48707,25 +42885,6 @@ const VOCAB_DATABASE = {
           108
         ],
         "example": "He led the Democratic party back from the wilderness.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "wire",
-        "pos": "n.",
-        "zh": "電線；電報；電信",
-        "antonyms": [
-          "unwire"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "Wire the addition to the house.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -48996,46 +43155,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Performative means “made or done for show (as to bolster one’s own image or make a positive impression on others).”",
         "exampleSource": "清大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "bridge",
-        "pos": "v.",
-        "zh": "【熟詞僻義】彌合；縮短（鴻溝/差距）",
-        "antonyms": [
-          "unbridgeable"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          106
-        ],
-        "example": "The later level corresponds closely in tlme to the so-called Clovis culture, for decades regarded as America's first, created by immigrants wh0 crossed a land bridge from Asia 11 , 200 years ago and over the next 500 years to have peopled the entire land mass 丘 om the Arctic to the tip of South America.",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "coin",
-        "pos": "v.",
-        "zh": "【熟詞僻義】創造（新詞彙/新說法）",
-        "antonyms": [
-          "borrow",
-          "imitate",
-          "echo"
-        ],
-        "examCount": 1,
-        "totalExams": 33,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "In their recent book, \"Garage,\" Olivia Erlanger, an artist, and Luis Ortega Govela, an architect, coin a term, \"garageification,\" which describes a strange excrescence, initially unrelated to the central functions of the home, acquiring a life of its own and beginning to blend previously separate realms.",
-        "exampleSource": "台大 108年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -49648,139 +43767,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "life",
-        "pos": "n.",
-        "zh": "生活；生命；人生",
-        "antonyms": [
-          "death",
-          "extinction",
-          "nonexistence"
-        ],
-        "examCount": 8,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 12,
-        "years": [
-          115,
-          114,
-          112,
-          111,
-          110,
-          109,
-          108,
-          107
-        ],
-        "example": "These risks have already been impacting real-life practices.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "like",
-        "pos": "adj.",
-        "zh": "相似的；同樣的；喜歡",
-        "antonyms": [
-          "dislike",
-          "unlike",
-          "unalike"
-        ],
-        "examCount": 7,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 20,
-        "years": [
-          114,
-          113,
-          112,
-          111,
-          110,
-          109,
-          107
-        ],
-        "example": "These skills enabled them to settle remote islands in the Pacific, including Hawaii and Easter Island, as well as regions like Madagascar off the coast of Africa.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "make",
-        "pos": "v.",
-        "zh": "製造；安排；創造",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 7,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 20,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          108,
-          107
-        ],
-        "example": "The lecture emphasized the importance of critical thinking in an age of information overload, where the sheer volume of digital content can make it difficult to distinguish fact from fiction.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "study",
-        "pos": "n.",
-        "zh": "學習；研究；學科",
-        "antonyms": [
-          "synthesis"
-        ],
-        "examCount": 7,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 13,
-        "years": [
-          115,
-          114,
-          113,
-          110,
-          109,
-          108,
-          107
-        ],
-        "example": "The researcher's claims were supported by extensive empirical evidence gathered over a ten-year longitudinal study.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "different",
-        "pos": "adj.",
-        "zh": "不同的；差動；微分的",
-        "antonyms": [
-          "same",
-          "usual",
-          "like"
-        ],
-        "examCount": 7,
-        "totalExams": 9,
-        "optionCount": 2,
-        "totalCount": 12,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          110,
-          108,
-          107
-        ],
-        "example": "The findings were later replicated by independent studies conducted at three different universities.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "evidence",
         "pos": "n.",
         "zh": "根據；證據；跡象",
@@ -49807,82 +43793,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "better",
-        "pos": "adj.",
-        "zh": "較好的；比較好",
-        "antonyms": [
-          "worsen",
-          "worse",
-          "inadvisable"
-        ],
-        "examCount": 6,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 9,
-        "years": [
-          115,
-          113,
-          112,
-          110,
-          108,
-          107
-        ],
-        "example": "The data suggest a clear correlation between education level and health outcomes, indicating that individuals with higher degrees often have better access to preventative care.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "likely",
-        "pos": "adj.",
-        "zh": "有可能的；合適的；前途有望的",
-        "antonyms": [
-          "unlikely",
-          "improbable",
-          "retrospective"
-        ],
-        "examCount": 6,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 8,
-        "years": [
-          114,
-          113,
-          112,
-          111,
-          110,
-          107
-        ],
-        "example": "This article is most likely to be:",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "think",
-        "pos": "v.",
-        "zh": "想；考慮；想起",
-        "antonyms": [
-          "forget"
-        ],
-        "examCount": 6,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 7,
-        "years": [
-          113,
-          112,
-          111,
-          110,
-          109,
-          108
-        ],
-        "example": "They think that they have to \"prove\" their thesis by anticipating and rejecting all possibilities other than the one they are advancing.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "things",
         "pos": "n.",
         "zh": "所有物；財產；用具",
@@ -49901,149 +43811,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Generative Artificial Intelligence is a type of artificial intelligence technology that uses machine learning to create new things.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "support",
-        "pos": "n.",
-        "zh": "支援；支撐；援助",
-        "antonyms": [
-          "negate"
-        ],
-        "examCount": 6,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 6,
-        "years": [
-          114,
-          113,
-          112,
-          111,
-          108,
-          107
-        ],
-        "example": "Moreover, genetic studies of modern populations have provided further support for the movement of Austronesian-speaking peoples.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "language",
-        "pos": "n.",
-        "zh": "語言；文字；措辭",
-        "antonyms": [],
-        "examCount": 5,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 21,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          108
-        ],
-        "example": "Language has long functioned not merely as a medium of communication but as a site where power is negotiated and exercised.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "meaning",
-        "pos": "n.",
-        "zh": "意義；含義；目的",
-        "antonyms": [
-          "meaningless",
-          "abnormal",
-          "nice"
-        ],
-        "examCount": 5,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 10,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          108
-        ],
-        "example": "As universities work to cultivate critical awareness of technological mediation, language education must extend beyond mere proficiency to include an interrogation of the conditions under which meaning is produced.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "important",
-        "pos": "adj.",
-        "zh": "重要的；有地位的；大量的",
-        "antonyms": [
-          "unimportant",
-          "insignificant",
-          "noncrucial"
-        ],
-        "examCount": 5,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 7,
-        "years": [
-          114,
-          113,
-          112,
-          108,
-          107
-        ],
-        "example": "In addition, it is important to remember that scams often appear in ways that make them look genuine, so being cautious and skeptical is key.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "take",
-        "pos": "v.",
-        "zh": "拿；取；抓",
-        "antonyms": [
-          "give",
-          "refuse",
-          "obviate"
-        ],
-        "examCount": 5,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 7,
-        "years": [
-          113,
-          112,
-          110,
-          108,
-          107
-        ],
-        "example": "People take opposing positions about something and then each proceeds to try to convince the other(s) that they are right.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "form",
-        "pos": "n.",
-        "zh": "形狀；形體；型別",
-        "antonyms": [
-          "inform"
-        ],
-        "examCount": 5,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          115,
-          110,
-          109,
-          108,
-          107
-        ],
-        "example": "This objective approach allows readers to form their own conclusions based on the presented facts.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -50069,74 +43836,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Ultimately, the challenge of overtourism in Japan is not merely logistical but conceptual.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "animals",
-        "pos": "n.",
-        "zh": "動物；動物世界；牲畜（animal的複數形式）",
-        "antonyms": [
-          "mental"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 9,
-        "years": [
-          114,
-          110,
-          109,
-          108
-        ],
-        "example": "Words for domesticated animals, agricultural practices, and seafaring tools are commonly reconstructed, offering insights into the lifestyles and innovations of early Austronesian speakers.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "company",
-        "pos": "n.",
-        "zh": "公司；友伴；交往",
-        "antonyms": [
-          "solitude",
-          "isolation",
-          "loneliness"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 9,
-        "years": [
-          115,
-          112,
-          111,
-          110
-        ],
-        "example": "As a widely used social media platform faces mounting criticism over data breaches and algorithmic bias, the controversy has raised the stakes for a company already under intense regulatory and public scrutiny.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "help",
-        "pos": "n.",
-        "zh": "幫忙；幫助者；補救辦法",
-        "antonyms": [
-          "unavailable"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 9,
-        "years": [
-          114,
-          112,
-          111,
-          110
-        ],
-        "example": "sometimes for fun and sometimes to help deal with our anxiety.",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -50182,120 +43881,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The data suggest a clear correlation between education level and health outcomes, indicating that individuals with higher degrees often have better access to preventative care.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "natural",
-        "pos": "n.",
-        "zh": "白痴；自然的；自然界的",
-        "antonyms": [
-          "unnatural",
-          "artificial",
-          "supernatural"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 8,
-        "years": [
-          115,
-          114,
-          112,
-          108
-        ],
-        "example": "The policy aims to promote sustainable development rather than short-term gains that satisfy quarterly shareholders but deplete natural resources.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "able",
-        "pos": "adj.",
-        "zh": "能幹的；能夠的",
-        "antonyms": [
-          "unable",
-          "incompetent",
-          "incapable"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 7,
-        "years": [
-          115,
-          113,
-          112,
-          107
-        ],
-        "example": "By providing raw data and measurable results, the team was able to move the theory from a mere hypothesis to a widely accepted scientific fact.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "create",
-        "pos": "v.",
-        "zh": "創造；建造；引起",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 7,
-        "years": [
-          114,
-          113,
-          112,
-          110
-        ],
-        "example": "Generative Artificial Intelligence is a type of artificial intelligence technology that uses machine learning to create new things.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "loss",
-        "pos": "n.",
-        "zh": "損失；遺失；失敗",
-        "antonyms": [
-          "gain"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 2,
-        "totalCount": 6,
-        "years": [
-          114,
-          113,
-          110,
-          107
-        ],
-        "example": "The loss of a language represents not only a loss of linguistic diversity but also the disappearance of unique cultural knowledge embedded within the language.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "deal",
-        "pos": "n.",
-        "zh": "交易；協定；數量",
-        "antonyms": [
-          "unmanageable"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          113,
-          112,
-          108,
-          107
-        ],
-        "example": "On the one hand, there are those who argue that calling out discriminatory behavior is a good thing because it helps the vulnerable deal with perpetrators.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -50368,29 +43953,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "seems",
-        "pos": "v.",
-        "zh": "好像；彷彿（ seem的第三人稱單數 ）",
-        "antonyms": [
-          "conceals",
-          "hides"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 6,
-        "years": [
-          112,
-          111,
-          110,
-          108
-        ],
-        "example": "A summer trip with the family to a theme park seems like a wonderful idea.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "despite",
         "pos": "n.",
         "zh": "輕視；憎恨；雖然",
@@ -50415,73 +43977,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "movement",
-        "pos": "n.",
-        "zh": "運動；動作；運轉",
-        "antonyms": [
-          "stay"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          114,
-          113,
-          112,
-          108
-        ],
-        "example": "Moreover, genetic studies of modern populations have provided further support for the movement of Austronesian-speaking peoples.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "possible",
-        "pos": "adj.",
-        "zh": "可能的；潛在的；合適的",
-        "antonyms": [
-          "impossible",
-          "actual"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          113,
-          111,
-          110,
-          108
-        ],
-        "example": "This is the resolutely declarative writer, itching for the duel at dawn, refusing to acknowledge that other positions are possible.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "events",
-        "pos": "n.",
-        "zh": "事件；[體育]專案（event的複數）",
-        "antonyms": [
-          "nonevents"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 5,
-        "years": [
-          113,
-          112,
-          109,
-          107
-        ],
-        "example": "Besides social media, the phenomenon of cancel culture has also penetrated universities through events such as speaker cancellations and campaigns in college campuses that demand the 'cancelling' of artworks, monuments or buildings associated with racism, colonialism, and sexism.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "issue",
         "pos": "n.",
         "zh": "發行；問題；後果",
@@ -50499,30 +43994,6 @@ const VOCAB_DATABASE = {
           108
         ],
         "example": "Closely related is the issue of bias.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "large",
-        "pos": "adj.",
-        "zh": "大的；大量的；寬大的",
-        "antonyms": [
-          "small",
-          "little",
-          "insignificant"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 5,
-        "years": [
-          115,
-          112,
-          111,
-          108
-        ],
-        "example": "Trained on large datasets that reflect existing social patterns, AI systems may reproduce or amplify historical inequalities.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
@@ -50597,53 +44068,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "knowledge",
-        "pos": "n.",
-        "zh": "知識；學問；認識",
-        "antonyms": [
-          "ignorance",
-          "naivety",
-          "nescience"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          114,
-          113,
-          110,
-          107
-        ],
-        "example": "The loss of a language represents not only a loss of linguistic diversity but also the disappearance of unique cultural knowledge embedded within the language.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "thinking",
-        "pos": "n.",
-        "zh": "思考；思想；思考的",
-        "antonyms": [
-          "forget",
-          "irrational"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          115,
-          112,
-          111,
-          107
-        ],
-        "example": "The lecture emphasized the importance of critical thinking in an age of information overload, where the sheer volume of digital content can make it difficult to distinguish fact from fiction.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "complex",
         "pos": "n.",
         "zh": "綜合體；情結；絡合物",
@@ -50662,28 +44086,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The phenomenon of cancel culture is much more complex than a binary scheme between those who argue for or against it.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "field",
-        "pos": "n.",
-        "zh": "領域；田地；場地",
-        "antonyms": [
-          "infield"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          115,
-          113,
-          112,
-          108
-        ],
-        "example": "Despite these objections, the theory remains the primary framework used in the field today.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -50733,28 +44135,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "press",
-        "pos": "n.",
-        "zh": "壓；撳；按",
-        "antonyms": [
-          "impress"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          113,
-          111,
-          108,
-          107
-        ],
-        "example": "Amid breathless press coverage of the event, journalists struggled to find the right words—and not just because the spectacle of spaceflight often defies description.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "resources",
         "pos": "n.",
         "zh": "資源；物力（resource的複數）",
@@ -50775,47 +44155,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The policy aims to promote sustainable development rather than short-term gains that satisfy quarterly shareholders but deplete natural resources.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "power",
-        "pos": "n.",
-        "zh": "力；體力；力量",
-        "antonyms": [
-          "powerlessness",
-          "inability"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 10,
-        "years": [
-          115,
-          110,
-          108
-        ],
-        "example": "Language has long functioned not merely as a medium of communication but as a site where power is negotiated and exercised.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "products",
-        "pos": "n.",
-        "zh": "產品；商品（product的複數）",
-        "antonyms": [],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 9,
-        "years": [
-          112,
-          111,
-          109
-        ],
-        "example": "industries were already greenwashing their products and serves to calm fears about the dangers of air pollution,",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -50862,28 +44201,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "making",
-        "pos": "n.",
-        "zh": "製造；(手工)製造業；製作",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 7,
-        "years": [
-          113,
-          112,
-          108
-        ],
-        "example": "The narrative that billionaire-funded spaceflight is making space more accessible is not true beyond these specific, individual cases, however.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "claims",
         "pos": "n.",
         "zh": "權利要求；要求；請求權",
@@ -50902,25 +44219,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The researcher's claims were supported by extensive empirical evidence gathered over a ten-year longitudinal study.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "house",
-        "pos": "n.",
-        "zh": "房子；住宅；機構",
-        "antonyms": [],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          109,
-          108,
-          107
-        ],
-        "example": "People throughout the reptile house screamed and started running for the exits.",
-        "exampleSource": "台大 109年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -51013,50 +44311,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "order",
-        "pos": "n.",
-        "zh": "次序；規則；命令",
-        "antonyms": [
-          "disorder",
-          "disorderliness",
-          "deregulate"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 5,
-        "years": [
-          112,
-          111,
-          108
-        ],
-        "example": "In order to reduce its ecological",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "grown",
-        "pos": "adj.",
-        "zh": "長大的；成年的；長滿某物的",
-        "antonyms": [
-          "immature"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          115,
-          113,
-          109
-        ],
-        "example": "As artificial intelligence systems become increasingly embedded in education, research, and professional practice, concerns about their reliability have grown more urgent.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "reflect",
         "pos": "v.",
         "zh": "反射；反映；招致",
@@ -51075,28 +44329,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Trained on large datasets that reflect existing social patterns, AI systems may reproduce or amplify historical inequalities.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "success",
-        "pos": "n.",
-        "zh": "成功；成就；勝利",
-        "antonyms": [
-          "failure",
-          "loser"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          114,
-          110,
-          108
-        ],
-        "example": "The development of sophisticated maritime skills, such as the ability to navigate vast ocean distances using only the stars and ocean currents, was crucial for their success.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -51138,28 +44370,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Measures such as higher accommodation taxes, restricted access to certain areas, and differentiated pricing for foreign visitors have been proposed, though each carries political and ethical implications.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "makes",
-        "pos": "v.",
-        "zh": "做；製作（make的第三人稱單數）",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          114,
-          112,
-          110
-        ],
-        "example": "Rising sea temperatures, in particular, have caused widespread coral bleaching, which weakens the reef and makes it more vulnerable to disease.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -51405,27 +44615,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "created",
-        "pos": "adj.",
-        "zh": "創造的；創造的；建立的",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          114,
-          113,
-          110
-        ],
-        "example": "The university said that the new regulations were created with input from the graduate student association, the academic affairs office, the gender equity committee, the legal affairs office, and the NTU President.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "determine",
         "pos": "v.",
         "zh": "決定；決心；determined",
@@ -51443,27 +44632,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "If a supervisory relationship is ended by a student on this basis, the relevant department will be required to coordinate with both parties to determine how the student's research results will be shared.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "difference",
-        "pos": "n.",
-        "zh": "不同；差異；差分",
-        "antonyms": [
-          "sameness"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          114,
-          112,
-          108
-        ],
-        "example": "What cultural difference does the article highlight about the adoption of all-gender restrooms?",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -51556,27 +44724,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "They accept that it is always possible to interpret phenomena differently, that scholarly knowledge is collectively produced and not the result of one person's work and that it is best to be modest about contributions.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "minds",
-        "pos": "n.",
-        "zh": "思想；主意（mind的複數）",
-        "antonyms": [
-          "forget"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          112,
-          110,
-          109
-        ],
-        "example": "(excerpt from Smarter Than You Think: How Technology is Changing Our Minds for the Better",
-        "exampleSource": "台大 110年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -51690,27 +44837,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "appear",
-        "pos": "v.",
-        "zh": "出現；顯得；來到",
-        "antonyms": [
-          "disappear"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          115,
-          114,
-          112
-        ],
-        "example": "One major concern is the phenomenon known as \"hallucination,\" in which AI systems generate responses that appear fluent and authoritative but are factually incorrect.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "approach",
         "pos": "n.",
         "zh": "接近；入門；接近",
@@ -51754,49 +44880,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "choice",
-        "pos": "n.",
-        "zh": "選擇；精選品；選擇權",
-        "antonyms": [
-          "inferior",
-          "tasteless"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          113,
-          108,
-          107
-        ],
-        "example": "As she writes, \"philanthropy isn't the solution to inequality, and we don't actually face a choice between basic human needs and exciting journeys into the universe.\" [excerpt taken and adapted from Don't Count on Billionaires to Get Humanity into Space by Lucianne Walkowicz, Scientific American]",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "improve",
-        "pos": "v.",
-        "zh": "改良；提高...的價值；改善",
-        "antonyms": [
-          "worsen"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          113,
-          112,
-          110
-        ],
-        "example": "It said the changes reflect students' and teachers' efforts to improve the campus environment.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "inequalities",
         "pos": "n.",
         "zh": "不平等現象（複數）",
@@ -51813,29 +44896,6 @@ const VOCAB_DATABASE = {
           113
         ],
         "example": "Trained on large datasets that reflect existing social patterns, AI systems may reproduce or amplify historical inequalities.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "living",
-        "pos": "n.",
-        "zh": "生活；生計；生存",
-        "antonyms": [
-          "dead",
-          "unrealistic",
-          "relative"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          115,
-          109,
-          108
-        ],
-        "example": "The study focuses on communities that are socially and economically marginalized, specifically those living in \"food deserts\" with limited access to fresh produce.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
@@ -51884,29 +44944,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "reduce",
-        "pos": "v.",
-        "zh": "減少；分解；降低",
-        "antonyms": [
-          "oxidize",
-          "oxidise",
-          "expand"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          115,
-          114,
-          112
-        ],
-        "example": "Technical improvements—such as better training data or refined model architecture—may reduce error rates, but they cannot eliminate these limitations.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "species",
         "pos": "n.",
         "zh": "種；類；外形",
@@ -51949,28 +44986,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "value",
-        "pos": "n.",
-        "zh": "價值；價格；購買力",
-        "antonyms": [
-          "disrespect",
-          "disesteem"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          113,
-          112,
-          108
-        ],
-        "example": "The study is among the most comprehensive analyses of restoration projects to date, but it's just one example in a litany of failed campaigns that call into question the value of big tree-planting campaigns.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "campaigns",
         "pos": "n.",
         "zh": "運動( campaign的名詞複數 ); 競選運動; 戰役; 季節性競賽",
@@ -51985,28 +45000,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Companies and billionaires love these campaigns.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "widely",
-        "pos": "adv.",
-        "zh": "廣泛地",
-        "antonyms": [
-          "narrowly",
-          "rarely",
-          "locally"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 6,
-        "years": [
-          115,
-          114
-        ],
-        "example": "By providing raw data and measurable results, the team was able to move the theory from a mere hypothesis to a widely accepted scientific fact.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -52193,28 +45186,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "alone",
-        "pos": "adj.",
-        "zh": "孤獨的；單獨的；獨自的",
-        "antonyms": [
-          "social",
-          "accompanied",
-          "inclusive"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          109,
-          107
-        ],
-        "example": "But will that “substantial market share” ever be enough to topple the 2.4-million-year-old human habit of eating slaughtered animals, an industry that last year alone turned over \\$1 trillion worldwide?",
-        "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "comfort",
         "pos": "n.",
         "zh": "舒適；安慰；安慰者",
@@ -52298,46 +45269,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "effects",
-        "pos": "n.",
-        "zh": "財物；個人財產；動產",
-        "antonyms": [
-          "ineffective"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          112,
-          110
-        ],
-        "example": "coping mechanism, by maintaining an awareness of its effects, we can also improve the accuracy of our judgment",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "forms",
-        "pos": "n.",
-        "zh": "窗體；表單；表格（form的複數形式）",
-        "antonyms": [
-          "informs"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          115,
-          107
-        ],
-        "example": "Algorithms that rank, filter, or generate language do not eliminate power relations; instead, they reconfigure them in less visible forms.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "inequality",
         "pos": "n.",
         "zh": "不平等；差距",
@@ -52396,26 +45327,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The lecture emphasized the importance of critical thinking in an age of information overload, where the sheer volume of digital content can make it difficult to distinguish fact from fiction.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "positions",
-        "pos": "n.",
-        "zh": "定位；位置（position的複數）",
-        "antonyms": [
-          "impositions"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          113,
-          110
-        ],
-        "example": "People take opposing positions about something and then each proceeds to try to convince the other(s) that they are right.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -52544,48 +45455,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "design",
-        "pos": "n.",
-        "zh": "設計；圖樣；方案",
-        "antonyms": [
-          "accident",
-          "chance",
-          "improvisation"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          115,
-          114
-        ],
-        "example": "Scientists and philosophers alike are now debating whether the ability to \"design\" offspring outweighs the potential social risks.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "effect",
-        "pos": "n.",
-        "zh": "結果；影響；效果",
-        "antonyms": [
-          "ineffective"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          112,
-          108
-        ],
-        "example": "This distorted yet rosy view of the past seems to have a largely positive effect on our well-being as viewing",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "eliminate",
         "pos": "v.",
         "zh": "消除；淘汰；根除",
@@ -52602,28 +45471,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Algorithms that rank, filter, or generate language do not eliminate power relations; instead, they reconfigure them in less visible forms.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "lives",
-        "pos": "n.",
-        "zh": "life的複數",
-        "antonyms": [
-          "recorded",
-          "dead",
-          "unreverberant"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          112,
-          110
-        ],
-        "example": "Since 1962, we have been changing society's attitude and transforming individuals' lives.",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -52686,49 +45533,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "After years of pandemic restrictions, Japan has experienced a dramatic rebound in international tourism, driven by a weak yen, expanded flight routes, and pent-up global demand.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "risks",
-        "pos": "n.",
-        "zh": "風險；危險（risk複數）",
-        "antonyms": [
-          "safeties",
-          "certainties",
-          "securities"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          115,
-          107
-        ],
-        "example": "Scientists and philosophers alike are now debating whether the ability to \"design\" offspring outweighs the potential social risks.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "seemed",
-        "pos": "v.",
-        "zh": "裝作；似乎（seem的過去式）",
-        "antonyms": [
-          "concealed",
-          "hid"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          113,
-          108
-        ],
-        "example": "Rather, no one seemed sure of what to call the Inspiration4 crew.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -53526,50 +46330,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "close",
-        "pos": "n.",
-        "zh": "結束；完結；靠近的",
-        "antonyms": [
-          "open",
-          "distant",
-          "far"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          109
-        ],
-        "example": "Close Test (30%): Choose the BEST answer for each missing word or phrase in the following excerpted passages.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "closed",
-        "pos": "adj.",
-        "zh": "關閉的；限於少數人的；關閉指令",
-        "antonyms": [
-          "open",
-          "nonunion",
-          "unshuttered"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          109
-        ],
-        "example": "Following weeks of intense media scrutiny and public criticism over the handling of the controversy, party members quickly closed ranks, presenting a unified front in an effort to contain political fallout.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "connected",
         "pos": "adj.",
         "zh": "連線的；連貫的；有聯絡的",
@@ -53676,26 +46436,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "After successfully finding a plant-based alternative to the conventional egg in the form of a scrambled mung bean, Just turned its attention to cultured meats, and is now one of the companies leading the way.",
         "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "creating",
-        "pos": "v.",
-        "zh": "生成的",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          113
-        ],
-        "example": "ESA's move is an incremental one, but it sets an important precedent for creating a more capacious future vision of who can go to space—one that certainly pushes the bar for what people can demand of public space agencies such as NASA, which, unlike private companies, answer to the public.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -53932,26 +46672,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "entered",
-        "pos": "adj.",
-        "zh": "進入的",
-        "antonyms": [
-          "exit"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          108
-        ],
-        "example": "that entered dictionaries in the late '90s?",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "eternal",
         "pos": "adj.",
         "zh": "永恆的；永遠的；不滅的",
@@ -53973,28 +46693,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "gain",
-        "pos": "n.",
-        "zh": "增益；獲得；利潤",
-        "antonyms": [
-          "loss",
-          "lose",
-          "reduce"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          110
-        ],
-        "example": "Despite these challenges, the movement for inclusive restrooms continues to gain momentum, driven by advocacy groups and progressive policies.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "geologists",
         "pos": "n.",
         "zh": "地質學家；地質學者( geologist的複數形式 )",
@@ -54009,28 +46707,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Geologists examine 29 of rock called \"strata\", which tell a story of changes to the functioning of Earth's surface and near-surface processes, be these oceanic, biological, terrestrial, riverine, atmospheric, tectonic or chemical.",
         "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "hardly",
-        "pos": "adv.",
-        "zh": "剛剛；幾乎不；勉強是",
-        "antonyms": [
-          "easily",
-          "fully",
-          "frequently"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          111
-        ],
-        "example": "can hardly contain their excitement.",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -54092,27 +46768,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "will be hard, perhaps impossible.",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "increase",
-        "pos": "n.",
-        "zh": "增加；增進；利益",
-        "antonyms": [
-          "decrease",
-          "decrement"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          110
-        ],
-        "example": "Critics worry that such restrooms could lead to misuse or make certain users uncomfortable, though studies have shown no increase in safety issues related to their implementation.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -54280,27 +46935,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "name",
-        "pos": "n.",
-        "zh": "名字；名稱；姓名",
-        "antonyms": [
-          "elective",
-          "unidentifiable"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          108
-        ],
-        "example": "In the '60s and '70s, before we had a name for this phenomenon, the chemical, automobile, and energy",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "niceties",
         "pos": "n.",
         "zh": "微妙( nicety的名詞複數 ); 細微; 細微之處; 細節",
@@ -54381,48 +47015,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Through detailed testimony that challenged earlier assumptions and introduced new evidence, the witness helped reshape the narrative surrounding the crisis, shifting public perception of who bore responsibility.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "playing",
-        "pos": "n.",
-        "zh": "遊戲；玩耍；競技",
-        "antonyms": [
-          "tightness"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          107
-        ],
-        "example": "But it’s very easy to 40 and carried away, and there are likely to be a lot of children playing.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "popular",
-        "pos": "adj.",
-        "zh": "通俗的；流行的；受歡迎的",
-        "antonyms": [
-          "unpopular",
-          "undemocratic",
-          "uncommon"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111,
-          110
-        ],
-        "example": "it's 100 million updates each day on Sina Weibo, the country's most popular microblogging tool,",
-        "exampleSource": "台大 110年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -54523,26 +47115,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "This shift in strategy prioritizes the health of the ecosystem for future generations over immediate financial profit.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "prove",
-        "pos": "v.",
-        "zh": "證明；查驗；檢驗",
-        "antonyms": [
-          "disprove"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          113
-        ],
-        "example": "They think that they have to \"prove\" their thesis by anticipating and rejecting all possibilities other than the one they are advancing.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -54719,45 +47291,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "rolling",
-        "pos": "adj.",
-        "zh": "旋轉的；波動的；起伏的",
-        "antonyms": [
-          "unwind",
-          "unpronounceable"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          109,
-          107
-        ],
-        "example": "I also enjoyed dancing: I 24 through countless dim hours in the arms of one man or another under the scattered shot of light from mirrored balls, and 25 through countless more as Tab Hunter and Johnny Mathis gave way to the Rolling Stones, Credence Clearwater Revival, Cream.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "rope",
-        "pos": "n.",
-        "zh": "繩；索；粗繩",
-        "antonyms": [],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          109,
-          107
-        ],
-        "example": "I climbed trees, played hopscotch, jumped rope, skated, swam, rode my bicycle, sailed.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "roughly",
         "pos": "adv.",
         "zh": "概略地；粗糙地；粗暴地",
@@ -54776,26 +47309,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Roughly 28 , the Anthropocene means the \"age of humans.\" In today's usage, this word is defined in geological terms.",
         "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "satisfy",
-        "pos": "v.",
-        "zh": "使滿意；滿足；符合",
-        "antonyms": [
-          "dissatisfy"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          110
-        ],
-        "example": "The policy aims to promote sustainable development rather than short-term gains that satisfy quarterly shareholders but deplete natural resources.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -54837,28 +47350,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The Lapita culture, identified through distinctive pottery, is a key archaeological marker of Austronesian settlement in the Pacific.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "similar",
-        "pos": "adj.",
-        "zh": "相似的；類似的；相似的東西",
-        "antonyms": [
-          "dissimilar",
-          "unalike",
-          "unlike"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          111
-        ],
-        "example": "Which word below has a similar meaning to 'hubris'?",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -54927,50 +47418,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "start",
-        "pos": "n.",
-        "zh": "驚起；出發；開端",
-        "antonyms": [
-          "middle",
-          "end",
-          "finish"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          109
-        ],
-        "example": "This was the start of the corporate",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "suppose",
-        "pos": "v.",
-        "zh": "推想；假設；以為",
-        "antonyms": [
-          "know",
-          "prove",
-          "verify"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111,
-          108
-        ],
-        "example": "But suppose that the feminists' worst-case scenario turns out to be true, and that males really are better, on average, at certain mathematical tasks.",
-        "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "suspicious",
         "pos": "adj.",
         "zh": "可疑的；多疑的；懷疑的",
@@ -55034,28 +47481,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "truth",
-        "pos": "n.",
-        "zh": "事實；實情；真實",
-        "antonyms": [
-          "falsity",
-          "falsehood",
-          "inaccuracy"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          108
-        ],
-        "example": "These errors arise from the probabilistic nature of language models, which predict plausible sequences of words rather than verify truth.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "undermine",
         "pos": "v.",
         "zh": "暗中削弱；破壞（基礎）",
@@ -55074,28 +47499,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "At the same time, officials caution that abrupt restrictions could undermine regional economies still struggling to recover.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "united",
-        "pos": "adj.",
-        "zh": "聯合的；團結的；一致的",
-        "antonyms": [
-          "divide",
-          "disunify",
-          "divided"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          110,
-          108
-        ],
-        "example": "That's just in the United States.",
-        "exampleSource": "台大 110年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -55166,28 +47569,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "business",
-        "pos": "n.",
-        "zh": "生意；事情；業務",
-        "antonyms": [
-          "leisure",
-          "idleness",
-          "recreation"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          111,
-          110
-        ],
-        "example": "He or she will communicate often with the executive for the purpose of discussing the business's growth.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "capacity",
         "pos": "n.",
         "zh": "容量；能力；才能",
@@ -55230,48 +47611,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "collected",
-        "pos": "adj.",
-        "zh": "收整合的；鎮定的",
-        "antonyms": [
-          "spread",
-          "uncollected",
-          "ungathered"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          112
-        ],
-        "example": "As public concern over digital surveillance and data misuse continues to grow, several governments around the world have begun to enact new regulations requiring technology companies to disclose in greater detail how user data are collected, stored, and monetized.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "control",
-        "pos": "n.",
-        "zh": "控制；管理；剋制",
-        "antonyms": [
-          "unrestraint"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          114,
-          112
-        ],
-        "example": "Furthermore, as AI becomes more advanced, it raises ethical concerns about autonomy and control.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "convince",
         "pos": "v.",
         "zh": "說服；使相信；使確信",
@@ -55290,26 +47629,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "People take opposing positions about something and then each proceeds to try to convince the other(s) that they are right.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "dangers",
-        "pos": "n.",
-        "zh": "危險( danger的複數形式 ); 可能造成損傷、疼痛等的人或物; 危險因素; 危害",
-        "antonyms": [
-          "safety"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          112,
-          107
-        ],
-        "example": "industries were already greenwashing their products and serves to calm fears about the dangers of air pollution,",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -55393,27 +47712,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Austronesian languages exhibit remarkable diversity, reflecting thousands of years of adaptation to different environments and social contexts.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "force",
-        "pos": "n.",
-        "zh": "力量；武力；勢力",
-        "antonyms": [
-          "pull",
-          "push"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          113,
-          108
-        ],
-        "example": "Air Force and graduated with a degree in professional aeronautics from Embry-Riddle University after leaving active-duty military service.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -55612,26 +47910,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "reach",
-        "pos": "n.",
-        "zh": "伸出；延伸；區域",
-        "antonyms": [
-          "loser"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          111
-        ],
-        "example": "Which conclusion does the author reach?",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "recognition",
         "pos": "n.",
         "zh": "讚譽；認得；識別",
@@ -55718,46 +47996,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "risk",
-        "pos": "n.",
-        "zh": "冒險；危險；保險額",
-        "antonyms": [
-          "safety",
-          "security",
-          "certainty"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          114
-        ],
-        "example": "When AI-generated content is treated as neutral or objective, biased outputs risk being accepted uncritically, particularly in academic or institutional contexts.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "school",
-        "pos": "n.",
-        "zh": "學校；魚群；門派",
-        "antonyms": [],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          111,
-          110
-        ],
-        "example": "This could involve leading a school group, staffing an information desk, helping with family activities, running a guided tour or any number of other ways in which volunteers provide such excellent support to museum visitors.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "separate",
         "pos": "n.",
         "zh": "獨立件；抽印本；分開的",
@@ -55780,49 +48018,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "serious",
-        "pos": "adj.",
-        "zh": "嚴肅的；認真的；重要的",
-        "antonyms": [
-          "frivolous",
-          "unimportant",
-          "noncritical"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          112
-        ],
-        "example": "Advances in biotechnology, such as CRISPR and gene editing, have raised serious ethical dilemmas regarding the limits of human intervention.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "served",
-        "pos": "v.",
-        "zh": "招待；服役；發球",
-        "antonyms": [
-          "insufficient",
-          "insufficiency"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          113,
-          108
-        ],
-        "example": "Jude Children's Research Hospital, would have an advantage in becoming an astronaut through the traditional route: he served in the U.S.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "split",
         "pos": "n.",
         "zh": "劈開；裂片；裂縫",
@@ -55841,28 +48036,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "In a move seen as a symbolic step toward reconciliation between the Catholic and Anglican churches, King Charles has made history as the first reigning British monarch to pray publicly with a pope since Henry VIII's 1534 split from Rome.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "strong",
-        "pos": "adj.",
-        "zh": "強壯的；堅固的；堅強的",
-        "antonyms": [
-          "weak",
-          "mild",
-          "powerless"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          111,
-          108
-        ],
-        "example": "Strong verbal and written communication skills are mandatory.",
-        "exampleSource": "台大 111年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -55907,27 +48080,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "That is, the plate that is underneath is pushed down, or subducted, by the plate above.",
         "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "cancel",
-        "pos": "n.",
-        "zh": "取消；撤消；蓋銷(郵票)",
-        "antonyms": [
-          "confirm",
-          "schedule",
-          "reinstate"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 15,
-        "years": [
-          113
-        ],
-        "example": "'Cancel culture' has recently become the focus of heated public debates and controversies in countries around the world.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -56024,27 +48176,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "greenwashing occurs when a company misleads customers about its negative impact on the environment by",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "cancelling",
-        "pos": "v.",
-        "zh": "取消的；登出；取消",
-        "antonyms": [
-          "confirming",
-          "scheduling",
-          "reinstating"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          113
-        ],
-        "example": "Besides social media, the phenomenon of cancel culture has also penetrated universities through events such as speaker cancellations and campaigns in college campuses that demand the 'cancelling' of artworks, monuments or buildings associated with racism, colonialism, and sexism.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -56472,27 +48603,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "gains",
-        "pos": "n.",
-        "zh": "收益；利益；腰槽",
-        "antonyms": [
-          "loss",
-          "lose",
-          "reduce"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115
-        ],
-        "example": "The policy aims to promote sustainable development rather than short-term gains that satisfy quarterly shareholders but deplete natural resources.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "highlight",
         "pos": "n.",
         "zh": "加亮區；精彩場面；加亮",
@@ -56529,26 +48639,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The study focuses on communities that are socially and economically marginalized, specifically those living in \"food deserts\" with limited access to fresh produce.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "memory",
-        "pos": "n.",
-        "zh": "記憶；記憶力；回憶",
-        "antonyms": [
-          "forget",
-          "unretentive"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112
-        ],
-        "example": "The memory changes described above are what psychologists call \"rosy retrospection\", a cognitive bias that",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -56651,25 +48741,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "thought",
-        "pos": "n.",
-        "zh": "想法；思想；思維",
-        "antonyms": [
-          "forget"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111
-        ],
-        "example": "It is thought that there was once a long wall of volcanoes in the area, but large chunks of it sank into the ocean millions of years ago.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "unanimous",
         "pos": "adj.",
         "zh": "全體一致同意的",
@@ -56728,27 +48799,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "allowed",
-        "pos": "adj.",
-        "zh": "允許；容許的",
-        "antonyms": [
-          "prevent",
-          "forbid",
-          "disallow"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          109
-        ],
-        "example": "Even when people don’t expect recognition or reward for a good deed, however, they often feel energized and happy afterward, a sensation sometimes called the \"helper's high.\" Cooperative behavior allowed our ancestors to survive under harsh conditions, and it still serves a purpose in a highly complex society.",
-        "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "argumentative",
         "pos": "adj.",
         "zh": "好辯的；引起爭論的；論證式的",
@@ -56764,25 +48814,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The victory-oriented argumentative position stands in contrast to another possibility – that of the explanatory, consensus building stance.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "case",
-        "pos": "n.",
-        "zh": "情形；情況；箱",
-        "antonyms": [
-          "uncase"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          112
-        ],
-        "example": "Other linguists believe, therefore, that empirical observation is better, and prefer to (34) field studies and case",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -57028,44 +49059,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "introduced",
-        "pos": "adj.",
-        "zh": "[醫]引種的；引進的；提出( introduce的過去式和過去分詞 ); 介紹; 引進; 作為…的開頭",
-        "antonyms": [
-          "native",
-          "indigenous",
-          "removed"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115
-        ],
-        "example": "Through detailed testimony that challenged earlier assumptions and introduced new evidence, the witness helped reshape the narrative surrounding the crisis, shifting public perception of who bore responsibility.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "laboratory",
-        "pos": "n.",
-        "zh": "實驗室；研究室；化工廠",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          112
-        ],
-        "example": "Some linguists believe that we can best (31) how language is processed by laboratory experiments.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "marsh",
         "pos": "n.",
         "zh": "沼澤；溼地；沼澤的",
@@ -57158,47 +49151,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "with the process in any way, even though this may be a more time-consuming method.",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "rise",
-        "pos": "n.",
-        "zh": "上升；增加；上漲",
-        "antonyms": [
-          "fall",
-          "descent",
-          "wane"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          114
-        ],
-        "example": "Scams in Taiwan have been on the rise in recent years, and they often target unsuspecting individuals.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "share",
-        "pos": "n.",
-        "zh": "部分；參與；一份",
-        "antonyms": [
-          "whole",
-          "entirety"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          109
-        ],
-        "example": "“With the advantages of novel vegan meat replacements and cultured meat over conventionally produced meat, it is only a matter of time before they capture a substantial market share.”",
-        "exampleSource": "台大 109年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -58134,25 +50086,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "arrived",
-        "pos": "v.",
-        "zh": "抵達；抵港（arrive的過去式）；已到達的",
-        "antonyms": [
-          "leave"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "22 · The police that the car had been stolen when they arrived at the scene.",
-        "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "arrogance",
         "pos": "n.",
         "zh": "傲慢態度；自大",
@@ -58249,25 +50182,6 @@ const VOCAB_DATABASE = {
           110
         ],
         "example": "International tribunals were established to prosecute military commanders responsible for any wartime atrocity.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "high"
-      },
-      {
-        "word": "attacks",
-        "pos": "n.",
-        "zh": "攻擊；評擊（attack的複數形式）",
-        "antonyms": [
-          "defend"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "Attacks on women increased last year.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "high"
@@ -58591,26 +50505,7 @@ const VOCAB_DATABASE = {
         "example": "Warmer spring temperatures have caused fruit orchards to begin blooming nearly two weeks earlier.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "boil",
-        "pos": "n.",
-        "zh": "煮沸；沸騰；癤",
-        "antonyms": [
-          "freeze"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "They brought the water to a boil.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "bond",
@@ -58630,7 +50525,7 @@ const VOCAB_DATABASE = {
         "example": "Bond investors may take some solace as the year draws to a close; it couldn't have been much worse.",
         "exampleSource": "清大 112年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "boycotted",
@@ -58650,7 +50545,7 @@ const VOCAB_DATABASE = {
         "example": "Consumers boycotted the apparel brand after investigative journalists exposed unsafe conditions in its supplier factories.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "branded",
@@ -58670,28 +50565,7 @@ const VOCAB_DATABASE = {
         "example": "In recent years, they have branded themselves as places where students learn to stay \"true to your mission\" and undertake a \"truly life-changing experience\" that values \"health, happiness, and purpose\" as well as \"authenticity and renewed passion.\"",
         "exampleSource": "清大 112年",
         "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "break",
-        "pos": "n.",
-        "zh": "休息；中斷；破裂處",
-        "antonyms": [
-          "repair",
-          "keep",
-          "make"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "And they are everywhere Seoul, where halfthe pop ation lives, contains several mountams that an be conquered during a long lunch break.",
-        "exampleSource": "政大 110年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "briefly",
@@ -58712,7 +50586,7 @@ const VOCAB_DATABASE = {
         "example": "states, briefly turning day into night.",
         "exampleSource": "清大 114年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "brokering",
@@ -58731,28 +50605,7 @@ const VOCAB_DATABASE = {
         "example": "Neutral diplomats spent months brokering a ceasefire agreement between the two neighboring provinces.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "brushed",
-        "pos": "adj.",
-        "zh": "拉過絨的",
-        "antonyms": [
-          "untouched",
-          "ungroomed",
-          "hard"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "Johnson brushed the hairs from his jacket.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "bumble",
@@ -58773,7 +50626,7 @@ const VOCAB_DATABASE = {
         "example": "Nervous candidates sometimes bumble through opening interview questions before settling into a confident rhythm.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "buzzword",
@@ -58790,7 +50643,7 @@ const VOCAB_DATABASE = {
         "example": "Sustainability has evolved from a corporate marketing buzzword into a measurable requirement for institutional investors.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "callous",
@@ -58810,47 +50663,7 @@ const VOCAB_DATABASE = {
         "example": "A callous indifference to suffering.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "cancelled",
-        "pos": "adj.",
-        "zh": "被取消的；取消( cancel的過去式和過去分詞 ); 廢除; 登出; 刪去",
-        "antonyms": [
-          "on"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "Airlines cancelled dozens of morning departures after dense fog reduced runway visibility below safe limits.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "cancels",
-        "pos": "v.",
-        "zh": "取消( cancel的第三人稱單數 ); 廢除; 登出; 刪去",
-        "antonyms": [
-          "confirms",
-          "schedules",
-          "reinstates"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "A severe thunderstorm warning automatically cancels all outdoor athletic competitions scheduled at the municipal stadium.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "canopy",
@@ -58867,7 +50680,7 @@ const VOCAB_DATABASE = {
         "example": "Tropical researchers use suspended walkways to study insects living high within the rainforest canopy.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "cape",
@@ -58884,7 +50697,7 @@ const VOCAB_DATABASE = {
         "example": "Strong ocean currents sweep around the rocky cape, creating hazardous conditions for small fishing vessels.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "carelessly",
@@ -58904,7 +50717,7 @@ const VOCAB_DATABASE = {
         "example": "Carelessly raised the children's hopes without thinking of their possible disappointment.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "casual",
@@ -58925,7 +50738,7 @@ const VOCAB_DATABASE = {
         "example": "(A) subtle (B) casual (C) random ( Ⅰ ) ) excessive 3 · Several assumptions underlying the stud raisin concerns bout the validity of its remam conclusions.",
         "exampleSource": "政大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "cautiously",
@@ -58945,7 +50758,7 @@ const VOCAB_DATABASE = {
         "example": "She ventured cautiously downstairs.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "cavalier",
@@ -58964,7 +50777,7 @@ const VOCAB_DATABASE = {
         "example": "The contractor's cavalier attitude toward workplace safety regulations resulted in an immediate suspension of the project.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "caves",
@@ -58981,7 +50794,7 @@ const VOCAB_DATABASE = {
         "example": "Prehistoric artists painted vivid hunting scenes deep inside limestone caves sheltered from surface weather.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "cease",
@@ -59001,7 +50814,7 @@ const VOCAB_DATABASE = {
         "example": "As companies like Macy’s, JCPenney, and Sears shrink or cease to exist, real estate developers have been forced to get creative to repurpose those spaces, which typically take up at least half of a mall’s footprint.",
         "exampleSource": "清大 114年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "claimed",
@@ -59021,7 +50834,7 @@ const VOCAB_DATABASE = {
         "example": "He claimed that he killed the burglar.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "clarified",
@@ -59040,7 +50853,7 @@ const VOCAB_DATABASE = {
         "example": "The professor clarified that the theory was not meant to replace eyasting models but to them by addressing overlooked variables.",
         "exampleSource": "政大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "cloistered",
@@ -59060,49 +50873,7 @@ const VOCAB_DATABASE = {
         "example": "She cloistered herself in the office.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "closes",
-        "pos": "v.",
-        "zh": "（使）關；關閉( close的第三人稱單數 ); 終止; （使）縮小; 合上",
-        "antonyms": [
-          "open",
-          "distant",
-          "far"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "My business closes every night at 8 P.M.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "closing",
-        "pos": "n.",
-        "zh": "結束；結束的",
-        "antonyms": [
-          "opening",
-          "open",
-          "distant"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "Amazon.com stock is within a hair's breadth of closing below its pandemic low.",
-        "exampleSource": "清大 112年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "coerce",
@@ -59123,7 +50894,7 @@ const VOCAB_DATABASE = {
         "example": "International law strictly prohibits states from using economic blockades to coerce smaller neighbors into territorial concessions.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "coherently",
@@ -59142,7 +50913,7 @@ const VOCAB_DATABASE = {
         "example": "She could not talk coherently after the accident.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "collapsed",
@@ -59161,7 +50932,7 @@ const VOCAB_DATABASE = {
         "example": "The wall collapsed.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "combating",
@@ -59182,7 +50953,7 @@ const VOCAB_DATABASE = {
         "example": "The Kurds are combating Iraqi troops in Northern Iraq.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "combines",
@@ -59201,7 +50972,7 @@ const VOCAB_DATABASE = {
         "example": "The experimental therapy combines targeted radiation with immunotherapy to improve patient survival rates.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "commemorated",
@@ -59222,7 +50993,7 @@ const VOCAB_DATABASE = {
         "example": "A bronze monument in the central square commemorated the scientists who eradicated smallpox in the region.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "commendable",
@@ -59241,7 +51012,7 @@ const VOCAB_DATABASE = {
         "example": "A commendable sense of purpose.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "commercial",
@@ -59261,7 +51032,7 @@ const VOCAB_DATABASE = {
         "example": "They may not match Nvidia’s latest offerings on raw performance, but they’re available and might even be preferable in “commercial contexts,” Sag said.",
         "exampleSource": "清大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "committing",
@@ -59280,26 +51051,7 @@ const VOCAB_DATABASE = {
         "example": "allowing multiple interpretations without committing to a 7 · The theory attempts to account for anomalies that traditional frameworks have largely",
         "exampleSource": "政大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "compares",
-        "pos": "v.",
-        "zh": "比較；對照( compare的第三人稱單數 ); 把…比做; 比喻; 比擬（常與 to連用）",
-        "antonyms": [
-          "incomparable"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "That compares with a 5% year-over-year rise in October.",
-        "exampleSource": "清大 112年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "compartment",
@@ -59316,7 +51068,7 @@ const VOCAB_DATABASE = {
         "example": "Two men were seated in a well-lighted compartment of a third-class railway carriage.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "compatible",
@@ -59336,7 +51088,7 @@ const VOCAB_DATABASE = {
         "example": "A compatible married couple.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "compelling",
@@ -59356,7 +51108,7 @@ const VOCAB_DATABASE = {
         "example": "Compelling ambition.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "competes",
@@ -59376,7 +51128,7 @@ const VOCAB_DATABASE = {
         "example": "Every regional university competes intensely for federal research grants to fund new laboratory facilities.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "competition",
@@ -59395,7 +51147,7 @@ const VOCAB_DATABASE = {
         "example": "l)urmg fieldwork in southem Peru, researchers documented panicularly strong competition between the tWO species, based on accounts 丘 om lndigenous COI 1 umty 「 members.",
         "exampleSource": "政大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "complacent",
@@ -59414,7 +51166,7 @@ const VOCAB_DATABASE = {
         "example": "He had become complacent after years of success.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "complement",
@@ -59435,7 +51187,7 @@ const VOCAB_DATABASE = {
         "example": "A full complement.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "complementary",
@@ -59455,7 +51207,7 @@ const VOCAB_DATABASE = {
         "example": "`male' and `female' are complementary terms.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "completion",
@@ -60502,26 +52254,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "corners",
-        "pos": "n.",
-        "zh": "角落；窘境（corner的複數形式）",
-        "antonyms": [
-          "centers",
-          "middles"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "The corners of a rectangle.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "coterie",
         "pos": "n.",
         "zh": "同人；圈內人；小集團",
@@ -60559,25 +52291,6 @@ const VOCAB_DATABASE = {
         "example": "A frank courageous heart...triumphed over pain.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "creates",
-        "pos": "v.",
-        "zh": "創造；建造；引起",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "3 8 · The author of this passage creates a tonc that can be best described as",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
         "prob": "medium"
       },
       {
@@ -61940,27 +53653,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "double",
-        "pos": "n.",
-        "zh": "兩倍；兩倍的；雙重的",
-        "antonyms": [
-          "single",
-          "multivalent",
-          "univalent"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "Many of the pioneers in the field of X-ray crystallography—which involves three-dimensional visualization and heavy doses of math—were female, including biophysicist Rosalyn Franklin, whose work was indispensable to the discovery of the double-helical structure of DNA.",
-        "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "dripping",
         "pos": "n.",
         "zh": "滴；滴下物；水滴",
@@ -62037,27 +53729,6 @@ const VOCAB_DATABASE = {
           107
         ],
         "example": "Fans erupted in pure ecstasy when the underdog team scored the winning goal in overtime.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "edges",
-        "pos": "n.",
-        "zh": "邊界；邊緣；優勢（edge的複數）",
-        "antonyms": [
-          "centers",
-          "interiors",
-          "cores"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "He rounded the edges of the box.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -62975,27 +54646,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "expressed",
-        "pos": "v.",
-        "zh": "表達( express的過去式和過去分詞 ); （用符號等）表示; 榨; [express oneself]（如在說話、寫作或繪畫中）表達（自己）的意見",
-        "antonyms": [
-          "written",
-          "implicit",
-          "local"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "By the same tOken, 111 citing evidence for the cormptive conseq to the Dahmer-related uences of serialhlller-cenfred na1Tatives, some have pointed Tik T0ks that have sprung up the=show's wake, in which users have apparently expressed sorrow or sympathy for Dahmer or created \"romantic\" edit$of scenes with him.",
-        "exampleSource": "政大 112年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "expunging",
         "pos": "v.",
         "zh": "擦掉( expunge的現在分詞 ); 除去; 刪去; 消除",
@@ -63752,44 +55402,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "holes",
-        "pos": "n.",
-        "zh": "小孔；破洞（hole的複數）",
-        "antonyms": [
-          "solid"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "He played 18 holes.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "horses",
-        "pos": "n.",
-        "zh": "馬；馬匹（horse的複數形式）",
-        "antonyms": [
-          "unhorses"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Before mechanized agriculture, draft horses provided the primary pulling power for plowing heavy farmland.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "hoses",
         "pos": "n.",
         "zh": "連褲襪( hose的名詞複數 ); 長統襪; 軟管; 膠管",
@@ -63823,23 +55435,6 @@ const VOCAB_DATABASE = {
           115
         ],
         "example": "A hostile nation.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "houses",
-        "pos": "n.",
-        "zh": "住宅；房子的總稱；家園",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "A bicameral legislature has two houses.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -65000,44 +56595,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "invent",
-        "pos": "v.",
-        "zh": "發明；創作；虛構",
-        "antonyms": [
-          "vent"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Engineers worked together to invent a low-cost water filter capable of operating without electricity.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "inventing",
-        "pos": "v.",
-        "zh": "發明；創造( invent的現在分詞 ); 編造",
-        "antonyms": [
-          "venting"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "Patent offices evaluate whether applicants are genuinely inventing novel mechanisms or merely repackaging existing tools.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "investigate",
         "pos": "v.",
         "zh": "調查；審查；investigated",
@@ -65174,45 +56731,6 @@ const VOCAB_DATABASE = {
           109
         ],
         "example": "Space telescopes transmitted jaw-dropping images of distant star nurseries hidden behind dense cosmic dust.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "joys",
-        "pos": "n.",
-        "zh": "歡樂( joy的名詞複數 ); 樂事; 成功; 滿意",
-        "antonyms": [
-          "sorrow",
-          "sadden"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "The joys and demands of parenthood.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "landed",
-        "pos": "adj.",
-        "zh": "擁有土地的；有田地的；不動產的",
-        "antonyms": [
-          "landless"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "The bird landed on the highest branch.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -65527,27 +57045,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "lying",
-        "pos": "n.",
-        "zh": "說謊；橫躺的；說謊的",
-        "antonyms": [
-          "stand",
-          "sit",
-          "arise"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "Unlike lying, which tends to be between individuals, and fraud, which tends to involve organizations, gaslighting applies in both personal and political contexts.",
-        "exampleSource": "清大 112年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "magnetism",
         "pos": "n.",
         "zh": "磁性；吸引力；磁學",
@@ -65826,25 +57323,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "mistake",
-        "pos": "n.",
-        "zh": "錯誤；誤會；犯錯",
-        "antonyms": [
-          "inerrancy"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "He made a bad mistake.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "mitigated",
         "pos": "v.",
         "zh": "減輕；緩和( mitigate的過去式和過去分詞 )",
@@ -65960,27 +57438,6 @@ const VOCAB_DATABASE = {
           114
         ],
         "example": "The house was in a terrible state of neglect.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "nervous",
-        "pos": "adj.",
-        "zh": "神經緊張的；不安的；神經的",
-        "antonyms": [
-          "relaxed",
-          "untroubled",
-          "unexcited"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "A nervous addict.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -66790,27 +58247,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "pioneering",
-        "pos": "adj.",
-        "zh": "-1；首創的；先驅的",
-        "antonyms": [
-          "imitative",
-          "conventional",
-          "traditional"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "Drivers under the influence of alcohol or drugs could be caught by a pioneering AI camera which is being tested by Devon and Cornwall in England.",
-        "exampleSource": "中正 114年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "pious",
         "pos": "adj.",
         "zh": "虔誠的；敬神的；盡責的",
@@ -66825,23 +58261,6 @@ const VOCAB_DATABASE = {
           110
         ],
         "example": "Pious readings.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "pipe",
-        "pos": "n.",
-        "zh": "管；導管；輸送管",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "Pipe oil, water, and gas into the desert.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -66865,27 +58284,6 @@ const VOCAB_DATABASE = {
         "example": "Academic integrity policies treat unattributed copying of online sources as a serious form of plagiarism.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "player",
-        "pos": "n.",
-        "zh": "競賽者；上場隊員；遊戲者",
-        "antonyms": [
-          "spectator",
-          "observer",
-          "bystander"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "Despite being the world’s largest cloud provider, Amazon has struggled to position itself as a first-tier player in generative AI.",
-        "exampleSource": "清大 115年",
-        "exampleIsOriginal": false,
         "prob": "medium"
       },
       {
@@ -67701,27 +59099,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "reduced",
-        "pos": "adj.",
-        "zh": "減少的；簡化的；縮減的",
-        "antonyms": [
-          "oxidize",
-          "oxidise",
-          "expand"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "(A) reused fransported (C) reduced dominated 8 is high school is very considerit 伍 e top choice.",
-        "exampleSource": "政大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "redundant",
         "pos": "adj.",
         "zh": "多餘的；冗贅的；被裁員的",
@@ -68081,25 +59458,6 @@ const VOCAB_DATABASE = {
         "example": "(D) manufactures (D) dietary (D) defined (D) Conventional 考 試 科 目 、 閱 讀 測 驗 ( 占 10 分 ) 說 明 : 閱 讀 測 驗 共 計 5 題 , 每 題 2 分 , 共 計 10 分 。 請 將 選 項 寫 於 答 案 卡 之 「 相 應 題 號 」 Pop Rocks, a renowned candy in the US, stands out for its umque and enjoyable eating expenence, making it must-try snack.",
         "exampleSource": "政大 113年",
         "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "repeat",
-        "pos": "n.",
-        "zh": "重複；反覆；重做",
-        "antonyms": [
-          "nonrepetitive"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "The events today were a repeat of yesterday's.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
         "prob": "low"
       },
       {
@@ -68705,27 +60063,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "rush",
-        "pos": "n.",
-        "zh": "匆促；衝進；急流",
-        "antonyms": [
-          "linger",
-          "delay",
-          "reserved"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "innovation.' The phrase sound \"Universities rush to promlse 'AI literac e way C anies promrse ut it 0ften means nothing beyon 'try a few to ls.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "safeguard",
         "pos": "n.",
         "zh": "保衛；保護措施；防護設施",
@@ -68960,25 +60297,6 @@ const VOCAB_DATABASE = {
           110
         ],
         "example": "Shallow water.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "shame",
-        "pos": "n.",
-        "zh": "羞恥；羞愧；恥辱",
-        "antonyms": [
-          "honor"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "One mistake brought shame to all his family.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -69245,27 +60563,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "smooth",
-        "pos": "adj.",
-        "zh": "平滑的；平穩的；流暢的",
-        "antonyms": [
-          "roughen",
-          "rough",
-          "undiplomatic"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "He gave his hair a quick smooth.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "sobriety",
         "pos": "n.",
         "zh": "節制飲酒；戒酒；節制",
@@ -69282,26 +60579,6 @@ const VOCAB_DATABASE = {
         "example": "Community support groups play a vital role in helping recovering patients maintain long-term sobriety.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "sold",
-        "pos": "v.",
-        "zh": "sell的過去式和過去分詞",
-        "antonyms": [
-          "buy",
-          "unsold"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "A flat in Kyiv changed hands this year, when NFT representing it was sold in a deal recognized by Ukraine's authorities.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
         "prob": "low"
       },
       {
@@ -69486,23 +60763,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "steam",
-        "pos": "n.",
-        "zh": "蒸汽；精力；蒸汽的",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "In 1838 , the ship was d' smantled;and Turner's ainting depicts her being towed d0 Ⅷ 1 the River Thames by a steam-powere tugboa Many observers 1nte1Tret the work nostalgically: the Temeraire as the hero and the tugboat as the vil ain, insinuating aded national glory.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "stimulation",
         "pos": "n.",
         "zh": "刺激；激勵；鼓舞",
@@ -69540,27 +60800,6 @@ const VOCAB_DATABASE = {
         "example": "They stipulated to release all the prisoners.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "stolen",
-        "pos": "v.",
-        "zh": "steal的過去分詞；被偷竊的",
-        "antonyms": [
-          "returned",
-          "restored",
-          "gifted"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "22 · The police that the car had been stolen when they arrived at the scene.",
-        "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
         "prob": "low"
       },
       {
@@ -69642,25 +60881,6 @@ const VOCAB_DATABASE = {
         "example": "Prolonged economic stagnation often intensifies social strife between competing regional interest groups.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "strike",
-        "pos": "n.",
-        "zh": "罷工；打擊；毆打",
-        "antonyms": [
-          "miss"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "Questions 31-35: An alert, warning of an imminent ballistic missile strike...",
-        "exampleSource": "中正 107年",
-        "exampleIsOriginal": false,
         "prob": "low"
       },
       {
@@ -70144,25 +61364,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "thinks",
-        "pos": "v.",
-        "zh": "想( think的第三人稱單數 ); 思索; 以為; 認為",
-        "antonyms": [
-          "forget"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Perlman 1S even considering payin oughly $ 8 , 000 to add the feature permanently, partly because he thinks it could help his 89-year-old father-in-la ontinue driving with less strain.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "timely",
         "pos": "adj.",
         "zh": "及時的；適時的；及時地",
@@ -70197,25 +61398,6 @@ const VOCAB_DATABASE = {
         "example": "2005 , a 0d , apples are 30 least 55 million tons of apples were 0 worldwide, which generated a value of about $ 10 billion.",
         "exampleSource": "政大 112年",
         "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "tracked",
-        "pos": "adj.",
-        "zh": "有履帶的",
-        "antonyms": [
-          "trackless"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "New snow tracked by rabbits.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
         "prob": "low"
       },
       {
@@ -70314,43 +61496,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "translated",
-        "pos": "n.",
-        "zh": "譯本",
-        "antonyms": [
-          "original",
-          "untranslated"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "Braque translated collage into oil.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "translating",
-        "pos": "v.",
-        "zh": "翻譯；轉換",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "AI tools assist linguists in translating routine business documents, though literary nuance still requires human judgment.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "transparency",
         "pos": "n.",
         "zh": "透明；透明度；透過性",
@@ -70384,27 +61529,6 @@ const VOCAB_DATABASE = {
           110
         ],
         "example": "He was trapped in a difficult situation.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "trick",
-        "pos": "n.",
-        "zh": "詭計；欺詐；謀略",
-        "antonyms": [
-          "honesty",
-          "truth",
-          "candor"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "He played a trick on me.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -70935,25 +62059,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "wake",
-        "pos": "v.",
-        "zh": "叫醒；激發；醒來",
-        "antonyms": [
-          "sleep"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "By the same tOken, 111 citing evidence for the cormptive conseq to the Dahmer-related uences of serialhlller-cenfred na1Tatives, some have pointed Tik T0ks that have sprung up the=show's wake, in which users have apparently expressed sorrow or sympathy for Dahmer or created \"romantic\" edit$of scenes with him.",
-        "exampleSource": "政大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "weakness",
         "pos": "n.",
         "zh": "虛弱；薄弱；弱點",
@@ -70989,25 +62094,6 @@ const VOCAB_DATABASE = {
           109
         ],
         "example": "Microscopic larvae remained visible under the lens, wiggling rapidly through droplets of pond water.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "wire",
-        "pos": "n.",
-        "zh": "電線；電報；電信",
-        "antonyms": [
-          "unwire"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "Wire the addition to the house.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -71151,48 +62237,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "allowing",
-        "pos": "v.",
-        "zh": "允許（allow的現在分詞）",
-        "antonyms": [
-          "prevent",
-          "forbid",
-          "disallow"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "known as \"fading affect bias\", that is, how the brain retains positive memories while allowing negative ones to",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "allows",
-        "pos": "n.",
-        "zh": "允許",
-        "antonyms": [
-          "prevent",
-          "forbid",
-          "disallow"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "This objective approach allows readers to form their own conclusions based on the presented facts.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "alternatives",
         "pos": "n.",
         "zh": "選擇的餘地( alternative的複數形式 ); 可供選擇的事物; 取捨; 非傳統（或他擇性）生活方式的追隨者（或鼓吹者）",
@@ -71210,23 +62254,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "This timeframe was reached through a series of interviews with industry experts, as well as by looking at the amount of recent investment from around the globe in sustainable meat alternatives – \\$1 billion in the last year.",
         "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "amounts",
-        "pos": "n.",
-        "zh": "數量；總額（amount的複數）",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "In one recent study in the journal Nature, for example, researchers examined long-term restoration efforts in northern India, a country that has invested huge amounts of money into planting over the last 50 years.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -71307,25 +62334,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "politicians, and although historians have shown that they are frequently false, they can effectively appeal to a bias",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "appears",
-        "pos": "v.",
-        "zh": "出現；呈現；看上去好像（appear的三單形式）",
-        "antonyms": [
-          "disappear"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "Following a series of legal challenges and conflicting interpretations of constitutional law, the proposed legislation now appears to be on shaky ground, raising doubts about whether it can withstand judicial review.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -71426,27 +62434,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "They are aware of how much more there is to know, while also maintaining the possibility of saying something.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "balls",
-        "pos": "n.",
-        "zh": "胡說八道",
-        "antonyms": [
-          "truth",
-          "sense",
-          "wisdom"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "I also enjoyed dancing: I 24 through countless dim hours in the arms of one man or another under the scattered shot of light from mirrored balls, and 25 through countless more as Tab Hunter and Johnny Mathis gave way to the Rolling Stones, Credence Clearwater Revival, Cream.",
-        "exampleSource": "台大 107年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -71571,26 +62558,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "catching",
-        "pos": "adj.",
-        "zh": "易傳染的；有魅力的；吸引人的",
-        "antonyms": [
-          "unhitch",
-          "noninfectious"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "Like the original game, it’s all about catching and battling Pokemon, although things work a little bit differently.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "challenged",
         "pos": "adj.",
         "zh": "受到挑戰的",
@@ -71606,25 +62573,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Through detailed testimony that challenged earlier assumptions and introduced new evidence, the witness helped reshape the narrative surrounding the crisis, shifting public perception of who bore responsibility.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "chance",
-        "pos": "n.",
-        "zh": "機會；意外；可能性",
-        "antonyms": [
-          "planned"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "The game gives players the chance to catch Pokemon 36 on a real-world view from the phone’s camera.",
-        "exampleSource": "台大 107年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -71663,27 +62611,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Although the text appeared professionally written and legally coherent, the sources did not exist.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "coin",
-        "pos": "v.",
-        "zh": "【熟詞僻義】創造（新詞彙/新說法）",
-        "antonyms": [
-          "borrow",
-          "imitate",
-          "echo"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "In their recent book, \"Garage,\" Olivia Erlanger, an artist, and Luis Ortega Govela, an architect, coin a term, \"garageification,\" which describes a strange excrescence, initially unrelated to the central functions of the home, acquiring a life of its own and beginning to blend previously separate realms.",
-        "exampleSource": "台大 108年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -72181,44 +63108,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "course",
-        "pos": "n.",
-        "zh": "課程；路線；過程",
-        "antonyms": [
-          "unnaturally"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "Well, that depends on your standards of course.",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "cover",
-        "pos": "n.",
-        "zh": "蓋子；封面；藉口",
-        "antonyms": [
-          "uncover"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Anyone within the organization who wishes to apply for this job should e-mail a cover letter and résumé to Emma Singh of administrative services at emsingh@PlatformX.com.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "coverage",
         "pos": "n.",
         "zh": "覆蓋的範圍；保險總額；新聞報導",
@@ -72375,25 +63264,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "difficulties",
-        "pos": "n.",
-        "zh": "困難( difficulty的名詞複數 ); 難度; 難事; 麻煩",
-        "antonyms": [
-          "ease"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "But all of us have difficulties with communicating and interacting with other people.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "disapproval",
         "pos": "n.",
         "zh": "不贊成",
@@ -72532,27 +63402,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "drawn",
-        "pos": "adj.",
-        "zh": "拔出的；draw的過去分詞",
-        "antonyms": [
-          "push",
-          "deposit",
-          "repel"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "Looking at the billionaire-funded civilian flights thus far—not just Inspiration4 but also the recent flights of Jeff Bezos and Richard Branson—one notes that the crews have been drawn largely from a demographic that faces few barriers: wealthy, able-bodied, cisgender white men.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "edible",
         "pos": "n.",
         "zh": "食品；食物；可食用的",
@@ -72606,25 +63455,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Rather than writing to be invincible, less combative writers hope to encourage additional contributions to a conversation.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "enemy",
-        "pos": "n.",
-        "zh": "敵人；仇敵；敵軍",
-        "antonyms": [
-          "friend"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "However, opponents of a ban have countered that autonomous weapons might be able to more precisely target the enemy and avoid civilians better than humans can, just as self-driving cars might someday make roads safer.",
-        "exampleSource": "台大 107年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -72787,26 +63617,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "facing",
-        "pos": "n.",
-        "zh": "貼邊；飾面；襯片; 蓋面; 鋪面; 飾面; 貼面; 密封面",
-        "antonyms": [
-          "avoid",
-          "back"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "After facing widespread backlash from both the public and opposition lawmakers, officials attempted to walk back their earlier remarks, clarifying their position and softening the language used in the original statement.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "fatal",
         "pos": "adj.",
         "zh": "致命的；重大的；命運註定的",
@@ -72862,23 +63672,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "A few dozen wings and thighs from Popeyes or a Chick-fil-A nugget tray make for a festive dinner-party centerpiece.",
         "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "fishing",
-        "pos": "n.",
-        "zh": "釣魚；魚業；釣魚的",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Efforts are underway to protect and preserve the reef, including regulations on fishing, restrictions on coastal development, and initiatives to reduce pollution.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -72943,27 +63736,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "gained",
-        "pos": "v.",
-        "zh": "增進；獲得；得到（gain的過去式）",
-        "antonyms": [
-          "lose",
-          "reduce",
-          "loss"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "[3] After the Second World War, most of these colonies gained their independence, but many have turned into politically somewhat unstable countries.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "genuine",
         "pos": "adj.",
         "zh": "真正的；真實的；誠懇的",
@@ -73019,23 +63791,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Two sentences are highlighted in the text.",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "hunting",
-        "pos": "n.",
-        "zh": "狩獵；獵狐；探求",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "By the 1960s sociobiologists were asserting that natural selection, operating throughout the long human prehistory of hunting and gathering, had predisposed males to leadership and exploration and females to crouching around the campfire with the kids.",
-        "exampleSource": "台大 108年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -73216,27 +63971,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "invention",
-        "pos": "n.",
-        "zh": "發明；創作能力；虛構的故事",
-        "antonyms": [
-          "imitation",
-          "copy",
-          "discovery"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "In fact, much of our genetic legacy of sex differences has already been rendered moot by that uniquely human invention: technology.",
-        "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "involve",
         "pos": "v.",
         "zh": "包括；使陷於；潛心於",
@@ -73353,47 +64087,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "lead",
-        "pos": "n.",
-        "zh": "鉛；鉛條；領導",
-        "antonyms": [
-          "deficit",
-          "follow"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Critics worry that such restrooms could lead to misuse or make certain users uncomfortable, though studies have shown no increase in safety issues related to their implementation.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "live",
-        "pos": "adj.",
-        "zh": "活的；生動的；精力充沛的",
-        "antonyms": [
-          "recorded",
-          "dead",
-          "unreverberant"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "You often see the helmets-on-lances-at-the-ready academic stance on social media, but it's also very live at conferences.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "mandatory",
         "pos": "adj.",
         "zh": "命令的；託管的；受託者",
@@ -73409,47 +64102,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Strong verbal and written communication skills are mandatory.",
         "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "marched",
-        "pos": "v.",
-        "zh": "（堅定地向某地）前進( march的過去式和過去分詞 ); 進軍; 進展; 遊行示威（或抗議）",
-        "antonyms": [
-          "halted",
-          "retreated",
-          "stopped"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "I pushed baby carriages, changed tires in the rain, marched for peace.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "meet",
-        "pos": "n.",
-        "zh": "會；集會；適宜的",
-        "antonyms": [
-          "diverge",
-          "unjust"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "technically correct, the bottles could take up to 1,000 years to disintegrate in landfills, which did not meet local",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -73490,46 +64142,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Despite these efforts, the reef continues to face significant challenges, and its long-term survival depends on continued global action to mitigate climate change and protect marine ecosystems.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "models",
-        "pos": "n.",
-        "zh": "模型( model的名詞複數 ); 模特兒; 模式; 典型",
-        "antonyms": [
-          "unworthy"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "These errors arise from the probabilistic nature of language models, which predict plausible sequences of words rather than verify truth.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "next",
-        "pos": "n.",
-        "zh": "下一個；下一個的；其次的",
-        "antonyms": [
-          "preceding",
-          "distant",
-          "outgoing"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "“The next stage will be the more structured products – such as steaks and chicken breasts.",
-        "exampleSource": "台大 109年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -73710,25 +64322,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "place",
-        "pos": "n.",
-        "zh": "地方；地點；位置",
-        "antonyms": [
-          "divest"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "If one argues that state-run astronaut selection processes are gatekeeping access to space, then billionaires selecting crews (including themselves) only substitutes an even less transparent arbiter of access in place of a national space agency.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "plausible",
         "pos": "adj.",
         "zh": "看似合理的；貌似真實的",
@@ -73745,26 +64338,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "These errors arise from the probabilistic nature of language models, which predict plausible sequences of words rather than verify truth.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "pleasant",
-        "pos": "adj.",
-        "zh": "愉快的；可愛的；活潑的",
-        "antonyms": [
-          "unpleasant",
-          "nasty"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "To be whole of limb is, I know from experience, infinitely more pleasant and useful than to be crippled; and if that knowledge leaves me open to bitterness at my loss, the physical 22 I once enjoyed (though I did not enjoy it half enough) is well worth the occasional stab of regret.",
-        "exampleSource": "台大 107年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -73788,44 +64361,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "praised",
-        "pos": "v.",
-        "zh": "稱讚( praise的過去式和過去分詞 ); 讚美; 頌揚; 崇拜",
-        "antonyms": [
-          "criticize"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "\"We went out and we ordered American fast food, paid for by me,\" Trump boasted to the reporters gathered before the fast-food spread, grinning his fast-food grin beneath a brooding portrait of Abraham Lincoln, painted in 1869, by George Peter Alexander Healy, and praised by Lincoln's eldest son as the greatest likeness ever captured of the man.",
-        "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "pressing",
-        "pos": "adj.",
-        "zh": "緊迫的；迫切的；熱切的",
-        "antonyms": [
-          "beseeching"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "These critics question whether the practice of 'cancelling' really succeeds in addressing very real, structural, and pressing issues of social injustice.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "prevent",
         "pos": "v.",
         "zh": "預防；防止；阻止",
@@ -73841,25 +64376,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "consequences can prevent us from learning valuable lessons.",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "produces",
-        "pos": "n.",
-        "zh": "過程管理；產品（produce複數形式）",
-        "antonyms": [
-          "nondevelopment"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "Something which produces supporting evidence for both claims and conclusions.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -74043,46 +64559,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "punish",
-        "pos": "v.",
-        "zh": "處罰；懲罰；嚴厲對待",
-        "antonyms": [
-          "rehabilitative"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "Questions related to transitional justice, then, are not merely about justice, but about justice and prudence: not merely whom to punish and by what authority, but to what ends.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "raising",
-        "pos": "n.",
-        "zh": "起油",
-        "antonyms": [
-          "lower",
-          "level",
-          "demote"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "Following a series of legal challenges and conflicting interpretations of constitutional law, the proposed legislation now appears to be on shaky ground, raising doubts about whether it can withstand judicial review.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "random",
         "pos": "n.",
         "zh": "隨意；隨機；任意的",
@@ -74154,46 +64630,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Technical improvements—such as better training data or refined model architecture—may reduce error rates, but they cannot eliminate these limitations.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "record",
-        "pos": "n.",
-        "zh": "記錄；履歷；檔案",
-        "antonyms": [
-          "erase"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "In one northern city, the tree-planting campaign set the Guinness World Record for the most saplings planted in one hour in a single location: 303,150.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "reduces",
-        "pos": "v.",
-        "zh": "減少；降低；將…歸納",
-        "antonyms": [
-          "oxidize",
-          "oxidise",
-          "expand"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "memories reduces anxiety and enhances productivity.",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -74295,26 +64731,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "respect",
-        "pos": "n.",
-        "zh": "尊敬；尊重；問候",
-        "antonyms": [
-          "disesteem",
-          "disrespect"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "The push for gender-neutral restrooms underscores a broader societal effort to recognize and respect the diversity of human experiences.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "responsible",
         "pos": "adj.",
         "zh": "有責任的；負責的；責任重大的",
@@ -74332,27 +64748,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "In educational settings especially, responsible AI use requires cultivating critical literacy: the ability to evaluate AI-generated content with informed skepticism.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "returned",
-        "pos": "adj.",
-        "zh": "被送回的；歸來的；已回來的",
-        "antonyms": [
-          "departed",
-          "kept",
-          "retained"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "But if nostalgia saved the pumpkin's reputation, the crop returned the favor.",
-        "exampleSource": "台大 111年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -74393,27 +64788,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "This drains the corals of their color and is fatal unless conditions are reversed in a reasonably short time.",
         "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "rising",
-        "pos": "n.",
-        "zh": "上升；造反；叛亂",
-        "antonyms": [
-          "fall",
-          "wane",
-          "set"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Rising sea temperatures, in particular, have caused widespread coral bleaching, which weakens the reef and makes it more vulnerable to disease.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -74564,27 +64938,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "shining",
-        "pos": "adj.",
-        "zh": "光亮的；華麗的",
-        "antonyms": [
-          "inferior",
-          "unpolished",
-          "dull"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "When you're at home, make it a rule that you can't be online if the sun is shining.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "sophisticated",
         "pos": "adj.",
         "zh": "複雜的；久經世故的；尖端的",
@@ -74642,69 +64995,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The narrative that billionaire-funded spaceflight is making space more accessible is not true beyond these specific, individual cases, however.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "spread",
-        "pos": "n.",
-        "zh": "傳播；散佈；伸展",
-        "antonyms": [
-          "gather",
-          "fold",
-          "concentrated"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "\"We went out and we ordered American fast food, paid for by me,\" Trump boasted to the reporters gathered before the fast-food spread, grinning his fast-food grin beneath a brooding portrait of Abraham Lincoln, painted in 1869, by George Peter Alexander Healy, and praised by Lincoln's eldest son as the greatest likeness ever captured of the man.",
-        "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "spreading",
-        "pos": "n.",
-        "zh": "攤開；塗布；套期圖利",
-        "antonyms": [
-          "gather",
-          "fold",
-          "concentrated"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "From Taiwan, Austronesian-speaking populations migrated southward, spreading their languages and cultures to the Philippines, Indonesia, and beyond.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "straight",
-        "pos": "n.",
-        "zh": "直線；直；直的",
-        "antonyms": [
-          "discontinuous",
-          "crooked",
-          "curly"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "It's not just that he–and I use the term he here, because that's how Jibo refers to himself–looks like something straight out of a Pixar movie, with a big, round head and a face that uses animated icons to convey emotion.",
-        "exampleSource": "台大 111年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -74787,26 +65077,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "supply",
-        "pos": "n.",
-        "zh": "補給；供給；供應品",
-        "antonyms": [
-          "demand",
-          "recall"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "readily I believe that something I need is in short supply.",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "survival",
         "pos": "n.",
         "zh": "生存；殘存；倖存者",
@@ -74883,27 +65153,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "footprint, one bottled water brand switched from plastic bottles to Tetra Pak packaging made of paper, aluminum,",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "taking",
-        "pos": "n.",
-        "zh": "取得；捕獲；進款",
-        "antonyms": [
-          "give",
-          "refuse",
-          "obviate"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Instead of position-taking, they see their task as becoming more informed themselves, as well as offering their readers deeper engagement with a topic.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -75004,23 +65253,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "track",
-        "pos": "n.",
-        "zh": "軌跡；足跡；徑跡",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "they feel they've got to get on the right \"track,\" because, after all, this is a long and terrifying",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "trail",
         "pos": "n.",
         "zh": "蹤跡；痕跡；一串",
@@ -75055,25 +65287,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "This stretch of the Ring of Fire is a transform boundary, where plates move sideways past one another.",
         "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "trouble",
-        "pos": "n.",
-        "zh": "煩惱；麻煩；困難",
-        "antonyms": [
-          "convenience"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "They ask for personal information or urge victims to make an immediate payment to avoid legal trouble.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -75280,25 +65493,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "weather",
-        "pos": "v.",
-        "zh": "【熟詞僻義】經受住；度過（危機/風暴）",
-        "antonyms": [
-          "leeward"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "They can tell you the weather and order you food.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "withstand",
         "pos": "v.",
         "zh": "抵擋；經受住（考驗/壓力）",
@@ -75314,44 +65508,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Following a series of legal challenges and conflicting interpretations of constitutional law, the proposed legislation now appears to be on shaky ground, raising doubts about whether it can withstand judicial review.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "worries",
-        "pos": "n.",
-        "zh": "憂慮；擔心；煩惱",
-        "antonyms": [
-          "reassure"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "“We are how we read.” Wolf worries that the style of reading promoted by the Net, a style that puts “efficiency” and “immediacy” above all else, may be weakening our capacity for the kind of deep reading that emerged when an earlier technology, the printing press, made long and complex works of prose commonplace.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "worry",
-        "pos": "n.",
-        "zh": "擔心；煩惱；憂慮",
-        "antonyms": [
-          "reassure"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Critics worry that such restrooms could lead to misuse or make certain users uncomfortable, though studies have shown no increase in safety issues related to their implementation.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "low"
       }
@@ -75388,33 +65544,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "like",
-        "pos": "adj.",
-        "zh": "相似的；同樣的；喜歡",
-        "antonyms": [
-          "dislike",
-          "unlike",
-          "unalike"
-        ],
-        "examCount": 7,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 23,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          107
-        ],
-        "example": "These skills enabled them to settle remote islands in the Pacific, including Hawaii and Easter Island, as well as regions like Madagascar off the coast of Africa.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "despite",
         "pos": "n.",
         "zh": "輕視；憎恨；雖然",
@@ -75436,176 +65565,6 @@ const VOCAB_DATABASE = {
           107
         ],
         "example": "Despite these objections, the theory remains the primary framework used in the field today.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "think",
-        "pos": "v.",
-        "zh": "想；考慮；想起",
-        "antonyms": [
-          "forget"
-        ],
-        "examCount": 6,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 9,
-        "years": [
-          115,
-          113,
-          112,
-          111,
-          107,
-          106
-        ],
-        "example": "They think that they have to \"prove\" their thesis by anticipating and rejecting all possibilities other than the one they are advancing.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "makes",
-        "pos": "v.",
-        "zh": "做；製作（make的第三人稱單數）",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 6,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 8,
-        "years": [
-          115,
-          113,
-          111,
-          110,
-          109,
-          107
-        ],
-        "example": "Rising sea temperatures, in particular, have caused widespread coral bleaching, which weakens the reef and makes it more vulnerable to disease.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "live",
-        "pos": "adj.",
-        "zh": "活的；生動的；精力充沛的",
-        "antonyms": [
-          "recorded",
-          "dead",
-          "unreverberant"
-        ],
-        "examCount": 6,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          115,
-          114,
-          112,
-          111,
-          107,
-          106
-        ],
-        "example": "You often see the helmets-on-lances-at-the-ready academic stance on social media, but it's also very live at conferences.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "meaning",
-        "pos": "n.",
-        "zh": "意義；含義；目的",
-        "antonyms": [
-          "meaningless",
-          "abnormal",
-          "nice"
-        ],
-        "examCount": 5,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 8,
-        "years": [
-          113,
-          111,
-          108,
-          107,
-          106
-        ],
-        "example": "As universities work to cultivate critical awareness of technological mediation, language education must extend beyond mere proficiency to include an interrogation of the conditions under which meaning is produced.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "help",
-        "pos": "n.",
-        "zh": "幫忙；幫助者；補救辦法",
-        "antonyms": [
-          "unavailable"
-        ],
-        "examCount": 5,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 8,
-        "years": [
-          115,
-          113,
-          112,
-          111,
-          106
-        ],
-        "example": "sometimes for fun and sometimes to help deal with our anxiety.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "value",
-        "pos": "n.",
-        "zh": "價值；價格；購買力",
-        "antonyms": [
-          "disrespect",
-          "disesteem"
-        ],
-        "examCount": 5,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 7,
-        "years": [
-          113,
-          112,
-          111,
-          108,
-          107
-        ],
-        "example": "The study is among the most comprehensive analyses of restoration projects to date, but it's just one example in a litany of failed campaigns that call into question the value of big tree-planting campaigns.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "study",
-        "pos": "n.",
-        "zh": "學習；研究；學科",
-        "antonyms": [
-          "synthesis"
-        ],
-        "examCount": 5,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 6,
-        "years": [
-          114,
-          112,
-          111,
-          108,
-          107
-        ],
-        "example": "The researcher's claims were supported by extensive empirical evidence gathered over a ten-year longitudinal study.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
@@ -75636,170 +65595,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "effects",
-        "pos": "n.",
-        "zh": "財物；個人財產；動產",
-        "antonyms": [
-          "ineffective"
-        ],
-        "examCount": 5,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 5,
-        "years": [
-          115,
-          113,
-          112,
-          111,
-          108
-        ],
-        "example": "coping mechanism, by maintaining an awareness of its effects, we can also improve the accuracy of our judgment",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "life",
-        "pos": "n.",
-        "zh": "生活；生命；人生",
-        "antonyms": [
-          "death",
-          "extinction",
-          "nonexistence"
-        ],
-        "examCount": 4,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 11,
-        "years": [
-          115,
-          111,
-          107,
-          106
-        ],
-        "example": "These risks have already been impacting real-life practices.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "make",
-        "pos": "v.",
-        "zh": "製造；安排；創造",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 4,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 8,
-        "years": [
-          115,
-          114,
-          111,
-          106
-        ],
-        "example": "The lecture emphasized the importance of critical thinking in an age of information overload, where the sheer volume of digital content can make it difficult to distinguish fact from fiction.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "different",
-        "pos": "adj.",
-        "zh": "不同的；差動；微分的",
-        "antonyms": [
-          "same",
-          "usual",
-          "like"
-        ],
-        "examCount": 4,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 7,
-        "years": [
-          115,
-          111,
-          107,
-          106
-        ],
-        "example": "The findings were later replicated by independent studies conducted at three different universities.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "better",
-        "pos": "adj.",
-        "zh": "較好的；比較好",
-        "antonyms": [
-          "worsen",
-          "worse",
-          "inadvisable"
-        ],
-        "examCount": 4,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 6,
-        "years": [
-          115,
-          114,
-          111,
-          109
-        ],
-        "example": "The data suggest a clear correlation between education level and health outcomes, indicating that individuals with higher degrees often have better access to preventative care.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "serious",
-        "pos": "adj.",
-        "zh": "嚴肅的；認真的；重要的",
-        "antonyms": [
-          "frivolous",
-          "unimportant",
-          "noncritical"
-        ],
-        "examCount": 4,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 6,
-        "years": [
-          115,
-          111,
-          108,
-          107
-        ],
-        "example": "Advances in biotechnology, such as CRISPR and gene editing, have raised serious ethical dilemmas regarding the limits of human intervention.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "appear",
-        "pos": "v.",
-        "zh": "出現；顯得；來到",
-        "antonyms": [
-          "disappear"
-        ],
-        "examCount": 4,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          113,
-          111,
-          107,
-          106
-        ],
-        "example": "One major concern is the phenomenon known as \"hallucination,\" in which AI systems generate responses that appear fluent and authoritative but are factually incorrect.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "remains",
         "pos": "n.",
         "zh": "剩餘物；廢墟；殘餘",
@@ -75818,52 +65613,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Despite these objections, the theory remains the primary framework used in the field today.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "created",
-        "pos": "adj.",
-        "zh": "創造的；創造的；建立的",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 4,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 5,
-        "years": [
-          115,
-          112,
-          111,
-          106
-        ],
-        "example": "The university said that the new regulations were created with input from the graduate student association, the academic affairs office, the gender equity committee, the legal affairs office, and the NTU President.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "important",
-        "pos": "adj.",
-        "zh": "重要的；有地位的；大量的",
-        "antonyms": [
-          "unimportant",
-          "insignificant",
-          "noncrucial"
-        ],
-        "examCount": 4,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 5,
-        "years": [
-          115,
-          112,
-          111,
-          106
-        ],
-        "example": "In addition, it is important to remember that scams often appear in ways that make them look genuine, so being cautious and skeptical is key.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -75887,73 +65636,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The report highlights the urgent need to address global income inequality, noting that the wealth gap between the top 1% and the rest of the population has reached historic levels.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "case",
-        "pos": "n.",
-        "zh": "情形；情況；箱",
-        "antonyms": [
-          "uncase"
-        ],
-        "examCount": 4,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          115,
-          113,
-          112,
-          111
-        ],
-        "example": "Other linguists believe, therefore, that empirical observation is better, and prefer to (34) field studies and case",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "create",
-        "pos": "v.",
-        "zh": "創造；建造；引起",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 4,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          113,
-          112,
-          111,
-          106
-        ],
-        "example": "Generative Artificial Intelligence is a type of artificial intelligence technology that uses machine learning to create new things.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "lead",
-        "pos": "n.",
-        "zh": "鉛；鉛條；領導",
-        "antonyms": [
-          "deficit",
-          "follow"
-        ],
-        "examCount": 4,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          115,
-          113,
-          112,
-          107
-        ],
-        "example": "Critics worry that such restrooms could lead to misuse or make certain users uncomfortable, though studies have shown no increase in safety issues related to their implementation.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -76003,120 +65685,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "making",
-        "pos": "n.",
-        "zh": "製造；(手工)製造業；製作",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 6,
-        "years": [
-          113,
-          111,
-          108
-        ],
-        "example": "The narrative that billionaire-funded spaceflight is making space more accessible is not true beyond these specific, individual cases, however.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "likely",
-        "pos": "adj.",
-        "zh": "有可能的；合適的；前途有望的",
-        "antonyms": [
-          "unlikely",
-          "improbable",
-          "retrospective"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 5,
-        "years": [
-          114,
-          111,
-          106
-        ],
-        "example": "This article is most likely to be:",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "next",
-        "pos": "n.",
-        "zh": "下一個；下一個的；其次的",
-        "antonyms": [
-          "preceding",
-          "distant",
-          "outgoing"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 5,
-        "years": [
-          111,
-          110,
-          106
-        ],
-        "example": "“The next stage will be the more structured products – such as steaks and chicken breasts.",
-        "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "take",
-        "pos": "v.",
-        "zh": "拿；取；抓",
-        "antonyms": [
-          "give",
-          "refuse",
-          "obviate"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 5,
-        "years": [
-          113,
-          111,
-          110
-        ],
-        "example": "People take opposing positions about something and then each proceeds to try to convince the other(s) that they are right.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "united",
-        "pos": "adj.",
-        "zh": "聯合的；團結的；一致的",
-        "antonyms": [
-          "divide",
-          "disunify",
-          "divided"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 5,
-        "years": [
-          114,
-          113,
-          109
-        ],
-        "example": "That's just in the United States.",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "economic",
         "pos": "adj.",
         "zh": "經濟上的；實用的；節省的",
@@ -76136,49 +65704,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The purpose of advertising, according to orthodox economic theory, is to provide us with information about the goods and services offered in the marketplace.",
         "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "appears",
-        "pos": "v.",
-        "zh": "出現；呈現；看上去好像（appear的三單形式）",
-        "antonyms": [
-          "disappear"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          115,
-          111,
-          107
-        ],
-        "example": "Following a series of legal challenges and conflicting interpretations of constitutional law, the proposed legislation now appears to be on shaky ground, raising doubts about whether it can withstand judicial review.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "followed",
-        "pos": "adj.",
-        "zh": "跟隨的；服從的",
-        "antonyms": [
-          "precede",
-          "predate"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          113,
-          111,
-          108
-        ],
-        "example": "Other metro counties were not far behind, with Hennepin County 146 crashes, followed by 126 in Carver ( 25 ) County, 88 Anoka Co , 82 in Washington County, 63 in Scott County and 3 8 in Ramsey County, according to numbers 丘 om the Mmnesota Department of Public Safety.",
-        "exampleSource": "政大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -76205,28 +65730,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "seemed",
-        "pos": "v.",
-        "zh": "裝作；似乎（seem的過去式）",
-        "antonyms": [
-          "concealed",
-          "hid"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          112,
-          111,
-          106
-        ],
-        "example": "Rather, no one seemed sure of what to call the Inspiration4 crew.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "variety",
         "pos": "n.",
         "zh": "多樣；種類；變種",
@@ -76246,94 +65749,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "to have anti-inflammatory effects or \"And the variety was also really 一 these mo e les have been k 0 antiviral, antibacterial, antioxidant, even anti-cancer.",
         "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "field",
-        "pos": "n.",
-        "zh": "領域；田地；場地",
-        "antonyms": [
-          "infield"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          111,
-          107,
-          106
-        ],
-        "example": "Despite these objections, the theory remains the primary framework used in the field today.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "memory",
-        "pos": "n.",
-        "zh": "記憶；記憶力；回憶",
-        "antonyms": [
-          "forget",
-          "unretentive"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          114,
-          112,
-          111
-        ],
-        "example": "The memory changes described above are what psychologists call \"rosy retrospection\", a cognitive bias that",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "possible",
-        "pos": "adj.",
-        "zh": "可能的；潛在的；合適的",
-        "antonyms": [
-          "impossible",
-          "actual"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          112,
-          111,
-          110
-        ],
-        "example": "This is the resolutely declarative writer, itching for the duel at dawn, refusing to acknowledge that other positions are possible.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "similar",
-        "pos": "adj.",
-        "zh": "相似的；類似的；相似的東西",
-        "antonyms": [
-          "dissimilar",
-          "unalike",
-          "unlike"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          115,
-          109,
-          106
-        ],
-        "example": "Which word below has a similar meaning to 'hubris'?",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -76467,27 +65882,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "cause",
-        "pos": "n.",
-        "zh": "原因；目標；引起",
-        "antonyms": [
-          "noncausative"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          111,
-          108,
-          107
-        ],
-        "example": "Reading comprehension ( 20 % ) Passage 1 In 1981 , Richard Feynman, an American physicist, introduced the idea that, by harnessing quantum mechanics, it might be possible to build a new kind of computer, capable of tackling problems that would cause a run-of-the- m 1 machine to choke.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "conclusion",
         "pos": "n.",
         "zh": "結論；結尾；推論",
@@ -76572,69 +65966,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "school",
-        "pos": "n.",
-        "zh": "學校；魚群；門派",
-        "antonyms": [],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          115,
-          114,
-          111
-        ],
-        "example": "This could involve leading a school group, staffing an information desk, helping with family activities, running a guided tour or any number of other ways in which volunteers provide such excellent support to museum visitors.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "strong",
-        "pos": "adj.",
-        "zh": "強壯的；堅固的；堅強的",
-        "antonyms": [
-          "weak",
-          "mild",
-          "powerless"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          115,
-          107,
-          106
-        ],
-        "example": "Strong verbal and written communication skills are mandatory.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "support",
-        "pos": "n.",
-        "zh": "支援；支撐；援助",
-        "antonyms": [
-          "negate"
-        ],
-        "examCount": 3,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          113,
-          109,
-          106
-        ],
-        "example": "Moreover, genetic studies of modern populations have provided further support for the movement of Austronesian-speaking peoples.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "pandemic",
         "pos": "adj.",
         "zh": "大流行的；普遍的；全世界的",
@@ -76699,50 +66030,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "business",
-        "pos": "n.",
-        "zh": "生意；事情；業務",
-        "antonyms": [
-          "leisure",
-          "idleness",
-          "recreation"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          113,
-          107
-        ],
-        "example": "He or she will communicate often with the executive for the purpose of discussing the business's growth.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "company",
-        "pos": "n.",
-        "zh": "公司；友伴；交往",
-        "antonyms": [
-          "solitude",
-          "isolation",
-          "loneliness"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          111,
-          106
-        ],
-        "example": "As a widely used social media platform faces mounting criticism over data breaches and algorithmic bias, the controversy has raised the stakes for a company already under intense regulatory and public scrutiny.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "conventional",
         "pos": "adj.",
         "zh": "傳統的；習慣的；約定的",
@@ -76761,46 +66048,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "After successfully finding a plant-based alternative to the conventional egg in the form of a scrambled mung bean, Just turned its attention to cultured meats, and is now one of the companies leading the way.",
         "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "creating",
-        "pos": "v.",
-        "zh": "生成的",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          113,
-          111
-        ],
-        "example": "ESA's move is an incremental one, but it sets an important precedent for creating a more capacious future vision of who can go to space—one that certainly pushes the bar for what people can demand of public space agencies such as NASA, which, unlike private companies, answer to the public.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "place",
-        "pos": "n.",
-        "zh": "地方；地點；位置",
-        "antonyms": [
-          "divest"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          111,
-          107
-        ],
-        "example": "If one argues that state-run astronaut selection processes are gatekeeping access to space, then billionaires selecting crews (including themselves) only substitutes an even less transparent arbiter of access in place of a national space agency.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -77056,67 +66303,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "products",
-        "pos": "n.",
-        "zh": "產品；商品（product的複數）",
-        "antonyms": [],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          111,
-          106
-        ],
-        "example": "industries were already greenwashing their products and serves to calm fears about the dangers of air pollution,",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "seems",
-        "pos": "v.",
-        "zh": "好像；彷彿（ seem的第三人稱單數 ）",
-        "antonyms": [
-          "conceals",
-          "hides"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          111,
-          107
-        ],
-        "example": "A summer trip with the family to a theme park seems like a wonderful idea.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "able",
-        "pos": "adj.",
-        "zh": "能幹的；能夠的",
-        "antonyms": [
-          "unable",
-          "incompetent",
-          "incapable"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          113,
-          111
-        ],
-        "example": "By providing raw data and measurable results, the team was able to move the theory from a mere hypothesis to a widely accepted scientific fact.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "accident",
         "pos": "n.",
         "zh": "意外事件；機遇；事故",
@@ -77177,26 +66363,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "As Karen signed the contract, she suddenly had second thoughts and wanted to take it",
         "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "deal",
-        "pos": "n.",
-        "zh": "交易；協定；數量",
-        "antonyms": [
-          "unmanageable"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          111,
-          110
-        ],
-        "example": "On the one hand, there are those who argue that calling out discriminatory behavior is a good thing because it helps the vulnerable deal with perpetrators.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -77339,28 +66505,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Unlike traditional gender-segregated restrooms, which cater exclusively to \"male\" or \"female\" users, all-gender restrooms are open to anyone, regardless of gender.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "widely",
-        "pos": "adv.",
-        "zh": "廣泛地",
-        "antonyms": [
-          "narrowly",
-          "rarely",
-          "locally"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          115,
-          111
-        ],
-        "example": "By providing raw data and measurable results, the team was able to move the theory from a mere hypothesis to a widely accepted scientific fact.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -77638,94 +66782,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "allow",
-        "pos": "v.",
-        "zh": "允許；同意給予；承認",
-        "antonyms": [
-          "prevent",
-          "forbid",
-          "disallow"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          112
-        ],
-        "example": "Speaking to investors, Musk suggested Tesla would \"allow\" texting while drivmg, and later replied online that it could be acceptable depending 0 surrounding traffic.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "allowed",
-        "pos": "adj.",
-        "zh": "允許；容許的",
-        "antonyms": [
-          "prevent",
-          "forbid",
-          "disallow"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          112
-        ],
-        "example": "Even when people don’t expect recognition or reward for a good deed, however, they often feel energized and happy afterward, a sensation sometimes called the \"helper's high.\" Cooperative behavior allowed our ancestors to survive under harsh conditions, and it still serves a purpose in a highly complex society.",
-        "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "allowing",
-        "pos": "v.",
-        "zh": "允許（allow的現在分詞）",
-        "antonyms": [
-          "prevent",
-          "forbid",
-          "disallow"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          112
-        ],
-        "example": "known as \"fading affect bias\", that is, how the brain retains positive memories while allowing negative ones to",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "allows",
-        "pos": "n.",
-        "zh": "允許",
-        "antonyms": [
-          "prevent",
-          "forbid",
-          "disallow"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          111
-        ],
-        "example": "This objective approach allows readers to form their own conclusions based on the presented facts.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "authorities",
         "pos": "n.",
         "zh": "當局；官方（authority的複數）",
@@ -77853,26 +66909,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "effect",
-        "pos": "n.",
-        "zh": "結果；影響；效果",
-        "antonyms": [
-          "ineffective"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          108,
-          107
-        ],
-        "example": "This distorted yet rosy view of the past seems to have a largely positive effect on our well-being as viewing",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "epitome",
         "pos": "n.",
         "zh": "概要；縮影；象徵",
@@ -77890,48 +66926,6 @@ const VOCAB_DATABASE = {
           107
         ],
         "example": "Einstein, the epitome of a genius, clearly had curiosity, character and determination.",
-        "exampleSource": "政大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "experiment",
-        "pos": "n.",
-        "zh": "實驗；試驗；實驗儀器",
-        "antonyms": [
-          "certainty",
-          "routine",
-          "tradition"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          107
-        ],
-        "example": "Despite misconceptions that consuming Pop ROCks with soda could lead to stomach explosions, hese fears were unfounded and stemmed 丘 om a misgulded association WIth a science experiment involving aking soda and vinegar.",
-        "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "fields",
-        "pos": "n.",
-        "zh": "域；欄位；場設定（field複數形式）",
-        "antonyms": [
-          "infields"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111,
-          107
-        ],
-        "example": "Reading comprehension ()0 % ) Passage 1 the news stories talked of ly woman to wi the Fields Medal 一 = the mathematical eqwvalent of a Nobel prize 一 and her as a genius.",
         "exampleSource": "政大 107年",
         "exampleIsOriginal": false,
         "prob": "high"
@@ -77955,68 +66949,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Pumpkin pie is iconic Thanksgiving dish, and a symbol Ofthe struggle to through the harvest holiday.",
         "exampleSource": "政大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "hunting",
-        "pos": "n.",
-        "zh": "狩獵；獵狐；探求",
-        "antonyms": [],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          111
-        ],
-        "example": "By the 1960s sociobiologists were asserting that natural selection, operating throughout the long human prehistory of hunting and gathering, had predisposed males to leadership and exploration and females to crouching around the campfire with the kids.",
-        "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "lives",
-        "pos": "n.",
-        "zh": "life的複數",
-        "antonyms": [
-          "recorded",
-          "dead",
-          "unreverberant"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111,
-          110
-        ],
-        "example": "Since 1962, we have been changing society's attitude and transforming individuals' lives.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "living",
-        "pos": "n.",
-        "zh": "生活；生計；生存",
-        "antonyms": [
-          "dead",
-          "unrealistic",
-          "relative"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111,
-          109
-        ],
-        "example": "The study focuses on communities that are socially and economically marginalized, specifically those living in \"food deserts\" with limited access to fresh produce.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -78143,26 +67075,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "27 · What may you d in a prescription section?",
         "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "produces",
-        "pos": "n.",
-        "zh": "過程管理；產品（produce複數形式）",
-        "antonyms": [
-          "nondevelopment"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          111
-        ],
-        "example": "Something which produces supporting evidence for both claims and conclusions.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -78352,26 +67264,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Consequently, General F00ds wtthdrew the candy temporarily but later eassured parents of its safety through a public statement.",
         "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "trouble",
-        "pos": "n.",
-        "zh": "煩惱；麻煩；困難",
-        "antonyms": [
-          "convenience"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          107
-        ],
-        "example": "They ask for personal information or urge victims to make an immediate payment to avoid legal trouble.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -78569,48 +67461,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "break",
-        "pos": "n.",
-        "zh": "休息；中斷；破裂處",
-        "antonyms": [
-          "repair",
-          "keep",
-          "make"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          110,
-          107
-        ],
-        "example": "And they are everywhere Seoul, where halfthe pop ation lives, contains several mountams that an be conquered during a long lunch break.",
-        "exampleSource": "政大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "causes",
-        "pos": "n.",
-        "zh": "原因",
-        "antonyms": [
-          "noncausative"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          113,
-          111
-        ],
-        "example": "NotabIy, emotional tears have a higher protein level than basal and reflex tears, which makes them thicker and causes them to 1 more slowly.",
-        "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "challenge",
         "pos": "n.",
         "zh": "挑戰；盤問；向...挑戰",
@@ -78629,47 +67479,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Ultimately, the challenge of overtourism in Japan is not merely logistical but conceptual.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "chance",
-        "pos": "n.",
-        "zh": "機會；意外；可能性",
-        "antonyms": [
-          "planned"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          113,
-          107
-        ],
-        "example": "The game gives players the chance to catch Pokemon 36 on a real-world view from the phone’s camera.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "choice",
-        "pos": "n.",
-        "zh": "選擇；精選品；選擇權",
-        "antonyms": [
-          "inferior",
-          "tasteless"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          114,
-          111
-        ],
-        "example": "As she writes, \"philanthropy isn't the solution to inequality, and we don't actually face a choice between basic human needs and exciting journeys into the universe.\" [excerpt taken and adapted from Don't Count on Billionaires to Get Humanity into Space by Lucianne Walkowicz, Scientific American]",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -78902,27 +67711,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "improving",
-        "pos": "adj.",
-        "zh": "有啟發的；有教育意義的",
-        "antonyms": [
-          "worsen",
-          "falling"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          112
-        ],
-        "example": "He created the Christopher Reeve Foundation, which iküedlcated to ra1Sing funds for research 0 spinal injury, finding 廿 ea , and improving the quality 0 life for the isabled.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "inevitably",
         "pos": "adv.",
         "zh": "不可避免地",
@@ -78987,28 +67775,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "introduced",
-        "pos": "adj.",
-        "zh": "[醫]引種的；引進的；提出( introduce的過去式和過去分詞 ); 介紹; 引進; 作為…的開頭",
-        "antonyms": [
-          "native",
-          "indigenous",
-          "removed"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          111
-        ],
-        "example": "Through detailed testimony that challenged earlier assumptions and introduced new evidence, the witness helped reshape the narrative surrounding the crisis, shifting public perception of who bore responsibility.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "involved",
         "pos": "adj.",
         "zh": "難懂的；複雜的；不易懂的",
@@ -79027,70 +67793,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Cases reported involved university staff and students, including some at NTU.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "knowledge",
-        "pos": "n.",
-        "zh": "知識；學問；認識",
-        "antonyms": [
-          "ignorance",
-          "naivety",
-          "nescience"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          111,
-          107
-        ],
-        "example": "The loss of a language represents not only a loss of linguistic diversity but also the disappearance of unique cultural knowledge embedded within the language.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "large",
-        "pos": "adj.",
-        "zh": "大的；大量的；寬大的",
-        "antonyms": [
-          "small",
-          "little",
-          "insignificant"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          113
-        ],
-        "example": "Trained on large datasets that reflect existing social patterns, AI systems may reproduce or amplify historical inequalities.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "models",
-        "pos": "n.",
-        "zh": "模型( model的名詞複數 ); 模特兒; 模式; 典型",
-        "antonyms": [
-          "unworthy"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          112
-        ],
-        "example": "These errors arise from the probabilistic nature of language models, which predict plausible sequences of words rather than verify truth.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -79117,47 +67819,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "power",
-        "pos": "n.",
-        "zh": "力；體力；力量",
-        "antonyms": [
-          "powerlessness",
-          "inability"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          113
-        ],
-        "example": "Language has long functioned not merely as a medium of communication but as a site where power is negotiated and exercised.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "press",
-        "pos": "n.",
-        "zh": "壓；撳；按",
-        "antonyms": [
-          "impress"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          112,
-          109
-        ],
-        "example": "Amid breathless press coverage of the event, journalists struggled to find the right words—and not just because the spectacle of spaceflight often defies description.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "proof",
         "pos": "n.",
         "zh": "證據；證明；試驗",
@@ -79174,48 +67835,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "With a house, car or company stock, your title brings proof of ownership, the right to exclusive use, the ability to charge for its use by others and the right to receive the proceeds of a sale.",
         "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "record",
-        "pos": "n.",
-        "zh": "記錄；履歷；檔案",
-        "antonyms": [
-          "erase"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          111,
-          107
-        ],
-        "example": "In one northern city, the tree-planting campaign set the Guinness World Record for the most saplings planted in one hour in a single location: 303,150.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "reduce",
-        "pos": "v.",
-        "zh": "減少；分解；降低",
-        "antonyms": [
-          "oxidize",
-          "oxidise",
-          "expand"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          114
-        ],
-        "example": "Technical improvements—such as better training data or refined model architecture—may reduce error rates, but they cannot eliminate these limitations.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -79262,28 +67881,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "rush",
-        "pos": "n.",
-        "zh": "匆促；衝進；急流",
-        "antonyms": [
-          "linger",
-          "delay",
-          "reserved"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          110
-        ],
-        "example": "innovation.' The phrase sound \"Universities rush to promlse 'AI literac e way C anies promrse ut it 0ften means nothing beyon 'try a few to ls.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "security",
         "pos": "n.",
         "zh": "安全；安全性；防護物",
@@ -79300,49 +67897,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Dr César elgado described them as pnmary pollinators In the Amazon, contrlbutmg not only to plant reproduction but alSO to biodiversity, forest conservation, and glObal fOOd security.",
         "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "sold",
-        "pos": "v.",
-        "zh": "sell的過去式和過去分詞",
-        "antonyms": [
-          "buy",
-          "unsold"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          111,
-          107
-        ],
-        "example": "A flat in Kyiv changed hands this year, when NFT representing it was sold in a deal recognized by Ukraine's authorities.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "spread",
-        "pos": "n.",
-        "zh": "傳播；散佈；伸展",
-        "antonyms": [
-          "gather",
-          "fold",
-          "concentrated"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          110
-        ],
-        "example": "\"We went out and we ordered American fast food, paid for by me,\" Trump boasted to the reporters gathered before the fast-food spread, grinning his fast-food grin beneath a brooding portrait of Abraham Lincoln, painted in 1869, by George Peter Alexander Healy, and praised by Lincoln's eldest son as the greatest likeness ever captured of the man.",
-        "exampleSource": "台大 108年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -79385,47 +67939,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "so what's a better way to tackle that aim?",
         "exampleSource": "政大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "thinking",
-        "pos": "n.",
-        "zh": "思考；思想；思考的",
-        "antonyms": [
-          "forget",
-          "irrational"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          111,
-          110
-        ],
-        "example": "The lecture emphasized the importance of critical thinking in an age of information overload, where the sheer volume of digital content can make it difficult to distinguish fact from fiction.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "thought",
-        "pos": "n.",
-        "zh": "想法；思想；思維",
-        "antonyms": [
-          "forget"
-        ],
-        "examCount": 2,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          111,
-          106
-        ],
-        "example": "It is thought that there was once a long wall of volcanoes in the area, but large chunks of it sank into the ocean millions of years ago.",
-        "exampleSource": "台大 111年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -79533,63 +68046,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "animals",
-        "pos": "n.",
-        "zh": "動物；動物世界；牲畜（animal的複數形式）",
-        "antonyms": [
-          "mental"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 5,
-        "years": [
-          107
-        ],
-        "example": "Words for domesticated animals, agricultural practices, and seafaring tools are commonly reconstructed, offering insights into the lifestyles and innovations of early Austronesian speakers.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "hill",
-        "pos": "n.",
-        "zh": "小山；丘陵；小土堆",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          106
-        ],
-        "example": "McAvoy said that new lab tests of material 丘 om Cactus Hill, some 45 miles south of Richmond, confirmed human habitation at two levels.",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "build",
-        "pos": "v.",
-        "zh": "建立；建築；構造",
-        "antonyms": [
-          "demolish",
-          "destroy",
-          "dismantle"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          111
-        ],
-        "example": "Reading comprehension ( 20 % ) Passage 1 In 1981 , Richard Feynman, an American physicist, introduced the idea that, by harnessing quantum mechanics, it might be possible to build a new kind of computer, capable of tackling problems that would cause a run-of-the- m 1 machine to choke.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "reckless",
         "pos": "adj.",
         "zh": "魯莽的；不計後果的",
@@ -79606,23 +68062,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "In 1 1 5 第 頁 , 共 6 頁 iew, looking down at a phone while traveling at hlghway speed remains reckless, no matter how capable the c appears · TesIa's chief executive and public face, EIon Musk, has signaled a looser position.",
         "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "language",
-        "pos": "n.",
-        "zh": "語言；文字；措辭",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          113
-        ],
-        "example": "Language has long functioned not merely as a medium of communication but as a site where power is negotiated and exercised.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -80217,25 +68656,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "course",
-        "pos": "n.",
-        "zh": "課程；路線；過程",
-        "antonyms": [
-          "unnaturally"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          106
-        ],
-        "example": "Well, that depends on your standards of course.",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "curiosity",
         "pos": "n.",
         "zh": "好奇心；新奇的事物；珍品",
@@ -80335,27 +68755,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "popular",
-        "pos": "adj.",
-        "zh": "通俗的；流行的；受歡迎的",
-        "antonyms": [
-          "unpopular",
-          "undemocratic",
-          "uncommon"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          110
-        ],
-        "example": "it's 100 million updates each day on Sina Weibo, the country's most popular microblogging tool,",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "prompt",
         "pos": "n.",
         "zh": "激勵；提示；提醒物",
@@ -80396,27 +68795,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "risk",
-        "pos": "n.",
-        "zh": "冒險；危險；保險額",
-        "antonyms": [
-          "safety",
-          "security",
-          "certainty"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          108
-        ],
-        "example": "When AI-generated content is treated as neutral or objective, biased outputs risk being accepted uncritically, particularly in academic or institutional contexts.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "solution",
         "pos": "n.",
         "zh": "解決；解答；溶液",
@@ -80432,27 +68810,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "As she writes, \"philanthropy isn't the solution to inequality, and we don't actually face a choice between basic human needs and exciting journeys into the universe.\" [excerpt taken and adapted from Don't Count on Billionaires to Get Humanity into Space by Lucianne Walkowicz, Scientific American]",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "start",
-        "pos": "n.",
-        "zh": "驚起；出發；開端",
-        "antonyms": [
-          "middle",
-          "end",
-          "finish"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          110
-        ],
-        "example": "This was the start of the corporate",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -80588,7 +68945,7 @@ const VOCAB_DATABASE = {
         "example": "Securing permanent funding remains one of the most pressing challenges within modern academia.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "acquire",
@@ -80607,7 +68964,7 @@ const VOCAB_DATABASE = {
         "example": "Today it stands on the verge of becoming a god, poised to acquire not only eternal youth, but also the divine abilities of creation and destruction.",
         "exampleSource": "台大 110年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "acrimony",
@@ -80628,7 +68985,7 @@ const VOCAB_DATABASE = {
         "example": "Despite initial acrimony between the rival factions, delegates eventually signed a compromise agreement.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "adversary",
@@ -80647,7 +69004,7 @@ const VOCAB_DATABASE = {
         "example": "Each chess grandmaster carefully analyzed the opening strategy of her formidable adversary before responding.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "aggressively",
@@ -80668,7 +69025,7 @@ const VOCAB_DATABASE = {
         "example": "The technology firm expanded aggressively into emerging markets by acquiring several regional competitors.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "agonize",
@@ -80689,7 +69046,7 @@ const VOCAB_DATABASE = {
         "example": "Policy analysts often agonize over trade-offs between immediate economic relief and long-term fiscal stability.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "albeit",
@@ -80706,7 +69063,7 @@ const VOCAB_DATABASE = {
         "example": "The experimental treatment produced measurable recovery in patients, albeit with moderate temporary side effects.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "alignment",
@@ -80725,7 +69082,7 @@ const VOCAB_DATABASE = {
         "example": "Proper alignment of the optical mirrors is essential for capturing high-resolution astronomical images.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "annihilated",
@@ -80744,7 +69101,7 @@ const VOCAB_DATABASE = {
         "example": "Archaeologists surveyed the annihilated settlement to understand the sudden collapse of its ancient civilization.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "antagonist",
@@ -80764,7 +69121,7 @@ const VOCAB_DATABASE = {
         "example": "When bending the elbow the triceps are the antagonist.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "anxious",
@@ -80784,7 +69141,7 @@ const VOCAB_DATABASE = {
         "example": "Anxious to see the new show at the museum.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "appliances",
@@ -80803,7 +69160,7 @@ const VOCAB_DATABASE = {
         "example": "Choosing the right household appliances can have a positive effect on our carbon footprint.",
         "exampleSource": "中正 112年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "articulation",
@@ -80824,7 +69181,7 @@ const VOCAB_DATABASE = {
         "example": "The articulation of my feelings.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "assassinate",
@@ -80845,7 +69202,7 @@ const VOCAB_DATABASE = {
         "example": "Conspirators plotted to assassinate the reformist leader before the decisive parliamentary vote.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "attachment",
@@ -80865,7 +69222,7 @@ const VOCAB_DATABASE = {
         "example": "Attachment to a formal agenda.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "attainment",
@@ -80886,7 +69243,7 @@ const VOCAB_DATABASE = {
         "example": "The attainment of independence.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "autocrat",
@@ -80906,7 +69263,7 @@ const VOCAB_DATABASE = {
         "example": "The ruthless autocrat consolidated judicial and legislative authority while suppressing independent news outlets.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "autonomies",
@@ -80927,24 +69284,7 @@ const VOCAB_DATABASE = {
         "example": "Constitutional reforms granted broader regional autonomies to indigenous provinces while preserving national unity.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "beach",
-        "pos": "n.",
-        "zh": "海灘；beached；beaching",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          106
-        ],
-        "example": "Woman: I am thinking about going to the beach over the weekend.",
-        "exampleSource": "中正 113年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "benefit",
@@ -80963,7 +69303,7 @@ const VOCAB_DATABASE = {
         "example": "Gender-neutral facilities also benefit parents with children of different genders, people with disabilities who may require assistance from caregivers of another gender, and individuals seeking greater privacy.",
         "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "boasting",
@@ -80984,7 +69324,7 @@ const VOCAB_DATABASE = {
         "example": "Rather than boasting about preliminary results, the researchers waited for peer-reviewed confirmation.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "breeding",
@@ -81003,7 +69343,7 @@ const VOCAB_DATABASE = {
         "example": "A woman of breeding and refinement.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "brutality",
@@ -81024,7 +69364,7 @@ const VOCAB_DATABASE = {
         "example": "Human rights monitors documented the brutality of the crackdown against peaceful demonstrators.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "buoyancy",
@@ -81045,7 +69385,7 @@ const VOCAB_DATABASE = {
         "example": "I admired his buoyancy and persistent good humor.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "candid",
@@ -81066,7 +69406,7 @@ const VOCAB_DATABASE = {
         "example": "I gave them my candid opinion.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "capacity",
@@ -81085,7 +69425,7 @@ const VOCAB_DATABASE = {
         "example": "Among all of the awards, the aim of the Volunteers for Museum Learning award is to recognize those volunteers who engage directly with museum visitors in any capacity.",
         "exampleSource": "台大 111年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "challenged",
@@ -81104,7 +69444,7 @@ const VOCAB_DATABASE = {
         "example": "Through detailed testimony that challenged earlier assumptions and introduced new evidence, the witness helped reshape the narrative surrounding the crisis, shifting public perception of who bore responsibility.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "challenging",
@@ -81125,7 +69465,7 @@ const VOCAB_DATABASE = {
         "example": "Performed the most challenging task without a mistake.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "chronological",
@@ -81146,7 +69486,7 @@ const VOCAB_DATABASE = {
         "example": "Chronological age.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "civic",
@@ -81167,7 +69507,7 @@ const VOCAB_DATABASE = {
         "example": "Civic center.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "coherent",
@@ -81188,7 +69528,7 @@ const VOCAB_DATABASE = {
         "example": "Although the text appeared professionally written and legally coherent, the sources did not exist.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "colonialism",
@@ -81209,7 +69549,7 @@ const VOCAB_DATABASE = {
         "example": "Besides social media, the phenomenon of cancel culture has also penetrated universities through events such as speaker cancellations and campaigns in college campuses that demand the 'cancelling' of artworks, monuments or buildings associated with racism, colonialism, and sexism.",
         "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "colonize",
@@ -81229,7 +69569,7 @@ const VOCAB_DATABASE = {
         "example": "Hardy pioneer plants are typically the first organisms to colonize barren volcanic landscapes.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "commissioned",
@@ -81249,7 +69589,7 @@ const VOCAB_DATABASE = {
         "example": "Commissioned broker.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "commodity",
@@ -81266,7 +69606,7 @@ const VOCAB_DATABASE = {
         "example": "Clean freshwater has become an increasingly scarce commodity in rapidly industrializing arid regions.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "complement",
@@ -81287,7 +69627,7 @@ const VOCAB_DATABASE = {
         "example": "A full complement.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "compliment",
@@ -81306,7 +69646,7 @@ const VOCAB_DATABASE = {
         "example": "The visiting scholar paid a sincere compliment to the archivists for preserving the fragile medieval manuscripts.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "compose",
@@ -82519,26 +70859,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "facing",
-        "pos": "n.",
-        "zh": "貼邊；飾面；襯片; 蓋面; 鋪面; 飾面; 貼面; 密封面",
-        "antonyms": [
-          "avoid",
-          "back"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "After facing widespread backlash from both the public and opposition lawmakers, officials attempted to walk back their earlier remarks, clarifying their position and softening the language used in the original statement.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "faculties",
         "pos": "n.",
         "zh": "能力( faculty的名詞複數 ); 全體教職員; 技巧; 院",
@@ -82596,23 +70916,6 @@ const VOCAB_DATABASE = {
         "example": "Alluvial soil along the river delta is renowned for its extraordinary agricultural fecundity.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "fishing",
-        "pos": "n.",
-        "zh": "釣魚；魚業；釣魚的",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "Efforts are underway to protect and preserve the reef, including regulations on fishing, restrictions on coastal development, and initiatives to reduce pollution.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
         "prob": "medium"
       },
       {
@@ -83450,23 +71753,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "laboratory",
-        "pos": "n.",
-        "zh": "實驗室；研究室；化工廠",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "Some linguists believe that we can best (31) how language is processed by laboratory experiments.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "laud",
         "pos": "v.",
         "zh": "讚美；高度讚揚",
@@ -84091,25 +72377,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "polluting",
-        "pos": "v.",
-        "zh": "汙染；玷汙（pollute的ing形式）",
-        "antonyms": [
-          "decontamination"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Agricultural runoff is steadily polluting freshwater aquifers that supply drinking water to nearby towns.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "possession",
         "pos": "n.",
         "zh": "擁有；佔有；所有",
@@ -84387,27 +72654,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "In a move seen as a symbolic step toward reconciliation between the Catholic and Anglican churches, King Charles has made history as the first reigning British monarch to pray publicly with a pope since Henry VIII's 1534 split from Rome.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "reduces",
-        "pos": "v.",
-        "zh": "減少；降低；將…歸納",
-        "antonyms": [
-          "oxidize",
-          "oxidise",
-          "expand"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "memories reduces anxiety and enhances productivity.",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -84816,25 +73062,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "seeming",
-        "pos": "adj.",
-        "zh": "表面上的；外觀",
-        "antonyms": [
-          "profound"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "His seeming honesty.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "seemingly",
         "pos": "adv.",
         "zh": "看來似乎；表面上看來",
@@ -85176,25 +73403,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "tent",
-        "pos": "n.",
-        "zh": "帳篷；帷幕；住處",
-        "antonyms": [
-          "intent"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          106
-        ],
-        "example": "He pitched his tent near the creek.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "terminal",
         "pos": "n.",
         "zh": "終端機；終點；末端",
@@ -85414,7 +73622,7 @@ const VOCAB_DATABASE = {
         "example": "Health care reform is needed urgently.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "low"
       },
       {
         "word": "validated",
@@ -85434,7 +73642,7 @@ const VOCAB_DATABASE = {
         "example": "A validated claim.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "low"
       },
       {
         "word": "validation",
@@ -85453,7 +73661,7 @@ const VOCAB_DATABASE = {
         "example": "“If OpenAI uses your hardware at any scale, that’s a huge validation.”",
         "exampleSource": "清大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "low"
       },
       {
         "word": "venerated",
@@ -85473,7 +73681,7 @@ const VOCAB_DATABASE = {
         "example": "Classical scholars long venerated the ancient philosopher for his foundational treatises on formal logic.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "low"
       },
       {
         "word": "vibrancy",
@@ -85612,45 +73820,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "acting",
-        "pos": "n.",
-        "zh": "演戲；裝腔作勢；代理的",
-        "antonyms": [
-          "refrain",
-          "permanent"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "Despite being seriousl injured, Reeve didn't let this challenge stan in his way.' He made every e 仠 0 to lead a norm li , He eve resumed acting and started directing.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "acts",
-        "pos": "abbr.",
-        "zh": "聲控遙測系統（Acoustic Control and Telemetry System）；聲控制與遙測系統（Acoustic Control and Telemetry System）",
-        "antonyms": [
-          "refrain"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "1 · Whereas there are recent reports of declines in movie violence and fewer portrayals ofviolence as media poltraits of crime oreatly overemphasize individual acts of violence.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "adjust",
         "pos": "v.",
         "zh": "調整；使適應於；校準",
@@ -85687,27 +73856,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "One type of cognitive behaviors that plays a big role in multitasking is called 'branching' , which involves keeping a goal in mind over time while at the same time being able to allocate attentional resources to other tasks.",
         "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "alone",
-        "pos": "adj.",
-        "zh": "孤獨的；單獨的；獨自的",
-        "antonyms": [
-          "social",
-          "accompanied",
-          "inclusive"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "But will that “substantial market share” ever be enough to topple the 2.4-million-year-old human habit of eating slaughtered animals, an industry that last year alone turned over \\$1 trillion worldwide?",
-        "exampleSource": "台大 109年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -85890,25 +74038,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "arrived",
-        "pos": "v.",
-        "zh": "抵達；抵港（arrive的過去式）；已到達的",
-        "antonyms": [
-          "leave"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "22 · The police that the car had been stolen when they arrived at the scene.",
-        "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "assured",
         "pos": "adj.",
         "zh": "確定的；自信的；被保險人",
@@ -86070,25 +74199,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "bridge",
-        "pos": "v.",
-        "zh": "【熟詞僻義】彌合；縮短（鴻溝/差距）",
-        "antonyms": [
-          "unbridgeable"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          106
-        ],
-        "example": "The later level corresponds closely in tlme to the so-called Clovis culture, for decades regarded as America's first, created by immigrants wh0 crossed a land bridge from Asia 11 , 200 years ago and over the next 500 years to have peopled the entire land mass 丘 om the Arctic to the tip of South America.",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "capture",
         "pos": "n.",
         "zh": "抓取；戰利品；捕獲之物",
@@ -86147,27 +74257,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The author adopts a neutral tone throughout the article, carefully weighing the pros and cons of the legislation without showing personal bias.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "carrying",
-        "pos": "v.",
-        "zh": "運載",
-        "antonyms": [
-          "nonconductive",
-          "insulator",
-          "inexpressible"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "The RoboDog is the size of adult Labrador and is powerful enough to ralse itself from the ground carrying five-year old child.",
-        "exampleSource": "政大 108年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -86285,27 +74374,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The professor clarified that the theory was not meant to replace eyasting models but to them by addressing overlooked variables.",
         "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "close",
-        "pos": "n.",
-        "zh": "結束；完結；靠近的",
-        "antonyms": [
-          "open",
-          "distant",
-          "far"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "Close Test (30%): Choose the BEST answer for each missing word or phrase in the following excerpted passages.",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -86618,25 +74686,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "creates",
-        "pos": "v.",
-        "zh": "創造；建造；引起",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          106
-        ],
-        "example": "3 8 · The author of this passage creates a tonc that can be best described as",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "creation",
         "pos": "n.",
         "zh": "創造；創作物；發明",
@@ -86913,25 +74962,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "discover",
-        "pos": "v.",
-        "zh": "發現；找到；暴露",
-        "antonyms": [
-          "cover"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          106
-        ],
-        "example": "When students are faced with the concrete problem of proof by field demonstration, they usually discover that many of the \"important relationships ” they may have cnticized 0ther researchers for failing to demonstrate are very elusive indeed.",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "discrete",
         "pos": "adj.",
         "zh": "不連續的；離散的；離散的",
@@ -86989,26 +75019,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "8 · The philosopher criticized the key distinctions.",
         "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "divide",
-        "pos": "v.",
-        "zh": "分開；分配；分裂",
-        "antonyms": [
-          "unite",
-          "multiply"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Passage Ⅱ Few recent cu 辽 works have shown the divide between critics and audiences quite 1 e this year s awkwardly-titled Netflix series Dahmer—Monster: , Dahmer Story.",
-        "exampleSource": "政大 112年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -87228,25 +75238,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "entered",
-        "pos": "adj.",
-        "zh": "進入的",
-        "antonyms": [
-          "exit"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "that entered dictionaries in the late '90s?",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "erratic",
         "pos": "adj.",
         "zh": "反覆無常的；不穩定的",
@@ -87304,25 +75295,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Measures such as higher accommodation taxes, restricted access to certain areas, and differentiated pricing for foreign visitors have been proposed, though each carries political and ethical implications.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "events",
-        "pos": "n.",
-        "zh": "事件；[體育]專案（event的複數）",
-        "antonyms": [
-          "nonevents"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "Besides social media, the phenomenon of cancel culture has also penetrated universities through events such as speaker cancellations and campaigns in college campuses that demand the 'cancelling' of artworks, monuments or buildings associated with racism, colonialism, and sexism.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -87389,25 +75361,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "expensive",
-        "pos": "adj.",
-        "zh": "貴的；奢華的；費用浩大的",
-        "antonyms": [
-          "cheap"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "For most legal and tax advisers thIS IS a11 V1rgn territor The process expensive: we need to pay ga , 、 、 cy 、 0 : d f0 「 f00 and 0the 「 le 、 , 0 ~ Ⅰ \" 0 , dex 0 b000 \" 、 0 、 ai , 丶 00 、 , appllcations in d000 ” f 「 i ∕ ed finance will have to be as asy to use as iPhone and cheaper than de ing with conventional financial intennediaries.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "exploration",
         "pos": "n.",
         "zh": "探險；踏勘；探測",
@@ -87448,27 +75401,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "expressed",
-        "pos": "v.",
-        "zh": "表達( express的過去式和過去分詞 ); （用符號等）表示; 榨; [express oneself]（如在說話、寫作或繪畫中）表達（自己）的意見",
-        "antonyms": [
-          "written",
-          "implicit",
-          "local"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "By the same tOken, 111 citing evidence for the cormptive conseq to the Dahmer-related uences of serialhlller-cenfred na1Tatives, some have pointed Tik T0ks that have sprung up the=show's wake, in which users have apparently expressed sorrow or sympathy for Dahmer or created \"romantic\" edit$of scenes with him.",
-        "exampleSource": "政大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "fabric",
         "pos": "n.",
         "zh": "織物；布；結構",
@@ -87482,27 +75414,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "14 · There is a growlng discus io about clrmate change and other ( , ) environmental (B) ho zo 址 (C) judgemental ) digital fabric · Other parts are poisonous.",
         "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "failing",
-        "pos": "n.",
-        "zh": "失敗；缺點；如果沒有...",
-        "antonyms": [
-          "passing",
-          "succeed",
-          "manage"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          106
-        ],
-        "example": "When students are faced with the concrete problem of proof by field demonstration, they usually discover that many of the \"important relationships ” they may have cnticized 0ther researchers for failing to demonstrate are very elusive indeed.",
-        "exampleSource": "政大 106年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -87606,84 +75517,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "force",
-        "pos": "n.",
-        "zh": "力量；武力；勢力",
-        "antonyms": [
-          "pull",
-          "push"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "Air Force and graduated with a degree in professional aeronautics from Embry-Riddle University after leaving active-duty military service.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "forget",
-        "pos": "v.",
-        "zh": "忘記；忽略；忘",
-        "antonyms": [
-          "remember",
-          "mind"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          106
-        ],
-        "example": "As time goes by, people may gradually forget an 01d",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "form",
-        "pos": "n.",
-        "zh": "形狀；形體；型別",
-        "antonyms": [
-          "inform"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "This objective approach allows readers to form their own conclusions based on the presented facts.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "forms",
-        "pos": "n.",
-        "zh": "窗體；表單；表格（form的複數形式）",
-        "antonyms": [
-          "informs"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "Algorithms that rank, filter, or generate language do not eliminate power relations; instead, they reconfigure them in less visible forms.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "fundamental",
         "pos": "n.",
         "zh": "基本原理；原則；基波",
@@ -87701,48 +75534,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "14 · At the end of the previous century investigations on the conduction of electricity by gases led to the ofthe electron as the fundamental-unitof lectricity.",
         "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "gain",
-        "pos": "n.",
-        "zh": "增益；獲得；利潤",
-        "antonyms": [
-          "loss",
-          "lose",
-          "reduce"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "Despite these challenges, the movement for inclusive restrooms continues to gain momentum, driven by advocacy groups and progressive policies.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "gains",
-        "pos": "n.",
-        "zh": "收益；利益；腰槽",
-        "antonyms": [
-          "loss",
-          "lose",
-          "reduce"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "The policy aims to promote sustainable development rather than short-term gains that satisfy quarterly shareholders but deplete natural resources.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -87768,27 +75559,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "giving",
-        "pos": "n.",
-        "zh": "禮物；給予物；給予物",
-        "antonyms": [
-          "take",
-          "starve",
-          "stingy"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "〔 oa y , there• environmental implicat 04s of ZOOS• ore el g than previously study after study as shown that many animal spec 】 es are far smarter an understood, giving new lnsights int0 how they may suffer from anxiety and depression when they are removed om nature.",
-        "exampleSource": "政大 107年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "glorification",
         "pos": "n.",
         "zh": "美化了的東西",
@@ -87804,46 +75574,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Without doubt, the conversation ound it lends itself to a wider discussion about the whOle nature of what we watch, or should watch, when it comes to true-crime drama and beyond, First of all, it ralses the question of focus: is giung a serial killer a narrative pla 01 in itself act of mythologising and glorification?",
         "exampleSource": "政大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "grown",
-        "pos": "adj.",
-        "zh": "長大的；成年的；長滿某物的",
-        "antonyms": [
-          "immature"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "As artificial intelligence systems become increasingly embedded in education, research, and professional practice, concerns about their reliability have grown more urgent.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "hardly",
-        "pos": "adv.",
-        "zh": "剛剛；幾乎不；勉強是",
-        "antonyms": [
-          "easily",
-          "fully",
-          "frequently"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "can hardly contain their excitement.",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -87882,23 +75612,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "What cultural difference does the article highlight about the adoption of all-gender restrooms?",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "house",
-        "pos": "n.",
-        "zh": "房子；住宅；機構",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "People throughout the reptile house screamed and started running for the exits.",
-        "exampleSource": "台大 109年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -88023,25 +75736,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "improve",
-        "pos": "v.",
-        "zh": "改良；提高...的價值；改善",
-        "antonyms": [
-          "worsen"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "It said the changes reflect students' and teachers' efforts to improve the campus environment.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "incidents",
         "pos": "n.",
         "zh": "發生的事( incident的複數形式 ); 小插曲; 敵對行動; 騷亂",
@@ -88057,26 +75751,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "These incidents demonstrate how fluency can mask inaccuracy and how overreliance on AI can shift responsibility away from human users.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "increase",
-        "pos": "n.",
-        "zh": "增加；增進；利益",
-        "antonyms": [
-          "decrease",
-          "decrement"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "Critics worry that such restrooms could lead to misuse or make certain users uncomfortable, though studies have shown no increase in safety issues related to their implementation.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -88380,44 +76054,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "loss",
-        "pos": "n.",
-        "zh": "損失；遺失；失敗",
-        "antonyms": [
-          "gain"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "The loss of a language represents not only a loss of linguistic diversity but also the disappearance of unique cultural knowledge embedded within the language.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "marks",
-        "pos": "n.",
-        "zh": "標記；記號；嘜頭",
-        "antonyms": [
-          "ignore"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "Constanza PrietO, Latin American director at the Earth Law ℃ ente , hO was part of the campaign, said: \"This ordinance marks a turnin 01nt in 0 relafionshlp wit nature: it make stingless bees viSIble, recogmzes hem as rights-beanng subjects and afflflllS eir essential role in reserving e systems.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "meticulous",
         "pos": "adj.",
         "zh": "一絲不苟的；極度謹慎的",
@@ -88476,48 +76112,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The general lack of clarity has led to worries that the size ofthe outbreak could create more opportunities for the virus circulatm through China 1 orted verslons of Omicron—to mutate into a more dangerous vanant.",
         "exampleSource": "政大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "natural",
-        "pos": "n.",
-        "zh": "白痴；自然的；自然界的",
-        "antonyms": [
-          "unnatural",
-          "artificial",
-          "supernatural"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "The policy aims to promote sustainable development rather than short-term gains that satisfy quarterly shareholders but deplete natural resources.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "necessary",
-        "pos": "adj.",
-        "zh": "必要的；必然的；必需的",
-        "antonyms": [
-          "inessential",
-          "unnecessary",
-          "evitable"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "3 生 Why is it necessary for the authors to refer to theHong Kong study an the survival of our species?",
-        "exampleSource": "政大 111年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -88803,26 +76397,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "pleasant",
-        "pos": "adj.",
-        "zh": "愉快的；可愛的；活潑的",
-        "antonyms": [
-          "unpleasant",
-          "nasty"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "To be whole of limb is, I know from experience, infinitely more pleasant and useful than to be crippled; and if that knowledge leaves me open to bitterness at my loss, the physical 22 I once enjoyed (though I did not enjoy it half enough) is well worth the occasional stab of regret.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "poisonous",
         "pos": "adj.",
         "zh": "有毒的；惡毒的；討厭的",
@@ -88859,44 +76433,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Thanks to the ubiquity of text on the Internet, not to mention the popularity of text-messaging on cell phones, we may well be reading more today than we did in the 1970s or 1980s, when television was our medium of choice.",
         "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "pouring",
-        "pos": "v.",
-        "zh": "澆鑄；澆注",
-        "antonyms": [
-          "standing"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Grammar ( 20 % ) 16 · It's pouring rain outsid , Ⅰ canit lmagine Tim going (D) gone",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "praised",
-        "pos": "v.",
-        "zh": "稱讚( praise的過去式和過去分詞 ); 讚美; 頌揚; 崇拜",
-        "antonyms": [
-          "criticize"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "\"We went out and we ordered American fast food, paid for by me,\" Trump boasted to the reporters gathered before the fast-food spread, grinning his fast-food grin beneath a brooding portrait of Abraham Lincoln, painted in 1869, by George Peter Alexander Healy, and praised by Lincoln's eldest son as the greatest likeness ever captured of the man.",
-        "exampleSource": "台大 108年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -89180,27 +76716,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "reduced",
-        "pos": "adj.",
-        "zh": "減少的；簡化的；縮減的",
-        "antonyms": [
-          "oxidize",
-          "oxidise",
-          "expand"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "(A) reused fransported (C) reduced dominated 8 is high school is very considerit 伍 e top choice.",
-        "exampleSource": "政大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "regular",
         "pos": "adj.",
         "zh": "規則的；常例的；有秩序的",
@@ -89258,26 +76773,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "” With reliable frequency, peo le tell me, “ Ⅰ want to read more.\" Perhaps that's not surprisi-ng.",
         "exampleSource": "政大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "removed",
-        "pos": "adj.",
-        "zh": "離開的；間隔的；遠離的",
-        "antonyms": [
-          "close",
-          "near"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "〔 oa y , there• environmental implicat 04s of ZOOS• ore el g than previously study after study as shown that many animal spec 】 es are far smarter an understood, giving new lnsights int0 how they may suffer from anxiety and depression when they are removed om nature.",
-        "exampleSource": "政大 107年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -89382,27 +76877,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "returned",
-        "pos": "adj.",
-        "zh": "被送回的；歸來的；已回來的",
-        "antonyms": [
-          "departed",
-          "kept",
-          "retained"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "But if nostalgia saved the pumpkin's reputation, the crop returned the favor.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "reveal",
         "pos": "v.",
         "zh": "露出；顯示；透露",
@@ -89503,69 +76977,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "rise",
-        "pos": "n.",
-        "zh": "上升；增加；上漲",
-        "antonyms": [
-          "fall",
-          "descent",
-          "wane"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Scams in Taiwan have been on the rise in recent years, and they often target unsuspecting individuals.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "rising",
-        "pos": "n.",
-        "zh": "上升；造反；叛亂",
-        "antonyms": [
-          "fall",
-          "wane",
-          "set"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Rising sea temperatures, in particular, have caused widespread coral bleaching, which weakens the reef and makes it more vulnerable to disease.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "risks",
-        "pos": "n.",
-        "zh": "風險；危險（risk複數）",
-        "antonyms": [
-          "safeties",
-          "certainties",
-          "securities"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "Scientists and philosophers alike are now debating whether the ability to \"design\" offspring outweighs the potential social risks.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "risky",
         "pos": "adj.",
         "zh": "危險的；riskier；riskiest",
@@ -89627,26 +77038,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "score",
-        "pos": "n.",
-        "zh": "得分；抓痕；二十個",
-        "antonyms": [
-          "failure",
-          "loss"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Whether all those eyeballs on it were favourable—though a 83 % audience score on R0tten Tomatoes would suggest most ofthem were—undeniably people could not stop watching its incredibly grim story play out.",
-        "exampleSource": "政大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "scrutiny",
         "pos": "n.",
         "zh": "嚴密審查；仔細檢視",
@@ -89664,64 +77055,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Because such outputs often sound confident, hallucinations can be difficult to detect without careful scrutiny.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "searching",
-        "pos": "adj.",
-        "zh": "搜尋的；遍尋的；徹底的",
-        "antonyms": [
-          "uninquiring",
-          "unintelligent",
-          "nonexploratory"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "addiction that it was only recently 一 while searching for some way to frame this idea of accumu atmg experience to fill a VOid 一 that Ⅰ came across the work of Daniel Kahn eman.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "served",
-        "pos": "v.",
-        "zh": "招待；服役；發球",
-        "antonyms": [
-          "insufficient",
-          "insufficiency"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          109
-        ],
-        "example": "Jude Children's Research Hospital, would have an advantage in becoming an astronaut through the traditional route: he served in the U.S.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "shares",
-        "pos": "n.",
-        "zh": "股份（share的複數形式）",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "(A) stables (B) shares (C) stakes (D stocks are high.",
-        "exampleSource": "政大 111年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -89827,27 +77160,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "spreading",
-        "pos": "n.",
-        "zh": "攤開；塗布；套期圖利",
-        "antonyms": [
-          "gather",
-          "fold",
-          "concentrated"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "From Taiwan, Austronesian-speaking populations migrated southward, spreading their languages and cultures to the Philippines, Indonesia, and beyond.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "stem",
         "pos": "v.",
         "zh": "【熟詞僻義】遏止（趨勢）；源自（from）",
@@ -89865,48 +77177,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "(A) stemming (C) wergstemmed Djtstem (B) stem 1 7 ·",
         "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "stolen",
-        "pos": "v.",
-        "zh": "steal的過去分詞；被偷竊的",
-        "antonyms": [
-          "returned",
-          "restored",
-          "gifted"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "22 · The police that the car had been stolen when they arrived at the scene.",
-        "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "straight",
-        "pos": "n.",
-        "zh": "直線；直；直的",
-        "antonyms": [
-          "discontinuous",
-          "crooked",
-          "curly"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "It's not just that he–and I use the term he here, because that's how Jibo refers to himself–looks like something straight out of a Pixar movie, with a big, round head and a face that uses animated icons to convey emotion.",
-        "exampleSource": "台大 111年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -89969,26 +77239,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "supplies",
-        "pos": "n.",
-        "zh": "供應品；日用必需品；生活用品",
-        "antonyms": [
-          "demand",
-          "recall"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          106
-        ],
-        "example": "In summer, picnic supplies might stand in the busy front section of the store, while in November and December, holiday decorations occupy that space.",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "sustained",
         "pos": "adj.",
         "zh": "持續的；持久不變的；持久的",
@@ -90026,27 +77276,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "equipped to recycle them; thus, the switch may have had a detrimental environmental impact.",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "taking",
-        "pos": "n.",
-        "zh": "取得；捕獲；進款",
-        "antonyms": [
-          "give",
-          "refuse",
-          "obviate"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          106
-        ],
-        "example": "Instead of position-taking, they see their task as becoming more informed themselves, as well as offering their readers deeper engagement with a topic.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -90102,25 +77331,6 @@ const VOCAB_DATABASE = {
           115
         ],
         "example": "(A) tentative (B) conclusive (C) telegraphlc ) categori cal 11.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "thinks",
-        "pos": "v.",
-        "zh": "想( think的第三人稱單數 ); 思索; 以為; 認為",
-        "antonyms": [
-          "forget"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "Perlman 1S even considering payin oughly $ 8 , 000 to add the feature permanently, partly because he thinks it could help his 89-year-old father-in-la ontinue driving with less strain.",
         "exampleSource": "政大 115年",
         "exampleIsOriginal": false,
         "prob": "low"
@@ -90343,25 +77553,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "wake",
-        "pos": "v.",
-        "zh": "叫醒；激發；醒來",
-        "antonyms": [
-          "sleep"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "By the same tOken, 111 citing evidence for the cormptive conseq to the Dahmer-related uences of serialhlller-cenfred na1Tatives, some have pointed Tik T0ks that have sprung up the=show's wake, in which users have apparently expressed sorrow or sympathy for Dahmer or created \"romantic\" edit$of scenes with him.",
-        "exampleSource": "政大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "weigh",
         "pos": "v.",
         "zh": "稱...重量；衡量；把...壓彎",
@@ -90381,25 +77572,6 @@ const VOCAB_DATABASE = {
         "exampleSource": "政大 115年",
         "exampleIsOriginal": false,
         "prob": "low"
-      },
-      {
-        "word": "worries",
-        "pos": "n.",
-        "zh": "憂慮；擔心；煩惱",
-        "antonyms": [
-          "reassure"
-        ],
-        "examCount": 1,
-        "totalExams": 10,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "“We are how we read.” Wolf worries that the style of reading promoted by the Net, a style that puts “efficiency” and “immediacy” above all else, may be weakening our capacity for the kind of deep reading that emerged when an earlier technology, the printing press, made long and complex works of prose commonplace.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "low"
       }
     ]
   },
@@ -90407,53 +77579,6 @@ const VOCAB_DATABASE = {
     "label": "清大科管所",
     "totalExams": 5,
     "words": [
-      {
-        "word": "like",
-        "pos": "adj.",
-        "zh": "相似的；同樣的；喜歡",
-        "antonyms": [
-          "dislike",
-          "unlike",
-          "unalike"
-        ],
-        "examCount": 4,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 14,
-        "years": [
-          115,
-          114,
-          112,
-          111
-        ],
-        "example": "These skills enabled them to settle remote islands in the Pacific, including Hawaii and Easter Island, as well as regions like Madagascar off the coast of Africa.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "possible",
-        "pos": "adj.",
-        "zh": "可能的；潛在的；合適的",
-        "antonyms": [
-          "impossible",
-          "actual"
-        ],
-        "examCount": 4,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 9,
-        "years": [
-          115,
-          114,
-          113,
-          112
-        ],
-        "example": "This is the resolutely declarative writer, itching for the duel at dawn, refusing to acknowledge that other positions are possible.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
       {
         "word": "years",
         "pos": "n.",
@@ -90472,50 +77597,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "After years of pandemic restrictions, Japan has experienced a dramatic rebound in international tourism, driven by a weak yen, expanded flight routes, and pent-up global demand.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "make",
-        "pos": "v.",
-        "zh": "製造；安排；創造",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 3,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 6,
-        "years": [
-          115,
-          113,
-          112
-        ],
-        "example": "The lecture emphasized the importance of critical thinking in an age of information overload, where the sheer volume of digital content can make it difficult to distinguish fact from fiction.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "increase",
-        "pos": "n.",
-        "zh": "增加；增進；利益",
-        "antonyms": [
-          "decrease",
-          "decrement"
-        ],
-        "examCount": 3,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 5,
-        "years": [
-          115,
-          114,
-          112
-        ],
-        "example": "Critics worry that such restrooms could lead to misuse or make certain users uncomfortable, though studies have shown no increase in safety issues related to their implementation.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -90560,97 +77641,6 @@ const VOCAB_DATABASE = {
         "example": "The parliamentary committee voted to issue a formal censure against the minister for misleading lawmakers.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "high"
-      },
-      {
-        "word": "better",
-        "pos": "adj.",
-        "zh": "較好的；比較好",
-        "antonyms": [
-          "worsen",
-          "worse",
-          "inadvisable"
-        ],
-        "examCount": 3,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          115,
-          114,
-          113
-        ],
-        "example": "The data suggest a clear correlation between education level and health outcomes, indicating that individuals with higher degrees often have better access to preventative care.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "close",
-        "pos": "n.",
-        "zh": "結束；完結；靠近的",
-        "antonyms": [
-          "open",
-          "distant",
-          "far"
-        ],
-        "examCount": 3,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          115,
-          114,
-          112
-        ],
-        "example": "Close Test (30%): Choose the BEST answer for each missing word or phrase in the following excerpted passages.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "power",
-        "pos": "n.",
-        "zh": "力；體力；力量",
-        "antonyms": [
-          "powerlessness",
-          "inability"
-        ],
-        "examCount": 3,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          115,
-          113,
-          112
-        ],
-        "example": "Language has long functioned not merely as a medium of communication but as a site where power is negotiated and exercised.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "similar",
-        "pos": "adj.",
-        "zh": "相似的；類似的；相似的東西",
-        "antonyms": [
-          "dissimilar",
-          "unalike",
-          "unlike"
-        ],
-        "examCount": 3,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          115,
-          114,
-          111
-        ],
-        "example": "Which word below has a similar meaning to 'hubris'?",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
         "prob": "high"
       },
       {
@@ -90719,91 +77709,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "company",
-        "pos": "n.",
-        "zh": "公司；友伴；交往",
-        "antonyms": [
-          "solitude",
-          "isolation",
-          "loneliness"
-        ],
-        "examCount": 3,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          115,
-          114,
-          112
-        ],
-        "example": "As a widely used social media platform faces mounting criticism over data breaches and algorithmic bias, the controversy has raised the stakes for a company already under intense regulatory and public scrutiny.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "business",
-        "pos": "n.",
-        "zh": "生意；事情；業務",
-        "antonyms": [
-          "leisure",
-          "idleness",
-          "recreation"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 20,
-        "years": [
-          115,
-          112
-        ],
-        "example": "He or she will communicate often with the executive for the purpose of discussing the business's growth.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "deal",
-        "pos": "n.",
-        "zh": "交易；協定；數量",
-        "antonyms": [
-          "unmanageable"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 12,
-        "years": [
-          115,
-          112
-        ],
-        "example": "On the one hand, there are those who argue that calling out discriminatory behavior is a good thing because it helps the vulnerable deal with perpetrators.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "models",
-        "pos": "n.",
-        "zh": "模型( model的名詞複數 ); 模特兒; 模式; 典型",
-        "antonyms": [
-          "unworthy"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 7,
-        "years": [
-          115,
-          114
-        ],
-        "example": "These errors arise from the probabilistic nature of language models, which predict plausible sequences of words rather than verify truth.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "revenue",
         "pos": "n.",
         "zh": "收入；歲入；稅收",
@@ -90846,24 +77751,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "school",
-        "pos": "n.",
-        "zh": "學校；魚群；門派",
-        "antonyms": [],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          112,
-          111
-        ],
-        "example": "This could involve leading a school group, staffing an information desk, helping with family activities, running a guided tour or any number of other ways in which volunteers provide such excellent support to museum visitors.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "creative",
         "pos": "adj.",
         "zh": "有創造力的；創作的；產生的",
@@ -90881,48 +77768,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "As companies like Macy’s, JCPenney, and Sears shrink or cease to exist, real estate developers have been forced to get creative to repurpose those spaces, which typically take up at least half of a mall’s footprint.",
         "exampleSource": "清大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "expensive",
-        "pos": "adj.",
-        "zh": "貴的；奢華的；費用浩大的",
-        "antonyms": [
-          "cheap"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          115,
-          113
-        ],
-        "example": "For most legal and tax advisers thIS IS a11 V1rgn territor The process expensive: we need to pay ga , 、 、 cy 、 0 : d f0 「 f00 and 0the 「 le 、 , 0 ~ Ⅰ \" 0 , dex 0 b000 \" 、 0 、 ai , 丶 00 、 , appllcations in d000 ” f 「 i ∕ ed finance will have to be as asy to use as iPhone and cheaper than de ing with conventional financial intennediaries.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "large",
-        "pos": "adj.",
-        "zh": "大的；大量的；寬大的",
-        "antonyms": [
-          "small",
-          "little",
-          "insignificant"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          114,
-          111
-        ],
-        "example": "Trained on large datasets that reflect existing social patterns, AI systems may reproduce or amplify historical inequalities.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -90987,50 +77832,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "likely",
-        "pos": "adj.",
-        "zh": "有可能的；合適的；前途有望的",
-        "antonyms": [
-          "unlikely",
-          "improbable",
-          "retrospective"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          115,
-          114
-        ],
-        "example": "This article is most likely to be:",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "live",
-        "pos": "adj.",
-        "zh": "活的；生動的；精力充沛的",
-        "antonyms": [
-          "recorded",
-          "dead",
-          "unreverberant"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          114,
-          112
-        ],
-        "example": "You often see the helmets-on-lances-at-the-ready academic stance on social media, but it's also very live at conferences.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "potential",
         "pos": "n.",
         "zh": "潛在性；可能性；潛力",
@@ -91068,70 +77869,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Researchers are now looking into whether this link is primarily driven by income or by health literacy.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "supply",
-        "pos": "n.",
-        "zh": "補給；供給；供應品",
-        "antonyms": [
-          "demand",
-          "recall"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          115,
-          114
-        ],
-        "example": "readily I believe that something I need is in short supply.",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "take",
-        "pos": "v.",
-        "zh": "拿；取；抓",
-        "antonyms": [
-          "give",
-          "refuse",
-          "obviate"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          114,
-          112
-        ],
-        "example": "People take opposing positions about something and then each proceeds to try to convince the other(s) that they are right.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "value",
-        "pos": "n.",
-        "zh": "價值；價格；購買力",
-        "antonyms": [
-          "disrespect",
-          "disesteem"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          115,
-          114
-        ],
-        "example": "The study is among the most comprehensive analyses of restoration projects to date, but it's just one example in a litany of failed campaigns that call into question the value of big tree-planting campaigns.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -91369,26 +78106,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "praise",
-        "pos": "n.",
-        "zh": "讚美；稱讚；崇拜",
-        "antonyms": [
-          "criticize"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 2,
-        "totalCount": 2,
-        "years": [
-          113,
-          112
-        ],
-        "example": "He always appreciated praise for his work.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "high"
-      },
-      {
         "word": "prodigal",
         "pos": "adj.",
         "zh": "揮霍無度的；浪費的",
@@ -91535,48 +78252,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "create",
-        "pos": "v.",
-        "zh": "創造；建造；引起",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          112
-        ],
-        "example": "Generative Artificial Intelligence is a type of artificial intelligence technology that uses machine learning to create new things.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "design",
-        "pos": "n.",
-        "zh": "設計；圖樣；方案",
-        "antonyms": [
-          "accident",
-          "chance",
-          "improvisation"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          114
-        ],
-        "example": "Scientists and philosophers alike are now debating whether the ability to \"design\" offspring outweighs the potential social risks.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "enormous",
         "pos": "adj.",
         "zh": "巨大的；龐大的",
@@ -91594,28 +78269,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Still, the sheer profusion of thoughtful material that is produced everyday online is enormous.",
         "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "important",
-        "pos": "adj.",
-        "zh": "重要的；有地位的；大量的",
-        "antonyms": [
-          "unimportant",
-          "insignificant",
-          "noncrucial"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          111
-        ],
-        "example": "In addition, it is important to remember that scams often appear in ways that make them look genuine, so being cautious and skeptical is key.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -91894,26 +78547,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "help",
-        "pos": "n.",
-        "zh": "幫忙；幫助者；補救辦法",
-        "antonyms": [
-          "unavailable"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          114
-        ],
-        "example": "sometimes for fun and sometimes to help deal with our anxiety.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "investment",
         "pos": "n.",
         "zh": "投資；包埋料；圍模料",
@@ -91930,49 +78563,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Given the volatile nature of the market, the CEO decided to hedge her bets by diversifying the company's investment portfolio across multiple sectors.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "life",
-        "pos": "n.",
-        "zh": "生活；生命；人生",
-        "antonyms": [
-          "death",
-          "extinction",
-          "nonexistence"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          112,
-          111
-        ],
-        "example": "These risks have already been impacting real-life practices.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "makes",
-        "pos": "v.",
-        "zh": "做；製作（make的第三人稱單數）",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          113
-        ],
-        "example": "Rising sea temperatures, in particular, have caused widespread coral bleaching, which weakens the reef and makes it more vulnerable to disease.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -91995,70 +78585,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Although such systems are often framed as neutral tools, their design embeds assumptions about legitimacy and normativity.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "next",
-        "pos": "n.",
-        "zh": "下一個；下一個的；其次的",
-        "antonyms": [
-          "preceding",
-          "distant",
-          "outgoing"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          114
-        ],
-        "example": "“The next stage will be the more structured products – such as steaks and chicken breasts.",
-        "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "rise",
-        "pos": "n.",
-        "zh": "上升；增加；上漲",
-        "antonyms": [
-          "fall",
-          "descent",
-          "wane"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          114,
-          112
-        ],
-        "example": "Scams in Taiwan have been on the rise in recent years, and they often target unsuspecting individuals.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "support",
-        "pos": "n.",
-        "zh": "支援；支撐；援助",
-        "antonyms": [
-          "negate"
-        ],
-        "examCount": 2,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          114
-        ],
-        "example": "Moreover, genetic studies of modern populations have provided further support for the movement of Austronesian-speaking peoples.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -92112,25 +78638,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "This shift in strategy prioritizes the health of the ecosystem for future generations over immediate financial profit.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "effects",
-        "pos": "n.",
-        "zh": "財物；個人財產；動產",
-        "antonyms": [
-          "ineffective"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          114
-        ],
-        "example": "coping mechanism, by maintaining an awareness of its effects, we can also improve the accuracy of our judgment",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -92328,27 +78835,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "closed",
-        "pos": "adj.",
-        "zh": "關閉的；限於少數人的；關閉指令",
-        "antonyms": [
-          "open",
-          "nonunion",
-          "unshuttered"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          114
-        ],
-        "example": "Following weeks of intense media scrutiny and public criticism over the handling of the controversy, party members quickly closed ranks, presenting a unified front in an effort to contain political fallout.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "committed",
         "pos": "adj.",
         "zh": "獻身於某種事業的；委託的",
@@ -92451,25 +78937,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "handle",
-        "pos": "n.",
-        "zh": "柄；把手；把柄",
-        "antonyms": [
-          "unmanageable"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115
-        ],
-        "example": "The structure of the relationship suggests Amazon would primarily handle training workloads, the compute-intensive process of building new models.",
-        "exampleSource": "清大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "hardware",
         "pos": "n.",
         "zh": "硬體；五金器具；零件",
@@ -92485,27 +78952,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "For example, batteries might be placed in the hardware section as well as near the register.",
         "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "living",
-        "pos": "n.",
-        "zh": "生活；生計；生存",
-        "antonyms": [
-          "dead",
-          "unrealistic",
-          "relative"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          114
-        ],
-        "example": "The study focuses on communities that are socially and economically marginalized, specifically those living in \"food deserts\" with limited access to fresh produce.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -92544,26 +78990,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Despite these objections, the theory remains the primary framework used in the field today.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "share",
-        "pos": "n.",
-        "zh": "部分；參與；一份",
-        "antonyms": [
-          "whole",
-          "entirety"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          114
-        ],
-        "example": "“With the advantages of novel vegan meat replacements and cultured meat over conventionally produced meat, it is only a matter of time before they capture a substantial market share.”",
-        "exampleSource": "台大 109年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -93405,27 +79831,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "balls",
-        "pos": "n.",
-        "zh": "胡說八道",
-        "antonyms": [
-          "truth",
-          "sense",
-          "wisdom"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "I also enjoyed dancing: I 24 through countless dim hours in the arms of one man or another under the scattered shot of light from mirrored balls, and 25 through countless more as Tab Hunter and Johnny Mathis gave way to the Rolling Stones, Credence Clearwater Revival, Cream.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "beatitude",
         "pos": "n.",
         "zh": "至福；祝福",
@@ -93584,27 +79989,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "block",
-        "pos": "n.",
-        "zh": "街區；木塊；石塊",
-        "antonyms": [
-          "unstuff",
-          "free",
-          "remember"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Which block would the following sentence best fit?",
-        "exampleSource": "中正 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "bludgeon",
         "pos": "n.",
         "zh": "大頭棒；棍；棍打",
@@ -93658,27 +80042,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "(excerpt from Sapiens—A Brief History of Humankind by Yuval Noah Hariri)",
         "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "build",
-        "pos": "v.",
-        "zh": "建立；建築；構造",
-        "antonyms": [
-          "demolish",
-          "destroy",
-          "dismantle"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Reading comprehension ( 20 % ) Passage 1 In 1981 , Richard Feynman, an American physicist, introduced the idea that, by harnessing quantum mechanics, it might be possible to build a new kind of computer, capable of tackling problems that would cause a run-of-the- m 1 machine to choke.",
-        "exampleSource": "政大 111年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -93940,26 +80303,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Someone whO uses passive aggression may feel angry, resentful, or frustrated, but they act neutral, pleasant, or even cheerful.",
         "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "choice",
-        "pos": "n.",
-        "zh": "選擇；精選品；選擇權",
-        "antonyms": [
-          "inferior",
-          "tasteless"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "As she writes, \"philanthropy isn't the solution to inequality, and we don't actually face a choice between basic human needs and exciting journeys into the universe.\" [excerpt taken and adapted from Don't Count on Billionaires to Get Humanity into Space by Lucianne Walkowicz, Scientific American]",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -94721,25 +81064,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "cruel",
-        "pos": "adj.",
-        "zh": "殘酷的；令人極痛苦的；殘忍的",
-        "antonyms": [
-          "humane"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Cruel tortures.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "high"
-      },
-      {
         "word": "cryptic",
         "pos": "adj.",
         "zh": "神秘的；含義模糊的；隱藏的",
@@ -95009,7 +81333,7 @@ const VOCAB_DATABASE = {
         "example": "A detectable note of sarcasm.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "determined",
@@ -95030,7 +81354,7 @@ const VOCAB_DATABASE = {
         "example": "A struggle against a determined enemy.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "detrimental",
@@ -95049,7 +81373,7 @@ const VOCAB_DATABASE = {
         "example": "The problem was that although Tetra Pak cartons are labeled recyclable, not all municipalities are equipped to recycle them; thus, the switch may have had a detrimental environmental impact.",
         "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "diffident",
@@ -95069,7 +81393,7 @@ const VOCAB_DATABASE = {
         "example": "She was diffident when offering a comment on the professor's lecture.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "dilatory",
@@ -95088,7 +81412,7 @@ const VOCAB_DATABASE = {
         "example": "The judge criticized the defense counsel's dilatory tactics aimed at postponing the civil trial.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "disapproval",
@@ -95107,7 +81431,7 @@ const VOCAB_DATABASE = {
         "example": "Single-sex classes in math and science also boost female performance, presumably by eliminating favoritism and male disapproval of female achievement.",
         "exampleSource": "台大 108年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "discontent",
@@ -95128,7 +81452,7 @@ const VOCAB_DATABASE = {
         "example": "Saw many discontent faces in the room.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "discord",
@@ -95147,7 +81471,7 @@ const VOCAB_DATABASE = {
         "example": "Persistent discord over water rights stalled regional agricultural cooperation for nearly a decade.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "discourage",
@@ -95166,7 +81490,7 @@ const VOCAB_DATABASE = {
         "example": "discourage public transit use normalize routine phone distractron pressure regulators to ease oversight and accelerate market approval deflect corporate accountability and reassign blame to software engineers 1 15 34 · 35 · Why d0 critics question Tesla's safety claims?",
         "exampleSource": "政大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "discreet",
@@ -96041,27 +82365,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "excuse",
-        "pos": "v.",
-        "zh": "原諒；申辯；做為...的託辭",
-        "antonyms": [
-          "blame",
-          "condemn",
-          "punish"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Harry: Excuse me, Professor, I don’t have my goggles today.",
-        "exampleSource": "中正 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "exhausted",
         "pos": "adj.",
         "zh": "耗盡的；疲憊的",
@@ -96179,27 +82482,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "At the same time, students should also understand the ___23.___ of using AI tools, and learn how to use these tools to facilitate their learning.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "failing",
-        "pos": "n.",
-        "zh": "失敗；缺點；如果沒有...",
-        "antonyms": [
-          "passing",
-          "succeed",
-          "manage"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "When students are faced with the concrete problem of proof by field demonstration, they usually discover that many of the \"important relationships ” they may have cnticized 0ther researchers for failing to demonstrate are very elusive indeed.",
-        "exampleSource": "政大 106年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -96366,26 +82648,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "forget",
-        "pos": "v.",
-        "zh": "忘記；忽略；忘",
-        "antonyms": [
-          "remember",
-          "mind"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "As time goes by, people may gradually forget an 01d",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "forgetfulness",
         "pos": "n.",
         "zh": "忽視",
@@ -96502,27 +82764,6 @@ const VOCAB_DATABASE = {
           111
         ],
         "example": "Philanthropic generosity funded three new endowed chairs in computational biology at the university.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "gentle",
-        "pos": "adj.",
-        "zh": "溫和的；文雅的；gentled",
-        "antonyms": [
-          "intense",
-          "unkind",
-          "loud"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "A gentle reprimand.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -96765,27 +83006,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "hobby",
-        "pos": "n.",
-        "zh": "嗜好；癖好；愛好",
-        "antonyms": [
-          "profession",
-          "vocation",
-          "chore"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Botanical illustration began as a quiet hobby before evolving into her primary academic career.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "hospitable",
         "pos": "adj.",
         "zh": "好客的；招待周到的",
@@ -96822,25 +83042,6 @@ const VOCAB_DATABASE = {
           114
         ],
         "example": "A hostile nation.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "humorous",
-        "pos": "adj.",
-        "zh": "富幽默感的；滑稽的；詼諧的",
-        "antonyms": [
-          "humorless"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Humorous stories.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -97485,25 +83686,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "joining",
-        "pos": "n.",
-        "zh": "接縫；連線；連線物",
-        "antonyms": [
-          "disjoin"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "The joining of hands around the table.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "laconic",
         "pos": "adj.",
         "zh": "簡潔的；簡明的",
@@ -97756,26 +83938,6 @@ const VOCAB_DATABASE = {
         "example": "Meager resources.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "meet",
-        "pos": "n.",
-        "zh": "會；集會；適宜的",
-        "antonyms": [
-          "diverge",
-          "unjust"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "technically correct, the bottles could take up to 1,000 years to disintegrate in landfills, which did not meet local",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
         "prob": "medium"
       },
       {
@@ -98137,27 +84299,6 @@ const VOCAB_DATABASE = {
         "example": "Nebulous distinction between pride and conceit.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "necessary",
-        "pos": "adj.",
-        "zh": "必要的；必然的；必需的",
-        "antonyms": [
-          "inessential",
-          "unnecessary",
-          "evitable"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "3 生 Why is it necessary for the authors to refer to theHong Kong study an the survival of our species?",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
         "prob": "medium"
       },
       {
@@ -98576,27 +84717,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "pardon",
-        "pos": "n.",
-        "zh": "原諒；赦免；寬恕",
-        "antonyms": [
-          "punishment",
-          "condemnation",
-          "blame"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "The governor granted a formal pardon after newly discovered DNA evidence proved the inmate's innocence.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "participate",
         "pos": "v.",
         "zh": "參加；分享；參與",
@@ -98810,26 +84930,6 @@ const VOCAB_DATABASE = {
         "example": "Placating (or placative) gestures.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "pleasant",
-        "pos": "adj.",
-        "zh": "愉快的；可愛的；活潑的",
-        "antonyms": [
-          "unpleasant",
-          "nasty"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "To be whole of limb is, I know from experience, infinitely more pleasant and useful than to be crippled; and if that knowledge leaves me open to bitterness at my loss, the physical 22 I once enjoyed (though I did not enjoy it half enough) is well worth the occasional stab of regret.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
         "prob": "medium"
       },
       {
@@ -99198,25 +85298,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "punish",
-        "pos": "v.",
-        "zh": "處罰；懲罰；嚴厲對待",
-        "antonyms": [
-          "rehabilitative"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Questions related to transitional justice, then, are not merely about justice, but about justice and prudence: not merely whom to punish and by what authority, but to what ends.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "purgatory",
         "pos": "n.",
         "zh": "滌罪；煉獄；滌罪的",
@@ -99316,7 +85397,7 @@ const VOCAB_DATABASE = {
         "example": "Reasonable prices.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "low"
       },
       {
         "word": "reckless",
@@ -99336,7 +85417,7 @@ const VOCAB_DATABASE = {
         "example": "In 1 1 5 第 頁 , 共 6 頁 iew, looking down at a phone while traveling at hlghway speed remains reckless, no matter how capable the c appears · TesIa's chief executive and public face, EIon Musk, has signaled a looser position.",
         "exampleSource": "政大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "low"
       },
       {
         "word": "recognition",
@@ -99357,7 +85438,7 @@ const VOCAB_DATABASE = {
         "example": "Even when people don’t expect recognition or reward for a good deed, however, they often feel energized and happy afterward, a sensation sometimes called the \"helper's high.\" Cooperative behavior allowed our ancestors to survive under harsh conditions, and it still serves a purpose in a highly complex society.",
         "exampleSource": "台大 109年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "low"
       },
       {
         "word": "recollection",
@@ -99376,7 +85457,7 @@ const VOCAB_DATABASE = {
         "example": "Eyewitness recollection of rapid events can fade quickly unless recorded immediately by investigators.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "low"
       },
       {
         "word": "refreshments",
@@ -99393,7 +85474,7 @@ const VOCAB_DATABASE = {
         "example": "Conference organizers provided light refreshments between the morning keynote lecture and afternoon workshops.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "low"
       },
       {
         "word": "regal",
@@ -99412,7 +85493,7 @@ const VOCAB_DATABASE = {
         "example": "Regal attire.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "low"
       },
       {
         "word": "regularity",
@@ -99431,7 +85512,7 @@ const VOCAB_DATABASE = {
         "example": "According to the passage, which of the following is NOT a benefit of sleep regularity?",
         "exampleSource": "中正 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "low"
       },
       {
         "word": "relapsing",
@@ -99452,28 +85533,7 @@ const VOCAB_DATABASE = {
         "example": "Medical guidelines recommend extended monitoring for patients with a history of relapsing fever.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "relax",
-        "pos": "v.",
-        "zh": "放鬆；鬆懈；鬆弛",
-        "antonyms": [
-          "tense",
-          "stiffen",
-          "strain"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "Let's all relax after a hard day's work.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "low"
       },
       {
         "word": "remit",
@@ -99494,7 +85554,7 @@ const VOCAB_DATABASE = {
         "example": "They set up a group with a remit to suggest ways for strengthening family life.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "low"
       },
       {
         "word": "reprehend",
@@ -99631,26 +85691,6 @@ const VOCAB_DATABASE = {
         "example": "Someone who is resourceful is capable of dealing with difficult situations.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "respect",
-        "pos": "n.",
-        "zh": "尊敬；尊重；問候",
-        "antonyms": [
-          "disesteem",
-          "disrespect"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "The push for gender-neutral restrooms underscores a broader societal effort to recognize and respect the diversity of human experiences.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
         "prob": "low"
       },
       {
@@ -100014,27 +86054,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "shining",
-        "pos": "adj.",
-        "zh": "光亮的；華麗的",
-        "antonyms": [
-          "inferior",
-          "unpolished",
-          "dull"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "When you're at home, make it a rule that you can't be online if the sun is shining.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "sincerity",
         "pos": "n.",
         "zh": "誠實；真實；誠心誠意",
@@ -100235,27 +86254,6 @@ const VOCAB_DATABASE = {
         "example": "Community education programs have significantly reduced the social stigma surrounding mental health treatment.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "straight",
-        "pos": "n.",
-        "zh": "直線；直；直的",
-        "antonyms": [
-          "discontinuous",
-          "crooked",
-          "curly"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "It's not just that he–and I use the term he here, because that's how Jibo refers to himself–looks like something straight out of a Pixar movie, with a big, round head and a face that uses animated icons to convey emotion.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
         "prob": "low"
       },
       {
@@ -101091,44 +87089,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "whisper",
-        "pos": "n.",
-        "zh": "耳語；密談；謠傳",
-        "antonyms": [
-          "shout"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "A faint whisper of dissent circulated among delegates before the formal vote began.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "worry",
-        "pos": "n.",
-        "zh": "擔心；煩惱；憂慮",
-        "antonyms": [
-          "reassure"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Critics worry that such restrooms could lead to misuse or make certain users uncomfortable, though studies have shown no increase in safety issues related to their implementation.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "worsening",
         "pos": "v.",
         "zh": "（使）變得更壞；（使）惡化( worsen的現在分詞 )",
@@ -101165,27 +87125,6 @@ const VOCAB_DATABASE = {
         "example": "Historical accounts show how a political zealot can polarize moderate parliamentary coalitions.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "able",
-        "pos": "adj.",
-        "zh": "能幹的；能夠的",
-        "antonyms": [
-          "unable",
-          "incompetent",
-          "incapable"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "By providing raw data and measurable results, the team was able to move the theory from a mere hypothesis to a widely accepted scientific fact.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
         "prob": "low"
       },
       {
@@ -101247,27 +87186,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "alone",
-        "pos": "adj.",
-        "zh": "孤獨的；單獨的；獨自的",
-        "antonyms": [
-          "social",
-          "accompanied",
-          "inclusive"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "But will that “substantial market share” ever be enough to topple the 2.4-million-year-old human habit of eating slaughtered animals, an industry that last year alone turned over \\$1 trillion worldwide?",
-        "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "ambivalence",
         "pos": "n.",
         "zh": "矛盾心理；既愛又恨的情感",
@@ -101306,44 +87224,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The report shows that if that student decline were spread out over five years, annual closures would tick up by 4.6 schools.",
         "exampleSource": "清大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "appear",
-        "pos": "v.",
-        "zh": "出現；顯得；來到",
-        "antonyms": [
-          "disappear"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "One major concern is the phenomenon known as \"hallucination,\" in which AI systems generate responses that appear fluent and authoritative but are factually incorrect.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "attacked",
-        "pos": "v.",
-        "zh": "攻擊；侵害（attack的過去分詞）",
-        "antonyms": [
-          "defend"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "As such, he's being attacked from a variety of angles...",
-        "exampleSource": "清大 113年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -101431,25 +87311,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "cause",
-        "pos": "n.",
-        "zh": "原因；目標；引起",
-        "antonyms": [
-          "noncausative"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Reading comprehension ( 20 % ) Passage 1 In 1981 , Richard Feynman, an American physicist, introduced the idea that, by harnessing quantum mechanics, it might be possible to build a new kind of computer, capable of tackling problems that would cause a run-of-the- m 1 machine to choke.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "cease",
         "pos": "n.",
         "zh": "停止；停止；終了",
@@ -101511,27 +87372,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "closing",
-        "pos": "n.",
-        "zh": "結束；結束的",
-        "antonyms": [
-          "opening",
-          "open",
-          "distant"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Amazon.com stock is within a hair's breadth of closing below its pandemic low.",
-        "exampleSource": "清大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "commercial",
         "pos": "adj.",
         "zh": "商業的；商用的；商品化的",
@@ -101567,25 +87407,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Article C: Questions 46-50 The rise of all-gender restrooms, also known as unisex or gender-neutral restrooms, reflects a growing societal commitment to inclusivity.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "compares",
-        "pos": "v.",
-        "zh": "比較；對照( compare的第三人稱單數 ); 把…比做; 比喻; 比擬（常與 to連用）",
-        "antonyms": [
-          "incomparable"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "That compares with a 5% year-over-year rise in October.",
-        "exampleSource": "清大 112年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -101771,82 +87592,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "course",
-        "pos": "n.",
-        "zh": "課程；路線；過程",
-        "antonyms": [
-          "unnaturally"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Well, that depends on your standards of course.",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "cover",
-        "pos": "n.",
-        "zh": "蓋子；封面；藉口",
-        "antonyms": [
-          "uncover"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Anyone within the organization who wishes to apply for this job should e-mail a cover letter and résumé to Emma Singh of administrative services at emsingh@PlatformX.com.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "created",
-        "pos": "adj.",
-        "zh": "創造的；創造的；建立的",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "The university said that the new regulations were created with input from the graduate student association, the academic affairs office, the gender equity committee, the legal affairs office, and the NTU President.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "creates",
-        "pos": "v.",
-        "zh": "創造；建造；引起",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "3 8 · The author of this passage creates a tonc that can be best described as",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "cuisine",
         "pos": "n.",
         "zh": "烹調風格；烹調法；烹飪",
@@ -102002,26 +87747,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "” Like bmshing 0 teeth, reading can become a daily activity that doesn't spark any internal debate or procrastination de over the years i'that something that can be done at any tim e is 0 e done at no time.",
         "exampleSource": "政大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "drop",
-        "pos": "n.",
-        "zh": "滴；微量；落下",
-        "antonyms": [
-          "sharpen",
-          "recuperate"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Under the worst-case scenario, which assumes a one-time 15% drop in prospective students — known as the “demographic cliff” — 80 additional colleges would shut, impacting more than 100,000 students and 20,880 staff members.",
-        "exampleSource": "清大 114年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -102221,46 +87946,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "facing",
-        "pos": "n.",
-        "zh": "貼邊；飾面；襯片; 蓋面; 鋪面; 飾面; 貼面; 密封面",
-        "antonyms": [
-          "avoid",
-          "back"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "After facing widespread backlash from both the public and opposition lawmakers, officials attempted to walk back their earlier remarks, clarifying their position and softening the language used in the original statement.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "force",
-        "pos": "n.",
-        "zh": "力量；武力；勢力",
-        "antonyms": [
-          "pull",
-          "push"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Air Force and graduated with a degree in professional aeronautics from Embry-Riddle University after leaving active-duty military service.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "frantic",
         "pos": "adj.",
         "zh": "狂亂的；瘋狂的",
@@ -102296,48 +87981,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "In their recent book, \"Garage,\" Olivia Erlanger, an artist, and Luis Ortega Govela, an architect, coin a term, \"garageification,\" which describes a strange excrescence, initially unrelated to the central functions of the home, acquiring a life of its own and beginning to blend previously separate realms.",
         "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "gain",
-        "pos": "n.",
-        "zh": "增益；獲得；利潤",
-        "antonyms": [
-          "loss",
-          "lose",
-          "reduce"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "Despite these challenges, the movement for inclusive restrooms continues to gain momentum, driven by advocacy groups and progressive policies.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "gains",
-        "pos": "n.",
-        "zh": "收益；利益；腰槽",
-        "antonyms": [
-          "loss",
-          "lose",
-          "reduce"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "The policy aims to promote sustainable development rather than short-term gains that satisfy quarterly shareholders but deplete natural resources.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -102401,44 +88044,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "In addition, it is important to remember that scams often appear in ways that make them look genuine, so being cautious and skeptical is key.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "hardly",
-        "pos": "adv.",
-        "zh": "剛剛；幾乎不；勉強是",
-        "antonyms": [
-          "easily",
-          "fully",
-          "frequently"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "can hardly contain their excitement.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "house",
-        "pos": "n.",
-        "zh": "房子；住宅；機構",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "People throughout the reptile house screamed and started running for the exits.",
-        "exampleSource": "台大 109年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -102704,27 +88309,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "knowledge",
-        "pos": "n.",
-        "zh": "知識；學問；認識",
-        "antonyms": [
-          "ignorance",
-          "naivety",
-          "nescience"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "The loss of a language represents not only a loss of linguistic diversity but also the disappearance of unique cultural knowledge embedded within the language.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "labor",
         "pos": "n.",
         "zh": "勞動；努力；工作",
@@ -102746,23 +88330,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "language",
-        "pos": "n.",
-        "zh": "語言；文字；措辭",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Language has long functioned not merely as a medium of communication but as a site where power is negotiated and exercised.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "layers",
         "pos": "n.",
         "zh": "層面板；圖層面板；圖層集合（layer複數形式）",
@@ -102776,27 +88343,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "They consist of five layers, including a fluid channel, a silicone-based elastomeric tube to contain the fluid, and a soft sensor that uses electrical resistance to detect how much the fibers are being stretched.",
         "exampleSource": "清大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "lives",
-        "pos": "n.",
-        "zh": "life的複數",
-        "antonyms": [
-          "recorded",
-          "dead",
-          "unreverberant"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "Since 1962, we have been changing society's attitude and transforming individuals' lives.",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -102822,47 +88368,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "lying",
-        "pos": "n.",
-        "zh": "說謊；橫躺的；說謊的",
-        "antonyms": [
-          "stand",
-          "sit",
-          "arise"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Unlike lying, which tends to be between individuals, and fraud, which tends to involve organizations, gaslighting applies in both personal and political contexts.",
-        "exampleSource": "清大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "making",
-        "pos": "n.",
-        "zh": "製造；(手工)製造業；製作",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "The narrative that billionaire-funded spaceflight is making space more accessible is not true beyond these specific, individual cases, however.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "mission",
         "pos": "n.",
         "zh": "任務；代表團；使命",
@@ -102878,27 +88383,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "For example, Sian Proctor, the accomplished geoscientist and educator who piloted the Inspiration4 mission, was previously a finalist for NASA's astronaut corps.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "natural",
-        "pos": "n.",
-        "zh": "白痴；自然的；自然界的",
-        "antonyms": [
-          "unnatural",
-          "artificial",
-          "supernatural"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "The policy aims to promote sustainable development rather than short-term gains that satisfy quarterly shareholders but deplete natural resources.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -103078,46 +88562,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "place",
-        "pos": "n.",
-        "zh": "地方；地點；位置",
-        "antonyms": [
-          "divest"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "If one argues that state-run astronaut selection processes are gatekeeping access to space, then billionaires selecting crews (including themselves) only substitutes an even less transparent arbiter of access in place of a national space agency.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "player",
-        "pos": "n.",
-        "zh": "競賽者；上場隊員；遊戲者",
-        "antonyms": [
-          "spectator",
-          "observer",
-          "bystander"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "Despite being the world’s largest cloud provider, Amazon has struggled to position itself as a first-tier player in generative AI.",
-        "exampleSource": "清大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "predicted",
         "pos": "v.",
         "zh": "預言；預測；預示( predict的過去式和過去分詞 )",
@@ -103133,25 +88577,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "In June, global consultancy AT Kearney predicted that by the year 2040, 60 percent of all meat consumed globally would not come from slaughtered animals.",
         "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "pressing",
-        "pos": "adj.",
-        "zh": "緊迫的；迫切的；熱切的",
-        "antonyms": [
-          "beseeching"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "These critics question whether the practice of 'cancelling' really succeeds in addressing very real, structural, and pressing issues of social injustice.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -103172,25 +88597,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "with the process in any way, even though this may be a more time-consuming method.",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "produces",
-        "pos": "n.",
-        "zh": "過程管理；產品（produce複數形式）",
-        "antonyms": [
-          "nondevelopment"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Something which produces supporting evidence for both claims and conclusions.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -103302,27 +88708,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Technical improvements—such as better training data or refined model architecture—may reduce error rates, but they cannot eliminate these limitations.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "reduced",
-        "pos": "adj.",
-        "zh": "減少的；簡化的；縮減的",
-        "antonyms": [
-          "oxidize",
-          "oxidise",
-          "expand"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "(A) reused fransported (C) reduced dominated 8 is high school is very considerit 伍 e top choice.",
-        "exampleSource": "政大 114年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -103490,48 +88875,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "risk",
-        "pos": "n.",
-        "zh": "冒險；危險；保險額",
-        "antonyms": [
-          "safety",
-          "security",
-          "certainty"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "When AI-generated content is treated as neutral or objective, biased outputs risk being accepted uncritically, particularly in academic or institutional contexts.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "risks",
-        "pos": "n.",
-        "zh": "風險；危險（risk複數）",
-        "antonyms": [
-          "safeties",
-          "certainties",
-          "securities"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Scientists and philosophers alike are now debating whether the ability to \"design\" offspring outweighs the potential social risks.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "rivals",
         "pos": "n.",
         "zh": "競爭對手( rival的名詞複數 )",
@@ -103631,27 +88974,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "spread",
-        "pos": "n.",
-        "zh": "傳播；散佈；伸展",
-        "antonyms": [
-          "gather",
-          "fold",
-          "concentrated"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "\"We went out and we ordered American fast food, paid for by me,\" Trump boasted to the reporters gathered before the fast-food spread, grinning his fast-food grin beneath a brooding portrait of Abraham Lincoln, painted in 1869, by George Peter Alexander Healy, and praised by Lincoln's eldest son as the greatest likeness ever captured of the man.",
-        "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "standoff",
         "pos": "adj.",
         "zh": "冷淡的；有支架的；冷淡",
@@ -103690,26 +89012,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The correct answer must maintain the original meaning without altering the sentence's logical or grammatical structure.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "success",
-        "pos": "n.",
-        "zh": "成功；成就；勝利",
-        "antonyms": [
-          "failure",
-          "loser"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "The development of sophisticated maritime skills, such as the ability to navigate vast ocean distances using only the stars and ocean currents, was crucial for their success.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -103933,27 +89235,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "widely",
-        "pos": "adv.",
-        "zh": "廣泛地",
-        "antonyms": [
-          "narrowly",
-          "rarely",
-          "locally"
-        ],
-        "examCount": 1,
-        "totalExams": 5,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "By providing raw data and measurable results, the team was able to move the theory from a mere hypothesis to a widely accepted scientific fact.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "workloads",
         "pos": "n.",
         "zh": "（某一人或組織）工作量；工作負擔( workload的複數形式 )",
@@ -103977,59 +89258,6 @@ const VOCAB_DATABASE = {
     "totalExams": 9,
     "words": [
       {
-        "word": "make",
-        "pos": "v.",
-        "zh": "製造；安排；創造",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 8,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 12,
-        "years": [
-          115,
-          114,
-          113,
-          112,
-          111,
-          110,
-          108,
-          105
-        ],
-        "example": "The lecture emphasized the importance of critical thinking in an age of information overload, where the sheer volume of digital content can make it difficult to distinguish fact from fiction.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "take",
-        "pos": "v.",
-        "zh": "拿；取；抓",
-        "antonyms": [
-          "give",
-          "refuse",
-          "obviate"
-        ],
-        "examCount": 6,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 11,
-        "years": [
-          114,
-          113,
-          112,
-          110,
-          108,
-          105
-        ],
-        "example": "People take opposing positions about something and then each proceeds to try to convince the other(s) that they are right.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "species",
         "pos": "n.",
         "zh": "種；類；外形",
@@ -104047,54 +89275,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The reef is home to an incredibly diverse range of marine life, including fish, corals, sea turtles, and various species of sharks and rays.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "meaning",
-        "pos": "n.",
-        "zh": "意義；含義；目的",
-        "antonyms": [
-          "meaningless",
-          "abnormal",
-          "nice"
-        ],
-        "examCount": 5,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 9,
-        "years": [
-          115,
-          114,
-          113,
-          110,
-          108
-        ],
-        "example": "As universities work to cultivate critical awareness of technological mediation, language education must extend beyond mere proficiency to include an interrogation of the conditions under which meaning is produced.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "study",
-        "pos": "n.",
-        "zh": "學習；研究；學科",
-        "antonyms": [
-          "synthesis"
-        ],
-        "examCount": 5,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 8,
-        "years": [
-          113,
-          111,
-          108,
-          107,
-          105
-        ],
-        "example": "The researcher's claims were supported by extensive empirical evidence gathered over a ten-year longitudinal study.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -104146,56 +89326,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "better",
-        "pos": "adj.",
-        "zh": "較好的；比較好",
-        "antonyms": [
-          "worsen",
-          "worse",
-          "inadvisable"
-        ],
-        "examCount": 5,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 6,
-        "years": [
-          115,
-          113,
-          112,
-          111,
-          108
-        ],
-        "example": "The data suggest a clear correlation between education level and health outcomes, indicating that individuals with higher degrees often have better access to preventative care.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "spread",
-        "pos": "n.",
-        "zh": "傳播；散佈；伸展",
-        "antonyms": [
-          "gather",
-          "fold",
-          "concentrated"
-        ],
-        "examCount": 5,
-        "totalExams": 9,
-        "optionCount": 4,
-        "totalCount": 5,
-        "years": [
-          115,
-          114,
-          112,
-          111,
-          107
-        ],
-        "example": "\"We went out and we ordered American fast food, paid for by me,\" Trump boasted to the reporters gathered before the fast-food spread, grinning his fast-food grin beneath a brooding portrait of Abraham Lincoln, painted in 1869, by George Peter Alexander Healy, and praised by Lincoln's eldest son as the greatest likeness ever captured of the man.",
-        "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "decline",
         "pos": "n.",
         "zh": "衰退；跌落；下降",
@@ -104221,76 +89351,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "help",
-        "pos": "n.",
-        "zh": "幫忙；幫助者；補救辦法",
-        "antonyms": [
-          "unavailable"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 13,
-        "years": [
-          115,
-          114,
-          112,
-          110
-        ],
-        "example": "sometimes for fun and sometimes to help deal with our anxiety.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "important",
-        "pos": "adj.",
-        "zh": "重要的；有地位的；大量的",
-        "antonyms": [
-          "unimportant",
-          "insignificant",
-          "noncrucial"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 9,
-        "years": [
-          115,
-          112,
-          108,
-          107
-        ],
-        "example": "In addition, it is important to remember that scams often appear in ways that make them look genuine, so being cautious and skeptical is key.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "likely",
-        "pos": "adj.",
-        "zh": "有可能的；合適的；前途有望的",
-        "antonyms": [
-          "unlikely",
-          "improbable",
-          "retrospective"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 2,
-        "totalCount": 8,
-        "years": [
-          114,
-          113,
-          111,
-          108
-        ],
-        "example": "This article is most likely to be:",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "demand",
         "pos": "n.",
         "zh": "要求；需求；需要",
@@ -104309,30 +89369,6 @@ const VOCAB_DATABASE = {
           105
         ],
         "example": "After years of pandemic restrictions, Japan has experienced a dramatic rebound in international tourism, driven by a weak yen, expanded flight routes, and pent-up global demand.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "life",
-        "pos": "n.",
-        "zh": "生活；生命；人生",
-        "antonyms": [
-          "death",
-          "extinction",
-          "nonexistence"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 7,
-        "years": [
-          115,
-          114,
-          110,
-          108
-        ],
-        "example": "These risks have already been impacting real-life practices.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
@@ -104385,30 +89421,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "like",
-        "pos": "adj.",
-        "zh": "相似的；同樣的；喜歡",
-        "antonyms": [
-          "dislike",
-          "unlike",
-          "unalike"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          114,
-          112,
-          110,
-          108
-        ],
-        "example": "These skills enabled them to settle remote islands in the Pacific, including Hawaii and Easter Island, as well as regions like Madagascar off the coast of Africa.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "consumed",
         "pos": "adj.",
         "zh": "充滿的；對…著迷的",
@@ -104449,28 +89461,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Efforts are underway to protect and preserve the reef, including regulations on fishing, restrictions on coastal development, and initiatives to reduce pollution.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "create",
-        "pos": "v.",
-        "zh": "創造；建造；引起",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 3,
-        "totalCount": 4,
-        "years": [
-          114,
-          113,
-          107,
-          105
-        ],
-        "example": "Generative Artificial Intelligence is a type of artificial intelligence technology that uses machine learning to create new things.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -104568,48 +89558,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "causes",
-        "pos": "n.",
-        "zh": "原因",
-        "antonyms": [
-          "noncausative"
-        ],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          114,
-          110,
-          108,
-          107
-        ],
-        "example": "NotabIy, emotional tears have a higher protein level than basal and reflex tears, which makes them thicker and causes them to 1 more slowly.",
-        "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "products",
-        "pos": "n.",
-        "zh": "產品；商品（product的複數）",
-        "antonyms": [],
-        "examCount": 4,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          115,
-          112,
-          107,
-          105
-        ],
-        "example": "industries were already greenwashing their products and serves to calm fears about the dangers of air pollution,",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "encourage",
         "pos": "v.",
         "zh": "鼓勵；支援；激勵",
@@ -104652,28 +89600,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "lead",
-        "pos": "n.",
-        "zh": "鉛；鉛條；領導",
-        "antonyms": [
-          "deficit",
-          "follow"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          115,
-          114,
-          107
-        ],
-        "example": "Critics worry that such restrooms could lead to misuse or make certain users uncomfortable, though studies have shown no increase in safety issues related to their implementation.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "longevity",
         "pos": "n.",
         "zh": "長壽；持久性",
@@ -104693,50 +89619,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Questions 26-30: Longevity scientists who favor the idea of living for longer tend to speak of prosperity and possibility...",
         "exampleSource": "中正 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "place",
-        "pos": "n.",
-        "zh": "地方；地點；位置",
-        "antonyms": [
-          "divest"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          112,
-          111,
-          107
-        ],
-        "example": "If one argues that state-run astronaut selection processes are gatekeeping access to space, then billionaires selecting crews (including themselves) only substitutes an even less transparent arbiter of access in place of a national space agency.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "rise",
-        "pos": "n.",
-        "zh": "上升；增加；上漲",
-        "antonyms": [
-          "fall",
-          "descent",
-          "wane"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          111,
-          110,
-          105
-        ],
-        "example": "Scams in Taiwan have been on the rise in recent years, and they often target unsuspecting individuals.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -104764,28 +89646,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "makes",
-        "pos": "v.",
-        "zh": "做；製作（make的第三人稱單數）",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 2,
-        "totalCount": 4,
-        "years": [
-          114,
-          111,
-          107
-        ],
-        "example": "Rising sea temperatures, in particular, have caused widespread coral bleaching, which weakens the reef and makes it more vulnerable to disease.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "struggle",
         "pos": "n.",
         "zh": "鬥爭；努力；奮鬥",
@@ -104804,25 +89664,6 @@ const VOCAB_DATABASE = {
           105
         ],
         "example": "If I struggle with others over power, it is because I",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "track",
-        "pos": "n.",
-        "zh": "軌跡；足跡；徑跡",
-        "antonyms": [],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 2,
-        "totalCount": 4,
-        "years": [
-          112,
-          108,
-          107
-        ],
-        "example": "they feel they've got to get on the right \"track,\" because, after all, this is a long and terrifying",
         "exampleSource": "台大 110年",
         "exampleIsOriginal": false,
         "prob": "high"
@@ -104849,48 +89690,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "control",
-        "pos": "n.",
-        "zh": "控制；管理；剋制",
-        "antonyms": [
-          "unrestraint"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          110,
-          108,
-          107
-        ],
-        "example": "Furthermore, as AI becomes more advanced, it raises ethical concerns about autonomy and control.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "course",
-        "pos": "n.",
-        "zh": "課程；路線；過程",
-        "antonyms": [
-          "unnaturally"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          112,
-          111,
-          108
-        ],
-        "example": "Well, that depends on your standards of course.",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "destinations",
         "pos": "n.",
         "zh": "目的地；終點( destination的複數形式 ); 目的；目標; [罕用語]預定",
@@ -104910,25 +89709,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "It is not a problem many vacation destinations spend much effort worrying about or money trying to fix: the wrong kind of tourist.",
         "exampleSource": "中正 108年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "temperature",
-        "pos": "n.",
-        "zh": "溫度；發燒；熱度",
-        "antonyms": [],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 4,
-        "years": [
-          111,
-          108,
-          105
-        ],
-        "example": "According to the passage, how do you know when the water is at the right temperature?",
-        "exampleSource": "中正 111年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -105174,27 +89954,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "cause",
-        "pos": "n.",
-        "zh": "原因；目標；引起",
-        "antonyms": [
-          "noncausative"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 2,
-        "totalCount": 3,
-        "years": [
-          110,
-          107,
-          105
-        ],
-        "example": "Reading comprehension ( 20 % ) Passage 1 In 1981 , Richard Feynman, an American physicist, introduced the idea that, by harnessing quantum mechanics, it might be possible to build a new kind of computer, capable of tackling problems that would cause a run-of-the- m 1 machine to choke.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "challenge",
         "pos": "n.",
         "zh": "挑戰；盤問；向...挑戰",
@@ -105327,96 +90086,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "experiment",
-        "pos": "n.",
-        "zh": "實驗；試驗；實驗儀器",
-        "antonyms": [
-          "certainty",
-          "routine",
-          "tradition"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          115,
-          111,
-          110
-        ],
-        "example": "Despite misconceptions that consuming Pop ROCks with soda could lead to stomach explosions, hese fears were unfounded and stemmed 丘 om a misgulded association WIth a science experiment involving aking soda and vinegar.",
-        "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "improve",
-        "pos": "v.",
-        "zh": "改良；提高...的價值；改善",
-        "antonyms": [
-          "worsen"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          115,
-          114,
-          107
-        ],
-        "example": "It said the changes reflect students' and teachers' efforts to improve the campus environment.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "natural",
-        "pos": "n.",
-        "zh": "白痴；自然的；自然界的",
-        "antonyms": [
-          "unnatural",
-          "artificial",
-          "supernatural"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          114,
-          112,
-          108
-        ],
-        "example": "The policy aims to promote sustainable development rather than short-term gains that satisfy quarterly shareholders but deplete natural resources.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "order",
-        "pos": "n.",
-        "zh": "次序；規則；命令",
-        "antonyms": [
-          "disorder",
-          "disorderliness",
-          "deregulate"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          113,
-          112,
-          107
-        ],
-        "example": "In order to reduce its ecological",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "published",
         "pos": "adj.",
         "zh": "已釋出的",
@@ -105435,50 +90104,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "A study of 100 reefs, published in Science Magazine, shows the interval between bleaching events in recent decades has shortened dramatically.",
         "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "reach",
-        "pos": "n.",
-        "zh": "伸出；延伸；區域",
-        "antonyms": [
-          "loser"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          115,
-          112,
-          108
-        ],
-        "example": "Which conclusion does the author reach?",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "reduce",
-        "pos": "v.",
-        "zh": "減少；分解；降低",
-        "antonyms": [
-          "oxidize",
-          "oxidise",
-          "expand"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          110,
-          108,
-          107
-        ],
-        "example": "Technical improvements—such as better training data or refined model architecture—may reduce error rates, but they cannot eliminate these limitations.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -105591,75 +90216,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "knowledge",
-        "pos": "n.",
-        "zh": "知識；學問；認識",
-        "antonyms": [
-          "ignorance",
-          "naivety",
-          "nescience"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          112,
-          110,
-          108
-        ],
-        "example": "The loss of a language represents not only a loss of linguistic diversity but also the disappearance of unique cultural knowledge embedded within the language.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "lives",
-        "pos": "n.",
-        "zh": "life的複數",
-        "antonyms": [
-          "recorded",
-          "dead",
-          "unreverberant"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          114,
-          112,
-          111
-        ],
-        "example": "Since 1962, we have been changing society's attitude and transforming individuals' lives.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "living",
-        "pos": "n.",
-        "zh": "生活；生計；生存",
-        "antonyms": [
-          "dead",
-          "unrealistic",
-          "relative"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          113,
-          111,
-          110
-        ],
-        "example": "The study focuses on communities that are socially and economically marginalized, specifically those living in \"food deserts\" with limited access to fresh produce.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "mental",
         "pos": "adj.",
         "zh": "心智的；精神病的；心理的",
@@ -105682,48 +90238,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "thinking",
-        "pos": "n.",
-        "zh": "思考；思想；思考的",
-        "antonyms": [
-          "forget",
-          "irrational"
-        ],
-        "examCount": 3,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          114,
-          113,
-          110
-        ],
-        "example": "The lecture emphasized the importance of critical thinking in an age of information overload, where the sheer volume of digital content can make it difficult to distinguish fact from fiction.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "weather",
-        "pos": "v.",
-        "zh": "【熟詞僻義】經受住；度過（危機/風暴）",
-        "antonyms": [
-          "leeward"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 5,
-        "years": [
-          114,
-          111
-        ],
-        "example": "They can tell you the weather and order you food.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "range",
         "pos": "n.",
         "zh": "排；行；山脈",
@@ -105742,28 +90256,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The reef is home to an incredibly diverse range of marine life, including fish, corals, sea turtles, and various species of sharks and rays.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "live",
-        "pos": "adj.",
-        "zh": "活的；生動的；精力充沛的",
-        "antonyms": [
-          "recorded",
-          "dead",
-          "unreverberant"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 4,
-        "years": [
-          112,
-          108
-        ],
-        "example": "You often see the helmets-on-lances-at-the-ready academic stance on social media, but it's also very live at conferences.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -105917,28 +90409,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "raise",
-        "pos": "n.",
-        "zh": "上升；高地；增高",
-        "antonyms": [
-          "descent",
-          "lower",
-          "level"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 2,
-        "totalCount": 3,
-        "years": [
-          111,
-          110
-        ],
-        "example": "Under attack, pangolins roll into a ball and raise their tough scales.",
-        "exampleSource": "中正 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "engage",
         "pos": "v.",
         "zh": "答應；從事；交戰",
@@ -105980,50 +90450,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "next",
-        "pos": "n.",
-        "zh": "下一個；下一個的；其次的",
-        "antonyms": [
-          "preceding",
-          "distant",
-          "outgoing"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          115,
-          107
-        ],
-        "example": "“The next stage will be the more structured products – such as steaks and chicken breasts.",
-        "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "risk",
-        "pos": "n.",
-        "zh": "冒險；危險；保險額",
-        "antonyms": [
-          "safety",
-          "security",
-          "certainty"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          113,
-          110
-        ],
-        "example": "When AI-generated content is treated as neutral or objective, biased outputs risk being accepted uncritically, particularly in academic or institutional contexts.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "span",
         "pos": "n.",
         "zh": "指距；全長；跨距",
@@ -106040,27 +90466,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The current record for the longest human life span was set 21 years ago, when Jeanne Calment, a Frenchwoman, died at the age of 122.",
         "exampleSource": "中正 108年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "supply",
-        "pos": "n.",
-        "zh": "補給；供給；供應品",
-        "antonyms": [
-          "demand",
-          "recall"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          112,
-          111
-        ],
-        "example": "readily I believe that something I need is in short supply.",
-        "exampleSource": "台大 110年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -106083,26 +90488,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "With its centuries-old canals, vibrant historic center and flourishing art scene, Amsterdam takes pride in its cultural riches.",
         "exampleSource": "中正 108年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "animals",
-        "pos": "n.",
-        "zh": "動物；動物世界；牲畜（animal的複數形式）",
-        "antonyms": [
-          "mental"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          115,
-          108
-        ],
-        "example": "Words for domesticated animals, agricultural practices, and seafaring tools are commonly reconstructed, offering insights into the lifestyles and innovations of early Austronesian speakers.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -106145,48 +90530,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "esteem and belief in personal control over influences that shape our lives.",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "popular",
-        "pos": "adj.",
-        "zh": "通俗的；流行的；受歡迎的",
-        "antonyms": [
-          "unpopular",
-          "undemocratic",
-          "uncommon"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          112,
-          110
-        ],
-        "example": "it's 100 million updates each day on Sina Weibo, the country's most popular microblogging tool,",
-        "exampleSource": "台大 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "think",
-        "pos": "v.",
-        "zh": "想；考慮；想起",
-        "antonyms": [
-          "forget"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          115,
-          113
-        ],
-        "example": "They think that they have to \"prove\" their thesis by anticipating and rejecting all possibilities other than the one they are advancing.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -106509,26 +90852,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "cover",
-        "pos": "n.",
-        "zh": "蓋子；封面；藉口",
-        "antonyms": [
-          "uncover"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 2,
-        "totalCount": 2,
-        "years": [
-          112,
-          111
-        ],
-        "example": "Anyone within the organization who wishes to apply for this job should e-mail a cover letter and résumé to Emma Singh of administrative services at emsingh@PlatformX.com.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "destruction",
         "pos": "n.",
         "zh": "破壞；毀滅；破壞",
@@ -106843,27 +91166,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "force",
-        "pos": "n.",
-        "zh": "力量；武力；勢力",
-        "antonyms": [
-          "pull",
-          "push"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 2,
-        "totalCount": 2,
-        "years": [
-          111,
-          110
-        ],
-        "example": "Air Force and graduated with a degree in professional aeronautics from Embry-Riddle University after leaving active-duty military service.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "fragment",
         "pos": "n.",
         "zh": "碎片；破片；片段",
@@ -107009,28 +91311,6 @@ const VOCAB_DATABASE = {
         "example": "\"There was a threshold we had to reach in order to launch,\" says Revis.",
         "exampleSource": "台大 111年",
         "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "lively",
-        "pos": "adj.",
-        "zh": "活潑的；鮮明的；生動的",
-        "antonyms": [
-          "dull",
-          "spiritless",
-          "lethargic"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 2,
-        "totalCount": 2,
-        "years": [
-          114,
-          108
-        ],
-        "example": "A lively discussion.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
         "prob": "high"
       },
       {
@@ -107357,26 +91637,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "support",
-        "pos": "n.",
-        "zh": "支援；支撐；援助",
-        "antonyms": [
-          "negate"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 2,
-        "totalCount": 2,
-        "years": [
-          111,
-          110
-        ],
-        "example": "Moreover, genetic studies of modern populations have provided further support for the movement of Austronesian-speaking peoples.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "switched",
         "pos": "adj.",
         "zh": "轉換的",
@@ -107612,48 +91872,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "attack",
-        "pos": "n.",
-        "zh": "攻擊；抨擊；攻擊",
-        "antonyms": [
-          "defend"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111,
-          110
-        ],
-        "example": "Under attack, pangolins roll into a ball and raise their tough scales.",
-        "exampleSource": "中正 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "block",
-        "pos": "n.",
-        "zh": "街區；木塊；石塊",
-        "antonyms": [
-          "unstuff",
-          "free",
-          "remember"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          113
-        ],
-        "example": "Which block would the following sentence best fit?",
-        "exampleSource": "中正 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "borders",
         "pos": "n.",
         "zh": "邊界；邊緣地區（border的複數）",
@@ -107671,28 +91889,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "But that is the challenge increasingly faced by Amsterdam, where visitor numbers have increased more than 60 percent in the past decade, boosted by low-cost flights, cheap accommodation and the ease of traveling across open European borders.",
         "exampleSource": "中正 108年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "business",
-        "pos": "n.",
-        "zh": "生意；事情；業務",
-        "antonyms": [
-          "leisure",
-          "idleness",
-          "recreation"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          112
-        ],
-        "example": "He or she will communicate often with the executive for the purpose of discussing the business's growth.",
-        "exampleSource": "台大 111年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -107761,26 +91957,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "deal",
-        "pos": "n.",
-        "zh": "交易；協定；數量",
-        "antonyms": [
-          "unmanageable"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          107
-        ],
-        "example": "On the one hand, there are those who argue that calling out discriminatory behavior is a good thing because it helps the vulnerable deal with perpetrators.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "despite",
         "pos": "n.",
         "zh": "輕視；憎恨；雖然",
@@ -107817,47 +91993,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Fitness tracking devices often recommend we take 10,000 steps a day.",
         "exampleSource": "中正 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "discover",
-        "pos": "v.",
-        "zh": "發現；找到；暴露",
-        "antonyms": [
-          "cover"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          111,
-          107
-        ],
-        "example": "When students are faced with the concrete problem of proof by field demonstration, they usually discover that many of the \"important relationships ” they may have cnticized 0ther researchers for failing to demonstrate are very elusive indeed.",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "drop",
-        "pos": "n.",
-        "zh": "滴；微量；落下",
-        "antonyms": [
-          "sharpen",
-          "recuperate"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          107,
-          105
-        ],
-        "example": "Under the worst-case scenario, which assumes a one-time 15% drop in prospective students — known as the “demographic cliff” — 80 additional colleges would shut, impacting more than 100,000 students and 20,880 staff members.",
-        "exampleSource": "清大 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -108092,28 +92227,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "invention",
-        "pos": "n.",
-        "zh": "發明；創作能力；虛構的故事",
-        "antonyms": [
-          "imitation",
-          "copy",
-          "discovery"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          105
-        ],
-        "example": "In fact, much of our genetic legacy of sex differences has already been rendered moot by that uniquely human invention: technology.",
-        "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "isolation",
         "pos": "n.",
         "zh": "孤立；隔離",
@@ -108153,27 +92266,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "And for a while, that fear seemed totally justified.",
         "exampleSource": "中正 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "making",
-        "pos": "n.",
-        "zh": "製造；(手工)製造業；製作",
-        "antonyms": [
-          "unmake",
-          "break"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          107
-        ],
-        "example": "The narrative that billionaire-funded spaceflight is making space more accessible is not true beyond these specific, individual cases, however.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -108220,26 +92312,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "praised",
-        "pos": "v.",
-        "zh": "稱讚( praise的過去式和過去分詞 ); 讚美; 頌揚; 崇拜",
-        "antonyms": [
-          "criticize"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          115,
-          105
-        ],
-        "example": "\"We went out and we ordered American fast food, paid for by me,\" Trump boasted to the reporters gathered before the fast-food spread, grinning his fast-food grin beneath a brooding portrait of Abraham Lincoln, painted in 1869, by George Peter Alexander Healy, and praised by Lincoln's eldest son as the greatest likeness ever captured of the man.",
-        "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "prevent",
         "pos": "v.",
         "zh": "預防；防止；阻止",
@@ -108256,28 +92328,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "consequences can prevent us from learning valuable lessons.",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "prized",
-        "pos": "adj.",
-        "zh": "被看作最有價值的",
-        "antonyms": [
-          "disrespect",
-          "disesteem",
-          "inferior"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          105
-        ],
-        "example": "The hawksbill is prized for its beautiful shell.",
-        "exampleSource": "中正 112年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -108427,26 +92477,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "record",
-        "pos": "n.",
-        "zh": "記錄；履歷；檔案",
-        "antonyms": [
-          "erase"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          108
-        ],
-        "example": "In one northern city, the tree-planting campaign set the Guinness World Record for the most saplings planted in one hour in a single location: 303,150.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "regularly",
         "pos": "adv.",
         "zh": "有規則地；一絲不苟地；正式地",
@@ -108487,28 +92517,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "risks",
-        "pos": "n.",
-        "zh": "風險；危險（risk複數）",
-        "antonyms": [
-          "safeties",
-          "certainties",
-          "securities"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          112,
-          110
-        ],
-        "example": "Scientists and philosophers alike are now debating whether the ability to \"design\" offspring outweighs the potential social risks.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "separate",
         "pos": "n.",
         "zh": "獨立件；抽印本；分開的",
@@ -108527,28 +92535,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "For instance, some schools have converted single-user restrooms into all-gender options, while others have incorporated multi-user designs that include additional privacy features, such as enclosed stalls and separate handwashing areas.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "serious",
-        "pos": "adj.",
-        "zh": "嚴肅的；認真的；重要的",
-        "antonyms": [
-          "frivolous",
-          "unimportant",
-          "noncritical"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          105
-        ],
-        "example": "Advances in biotechnology, such as CRISPR and gene editing, have raised serious ethical dilemmas regarding the limits of human intervention.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -108575,27 +92561,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "share",
-        "pos": "n.",
-        "zh": "部分；參與；一份",
-        "antonyms": [
-          "whole",
-          "entirety"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          110
-        ],
-        "example": "“With the advantages of novel vegan meat replacements and cultured meat over conventionally produced meat, it is only a matter of time before they capture a substantial market share.”",
-        "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "sources",
         "pos": "n.",
         "zh": "輸入源；發起者；來源（source的複數）",
@@ -108611,93 +92576,6 @@ const VOCAB_DATABASE = {
           113
         ],
         "example": "Students were encouraged to verify sources before sharing headlines.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "strong",
-        "pos": "adj.",
-        "zh": "強壯的；堅固的；堅強的",
-        "antonyms": [
-          "weak",
-          "mild",
-          "powerless"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          110
-        ],
-        "example": "Strong verbal and written communication skills are mandatory.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "supplies",
-        "pos": "n.",
-        "zh": "供應品；日用必需品；生活用品",
-        "antonyms": [
-          "demand",
-          "recall"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          113,
-          108
-        ],
-        "example": "In summer, picnic supplies might stand in the busy front section of the store, while in November and December, holiday decorations occupy that space.",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "translate",
-        "pos": "v.",
-        "zh": "翻譯；解釋；轉化",
-        "antonyms": [
-          "misinterpret",
-          "obscure",
-          "distort"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114,
-          107
-        ],
-        "example": "Additionally, AI translation services allow authorities to quickly translate weather warnings into multiple languages within minutes, keeping residents informed about natural hazards.",
-        "exampleSource": "中正 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "able",
-        "pos": "adj.",
-        "zh": "能幹的；能夠的",
-        "antonyms": [
-          "unable",
-          "incompetent",
-          "incapable"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          114,
-          107
-        ],
-        "example": "By providing raw data and measurable results, the team was able to move the theory from a mere hypothesis to a widely accepted scientific fact.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
@@ -108746,50 +92624,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "build",
-        "pos": "v.",
-        "zh": "建立；建築；構造",
-        "antonyms": [
-          "demolish",
-          "destroy",
-          "dismantle"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          112,
-          111
-        ],
-        "example": "Reading comprehension ( 20 % ) Passage 1 In 1981 , Richard Feynman, an American physicist, introduced the idea that, by harnessing quantum mechanics, it might be possible to build a new kind of computer, capable of tackling problems that would cause a run-of-the- m 1 machine to choke.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "company",
-        "pos": "n.",
-        "zh": "公司；友伴；交往",
-        "antonyms": [
-          "solitude",
-          "isolation",
-          "loneliness"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          110
-        ],
-        "example": "As a widely used social media platform faces mounting criticism over data breaches and algorithmic bias, the controversy has raised the stakes for a company already under intense regulatory and public scrutiny.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "complex",
         "pos": "n.",
         "zh": "綜合體；情結；絡合物",
@@ -108806,91 +92640,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The phenomenon of cancel culture is much more complex than a binary scheme between those who argue for or against it.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "excuse",
-        "pos": "v.",
-        "zh": "原諒；申辯；做為...的託辭",
-        "antonyms": [
-          "blame",
-          "condemn",
-          "punish"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          112
-        ],
-        "example": "Harry: Excuse me, Professor, I don’t have my goggles today.",
-        "exampleSource": "中正 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "increase",
-        "pos": "n.",
-        "zh": "增加；增進；利益",
-        "antonyms": [
-          "decrease",
-          "decrement"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          113,
-          108
-        ],
-        "example": "Critics worry that such restrooms could lead to misuse or make certain users uncomfortable, though studies have shown no increase in safety issues related to their implementation.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "loss",
-        "pos": "n.",
-        "zh": "損失；遺失；失敗",
-        "antonyms": [
-          "gain"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          110
-        ],
-        "example": "The loss of a language represents not only a loss of linguistic diversity but also the disappearance of unique cultural knowledge embedded within the language.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "pioneering",
-        "pos": "adj.",
-        "zh": "-1；首創的；先驅的",
-        "antonyms": [
-          "imitative",
-          "conventional",
-          "traditional"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          114,
-          110
-        ],
-        "example": "Drivers under the influence of alcohol or drugs could be caught by a pioneering AI camera which is being tested by Devon and Cornwall in England.",
-        "exampleSource": "中正 114年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -108912,48 +92661,6 @@ const VOCAB_DATABASE = {
           111
         ],
         "example": "They are open to new ideas and perspectives, even when they are writing something that they feel relatively confident about, and comfortable with.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "respect",
-        "pos": "n.",
-        "zh": "尊敬；尊重；問候",
-        "antonyms": [
-          "disesteem",
-          "disrespect"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115,
-          108
-        ],
-        "example": "The push for gender-neutral restrooms underscores a broader societal effort to recognize and respect the diversity of human experiences.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "seemed",
-        "pos": "v.",
-        "zh": "裝作；似乎（seem的過去式）",
-        "antonyms": [
-          "concealed",
-          "hid"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          114,
-          107
-        ],
-        "example": "Rather, no one seemed sure of what to call the Inspiration4 crew.",
         "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
@@ -108981,26 +92688,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "thought",
-        "pos": "n.",
-        "zh": "想法；思想；思維",
-        "antonyms": [
-          "forget"
-        ],
-        "examCount": 2,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          112,
-          110
-        ],
-        "example": "It is thought that there was once a long wall of volcanoes in the area, but large chunks of it sank into the ocean millions of years ago.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "traditional",
         "pos": "adj.",
         "zh": "傳統的；慣例的；傳統的",
@@ -109018,26 +92705,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Unlike traditional gender-segregated restrooms, which cater exclusively to \"male\" or \"female\" users, all-gender restrooms are open to anyone, regardless of gender.",
         "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "value",
-        "pos": "n.",
-        "zh": "價值；價格；購買力",
-        "antonyms": [
-          "disrespect",
-          "disesteem"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 5,
-        "years": [
-          110
-        ],
-        "example": "The study is among the most comprehensive analyses of restoration projects to date, but it's just one example in a litany of failed campaigns that call into question the value of big tree-planting campaigns.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -109061,25 +92728,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "models",
-        "pos": "n.",
-        "zh": "模型( model的名詞複數 ); 模特兒; 模式; 典型",
-        "antonyms": [
-          "unworthy"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 3,
-        "years": [
-          114
-        ],
-        "example": "These errors arise from the probabilistic nature of language models, which predict plausible sequences of words rather than verify truth.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "chronic",
         "pos": "adj.",
         "zh": "慢性的；長期積習難改的",
@@ -109097,44 +92745,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "It is reported that income of chronic procrastinators tends to be \\$14,000 less than that of their more productive co-workers.",
         "exampleSource": "中正 110年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "different",
-        "pos": "adj.",
-        "zh": "不同的；差動；微分的",
-        "antonyms": [
-          "same",
-          "usual",
-          "like"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          112
-        ],
-        "example": "The findings were later replicated by independent studies conducted at three different universities.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "language",
-        "pos": "n.",
-        "zh": "語言；文字；措辭",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 3,
-        "years": [
-          113
-        ],
-        "example": "Language has long functioned not merely as a medium of communication but as a site where power is negotiated and exercised.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -109281,25 +92891,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "events",
-        "pos": "n.",
-        "zh": "事件；[體育]專案（event的複數）",
-        "antonyms": [
-          "nonevents"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          114
-        ],
-        "example": "Besides social media, the phenomenon of cancel culture has also penetrated universities through events such as speaker cancellations and campaigns in college campuses that demand the 'cancelling' of artworks, monuments or buildings associated with racism, colonialism, and sexism.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "innovation",
         "pos": "n.",
         "zh": "改革；創新；創新",
@@ -109399,25 +92990,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "warning",
-        "pos": "n.",
-        "zh": "警告；預告；預兆",
-        "antonyms": [
-          "persuasive"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 2,
-        "years": [
-          107
-        ],
-        "example": "Questions 31-35: An alert, warning of an imminent ballistic missile strike...",
-        "exampleSource": "中正 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "workforce",
         "pos": "n.",
         "zh": "-2；勞動力；工人總數",
@@ -109495,46 +93067,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "playing",
-        "pos": "n.",
-        "zh": "遊戲；玩耍；競技",
-        "antonyms": [
-          "tightness"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          115
-        ],
-        "example": "But it’s very easy to 40 and carried away, and there are likely to be a lot of children playing.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "reduced",
-        "pos": "adj.",
-        "zh": "減少的；簡化的；縮減的",
-        "antonyms": [
-          "oxidize",
-          "oxidise",
-          "expand"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          110
-        ],
-        "example": "(A) reused fransported (C) reduced dominated 8 is high school is very considerit 伍 e top choice.",
-        "exampleSource": "政大 114年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "retreat",
         "pos": "n.",
         "zh": "休息寓所；撤退；隱居",
@@ -109571,27 +93103,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "equipped to recycle them; thus, the switch may have had a detrimental environmental impact.",
         "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "united",
-        "pos": "adj.",
-        "zh": "聯合的；團結的；一致的",
-        "antonyms": [
-          "divide",
-          "disunify",
-          "divided"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 2,
-        "years": [
-          108
-        ],
-        "example": "That's just in the United States.",
-        "exampleSource": "台大 110年",
         "exampleIsOriginal": false,
         "prob": "high"
       },
@@ -109914,45 +93425,6 @@ const VOCAB_DATABASE = {
         "prob": "high"
       },
       {
-        "word": "acting",
-        "pos": "n.",
-        "zh": "演戲；裝腔作勢；代理的",
-        "antonyms": [
-          "refrain",
-          "permanent"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Despite being seriousl injured, Reeve didn't let this challenge stan in his way.' He made every e 仠 0 to lead a norm li , He eve resumed acting and started directing.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
-        "word": "acts",
-        "pos": "abbr.",
-        "zh": "聲控遙測系統（Acoustic Control and Telemetry System）；聲控制與遙測系統（Acoustic Control and Telemetry System）",
-        "antonyms": [
-          "refrain"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "1 · Whereas there are recent reports of declines in movie violence and fewer portrayals ofviolence as media poltraits of crime oreatly overemphasize individual acts of violence.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "high"
-      },
-      {
         "word": "additive",
         "pos": "adj.",
         "zh": "新增的；附加的；加法的",
@@ -110195,23 +93667,6 @@ const VOCAB_DATABASE = {
         "example": "Ambitious schedule.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "high"
-      },
-      {
-        "word": "amounts",
-        "pos": "n.",
-        "zh": "數量；總額（amount的複數）",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "In one recent study in the journal Nature, for example, researchers examined long-term restoration efforts in northern India, a country that has invested huge amounts of money into planting over the last 50 years.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
         "prob": "high"
       },
       {
@@ -110552,7 +94007,7 @@ const VOCAB_DATABASE = {
         "example": "These errors arise from the probabilistic nature of language models, which predict plausible sequences of words rather than verify truth.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "arising",
@@ -110571,7 +94026,7 @@ const VOCAB_DATABASE = {
         "example": "Legal disputes arising from ambiguous software licenses often require specialized intellectual property arbitration.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "arrangement",
@@ -110590,7 +94045,7 @@ const VOCAB_DATABASE = {
         "example": "A flower arrangement.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "arrest",
@@ -110611,7 +94066,7 @@ const VOCAB_DATABASE = {
         "example": "The negotiations were in arrest.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "assemble",
@@ -110630,7 +94085,7 @@ const VOCAB_DATABASE = {
         "example": "Assemble your colleagues.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "assembly",
@@ -110649,7 +94104,7 @@ const VOCAB_DATABASE = {
         "example": "They demanded the right of assembly.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "assertion",
@@ -110670,7 +94125,7 @@ const VOCAB_DATABASE = {
         "example": "The author's bold assertion lacked sufficient archival evidence to convince skeptical historians.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "assets",
@@ -110689,7 +94144,7 @@ const VOCAB_DATABASE = {
         "example": "( 30 \"The term 'liberal arts 0 longer works as an effective means of communicatin one of higher education's most preciöüs assets.",
         "exampleSource": "政大 112年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "assign",
@@ -110708,7 +94163,7 @@ const VOCAB_DATABASE = {
         "example": "Department chairs assign teaching assistants to introductory courses based on enrollment projections.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "associate",
@@ -110728,7 +94183,7 @@ const VOCAB_DATABASE = {
         "example": "He had to consult his associate before continuing.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "associating",
@@ -110748,7 +94203,7 @@ const VOCAB_DATABASE = {
         "example": "Statistical software aids researchers in associating dietary patterns with long-term cardiovascular outcomes.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "assumed",
@@ -110767,7 +94222,7 @@ const VOCAB_DATABASE = {
         "example": "She assumed strange manners.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "assured",
@@ -110788,7 +94243,7 @@ const VOCAB_DATABASE = {
         "example": "At the negotiatio table GrOl 'kO was very witty, friendly, and even charming; however he CO ld alSO be an lron-wil)geuaegotlator, if necessa .It is probably this iron will that assured his survival as a ma or,political figure in Russia.",
         "exampleSource": "政大 109年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "attach",
@@ -110807,26 +94262,7 @@ const VOCAB_DATABASE = {
         "example": "Applicants must attach official academic transcripts before submitting the electronic fellowship form.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "attacked",
-        "pos": "v.",
-        "zh": "攻擊；侵害（attack的過去分詞）",
-        "antonyms": [
-          "defend"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "As such, he's being attacked from a variety of angles...",
-        "exampleSource": "清大 113年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "attained",
@@ -110845,7 +94281,7 @@ const VOCAB_DATABASE = {
         "example": "The actual attained achievement test score.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "attendance",
@@ -110864,7 +94300,7 @@ const VOCAB_DATABASE = {
         "example": "More than 170 million people visited zoos in the U•S• in 2015 , according to the Association of zoos and Aquanums, up 10 million from 10 years prior• And many zoos have experienced record says David Walsh, wh0 attendance.",
         "exampleSource": "政大 107年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "attended",
@@ -110885,7 +94321,7 @@ const VOCAB_DATABASE = {
         "example": "From 1878-1888 , many English-medium sch001s were built, and as more laborers' children attended these schools year after year, the language of plantations more influenced by English, and the pidgin shifted 丘 om Pidgin Hawaiian to Pidgin English.",
         "exampleSource": "政大 113年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "attractive",
@@ -110906,7 +94342,7 @@ const VOCAB_DATABASE = {
         "example": "It's t00 early to tell if these pilot programs will work• The universa income's simplicity makes it an 、 velf 、 åre programss&lé!.#s pröponents»yg»»uggested solutions to its several potential attractive alternative to lssues.",
         "exampleSource": "政大 109年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "authority",
@@ -110926,7 +94362,7 @@ const VOCAB_DATABASE = {
         "example": "In contemporary digital environments, this function is increasingly mediated by technological systems that regulate how language circulates and acquires authority.",
         "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "authorization",
@@ -110947,7 +94383,7 @@ const VOCAB_DATABASE = {
         "example": "Deputies are given authorization to make arrests.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "authorizing",
@@ -110968,7 +94404,7 @@ const VOCAB_DATABASE = {
         "example": "The parliament passed a resolution authorizing emergency funding for coastal flood barriers.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "automatizing",
@@ -110987,7 +94423,7 @@ const VOCAB_DATABASE = {
         "example": "Logistics warehouses are rapidly automatizing inventory sorting using vision-guided robotic arms.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "available",
@@ -111008,7 +94444,7 @@ const VOCAB_DATABASE = {
         "example": "e drama about notorious US serial killer Jeffrey Dahmer, wh0 murdered 17 young men and boys between 1978 and 1991 , was released mld-week in September on the streaming service, with little pre-publicity and 0 previews made available for press—a con 10 indication that the show or fllm in question isn't much good.",
         "exampleSource": "政大 112年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "awaken",
@@ -111029,7 +94465,7 @@ const VOCAB_DATABASE = {
         "example": "Compelling documentary films can awaken public concern over neglected environmental conservation issues.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "awarded",
@@ -111050,7 +94486,7 @@ const VOCAB_DATABASE = {
         "example": "The referee awarded a free kick to the team.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "ban",
@@ -111069,7 +94505,7 @@ const VOCAB_DATABASE = {
         "example": "For the past several years, a consortium of nongovernmental organizations have called for a ban on lethal autonomous weapons before they can be built.",
         "exampleSource": "台大 107年",
         "exampleIsOriginal": false,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "battle",
@@ -111090,7 +94526,7 @@ const VOCAB_DATABASE = {
         "example": "Grant won a decisive victory in the battle of Chickamauga.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "boundaries",
@@ -111111,7 +94547,7 @@ const VOCAB_DATABASE = {
         "example": "Cartographers redrew national boundaries after the peace treaty formally dissolved the former empire.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "boundless",
@@ -111130,7 +94566,7 @@ const VOCAB_DATABASE = {
         "example": "Children with boundless energy.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
+        "prob": "high"
       },
       {
         "word": "broadly",
@@ -111227,66 +94663,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "carrying",
-        "pos": "v.",
-        "zh": "運載",
-        "antonyms": [
-          "nonconductive",
-          "insulator",
-          "inexpressible"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "The RoboDog is the size of adult Labrador and is powerful enough to ralse itself from the ground carrying five-year old child.",
-        "exampleSource": "政大 108年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "case",
-        "pos": "n.",
-        "zh": "情形；情況；箱",
-        "antonyms": [
-          "uncase"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "Other linguists believe, therefore, that empirical observation is better, and prefer to (34) field studies and case",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "catching",
-        "pos": "adj.",
-        "zh": "易傳染的；有魅力的；吸引人的",
-        "antonyms": [
-          "unhitch",
-          "noninfectious"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "Like the original game, it’s all about catching and battling Pokemon, although things work a little bit differently.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "certification",
         "pos": "n.",
         "zh": "證明；證明",
@@ -111303,25 +94679,6 @@ const VOCAB_DATABASE = {
         "example": "Earning professional engineering certification demonstrates mastery of rigorous safety and design standards.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "chance",
-        "pos": "n.",
-        "zh": "機會；意外；可能性",
-        "antonyms": [
-          "planned"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "The game gives players the chance to catch Pokemon 36 on a real-world view from the phone’s camera.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
         "prob": "medium"
       },
       {
@@ -111461,27 +94818,6 @@ const VOCAB_DATABASE = {
         "example": "They worked either in collaboration or independently.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "collected",
-        "pos": "adj.",
-        "zh": "收整合的；鎮定的",
-        "antonyms": [
-          "spread",
-          "uncollected",
-          "ungathered"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "As public concern over digital surveillance and data misuse continues to grow, several governments around the world have begun to enact new regulations requiring technology companies to disclose in greater detail how user data are collected, stored, and monetized.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
         "prob": "medium"
       },
       {
@@ -112279,25 +95615,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "creates",
-        "pos": "v.",
-        "zh": "創造；建造；引起",
-        "antonyms": [
-          "uncreative"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "3 8 · The author of this passage creates a tonc that can be best described as",
-        "exampleSource": "政大 106年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "credentials",
         "pos": "n.",
         "zh": "-1；信任狀；國書",
@@ -112353,25 +95670,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "As universities work to cultivate critical awareness of technological mediation, language education must extend beyond mere proficiency to include an interrogation of the conditions under which meaning is produced.",
         "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "dangers",
-        "pos": "n.",
-        "zh": "危險( danger的複數形式 ); 可能造成損傷、疼痛等的人或物; 危險因素; 危害",
-        "antonyms": [
-          "safety"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "industries were already greenwashing their products and serves to calm fears about the dangers of air pollution,",
-        "exampleSource": "台大 112年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -112758,25 +96056,6 @@ const VOCAB_DATABASE = {
         "example": "Cells differentiate.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "difficulties",
-        "pos": "n.",
-        "zh": "困難( difficulty的名詞複數 ); 難度; 難事; 麻煩",
-        "antonyms": [
-          "ease"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "But all of us have difficulties with communicating and interacting with other people.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
         "prob": "medium"
       },
       {
@@ -113287,26 +96566,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "divide",
-        "pos": "v.",
-        "zh": "分開；分配；分裂",
-        "antonyms": [
-          "unite",
-          "multiply"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Passage Ⅱ Few recent cu 辽 works have shown the divide between critics and audiences quite 1 e this year s awkwardly-titled Netflix series Dahmer—Monster: , Dahmer Story.",
-        "exampleSource": "政大 112年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "division",
         "pos": "n.",
         "zh": "分；分開；除法",
@@ -113427,27 +96686,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "” Like bmshing 0 teeth, reading can become a daily activity that doesn't spark any internal debate or procrastination de over the years i'that something that can be done at any tim e is 0 e done at no time.",
         "exampleSource": "政大 114年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "drawn",
-        "pos": "adj.",
-        "zh": "拔出的；draw的過去分詞",
-        "antonyms": [
-          "push",
-          "deposit",
-          "repel"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Looking at the billionaire-funded civilian flights thus far—not just Inspiration4 but also the recent flights of Jeff Bezos and Richard Branson—one notes that the crews have been drawn largely from a demographic that faces few barriers: wealthy, able-bodied, cisgender white men.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -113762,25 +97000,6 @@ const VOCAB_DATABASE = {
         "example": "A well-endowed college.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "enemy",
-        "pos": "n.",
-        "zh": "敵人；仇敵；敵軍",
-        "antonyms": [
-          "friend"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "However, opponents of a ban have countered that autonomous weapons might be able to more precisely target the enemy and avoid civilians better than humans can, just as self-driving cars might someday make roads safer.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
         "prob": "medium"
       },
       {
@@ -114552,23 +97771,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "factories",
-        "pos": "n.",
-        "zh": "工廠；車廠（factory複數形式）",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Automated assembly lines allowed modern factories to double output while reducing repetitive worker injuries.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "fading",
         "pos": "n.",
         "zh": "衰落；褪色",
@@ -114625,25 +97827,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "This drains the corals of their color and is fatal unless conditions are reversed in a reasonably short time.",
         "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "field",
-        "pos": "n.",
-        "zh": "領域；田地；場地",
-        "antonyms": [
-          "infield"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "Despite these objections, the theory remains the primary framework used in the field today.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -114746,25 +97929,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "form",
-        "pos": "n.",
-        "zh": "形狀；形體；型別",
-        "antonyms": [
-          "inform"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "This objective approach allows readers to form their own conclusions based on the presented facts.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "formation",
         "pos": "n.",
         "zh": "形成；構造；編隊",
@@ -114820,27 +97984,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "In their recent book, \"Garage,\" Olivia Erlanger, an artist, and Luis Ortega Govela, an architect, coin a term, \"garageification,\" which describes a strange excrescence, initially unrelated to the central functions of the home, acquiring a life of its own and beginning to blend previously separate realms.",
         "exampleSource": "台大 108年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "gained",
-        "pos": "v.",
-        "zh": "增進；獲得；得到（gain的過去式）",
-        "antonyms": [
-          "lose",
-          "reduce",
-          "loss"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "[3] After the Second World War, most of these colonies gained their independence, but many have turned into politically somewhat unstable countries.",
-        "exampleSource": "台大 111年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -114904,27 +98047,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "giving",
-        "pos": "n.",
-        "zh": "禮物；給予物；給予物",
-        "antonyms": [
-          "take",
-          "starve",
-          "stingy"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "〔 oa y , there• environmental implicat 04s of ZOOS• ore el g than previously study after study as shown that many animal spec 】 es are far smarter an understood, giving new lnsights int0 how they may suffer from anxiety and depression when they are removed om nature.",
-        "exampleSource": "政大 107年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "guarantee",
         "pos": "n.",
         "zh": "擔保；抵押品；保證書",
@@ -114941,45 +98063,6 @@ const VOCAB_DATABASE = {
           112
         ],
         "example": "There is no guarantee that they are not lying.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "guarded",
-        "pos": "adj.",
-        "zh": "被防護著的；被監視著的；警戒著的",
-        "antonyms": [
-          "incautious"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Guarded optimism.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "guides",
-        "pos": "n.",
-        "zh": "輔助線；參考線；指南",
-        "antonyms": [
-          "rear",
-          "follower"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "Experienced mountain guides equipped climbers with crampons before crossing the crevasse-ridden glacier.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -115005,25 +98088,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "handle",
-        "pos": "n.",
-        "zh": "柄；把手；把柄",
-        "antonyms": [
-          "unmanageable"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "The structure of the relationship suggests Amazon would primarily handle training workloads, the compute-intensive process of building new models.",
-        "exampleSource": "清大 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "hassles",
         "pos": "n.",
         "zh": "困難的事情( hassle的名詞複數 ); 麻煩的事情; 爭論；不斷煩擾( hassle的第三人稱單數 )",
@@ -115038,25 +98102,6 @@ const VOCAB_DATABASE = {
           105
         ],
         "example": "Digital customs clearance systems have significantly reduced border hassles for commercial freight carriers.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "height",
-        "pos": "n.",
-        "zh": "高度；海拔；高地",
-        "antonyms": [
-          "short"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "At the height of her career.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -115095,25 +98140,6 @@ const VOCAB_DATABASE = {
           110
         ],
         "example": "The hinder part of a carcass.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "hold",
-        "pos": "n.",
-        "zh": "把握；把持力；柄",
-        "antonyms": [
-          "disagree"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "She kept a firm hold on the railing.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -115376,26 +98402,6 @@ const VOCAB_DATABASE = {
         "example": "The candidate succeeded in impressing the hiring committee with her clear quantitative research portfolio.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "improving",
-        "pos": "adj.",
-        "zh": "有啟發的；有教育意義的",
-        "antonyms": [
-          "worsen",
-          "falling"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "He created the Christopher Reeve Foundation, which iküedlcated to ra1Sing funds for research 0 spinal injury, finding 廿 ea , and improving the quality 0 life for the isabled.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
         "prob": "medium"
       },
       {
@@ -115906,27 +98912,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "introduced",
-        "pos": "adj.",
-        "zh": "[醫]引種的；引進的；提出( introduce的過去式和過去分詞 ); 介紹; 引進; 作為…的開頭",
-        "antonyms": [
-          "native",
-          "indigenous",
-          "removed"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "Through detailed testimony that challenged earlier assumptions and introduced new evidence, the witness helped reshape the narrative surrounding the crisis, shifting public perception of who bore responsibility.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "investigating",
         "pos": "n.",
         "zh": "調查；調查研究；審查",
@@ -116148,48 +99133,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "lain",
-        "pos": "v.",
-        "zh": "lie的過去分詞",
-        "antonyms": [
-          "stand",
-          "sit",
-          "arise"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "The sunken merchant vessel had lain undisturbed on the seabed for nearly three centuries.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "laying",
-        "pos": "n.",
-        "zh": "佈置；敷設；敷設; 鋪設(管道等)",
-        "antonyms": [
-          "stand",
-          "sit",
-          "arise"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "The laying of undersea fiber-optic cables dramatically expanded high-speed internet bandwidth between continents.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "lessen",
         "pos": "v.",
         "zh": "減少；縮小；減輕",
@@ -116249,27 +99192,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "lied",
-        "pos": "n.",
-        "zh": "(德國)歌曲",
-        "antonyms": [
-          "stand",
-          "sit",
-          "arise"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "She lied when she told me she was only 29.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
         "word": "limiting",
         "pos": "adj.",
         "zh": "限制的；極限",
@@ -116304,27 +99226,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "In one northern city, the tree-planting campaign set the Guinness World Record for the most saplings planted in one hour in a single location: 303,150.",
         "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
-        "word": "lying",
-        "pos": "n.",
-        "zh": "說謊；橫躺的；說謊的",
-        "antonyms": [
-          "stand",
-          "sit",
-          "arise"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Unlike lying, which tends to be between individuals, and fraud, which tends to involve organizations, gaslighting applies in both personal and political contexts.",
-        "exampleSource": "清大 112年",
         "exampleIsOriginal": false,
         "prob": "medium"
       },
@@ -116366,25 +99267,6 @@ const VOCAB_DATABASE = {
           111
         ],
         "example": "Unlike champerty, criminal maintenance does not necessarily involve personal profit.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "manages",
-        "pos": "v.",
-        "zh": "管理；負責；控制",
-        "antonyms": [
-          "fail"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "An independent oversight board manages the endowment to guarantee long-term scholarship funding.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "medium"
@@ -116445,27 +99327,6 @@ const VOCAB_DATABASE = {
         "prob": "medium"
       },
       {
-        "word": "marched",
-        "pos": "v.",
-        "zh": "（堅定地向某地）前進( march的過去式和過去分詞 ); 進軍; 進展; 遊行示威（或抗議）",
-        "antonyms": [
-          "halted",
-          "retreated",
-          "stopped"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "I pushed baby carriages, changed tires in the rain, marched for peace.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "medium"
-      },
-      {
         "word": "marginally",
         "pos": "adv.",
         "zh": "-1；記在頁邊；有旁註",
@@ -116505,25 +99366,6 @@ const VOCAB_DATABASE = {
         "example": "Rising raw material costs squeezed profit margins for small independent electronics manufacturers.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "medium"
-      },
-      {
-        "word": "marks",
-        "pos": "n.",
-        "zh": "標記；記號；嘜頭",
-        "antonyms": [
-          "ignore"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "Constanza PrietO, Latin American director at the Earth Law ℃ ente , hO was part of the campaign, said: \"This ordinance marks a turnin 01nt in 0 relafionshlp wit nature: it make stingless bees viSIble, recogmzes hem as rights-beanng subjects and afflflllS eir essential role in reserving e systems.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
         "prob": "medium"
       },
       {
@@ -116682,7 +99524,7 @@ const VOCAB_DATABASE = {
         "example": "Multimodal transit hubs seamlessly connect rail, bus, and bicycle modes of urban transportation.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "modules",
@@ -116699,7 +99541,7 @@ const VOCAB_DATABASE = {
         "example": "Which modules are you studying next year?",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "motions",
@@ -116718,26 +99560,7 @@ const VOCAB_DATABASE = {
         "example": "Astronomers tracked the orbital motions of newly discovered exoplanets using precision radial velocity.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "movements",
-        "pos": "n.",
-        "zh": "運動；運轉；運動健身",
-        "antonyms": [
-          "stay"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "Social movements throughout history have relied on grassroots organizing to achieve legislative reform.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "network",
@@ -116757,7 +99580,7 @@ const VOCAB_DATABASE = {
         "example": "He owned a network of shops.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
+        "prob": "medium"
       },
       {
         "word": "notable",
@@ -117056,27 +99879,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "opening",
-        "pos": "n.",
-        "zh": "開始；口子；穴",
-        "antonyms": [
-          "closing",
-          "close",
-          "fold"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "There was a small opening between the trees.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "operation",
         "pos": "n.",
         "zh": "操作；動作；手術",
@@ -117369,27 +100171,6 @@ const VOCAB_DATABASE = {
           112
         ],
         "example": "Every study participant signed an informed consent form before undergoing the cognitive evaluation.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "passes",
-        "pos": "v.",
-        "zh": "及格；經過；超過",
-        "antonyms": [
-          "failing",
-          "fail",
-          "running"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "The media representatives had special passes.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -117734,44 +100515,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "posts",
-        "pos": "n.",
-        "zh": "標杆；崗位；帖子",
-        "antonyms": [
-          "imposts"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "He set a row of posts in the ground and strung barbwire between them.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "pouring",
-        "pos": "v.",
-        "zh": "澆鑄；澆注",
-        "antonyms": [
-          "standing"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "Grammar ( 20 % ) 16 · It's pouring rain outsid , Ⅰ canit lmagine Tim going (D) gone",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "precaution",
         "pos": "n.",
         "zh": "預防；留心；警戒",
@@ -117849,44 +100592,6 @@ const VOCAB_DATABASE = {
         "example": "Preserved meats.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "press",
-        "pos": "n.",
-        "zh": "壓；撳；按",
-        "antonyms": [
-          "impress"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Amid breathless press coverage of the event, journalists struggled to find the right words—and not just because the spectacle of spaceflight often defies description.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "pressing",
-        "pos": "adj.",
-        "zh": "緊迫的；迫切的；熱切的",
-        "antonyms": [
-          "beseeching"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "These critics question whether the practice of 'cancelling' really succeeds in addressing very real, structural, and pressing issues of social injustice.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
         "prob": "low"
       },
       {
@@ -118148,25 +100853,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "projected",
-        "pos": "adj.",
-        "zh": "投影的；投射",
-        "antonyms": [
-          "intrusive"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "He projected his feelings.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "prominent",
         "pos": "adj.",
         "zh": "卓越的；顯著的；突出的",
@@ -118360,27 +101046,6 @@ const VOCAB_DATABASE = {
         "example": "Radical opinions on education.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "raising",
-        "pos": "n.",
-        "zh": "起油",
-        "antonyms": [
-          "lower",
-          "level",
-          "demote"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Following a series of legal challenges and conflicting interpretations of constitutional law, the proposed legislation now appears to be on shaky ground, raising doubts about whether it can withstand judicial review.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
         "prob": "low"
       },
       {
@@ -118803,45 +101468,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "remove",
-        "pos": "v.",
-        "zh": "移動；調動；除去",
-        "antonyms": [
-          "presence"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Just one remove from madness.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "removed",
-        "pos": "adj.",
-        "zh": "離開的；間隔的；遠離的",
-        "antonyms": [
-          "close",
-          "near"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "〔 oa y , there• environmental implicat 04s of ZOOS• ore el g than previously study after study as shown that many animal spec 】 es are far smarter an understood, giving new lnsights int0 how they may suffer from anxiety and depression when they are removed om nature.",
-        "exampleSource": "政大 107年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "renewed",
         "pos": "adj.",
         "zh": "復興的；更新的；重建的",
@@ -118898,25 +101524,6 @@ const VOCAB_DATABASE = {
           114
         ],
         "example": "They are pursuing a general program of renovation to the entire property.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "repaired",
-        "pos": "v.",
-        "zh": "糾正( repair的過去式和過去分詞 ); 補救",
-        "antonyms": [
-          "break"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "She repaired her TV set.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -119137,27 +101744,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "returned",
-        "pos": "adj.",
-        "zh": "被送回的；歸來的；已回來的",
-        "antonyms": [
-          "departed",
-          "kept",
-          "retained"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "But if nostalgia saved the pumpkin's reputation, the crop returned the favor.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "revealing",
         "pos": "adj.",
         "zh": "暴露的；顯露的；揭露的",
@@ -119196,25 +101782,6 @@ const VOCAB_DATABASE = {
         "example": "This drains the corals of their color and is fatal unless conditions are reversed in a reasonably short time.",
         "exampleSource": "台大 107年",
         "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "reviewed",
-        "pos": "v.",
-        "zh": "評估；複習；評論",
-        "antonyms": [
-          "prospective"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "I reviewed the material before the test.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
         "prob": "low"
       },
       {
@@ -119257,48 +101824,6 @@ const VOCAB_DATABASE = {
         "example": "The museum installed a revolving exhibit platform to display delicate sculptures from multiple angles.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "risen",
-        "pos": "adj.",
-        "zh": "升起的；復活的；rise的過去分詞",
-        "antonyms": [
-          "fall",
-          "wane",
-          "set"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Christ is risen!",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "rising",
-        "pos": "n.",
-        "zh": "上升；造反；叛亂",
-        "antonyms": [
-          "fall",
-          "wane",
-          "set"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Rising sea temperatures, in particular, have caused widespread coral bleaching, which weakens the reef and makes it more vulnerable to disease.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
         "prob": "low"
       },
       {
@@ -119404,26 +101929,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "saving",
-        "pos": "n.",
-        "zh": "存款；挽救；節約",
-        "antonyms": [
-          "evil",
-          "wasteful"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "1 1 · The govemment introduced new water-saving policies to agriculture.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "scarce",
         "pos": "adj.",
         "zh": "難得的；稀罕的；缺乏的",
@@ -119463,23 +101968,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "school",
-        "pos": "n.",
-        "zh": "學校；魚群；門派",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "This could involve leading a school group, staffing an information desk, helping with family activities, running a guided tour or any number of other ways in which volunteers provide such excellent support to museum visitors.",
-        "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "scope",
         "pos": "n.",
         "zh": "範圍；機會；廣度",
@@ -119498,47 +101986,6 @@ const VOCAB_DATABASE = {
         "example": "Within the scope of an investigation.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "score",
-        "pos": "n.",
-        "zh": "得分；抓痕；二十個",
-        "antonyms": [
-          "failure",
-          "loss"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Whether all those eyeballs on it were favourable—though a 83 % audience score on R0tten Tomatoes would suggest most ofthem were—undeniably people could not stop watching its incredibly grim story play out.",
-        "exampleSource": "政大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "searching",
-        "pos": "adj.",
-        "zh": "搜尋的；遍尋的；徹底的",
-        "antonyms": [
-          "uninquiring",
-          "unintelligent",
-          "nonexploratory"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "addiction that it was only recently 一 while searching for some way to frame this idea of accumu atmg experience to fill a VOid 一 that Ⅰ came across the work of Daniel Kahn eman.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
         "prob": "low"
       },
       {
@@ -119678,43 +102125,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "The West Indies are a long string of islands separating the Gulf of Mexico from the Caribbean Sea.",
         "exampleSource": "台大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "served",
-        "pos": "v.",
-        "zh": "招待；服役；發球",
-        "antonyms": [
-          "insufficient",
-          "insufficiency"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "Jude Children's Research Hospital, would have an advantage in becoming an astronaut through the traditional route: he served in the U.S.",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "shares",
-        "pos": "n.",
-        "zh": "股份（share的複數形式）",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          111
-        ],
-        "example": "(A) stables (B) shares (C) stakes (D stocks are high.",
-        "exampleSource": "政大 111年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -119941,27 +102351,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "spreading",
-        "pos": "n.",
-        "zh": "攤開；塗布；套期圖利",
-        "antonyms": [
-          "gather",
-          "fold",
-          "concentrated"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "From Taiwan, Austronesian-speaking populations migrated southward, spreading their languages and cultures to the Philippines, Indonesia, and beyond.",
-        "exampleSource": "台大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "steeply",
         "pos": "adv.",
         "zh": "險峻地",
@@ -120142,27 +102531,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "supposed",
-        "pos": "adj.",
-        "zh": "想象上的；假定的；被信以為真的",
-        "antonyms": [
-          "unobligated",
-          "probable",
-          "unquestionable"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "Scientists supposed that large dinosaurs lived in swamps.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "surviving",
         "pos": "v.",
         "zh": "繼續存在的；未死的；依然健在的",
@@ -120218,27 +102586,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "so what's a better way to tackle that aim?",
         "exampleSource": "政大 114年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "taking",
-        "pos": "n.",
-        "zh": "取得；捕獲；進款",
-        "antonyms": [
-          "give",
-          "refuse",
-          "obviate"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "Instead of position-taking, they see their task as becoming more informed themselves, as well as offering their readers deeper engagement with a topic.",
-        "exampleSource": "台大 113年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -120502,27 +102849,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "traded",
-        "pos": "v.",
-        "zh": "交易；貿易（trade的過去分詞形式）",
-        "antonyms": [
-          "hoarded",
-          "retained",
-          "kept"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "The stock traded around $20 a share.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "trail",
         "pos": "n.",
         "zh": "蹤跡；痕跡；一串",
@@ -120617,46 +102943,6 @@ const VOCAB_DATABASE = {
           108
         ],
         "example": "Genetically transmitted features.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "treasured",
-        "pos": "adj.",
-        "zh": "寶貴的；珍貴的；重視( treasure的過去式和過去分詞 ); 珍惜; 珍視; 珍愛",
-        "antonyms": [
-          "unloved"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "A treasured heirloom.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "treating",
-        "pos": "v.",
-        "zh": "處理",
-        "antonyms": [
-          "neglecting",
-          "ignoring",
-          "harming"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "Don't worry about the expensive wine--I'm treating.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -120917,27 +103203,6 @@ const VOCAB_DATABASE = {
           107
         ],
         "example": "Criminal records need regular updating.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "upset",
-        "pos": "adj.",
-        "zh": "弄翻的；混亂的；心煩的",
-        "antonyms": [
-          "untroubled",
-          "organized",
-          "expected"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "She didn't realize the upset she caused me.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
         "prob": "low"
@@ -121278,23 +103543,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "wave",
-        "pos": "n.",
-        "zh": "波；波浪；波動",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "A wave of settlers.",
-        "exampleSource": "自造例句",
-        "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
         "word": "weigh",
         "pos": "v.",
         "zh": "稱...重量；衡量；把...壓彎",
@@ -121333,27 +103581,6 @@ const VOCAB_DATABASE = {
         "example": "Wholesome attitude.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "widely",
-        "pos": "adv.",
-        "zh": "廣泛地",
-        "antonyms": [
-          "narrowly",
-          "rarely",
-          "locally"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "By providing raw data and measurable results, the team was able to move the theory from a mere hypothesis to a widely accepted scientific fact.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
         "prob": "low"
       },
       {
@@ -121504,25 +103731,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "worries",
-        "pos": "n.",
-        "zh": "憂慮；擔心；煩惱",
-        "antonyms": [
-          "reassure"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 1,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "“We are how we read.” Wolf worries that the style of reading promoted by the Net, a style that puts “efficiency” and “immediacy” above all else, may be weakening our capacity for the kind of deep reading that emerged when an earlier technology, the printing press, made long and complex works of prose commonplace.",
-        "exampleSource": "台大 107年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "yield",
         "pos": "v./n.",
         "zh": "【熟詞僻義】產生（報酬/結果）；屈服",
@@ -121540,67 +103748,6 @@ const VOCAB_DATABASE = {
         "example": "Careful soil rotation and organic fertilization consistently yield higher grain harvests without depleting essential nutrients.",
         "exampleSource": "自造例句",
         "exampleIsOriginal": true,
-        "prob": "low"
-      },
-      {
-        "word": "allow",
-        "pos": "v.",
-        "zh": "允許；同意給予；承認",
-        "antonyms": [
-          "prevent",
-          "forbid",
-          "disallow"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Speaking to investors, Musk suggested Tesla would \"allow\" texting while drivmg, and later replied online that it could be acceptable depending 0 surrounding traffic.",
-        "exampleSource": "政大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "alone",
-        "pos": "adj.",
-        "zh": "孤獨的；單獨的；獨自的",
-        "antonyms": [
-          "social",
-          "accompanied",
-          "inclusive"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "But will that “substantial market share” ever be enough to topple the 2.4-million-year-old human habit of eating slaughtered animals, an industry that last year alone turned over \\$1 trillion worldwide?",
-        "exampleSource": "台大 109年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "appears",
-        "pos": "v.",
-        "zh": "出現；呈現；看上去好像（appear的三單形式）",
-        "antonyms": [
-          "disappear"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "Following a series of legal challenges and conflicting interpretations of constitutional law, the proposed legislation now appears to be on shaky ground, raising doubts about whether it can withstand judicial review.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
         "prob": "low"
       },
       {
@@ -121683,23 +103830,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "beach",
-        "pos": "n.",
-        "zh": "海灘；beached；beaching",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "Woman: I am thinking about going to the beach over the weekend.",
-        "exampleSource": "中正 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "chase",
         "pos": "n.",
         "zh": "追求；狩獵；追逐",
@@ -121715,69 +103845,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "David Lehmann and his scientific team finally captured a giant pangolin after a two-week chase in Gabon's rainforests.",
         "exampleSource": "中正 110年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "close",
-        "pos": "n.",
-        "zh": "結束；完結；靠近的",
-        "antonyms": [
-          "open",
-          "distant",
-          "far"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "Close Test (30%): Choose the BEST answer for each missing word or phrase in the following excerpted passages.",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "closed",
-        "pos": "adj.",
-        "zh": "關閉的；限於少數人的；關閉指令",
-        "antonyms": [
-          "open",
-          "nonunion",
-          "unshuttered"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Following weeks of intense media scrutiny and public criticism over the handling of the controversy, party members quickly closed ranks, presenting a unified front in an effort to contain political fallout.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "closing",
-        "pos": "n.",
-        "zh": "結束；結束的",
-        "antonyms": [
-          "opening",
-          "open",
-          "distant"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Amazon.com stock is within a hair's breadth of closing below its pandemic low.",
-        "exampleSource": "清大 112年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -121933,25 +104000,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "effect",
-        "pos": "n.",
-        "zh": "結果；影響；效果",
-        "antonyms": [
-          "ineffective"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "This distorted yet rosy view of the past seems to have a largely positive effect on our well-being as viewing",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "eliminated",
         "pos": "v.",
         "zh": "排除( eliminate的過去式和過去分詞 ); 消除; 除掉; <口>幹掉",
@@ -122030,47 +104078,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "expressed",
-        "pos": "v.",
-        "zh": "表達( express的過去式和過去分詞 ); （用符號等）表示; 榨; [express oneself]（如在說話、寫作或繪畫中）表達（自己）的意見",
-        "antonyms": [
-          "written",
-          "implicit",
-          "local"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "By the same tOken, 111 citing evidence for the cormptive conseq to the Dahmer-related uences of serialhlller-cenfred na1Tatives, some have pointed Tik T0ks that have sprung up the=show's wake, in which users have apparently expressed sorrow or sympathy for Dahmer or created \"romantic\" edit$of scenes with him.",
-        "exampleSource": "政大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "facing",
-        "pos": "n.",
-        "zh": "貼邊；飾面；襯片; 蓋面; 鋪面; 飾面; 貼面; 密封面",
-        "antonyms": [
-          "avoid",
-          "back"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          113
-        ],
-        "example": "After facing widespread backlash from both the public and opposition lawmakers, officials attempted to walk back their earlier remarks, clarifying their position and softening the language used in the original statement.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "global",
         "pos": "adj.",
         "zh": "通用的；全球的；球形的",
@@ -122091,25 +104098,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "grown",
-        "pos": "adj.",
-        "zh": "長大的；成年的；長滿某物的",
-        "antonyms": [
-          "immature"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          108
-        ],
-        "example": "As artificial intelligence systems become increasingly embedded in education, research, and professional practice, concerns about their reliability have grown more urgent.",
-        "exampleSource": "台大 115年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "hawaiian",
         "pos": "n.",
         "zh": "夏威夷人；夏威夷語；夏威夷的",
@@ -122123,23 +104111,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "Pidgin Hawanan wa the first pidgin to develop on plantations in the 19 century, for Hawaiian was the main language of interethnic communication in schools and society until 1875 , when the Reciprocity Treaty W1th the United States was signed.",
         "exampleSource": "政大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "hunting",
-        "pos": "n.",
-        "zh": "狩獵；獵狐；探求",
-        "antonyms": [],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "By the 1960s sociobiologists were asserting that natural selection, operating throughout the long human prehistory of hunting and gathering, had predisposed males to leadership and exploration and females to crouching around the campfire with the kids.",
-        "exampleSource": "台大 108年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -122315,46 +104286,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "meet",
-        "pos": "n.",
-        "zh": "會；集會；適宜的",
-        "antonyms": [
-          "diverge",
-          "unjust"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "technically correct, the bottles could take up to 1,000 years to disintegrate in landfills, which did not meet local",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "memory",
-        "pos": "n.",
-        "zh": "記憶；記憶力；回憶",
-        "antonyms": [
-          "forget",
-          "unretentive"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          115
-        ],
-        "example": "The memory changes described above are what psychologists call \"rosy retrospection\", a cognitive bias that",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "pandemic",
         "pos": "adj.",
         "zh": "大流行的；普遍的；全世界的",
@@ -122427,26 +104358,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "■ (C) The mistaken belief and self-defense posture make pangolins the most heavily trafficked mammal in the world.",
         "exampleSource": "中正 110年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "power",
-        "pos": "n.",
-        "zh": "力；體力；力量",
-        "antonyms": [
-          "powerlessness",
-          "inability"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          114
-        ],
-        "example": "Language has long functioned not merely as a medium of communication but as a site where power is negotiated and exercised.",
-        "exampleSource": "台大 115年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
@@ -122646,87 +104557,6 @@ const VOCAB_DATABASE = {
         "prob": "low"
       },
       {
-        "word": "similar",
-        "pos": "adj.",
-        "zh": "相似的；類似的；相似的東西",
-        "antonyms": [
-          "dissimilar",
-          "unalike",
-          "unlike"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "Which word below has a similar meaning to 'hubris'?",
-        "exampleSource": "台大 113年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "sold",
-        "pos": "v.",
-        "zh": "sell的過去式和過去分詞",
-        "antonyms": [
-          "buy",
-          "unsold"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          112
-        ],
-        "example": "A flat in Kyiv changed hands this year, when NFT representing it was sold in a deal recognized by Ukraine's authorities.",
-        "exampleSource": "政大 111年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "start",
-        "pos": "n.",
-        "zh": "驚起；出發；開端",
-        "antonyms": [
-          "middle",
-          "end",
-          "finish"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          105
-        ],
-        "example": "This was the start of the corporate",
-        "exampleSource": "台大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "strike",
-        "pos": "n.",
-        "zh": "罷工；打擊；毆打",
-        "antonyms": [
-          "miss"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          107
-        ],
-        "example": "Questions 31-35: An alert, warning of an imminent ballistic missile strike...",
-        "exampleSource": "中正 107年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
         "word": "tons",
         "pos": "n.",
         "zh": "噸；大量；許多（ton的複數形式）",
@@ -122740,25 +104570,6 @@ const VOCAB_DATABASE = {
         ],
         "example": "2005 , a 0d , apples are 30 least 55 million tons of apples were 0 worldwide, which generated a value of about $ 10 billion.",
         "exampleSource": "政大 112年",
-        "exampleIsOriginal": false,
-        "prob": "low"
-      },
-      {
-        "word": "trouble",
-        "pos": "n.",
-        "zh": "煩惱；麻煩；困難",
-        "antonyms": [
-          "convenience"
-        ],
-        "examCount": 1,
-        "totalExams": 9,
-        "optionCount": 0,
-        "totalCount": 1,
-        "years": [
-          110
-        ],
-        "example": "They ask for personal information or urge victims to make an immediate payment to avoid legal trouble.",
-        "exampleSource": "台大 114年",
         "exampleIsOriginal": false,
         "prob": "low"
       },
