@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css" />
-  <link rel="stylesheet" href="style.css?v=20261201" />
+  <link rel="stylesheet" href="style.css?v=20261204" />
 </head>
 <body>
 
@@ -27,6 +27,7 @@
       <a href="#vocab-list" class="nav-link">常見單字表</a>
       <a href="#vocab-unfamiliar" class="nav-link">不熟單字本 <span id="nav-unfamiliar-count" class="nav-badge hidden">0</span></a>
       <a href="#vocab-practice" class="nav-link">單字練習區</a>
+      <a href="#vocab-essays" class="nav-link">單字閱讀寫作</a>
       <a href="#history" class="nav-link">歷史紀錄</a>
       <a href="#bookmarks" class="nav-link">收藏</a>
     </div>
@@ -363,6 +364,18 @@
   </div>
 </section>
 
+<!-- ══════════════════ VOCABULARY ESSAYS & WRITING ══════════════════ -->
+<section class="vocab-essays-section" id="vocab-essays">
+  <div class="container">
+    <h2 class="section-title">單字應用閱讀與寫作坊</h2>
+    <p class="section-subtitle">透過自然流暢的時事觀點文章，在真實語境中熟悉單字區高頻詞彙，同時訓練英文閱讀理解與議論文寫作架構</p>
+
+    <div id="vocab-essays-container">
+      <!-- populated by vocab_essays.js -->
+    </div>
+  </div>
+</section>
+
 <!-- ══════════════════ ANSWER HISTORY ══════════════════ -->
 <section class="history-section" id="history">
   <div class="container">
@@ -490,5 +503,7 @@
 <script src="vocab_data.js?v=20261201"></script>
 <script src="app.js"></script>
 <script src="vocab.js?v=20261201"></script>
+<script src="vocab_essay_quizzes.js?v=20261204"></script>
+<script src="vocab_essays.js?v=20261204"></script>
 </body>
 </html>
