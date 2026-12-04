@@ -460,6 +460,9 @@ function initVocabPractice() {
   if (vpState.mode === 'cloze') {
     pool = pool.filter(w => {
       if (!w.example) return false;
+      const wordCount = w.example.trim().split(/\s+/).length;
+      if (wordCount < 8) return false;
+      if (/what does the word|which of the following|highlighted in the text/i.test(w.example)) return false;
       const regex = new RegExp(`\\b${w.word}\\b`, 'i');
       return regex.test(w.example);
     });
@@ -678,7 +681,10 @@ function renderVocabPractice() {
             return `
               <button class="${cls}" onclick="answerVocabQuiz('${opt.word}')" ${vpState.currentAnswered ? 'disabled' : ''}>
                 <span class="vp-opt-label">${label}</span>
-                <span class="vp-opt-text"><strong>${escapeHtml(opt.word)}</strong> <small>(${escapeHtml(opt.pos)})</small></span>
+                <span class="vp-opt-text">
+                  <strong>${escapeHtml(opt.word)}</strong> <small>(${escapeHtml(opt.pos)})</small>
+                  ${vpState.currentAnswered ? `<span class="vp-opt-zh-inline"> — ${escapeHtml(opt.zh)}</span>` : ''}
+                </span>
               </button>
             `;
           }).join('')}
@@ -689,6 +695,35 @@ function renderVocabPractice() {
             <div class="vp-fb-title">
               ${vpState.selectedOption === item.word ? '✅ 答對了！' : `❌ 正確答案是：${escapeHtml(item.word)}`}
               — ${escapeHtml(item.pos)} ${escapeHtml(item.zh)}
+            </div>
+            <div class="vp-fb-example">
+              <strong>完整例句：</strong>
+              ${highlightWordInSentence(item.example, item.word)}
+            </div>
+            <div class="vp-cloze-options-explain">
+              <div class="vp-cloze-exp-heading">📖 各選項詞彙解析：</div>
+              <div class="vp-cloze-exp-list">
+                ${vpState.currentOptions.map((opt, idx) => {
+                  const label = ['A', 'B', 'C', 'D'][idx];
+                  const isTarget = opt.word === item.word;
+                  const isChosenWrong = !isTarget && opt.word === vpState.selectedOption;
+                  const rowCls = isTarget ? 'is-target' : (isChosenWrong ? 'is-chosen-wrong' : '');
+                  const tagText = isTarget ? '正解' : (isChosenWrong ? '你的選擇' : '干擾選項');
+                  return `
+                    <div class="vp-cloze-exp-item ${rowCls}">
+                      <span class="vp-cloze-exp-letter">${label}</span>
+                      <div class="vp-cloze-exp-body">
+                        <div class="vp-cloze-exp-word">
+                          <strong>${escapeHtml(opt.word)}</strong>
+                          <small>(${escapeHtml(opt.pos)})</small>
+                          <span class="vp-cloze-exp-tag">${tagText}</span>
+                        </div>
+                        <div class="vp-cloze-exp-zh">${escapeHtml(opt.zh)}</div>
+                      </div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
             </div>
             ${item.antonyms && item.antonyms.length ? `
               <div class="vp-fb-antonyms">
@@ -701,7 +736,7 @@ function renderVocabPractice() {
         ` : ''}
       </div>
     `;
-    enableWordLookupOnTargets(stage, '.vp-cloze-sentence');
+    enableWordLookupOnTargets(stage, '.vp-cloze-sentence, .vp-fb-example');
   }
 }
 
