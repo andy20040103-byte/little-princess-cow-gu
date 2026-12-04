@@ -483,6 +483,61 @@ function initVocabPractice() {
   renderVocabPractice();
 }
 
+function parsePosSet(posStr) {
+  const tags = (posStr || '').match(/[a-z]+\./gi) || [];
+  return new Set(tags.map(t => t.toLowerCase()));
+}
+
+function posToZhLabel(posStr) {
+  const map = { 'v.': '動詞', 'adj.': '形容詞', 'n.': '名詞', 'adv.': '副詞', 'conj.': '連接詞', 'pl.': '複數名詞' };
+  const tags = Array.from(parsePosSet(posStr));
+  if (tags.length === 0) return posStr || '詞彙';
+  return tags.map(t => map[t] || t).join('／');
+}
+
+function hasPosOverlap(posA, posB) {
+  const setA = parsePosSet(posA);
+  const setB = parsePosSet(posB);
+  if (setA.size === 0 || setB.size === 0) return true;
+  for (const t of setA) {
+    if (setB.has(t)) return true;
+  }
+  return false;
+}
+
+function detectClozeSignal(sentence) {
+  if (!sentence) return null;
+  const rules = [
+    { re: /\b(because|since|due to|as a result|therefore|consequently|so that)\b/i, type: '因果邏輯線索' },
+    { re: /\b(although|though|even though|despite|in spite of|however|whereas|rather than|instead of|unlike|while|yet|but)\b/i, type: '轉折對比線索' },
+    { re: /\b(in order to|to avoid|to ensure|to prevent|unless|without)\b/i, type: '目的／條件線索' },
+    { re: /\b(such\s+\w+\s+that|so\s+\w+\s+that|too\s+\w+\s+to)\b/i, type: '程度／結果線索' }
+  ];
+  for (const r of rules) {
+    const m = sentence.match(r.re);
+    if (m) return { word: m[0], type: r.type };
+  }
+  return null;
+}
+
+function buildClozeOptionReason(opt, item, isChosenWrong) {
+  const targetPosZh = posToZhLabel(item.pos);
+  const optPosZh = posToZhLabel(opt.pos);
+  const antSet = new Set((item.antonyms || []).map(a => a.toLowerCase()));
+
+  if (opt.word === item.word) {
+    return `正解：詞性（${targetPosZh}）與語意（${opt.zh}）完全貼合句中情境與邏輯。`;
+  }
+  if (antSet.has(opt.word.toLowerCase())) {
+    return `不選（語意相反）：「${opt.word}」意為「${opt.zh}」，與正解「${item.word}」互為反義詞，填入後句意將完全顛倒。`;
+  }
+  if (!hasPosOverlap(opt.pos, item.pos)) {
+    return `不選（詞性與語意皆不符）：本題空格需要「${targetPosZh}」，但「${opt.word}」是${optPosZh}（${opt.zh}），文法結構與句意皆無法搭配。`;
+  }
+  const prefix = isChosenWrong ? '你選了此項，但不合適（語意不符）' : '不選（語意不符）';
+  return `${prefix}：雖然「${opt.word}」詞性同為${optPosZh}，但其字義為「${opt.zh}」，代入原句會造成語意不通或與前後文情境矛盾。`;
+}
+
 function prepareCurrentQuestionOptions() {
   if (vpState.pool.length === 0 || vpState.index >= vpState.pool.length) {
     vpState.currentOptions = [];
@@ -490,8 +545,21 @@ function prepareCurrentQuestionOptions() {
   }
   const target = vpState.pool[vpState.index];
   const srcBucket = vpState.schoolKey === 'unfamiliar' ? VOCAB_DATABASE.all : VOCAB_DATABASE[vpState.schoolKey || 'all'];
-  const allWords = srcBucket.words;
-  const distractors = shuffleArray(allWords.filter(w => w.word.toLowerCase() !== target.word.toLowerCase())).slice(0, 3);
+  const others = srcBucket.words.filter(w => w.word.toLowerCase() !== target.word.toLowerCase());
+
+  let distractors;
+  if (vpState.mode === 'cloze') {
+    const samePos = shuffleArray(others.filter(w => hasPosOverlap(w.pos, target.pos)));
+    const diffPos = shuffleArray(others.filter(w => !hasPosOverlap(w.pos, target.pos)));
+    distractors = [...samePos.slice(0, 2), ...diffPos.slice(0, 1)];
+    if (distractors.length < 3) {
+      const used = new Set(distractors.map(d => d.word.toLowerCase()));
+      const extra = shuffleArray(others.filter(w => !used.has(w.word.toLowerCase())));
+      distractors = [...distractors, ...extra].slice(0, 3);
+    }
+  } else {
+    distractors = shuffleArray(others).slice(0, 3);
+  }
   vpState.currentOptions = shuffleArray([target, ...distractors]);
 }
 
@@ -690,7 +758,13 @@ function renderVocabPractice() {
           }).join('')}
         </div>
 
-        ${vpState.currentAnswered ? `
+        ${vpState.currentAnswered ? (() => {
+          const signal = detectClozeSignal(item.example);
+          const targetPosZh = posToZhLabel(item.pos);
+          const signalNote = signal
+            ? `句中出現${signal.type}「<strong>${escapeHtml(signal.word)}</strong>」，可藉此判斷前後語意方向；`
+            : '';
+          return `
           <div class="vp-feedback ${vpState.selectedOption === item.word ? 'is-ok' : 'is-err'}">
             <div class="vp-fb-title">
               ${vpState.selectedOption === item.word ? '✅ 答對了！' : `❌ 正確答案是：${escapeHtml(item.word)}`}
@@ -700,15 +774,22 @@ function renderVocabPractice() {
               <strong>完整例句：</strong>
               ${highlightWordInSentence(item.example, item.word)}
             </div>
+            <div class="vp-cloze-why-box">
+              <div class="vp-cloze-exp-heading">💡 為什麼選 <strong>${escapeHtml(item.word)}</strong>？</div>
+              <p class="vp-cloze-why-text">
+                此空格在文法上需要「<strong>${escapeHtml(targetPosZh)}</strong>」，${signalNote}配合句中情境描述，填入意為「<strong>${escapeHtml(item.zh)}</strong>」的 <strong>${escapeHtml(item.word)}</strong> 最能使語意完整且邏輯通順。
+              </p>
+            </div>
             <div class="vp-cloze-options-explain">
-              <div class="vp-cloze-exp-heading">📖 各選項詞彙解析：</div>
-              <div class="vp-cloze-exp-list">
+              <div class="vp-cloze-exp-heading">📖 逐項解析（為何選它／不選其他選項）：</div>
+              <div class="vp-cloze-exp-list vp-cloze-exp-list-col">
                 ${vpState.currentOptions.map((opt, idx) => {
                   const label = ['A', 'B', 'C', 'D'][idx];
                   const isTarget = opt.word === item.word;
                   const isChosenWrong = !isTarget && opt.word === vpState.selectedOption;
                   const rowCls = isTarget ? 'is-target' : (isChosenWrong ? 'is-chosen-wrong' : '');
                   const tagText = isTarget ? '正解' : (isChosenWrong ? '你的選擇' : '干擾選項');
+                  const reasonText = buildClozeOptionReason(opt, item, isChosenWrong);
                   return `
                     <div class="vp-cloze-exp-item ${rowCls}">
                       <span class="vp-cloze-exp-letter">${label}</span>
@@ -716,9 +797,10 @@ function renderVocabPractice() {
                         <div class="vp-cloze-exp-word">
                           <strong>${escapeHtml(opt.word)}</strong>
                           <small>(${escapeHtml(opt.pos)})</small>
+                          <span class="vp-cloze-exp-zh-inline">${escapeHtml(opt.zh)}</span>
                           <span class="vp-cloze-exp-tag">${tagText}</span>
                         </div>
-                        <div class="vp-cloze-exp-zh">${escapeHtml(opt.zh)}</div>
+                        <div class="vp-cloze-exp-reason">${escapeHtml(reasonText)}</div>
                       </div>
                     </div>
                   `;
@@ -733,7 +815,8 @@ function renderVocabPractice() {
             ` : ''}
             <button class="btn btn-primary vp-next-btn" onclick="nextVocabQuestion()">下一題 →</button>
           </div>
-        ` : ''}
+          `;
+        })() : ''}
       </div>
     `;
     enableWordLookupOnTargets(stage, '.vp-cloze-sentence, .vp-fb-example');
